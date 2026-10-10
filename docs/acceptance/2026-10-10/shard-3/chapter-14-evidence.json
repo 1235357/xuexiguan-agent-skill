@@ -1,0 +1,301 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "14",
+  "source_sha256": "28ee0662fa29739443dbc98155f52f49ecd5d2c52a10089845deeb1ce24cae44",
+  "attempt_identity": "",
+  "source_reconstruction": {
+    "chapter_question": "",
+    "definitions_and_distinctions": "",
+    "argument_in_source_order": "",
+    "examples_and_analogies": "",
+    "figures_and_tables": "",
+    "conditions_and_limits": "",
+    "links_to_previous_and_next": "",
+    "author_editor_new_separation": "",
+    "unresolved_questions": ""
+  },
+  "segment_checks": [
+    {
+      "segment_id": "14-s0001",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0002",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0003",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0004",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0005",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0006",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0007",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0008",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0009",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0010",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0011",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0012",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0013",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0014",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0015",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0016",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0017",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0018",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0019",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0020",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0021",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0022",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0023",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0024",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0025",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0026",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0027",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0028",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0029",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0030",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0031",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0032",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0033",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0034",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0035",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0036",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0037",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0038",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0039",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    },
+    {
+      "segment_id": "14-s0040",
+      "explanation": "",
+      "source_citations": [],
+      "status": "not_assessed"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0124",
+      "actually_viewed": false,
+      "observation": "",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0125",
+      "actually_viewed": false,
+      "observation": "",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0126-part-1",
+      "actually_viewed": false,
+      "observation": "",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0126-part-2",
+      "actually_viewed": false,
+      "observation": "",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0128",
+      "actually_viewed": false,
+      "observation": "",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "not_assessed"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent."
+}

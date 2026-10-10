@@ -1,0 +1,995 @@
+{
+  "route": {
+    "unit_id": "18",
+    "title": "18 判别模型",
+    "sequence": 21,
+    "previous_unit": "17",
+    "next_unit": "19",
+    "pdf_pages": [
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "text_path": "references/units/18.md",
+    "text_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+    "segment_ids": [
+      "18-s0001",
+      "18-s0002",
+      "18-s0003",
+      "18-s0004",
+      "18-s0005",
+      "18-s0006",
+      "18-s0007",
+      "18-s0008",
+      "18-s0009",
+      "18-s0010",
+      "18-s0011",
+      "18-s0012",
+      "18-s0013",
+      "18-s0014",
+      "18-s0015",
+      "18-s0016",
+      "18-s0017",
+      "18-s0018",
+      "18-s0019",
+      "18-s0020",
+      "18-s0021",
+      "18-s0022",
+      "18-s0023",
+      "18-s0024",
+      "18-s0025",
+      "18-s0026",
+      "18-s0027",
+      "18-s0028",
+      "18-s0029"
+    ],
+    "material_counts": {
+      "h": 3,
+      "c": 6,
+      "d": 10,
+      "e": 9,
+      "t": 1
+    },
+    "figure_ids": [
+      "figure-page-0168",
+      "figure-page-0169",
+      "figure-page-0171-part-1",
+      "figure-page-0171-part-2",
+      "figure-page-0173",
+      "figure-page-0174"
+    ],
+    "concepts_located_in_unit": [
+      {
+        "term": "判别模型绝对输入空间",
+        "definition": "所有现象组成的集合。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别模型相对输入空间",
+        "definition": "特定范畴的所有现象组成的集合。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别模型二类输出空间",
+        "definition": "正概念和负概念两个类别组成的集合。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别模型多类输出空间",
+        "definition": "多个类别组成的集合。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别模型概率输出变量",
+        "definition": "一个代表<u>所有类别的概率分布</u>的向量。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别模型用途",
+        "definition": "对现象进行类别划分的模型。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      },
+      {
+        "term": "判别能力",
+        "definition": "给定一个现象，对其进行概念判别的能力。",
+        "unitId": "18",
+        "segmentId": "18-s0025",
+        "page": 175
+      },
+      {
+        "term": "具象能力",
+        "definition": "给定一个概念，联想此概念的具体实例的能力。",
+        "unitId": "18",
+        "segmentId": "18-s0029",
+        "page": 176
+      }
+    ],
+    "earlier_definition_candidates": [
+      {
+        "term": "情况",
+        "definition": "一件事的前兆加后继。",
+        "unitId": "01",
+        "segmentId": "01-s0008",
+        "page": 9
+      },
+      {
+        "term": "经验",
+        "definition": "已经历的情况。",
+        "unitId": "01",
+        "segmentId": "01-s0011",
+        "page": 10
+      },
+      {
+        "term": "抽象",
+        "definition": "提取一群现象的共有属性的过程。",
+        "unitId": "02",
+        "segmentId": "02-s0008",
+        "page": 15
+      },
+      {
+        "term": "概念",
+        "definition": "代表一群特定现象的类别。",
+        "unitId": "02",
+        "segmentId": "02-s0011",
+        "page": 16
+      },
+      {
+        "term": "判别模型",
+        "definition": "万能判别法的正式称呼。",
+        "unitId": "02",
+        "segmentId": "02-s0022",
+        "page": 19
+      },
+      {
+        "term": "判别",
+        "definition": "运用判别模型对一个现象进行归类的行为。",
+        "unitId": "02",
+        "segmentId": "02-s0024",
+        "page": 20
+      },
+      {
+        "term": "概念的内涵",
+        "definition": "概念所代表的所有现象的共有属性。",
+        "unitId": "02",
+        "segmentId": "02-s0037",
+        "page": 24
+      },
+      {
+        "term": "模型",
+        "definition": "以虚构类别（概念）代替和模拟实际现象的结构。",
+        "unitId": "03",
+        "segmentId": "03-s0004",
+        "page": 25
+      },
+      {
+        "term": "知识",
+        "definition": "普适性足够强的模型。",
+        "unitId": "03",
+        "segmentId": "03-s0012",
+        "page": 27
+      },
+      {
+        "term": "渐构",
+        "definition": "学习的别名——迭代建构可泛化模型的行为。",
+        "unitId": "03",
+        "segmentId": "03-s0023",
+        "page": 29
+      },
+      {
+        "term": "对象层",
+        "definition": "相对层级中的第一层。",
+        "unitId": "05",
+        "segmentId": "05-s0003",
+        "page": 39
+      },
+      {
+        "term": "概念世界",
+        "definition": "一个人脑中所有概念构成的集合。",
+        "unitId": "06",
+        "segmentId": "06-s0002",
+        "page": 47
+      },
+      {
+        "term": "主体",
+        "definition": "认识行为的实施者。",
+        "unitId": "12",
+        "segmentId": "12-s0023",
+        "page": 116
+      },
+      {
+        "term": "维度",
+        "definition": "描述一个状态时所需的独立参数。",
+        "unitId": "17",
+        "segmentId": "17-s0023",
+        "page": 158
+      },
+      {
+        "term": "常量",
+        "definition": "确定的唯一可能状态。",
+        "unitId": "17",
+        "segmentId": "17-s0027",
+        "page": 159
+      },
+      {
+        "term": "对应关系",
+        "definition": "一个常量和另一个常量之间的对应。",
+        "unitId": "17",
+        "segmentId": "17-s0029",
+        "page": 160
+      },
+      {
+        "term": "变量",
+        "definition": "可在特定范围内任意取值的状态。",
+        "unitId": "17",
+        "segmentId": "17-s0033",
+        "page": 161
+      },
+      {
+        "term": "空间",
+        "definition": "变量可取值的范围。",
+        "unitId": "17",
+        "segmentId": "17-s0035",
+        "page": 161
+      },
+      {
+        "term": "映射关系",
+        "definition": "输入变量到输出变量的一种关系（条件是：输入空间的每个取值有且仅有一个对应的输出变量）。",
+        "unitId": "17",
+        "segmentId": "17-s0037",
+        "page": 162
+      },
+      {
+        "term": "知识",
+        "definition": "（反映现实的）输入变量到输出变量的映射关系。",
+        "unitId": "17",
+        "segmentId": "17-s0049",
+        "page": 166
+      }
+    ],
+    "author_site_chapter_frame": {
+      "id": 18,
+      "title": "概念学习，本质上就是判断“它属于哪一类”。",
+      "intro": "比如看到一个东西，要判断它是猫还是狗，是金属还是非金属。判别模型就是专门干这个的，负责把具体东西分进不同类别。"
+    },
+    "reconstruction_fields": [
+      "chapter_question",
+      "definitions_and_distinctions",
+      "argument_in_source_order",
+      "examples_and_analogies",
+      "figures_and_tables",
+      "conditions_and_limits",
+      "links_to_previous_and_next",
+      "author_editor_new_separation",
+      "unresolved_questions"
+    ]
+  },
+  "source_layer": "prior_page_transcription",
+  "source_blocks": [
+    {
+      "source": {
+        "id": "18-s0001",
+        "unit_id": "18",
+        "type": "h",
+        "title": "18 判别模型",
+        "prior_manifest_title": "18 判别模型",
+        "heading_alignment": "exact",
+        "pdf_page": 168,
+        "prior_manifest_page": 168,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 0,
+        "page_start_char": 0,
+        "end_char": 11,
+        "pdf_end": 168
+      },
+      "complete_original_text": "# 18 判别模型\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "18-s0002",
+        "unit_id": "18",
+        "type": "c",
+        "title": "明确外延",
+        "prior_manifest_title": "明确外延",
+        "heading_alignment": "exact",
+        "pdf_page": 168,
+        "prior_manifest_page": 168,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 11,
+        "page_start_char": 11,
+        "end_char": 119,
+        "pdf_end": 168
+      },
+      "complete_original_text": "#c 说明 明确外延\n\n想要明确知识的输入和输出，就必须把握<u>概念的外延</u>，因为<u>空间</u>对应着<u>概念的外延</u>，“明确输入空间和输出空间”也就等同于“明确输入和输出中每个概念的外延”。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0003",
+        "unit_id": "18",
+        "type": "c",
+        "title": "怎么穷尽",
+        "prior_manifest_title": "怎么穷尽",
+        "heading_alignment": "exact",
+        "pdf_page": 168,
+        "prior_manifest_page": 168,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 119,
+        "page_start_char": 119,
+        "end_char": 419,
+        "pdf_end": 168
+      },
+      "complete_original_text": "#c 说明 怎么穷尽\n\n不过，概念的外延往往含有<u>未见的具体现象</u>，甚至含有<u>无穷的现象</u>，如图18-1所示。要如何把握未见和无穷的现象呢？\n\n![[Assets/Pages/page-0168.png]]\n\n图18-1\n\n例如，光的反射定律的输入变量是<u>入射光线</u>、<u>反射面</u>，输出变量是<u>反射光线的方向</u>、<u>反射角</u>。然而，单就<u>反射面</u>这一个概念而言，我们无法见到<u>所有可被归为“反射面”的具体现象</u>，正如我们不可能见到考查光的反射定律的<u>所有高考题</u>一样，那要如何把握<u>反射面的外延</u>呢？\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0004",
+        "unit_id": "18",
+        "type": "c",
+        "title": "依靠判别",
+        "prior_manifest_title": "依靠判别",
+        "heading_alignment": "exact",
+        "pdf_page": 168,
+        "prior_manifest_page": 168,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 419,
+        "page_start_char": 419,
+        "end_char": 525,
+        "pdf_end": 168
+      },
+      "complete_original_text": "#c 说明 依靠判别\n\n其实办法我们早就用过，那就是抽象类化——通过渐构万能判别法（判别模型），将世间所有现象划分成两类。每当遇到一个新现象时，都用判别模型来判别一下它是否属于这个概念，进而确定概念的外延。\n\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0005",
+        "unit_id": "18",
+        "type": "c",
+        "title": "描述模型",
+        "prior_manifest_title": "描述模型",
+        "heading_alignment": "exact",
+        "pdf_page": 169,
+        "prior_manifest_page": 169,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 525,
+        "page_start_char": 0,
+        "end_char": 599,
+        "pdf_end": 169
+      },
+      "complete_original_text": "#c 说明 描述模型\n\n<u>判别模型</u>是我们在第2章便学过的内容，接下来本章将运用前面学到的输入和输出等数学概念，对其进行更精准的描述。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0006",
+        "unit_id": "18",
+        "type": "c",
+        "title": "明确模型",
+        "prior_manifest_title": "明确模型",
+        "heading_alignment": "exact",
+        "pdf_page": 169,
+        "prior_manifest_page": 169,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 599,
+        "page_start_char": 74,
+        "end_char": 748,
+        "pdf_end": 169
+      },
+      "complete_original_text": "#c 说明 明确模型\n\n不过，你可能察觉到一个潜在问题。我们要依靠判别模型才能明确一个知识的输入、输出，然而判别模型也可以被视为知识，也有输入、输出，那判别模型的输入、输出又要依靠什么来明确呢？\n\n实际上，判别模型的输入、输出直接就能明确，并不需要用额外的模型来明确。这也是判别模型的独特之处。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0007",
+        "unit_id": "18",
+        "type": "d",
+        "title": "绝对输入",
+        "prior_manifest_title": "绝对输入",
+        "heading_alignment": "exact",
+        "pdf_page": 169,
+        "prior_manifest_page": 169,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 748,
+        "page_start_char": 223,
+        "end_char": 922,
+        "pdf_end": 169
+      },
+      "complete_original_text": "#d 绝对输入\n\n因为判别模型的用途就是判别<u>任意一个对象</u>该被归为<u>哪个概念</u>，所以<u>判别模型的输入空间</u>就是｛所有对象/现象｝。不论哪个判别模型都是如此，所以就不需要额外的东西来明确判别模型的输入空间了。\n\n我们将｛所有对象/现象｝称为“判别模型的绝对输入空间”。在数学中，与之对应的概念是<u>全集</u>。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0008",
+        "unit_id": "18",
+        "type": "d",
+        "title": "相对输入",
+        "prior_manifest_title": "相对输入",
+        "heading_alignment": "exact",
+        "pdf_page": 169,
+        "prior_manifest_page": 169,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 922,
+        "page_start_char": 397,
+        "end_char": 1249,
+        "pdf_end": 170
+      },
+      "complete_original_text": "#d 相对输入\n\n原则上，一个概念的判别模型要能处理｛所有现象｝，但许多概念只会在某个特定领域中被使用，如图18-2所示。\n\n![[Assets/Pages/page-0169.png]]\n\n图18-2\n\n这使得在实际中，判别模型的输入空间可被偷懒地设为｛特定范畴下的所有现\n\n\n象｝。我们将其称为“判别模型的相对输入空间”。相对输入空间其实就是对象层。\r\n\r\n但在渐构判别模型时，其输入空间就代表着该模型所能应对的范围，将其设定在特定范围内，那么所学到的模型的应对范围也就被缩小了。\r\n\r\n然而，这个“特定范畴”也不能过小，必须既有“A的具体对象”，又有“非A的具体对象”，不能仅有一个类别的具体对象，否则就没有渐构判别模型来进行判别的必要了。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0009",
+        "unit_id": "18",
+        "type": "e",
+        "title": "整数领域",
+        "prior_manifest_title": "整数领域",
+        "heading_alignment": "exact",
+        "pdf_page": 170,
+        "prior_manifest_page": 170,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 1249,
+        "page_start_char": 187,
+        "end_char": 1564,
+        "pdf_end": 170
+      },
+      "complete_original_text": "#e 整数领域\r\n\r\n例如，原则上，偶数的判别模型的输入空间是｛所有对象｝，应能判别<u>任意一个东西</u>是<u>偶数</u>还是<u>非偶数</u>——像是判别<u>黄河</u>是偶数还是非偶数，判别<u>苹果</u>是偶数还是非偶数，判别<u>3</u>是偶数还是非偶数。但由于偶数只在<u>整数</u>的范畴中被使用，使得偶数的判别模型的输入空间在实际应用中，常常被设为｛所有整数｝，有时也会被设为外延大一些的范畴，如｛所有数｝，但不能设得过小，不能是{2, 4,6}这种仅有“偶数的具体对象”、没有“非偶数的具体对象”的输入空间，否则所学到的模型就只能应对这3个情况，并且都是偶数，完全没有渐构这个模型的必要。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0010",
+        "unit_id": "18",
+        "type": "e",
+        "title": "经济领域",
+        "prior_manifest_title": "经济领域",
+        "heading_alignment": "exact",
+        "pdf_page": 170,
+        "prior_manifest_page": 170,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 1564,
+        "page_start_char": 502,
+        "end_char": 1742,
+        "pdf_end": 170
+      },
+      "complete_original_text": "#e 经济领域\r\n\r\n又如，原则上，正外部性的判别模型的输入空间也是｛所有对象｝，要能判别<u>黄河</u>是正外部性还是非正外部性，<u>接种疫苗</u>是正外部性还是非正外部性，等等。但由于正外部性是经济学范畴下的概念，在实际应用中，其判别模型的输入空间常被设为｛经济活动中的所有现象｝，有时也会被设为外延大一些的范畴，如｛活动中的所有现象｝。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0011",
+        "unit_id": "18",
+        "type": "d",
+        "title": "相对优势",
+        "prior_manifest_title": "相对优势",
+        "heading_alignment": "exact",
+        "pdf_page": 170,
+        "prior_manifest_page": 170,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 1742,
+        "page_start_char": 680,
+        "end_char": 1974,
+        "pdf_end": 171
+      },
+      "complete_original_text": "#d 相对优势\r\n\r\n采用相对输入空间的好处在于：可以不必每次都带着<u>所有的具象对象</u>去思考，可以节省渐构判别模型时所需的经验。\r\n\r\n不过，判别模型真正的输入空间始终都是｛所有现象｝，毕竟判别模型的别名叫“万能判别法”，必须能用于判别“万物”，被设为｛特定范畴下的所有现象｝只是一种临时的取巧。由于这样构造的判别模型仅有特定范畴下的判别能力，倘若\r\n\n\n遇到了<u>所选范围之外的对象</u>，就需要搭配运用其他判别模型，来实现判别“万物”的能力。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0012",
+        "unit_id": "18",
+        "type": "e",
+        "title": "经济活动",
+        "prior_manifest_title": "经济活动",
+        "heading_alignment": "exact",
+        "pdf_page": 171,
+        "prior_manifest_page": 171,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 1974,
+        "page_start_char": 49,
+        "end_char": 2262,
+        "pdf_end": 171
+      },
+      "complete_original_text": "#e 经济活动\n\n如图18-3所示，在渐构<u>正外部性的判别模型</u>时，我们可以将它的输入空间设定为｛经济活动中的现象｝。这样就不必带着苹果、偶数、黄河、给压岁钱等对象一起思考了。\n\n![[Assets/Pages/page-0171.png]]\n\n图18-3\n\n不过，我们仍要能判别<u>给压岁钱</u>这种对象属于<u>正外部性</u>还是<u>非正外部性</u>。这时就要搭配经济活动的判别模型来一起进行判别：由于<u>给压岁钱</u>不属于｛经济活动中的现象｝，所以即使它满足“导致其他主体获利，但获利者无须付出代价”的属性，也不属于<u>正外部性</u>。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0013",
+        "unit_id": "18",
+        "type": "d",
+        "title": "二类输出",
+        "prior_manifest_title": "二类输出",
+        "heading_alignment": "exact",
+        "pdf_page": 171,
+        "prior_manifest_page": 171,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2262,
+        "page_start_char": 337,
+        "end_char": 2402,
+        "pdf_end": 171
+      },
+      "complete_original_text": "#d 二类输出\n\n<u>判别模型的输出空间</u>同样不需要额外的模型来明确，因为判别模型的输出常量无非就是<u>此概念</u>或<u>非此概念</u>两个可能结果中的一个。判别模型的输出空间就是｛此概念，非此概念｝两个可能类别所组成的集合，如图18-4所示。\n\n图18-4\n\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0014",
+        "unit_id": "18",
+        "type": "e",
+        "title": "偶数输出",
+        "prior_manifest_title": "偶数输出",
+        "heading_alignment": "exact",
+        "pdf_page": 172,
+        "prior_manifest_page": 172,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2402,
+        "page_start_char": 0,
+        "end_char": 2464,
+        "pdf_end": 172
+      },
+      "complete_original_text": "#e 偶数输出\r\n\r\n例如，<u>“偶数”的判别模型的输出空间</u>就是｛偶数，非偶数｝——两个标签所组成的集合。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0015",
+        "unit_id": "18",
+        "type": "e",
+        "title": "正外输出",
+        "prior_manifest_title": "正外输出",
+        "heading_alignment": "exact",
+        "pdf_page": 172,
+        "prior_manifest_page": 172,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2464,
+        "page_start_char": 62,
+        "end_char": 2532,
+        "pdf_end": 172
+      },
+      "complete_original_text": "#e 正外输出\r\n\r\n又如，<u>“正外部性”的判别模型的输出空间</u>就是｛正外部性，非正外部性｝——两个标签所组成的集合。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0016",
+        "unit_id": "18",
+        "type": "d",
+        "title": "概率输出",
+        "prior_manifest_title": "概率输出",
+        "heading_alignment": "exact",
+        "pdf_page": 172,
+        "prior_manifest_page": 172,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2532,
+        "page_start_char": 130,
+        "end_char": 2659,
+        "pdf_end": 172
+      },
+      "complete_original_text": "#d 概率输出\r\n\r\n判别模型的输出也可以采用概率分布的形式，也就是：设定<u>一个多维向量</u>作为输出，该向量的每个维度都是<u>属于某个类别的概率</u>。\r\n\r\n若是二类别判别模型，则输出向量的形态为：［属于A的概率，属于非A的概率］。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0017",
+        "unit_id": "18",
+        "type": "e",
+        "title": "偶数概率",
+        "prior_manifest_title": "偶数概率",
+        "heading_alignment": "exact",
+        "pdf_page": 172,
+        "prior_manifest_page": 172,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2659,
+        "page_start_char": 257,
+        "end_char": 2839,
+        "pdf_end": 172
+      },
+      "complete_original_text": "#e 偶数概率\r\n\r\n例如，“偶数”的判别模型的输出，可以是［偶数的概率，非偶数的概率］这个<u>多维向量</u>，以代表<u>眼前现象</u>属于不同类别的概率。\r\n\r\n当向量取值是[100%, 0%]时，代表属于偶数的概率为100%，属于非偶数的概率为0%。当向量取值是[30%, 70%]时，代表属于偶数的概率为30%，属于非偶数的概率为70%。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0018",
+        "unit_id": "18",
+        "type": "d",
+        "title": "直接写出",
+        "prior_manifest_title": "直接写出",
+        "heading_alignment": "exact",
+        "pdf_page": 172,
+        "prior_manifest_page": 172,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 2839,
+        "page_start_char": 437,
+        "end_char": 3071,
+        "pdf_end": 173
+      },
+      "complete_original_text": "#d 直接写出\r\n\r\n可见，对于任何一个概念，我们都能直接写出<u>其判别模型的输入、输出</u>，如图18-5所示。\r\n\r\n- 输入空间：｛所有对象｝。\r\n\r\n- 输出空间：｛此概念，非此概念｝。\r\n\r\n- 映射关系：\r\n\r\n  - 如果某对象具备此概念的内涵，则归为<u>此概念</u>。\r\n\r\n  - 如果某对象不具备此概念的内涵，则归为<u>非此概念</u>。\r\n\n\n![[Assets/Pages/page-0173.png]]\r\n\r\n图18-5\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0019",
+        "unit_id": "18",
+        "type": "t",
+        "title": "太极两仪",
+        "prior_manifest_title": "太极两仪",
+        "heading_alignment": "exact",
+        "pdf_page": 173,
+        "prior_manifest_page": 173,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 3071,
+        "page_start_char": 44,
+        "end_char": 3267,
+        "pdf_end": 173
+      },
+      "complete_original_text": "#t 太极两仪\r\n\r\n类化和判别模型，特别像中国古代哲学中的“太极生两仪”。\r\n\r\n太极相当于全集，两仪（阴阳）相当于A（正概念）和非A（负概念）。太极属于我们无法直接认识的东西。想要让认识能力发挥作用，必须通过划分概念来创造概念世界。我们每次使用判别模型都会划分出两个概念，不断划分下去，最终构成了万物。\r\n\r\n不过，这里只是说二者很像，无法确定这是不是“太极生两仪”这句话的本义。\r\n\r\n",
+      "understanding_task": "还原类比或对比的双方；指出对应关系、保持和改变的条件，以及文本没有支持的外推。"
+    },
+    {
+      "source": {
+        "id": "18-s0020",
+        "unit_id": "18",
+        "type": "d",
+        "title": "多类输出",
+        "prior_manifest_title": "多类输出",
+        "heading_alignment": "exact",
+        "pdf_page": 173,
+        "prior_manifest_page": 173,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 3267,
+        "page_start_char": 240,
+        "end_char": 3470,
+        "pdf_end": 173
+      },
+      "complete_original_text": "#d 多类输出\r\n\r\n判别模型的输出空间一般来说由两个类别（正概念和负概念）构成，但在实际应用中也可以由两个以上的类别构成（如小、中、大）。我们将输出有两个类别的判别模型称为“二类别判别模型”，将输出有两个以上类别的判别模型称为“多类别判别模型”。\r\n\r\n多个<u>二类别判别模型</u>可以转换成一个<u>多类别判别模型</u>，反之亦然。由于可以相互转换，所以后续本书只拿二类别判别模型来讲解。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0021",
+        "unit_id": "18",
+        "type": "d",
+        "title": "划分依据",
+        "prior_manifest_title": "划分依据",
+        "heading_alignment": "exact",
+        "pdf_page": 173,
+        "prior_manifest_page": 173,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 3470,
+        "page_start_char": 443,
+        "end_char": 3583,
+        "pdf_end": 173
+      },
+      "complete_original_text": "#d 划分依据\r\n\r\n注意，本书并不是根据<u>成分</u>来区分判别模型的，而是根据<u>用途</u>——当一个模型被用来从全集中划分<u>正概念</u>和<u>负概念</u>时，就被我们归为<u>判别模型</u>。\r\n\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0022",
+        "unit_id": "18",
+        "type": "d",
+        "title": "判模用途",
+        "prior_manifest_title": "判模用途",
+        "heading_alignment": "exact",
+        "pdf_page": 174,
+        "prior_manifest_page": 174,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 3583,
+        "page_start_char": 0,
+        "end_char": 3853,
+        "pdf_end": 174
+      },
+      "complete_original_text": "#d 判模用途\r\n\r\n因此，我们无法从<u>成分</u>上来判断一个模型是不是判别模型，只能从它的<u>现实意义</u>上来区分。\r\n\r\n输入和输出作为数学概念，本身是没有<u>现实意义</u>的，其现实意义是我们赋予的。而在判别模型中，输入常量代表着<u>归类前的现象</u>，输出常量代表着<u>划分出来的类（标签）</u>。因此，在判别模型中，每个输入常量与其对应的输出常量之间，都具有一种现实意义上的“实例－类”关系（输入常量是输出常量的实例）。\r\n\r\n<u>“实例－类”关系</u>是我们区分判别模型和其他模型的根本依据。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0023",
+        "unit_id": "18",
+        "type": "e",
+        "title": "偶数判模",
+        "prior_manifest_title": "偶数判模",
+        "heading_alignment": "exact",
+        "pdf_page": 174,
+        "prior_manifest_page": 174,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 3853,
+        "page_start_char": 270,
+        "end_char": 4121,
+        "pdf_end": 174
+      },
+      "complete_original_text": "#e 偶数判模\r\n\r\n图18-6展示了偶数的判别模型。\r\n\r\n![[Assets/Pages/page-0174.png]]\r\n\r\n图18-6\r\n\r\n其中，<u>2（输入常量）</u>对应<u>偶数（输出常量）</u>，而<u>2</u>是<u>偶数</u>的一个实例。\r\n\r\n同理，<u>给压岁钱（输入常量）</u>对应<u>非偶数（输出常量）</u>，而<u>给压岁钱</u>是<u>非偶数</u>的一个实例。\r\n\r\n每个<u>输入常量与输出常量的对应关系</u>都满足<u>“实例－类”关系</u>，所以它是一个判别模型。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0024",
+        "unit_id": "18",
+        "type": "e",
+        "title": "暴毙",
+        "prior_manifest_title": "暴毙",
+        "heading_alignment": "exact",
+        "pdf_page": 174,
+        "prior_manifest_page": 174,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 4121,
+        "page_start_char": 538,
+        "end_char": 4282,
+        "pdf_end": 175
+      },
+      "complete_original_text": "#e 暴毙\r\n\r\n“从<u>人</u>到<u>能否永生</u>”所描述的模型就不是判别模型。因为在该模型中，<u>嬴政（输</u>\r\n\n\n<u>入常量）</u>对应<u>不能永生（输出常量）</u>，而<u>嬴政</u>并不是<u>不能永生</u>的实例，<u>49岁暴毙</u>才是<u>不能永生</u>的实例。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0025",
+        "unit_id": "18",
+        "type": "d",
+        "title": "判别能力",
+        "prior_manifest_title": "判别能力",
+        "heading_alignment": "exact",
+        "pdf_page": 175,
+        "prior_manifest_page": 175,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 4282,
+        "page_start_char": 92,
+        "end_char": 4568,
+        "pdf_end": 175
+      },
+      "complete_original_text": "#d 判别能力\r\n\r\n接着，我们再来看看判别模型所具备的能力，它能做什么，不能做什么。\r\n\r\n其实，判别模型并不能让我们直接得到<u>完整的外延</u>，我们只能在遇到<u>一个对象</u>时，用它判别属于<u>哪个概念的外延</u>。我们将这种能力称为“判别能力”。\r\n\r\n<u>判别能力</u>不同于<u>具象能力</u>，并不能“由概念（标签）联想可被归为此概念的所有对象”。虽然在理论上我们可以把所有对象都给判别模型，再根据判别结果构造出<u>概念的完整外延</u>，但在实际应用中，我们不可能收集到所有对象，以致判别能力并不能用于凭空罗列概念的完整外延。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "18-s0026",
+        "unit_id": "18",
+        "type": "e",
+        "title": "难举例子",
+        "prior_manifest_title": "难举例子",
+        "heading_alignment": "exact",
+        "pdf_page": 175,
+        "prior_manifest_page": 175,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 4568,
+        "page_start_char": 378,
+        "end_char": 4735,
+        "pdf_end": 175
+      },
+      "complete_original_text": "#e 难举例子\r\n\r\n正因如此，我们可以观察到一种现象：某些学霸在遇到具体问题时，能判断这个问题该用什么概念的相关公式来解决。但若反过来问，“当前这个概念的相关公式”可以用来解决“哪些具体问题”，他们往往很难想出多少例子。这正是因为在解决具体问题时，运用的是<u>判别能力</u>，而举例子时，需要的是<u>具象能力</u>。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "18-s0027",
+        "unit_id": "18",
+        "type": "c",
+        "title": "引出联结",
+        "prior_manifest_title": "引出联结",
+        "heading_alignment": "exact",
+        "pdf_page": 175,
+        "prior_manifest_page": 175,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 4735,
+        "page_start_char": 545,
+        "end_char": 4784,
+        "pdf_end": 175
+      },
+      "complete_original_text": "#c 说明 引出联结\r\n\r\n用数学概念描述完判别模型后，我们再来看看另一种模型的数学描述。\r\n\r\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "18-s0028",
+        "unit_id": "18",
+        "type": "h",
+        "title": "主干提要",
+        "prior_manifest_title": "主干提要",
+        "heading_alignment": "exact",
+        "pdf_page": 175,
+        "prior_manifest_page": 175,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 4784,
+        "page_start_char": 594,
+        "end_char": 5051,
+        "pdf_end": 175
+      },
+      "complete_original_text": "### 主干提要\r\n\r\n1. 明确输入、输出意味着明确输入和输出中每个概念的外延。\r\n\r\n2. 知识的输入、输出通常需要用判别模型来明确。\r\n\r\n3. 判别模型的输入、输出不需要用其他判别模型来明确，因为可以直接写出。\r\n\r\n4. 在实际中，常用判别模型的标准输入来节省建模所需经验。\r\n\r\n5. 判别模型可视为一个概念外延（万物）到另一个概念外延（二类）的映射。\r\n\r\n6. 多个二类别判别模型可以转换成一个多类别判别模型。\r\n\r\n7. 只能从作用上区分判别模型和其他模型。\r\n\r\n8. 判别模型只有判别能力，没有联想能力。\r\n\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "18-s0029",
+        "unit_id": "18",
+        "type": "h",
+        "title": "概念提要",
+        "prior_manifest_title": "概念提要",
+        "heading_alignment": "exact",
+        "pdf_page": 176,
+        "prior_manifest_page": 176,
+        "unit_text_path": "references/units/18.md",
+        "start_char": 5051,
+        "page_start_char": 0,
+        "end_char": 5293,
+        "pdf_end": 176
+      },
+      "complete_original_text": "### 概念提要\n\n- 判别模型绝对输入空间：所有现象组成的集合。\n\n- 判别模型相对输入空间：特定范畴的所有现象组成的集合。\n\n- 判别模型二类输出空间：正概念和负概念两个类别组成的集合。\n\n- 判别模型多类输出空间：多个类别组成的集合。\n\n- 判别模型概率输出变量：一个代表<u>所有类别的概率分布</u>的向量。\n\n- 判别模型用途：对现象进行类别划分的模型。\n\n- 判别能力：给定一个现象，对其进行概念判别的能力。\n\n- 具象能力：给定一个概念，联想此概念的具体实例的能力。\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    }
+  ],
+  "scan_pages": [
+    {
+      "pdf_page": 168,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0168.png"
+    },
+    {
+      "pdf_page": 169,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0169.png"
+    },
+    {
+      "pdf_page": 170,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0170.png"
+    },
+    {
+      "pdf_page": 171,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png"
+    },
+    {
+      "pdf_page": 172,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0172.png"
+    },
+    {
+      "pdf_page": 173,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0173.png"
+    },
+    {
+      "pdf_page": 174,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0174.png"
+    },
+    {
+      "pdf_page": 175,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0175.png"
+    },
+    {
+      "pdf_page": 176,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0176.png"
+    }
+  ],
+  "original_figures": [
+    {
+      "id": "figure-page-0168",
+      "pdf_page": 168,
+      "labels": [
+        "18-1"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0168.png",
+      "sha256": "840153f7d591d96ae7bed2cfff87bb161230916ddc2d60246538cd5d7e759140",
+      "unit_id": "18",
+      "size_px": [
+        550,
+        305
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0168.png"
+    },
+    {
+      "id": "figure-page-0169",
+      "pdf_page": 169,
+      "labels": [
+        "18-2"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0169.png",
+      "sha256": "46f0191fec400517182f858097b5f9174024efc6f7742af52ecc47f394578c1c",
+      "unit_id": "18",
+      "size_px": [
+        545,
+        335
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0169.png"
+    },
+    {
+      "id": "figure-page-0171-part-1",
+      "pdf_page": 171,
+      "labels": [
+        "18-3"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-1.png",
+      "sha256": "fb3bb350bb4446cd6ad9487138c80fba8900a8b6289802ff20ad8aae00bd2b31",
+      "unit_id": "18",
+      "size_px": [
+        627,
+        372
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-1.png"
+    },
+    {
+      "id": "figure-page-0171-part-2",
+      "pdf_page": 171,
+      "labels": [
+        "18-4"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-2.png",
+      "sha256": "e4d63b189cecbeac9c1f6eb4d3a3765ac22d755e551584ed7f284a38bfca80af",
+      "unit_id": "18",
+      "size_px": [
+        160,
+        233
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-2.png"
+    },
+    {
+      "id": "figure-page-0173",
+      "pdf_page": 173,
+      "labels": [
+        "18-5"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0173.png",
+      "sha256": "38f5af3fb1f1cf27b4a60c94036d580e1afb5d2fa73a399c10d237d8dcbb6e72",
+      "unit_id": "18",
+      "size_px": [
+        620,
+        453
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0173.png"
+    },
+    {
+      "id": "figure-page-0174",
+      "pdf_page": 174,
+      "labels": [
+        "18-6"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0174.png",
+      "sha256": "43cd353842324fe2b33aa7f4ddfbbe5cde157344b7b54798b86d09107a474110",
+      "unit_id": "18",
+      "size_px": [
+        660,
+        405
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0174.png"
+    }
+  ],
+  "reading_order": [
+    "前言和所属部分任务",
+    "本章全部作者原文与扫描／原图",
+    "按原段顺序重构论证",
+    "复查实际需要的前章定义与跨章联系",
+    "独立编者批注与第一章作者带读",
+    "新情境作答、独立复核与勘误"
+  ],
+  "task_layer": "new_understanding_tasks",
+  "no_mastery_claim": true,
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "text": "## 第18章 判别模型\r\n\r\n### 本章脉络\r\n\r\n由输入输出空间的外延问题切入，说明无需枚举所有现象，可用判别规则处理未见对象。随后区分绝对与相对输入、标签与概率输出，再以“实例—类”关系确定用途，最后划清判别能力与反向举例能力。\r\n\r\n### 明确外延·怎么穷尽·依靠判别·描述模型·明确模型\r\n\r\n原文：[原文·明确外延](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0002) · [原文·怎么穷尽](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0003) · [原文·依靠判别](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0004) · [原文·描述模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0005) · [原文·明确模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0006)\r\n\r\n反射面的实例无法穷举，但可以在遇到新表面时判断是否属于适用概念。把握外延因此表现为判别能力，而不是保存完整名单。判别模型本身又有输入输出，作者接着解释为什么这两端可直接写出，以避免“还要再建一个判别模型”的无尽追问。\r\n\r\n### 绝对输入·相对输入·整数领域·经济领域\r\n\r\n原文：[原文·绝对输入](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0007) · [原文·相对输入](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0008) · [原文·整数领域](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0009) · [原文·经济领域](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0010)\r\n\r\n绝对输入允许对任意对象问是否属于某概念；相对输入把练习和应用范围暂限到相关范畴。偶数通常只在整数中训练，正外部性通常在经济现象中讨论，这样减少不必要经验。范围仍要包括正反两类：只有2、4、6无法训练偶数与非偶数的边界。\r\n\r\n### 相对优势·经济活动\r\n\r\n原文：[原文·相对优势](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0011) · [原文·经济活动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0012)\r\n\r\n缩小输入有成本优势，却要补上领域门槛。原书的压岁钱例子按其选定的经济活动范围判别，说明“符合一个局部属性”不足以越过范畴条件；这不要求把该活动在所有经济学定义下都排除。继承时应使用与目标模型相同的范围，换范围后必须重新评估规则。\r\n\r\n### 二类输出·偶数输出·正外输出·概率输出·偶数概率\r\n\r\n原文：[原文·二类输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0013) · [原文·偶数输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0014) · [原文·正外输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0015) · [原文·概率输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0016) · [原文·偶数概率](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0017)\r\n\r\n二类输出是此概念或其补集，偶数与非偶数、正外部性与非正外部性分别示范标签。概率向量则表达归属的不确定性，整组向量仍是一次输出。偶数对象本身不因概率判断改变其性质；概率变化描述模型在当前证据下的把握，不能把30%读成对象“三成是偶数”。\r\n\r\n### 直接写出·太极两仪·多类输出\r\n\r\n原文：[原文·直接写出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0018) · [原文·太极两仪](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0019) · [原文·多类输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0020)\r\n\r\n输入、标签空间可直接写出，但具体判别条件仍需真正建构。太极类比只展示整体与两类划分，原书明确没有确认它就是古句原义。多类判别可与多个二类判别转换，后文选择二类主要为方便说明；实际转换还需保证类别规则一致，不能忽略重叠或遗漏。\r\n\r\n### 划分依据·判模用途·偶数判模·暴毙\r\n\r\n原文：[原文·划分依据](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0021) · [原文·判模用途](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0022) · [原文·偶数判模](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0023) · [原文·暴毙](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0024)\r\n\r\n模型形式相似时，要看输出标签在现实中怎样对应输入。2是偶数的实例，所以属于分类；具体的人到“不能永生”则是在推测另一个状态，该人并不是那个状态的实例。输出只有两个选项并不能证明是判别模型，“实例—类”用途才是本章给出的区分依据。\r\n\r\n### 判别能力·难举例子·引出联结\r\n\r\n原文：[原文·判别能力](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0025) · [原文·难举例子](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0026) · [原文·引出联结](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0027)\r\n\r\n判别是给定对象后确认归属，具象是给定概念后主动找到实例。能解题却难主动举例并非直接矛盾，因为两种任务方向不同；不过这也不能证明前者已经完整掌握全部概念。结尾转向联结模型，是因为正确归类只完成现实处理的入口，尚未说明后续会发生什么。\r\n\r\n### 主干提要·概念提要\r\n\r\n原文：[原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0028) · [原文·概念提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=18&segment=18-s0029)\r\n\r\n提要把范围、输出形式、用途与能力分开。渐构时可选择相对输入，但应用不能漏掉门槛；输出可多类或概率，但用途仍需查“实例—类”；有判别能力也不能据此宣称能列尽所有实例。这四个限制共同防止只看数学形式的误判。\r\n\r\n### 消化后的判断\r\n\r\n学习一个概念，我会同时搜集正例、反例与范围外对象，并分别测试能否区分。还会把“看见实例能认出”与“听到概念能举例”分开练习，避免用一种成功表现替另一种能力作保证。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**某训练只给出“2、4、6都是偶数”，学生据此认为“数字末位不是1就是偶数”。应怎样补材料？\r\n\r\n**解析：**加入3、5等非偶整数，再检查0、负偶数以及较大未见整数。若要将模型扩展到所有对象，还要学会先判断整数范围。仅多给几个正例可能无法推翻学生的错误规则；材料要针对其判别边界。\r\n\r\n"
+  },
+  "source_text_rule": "Concatenate source_blocks.complete_original_text in their given order to recover the exact complete unit text."
+}

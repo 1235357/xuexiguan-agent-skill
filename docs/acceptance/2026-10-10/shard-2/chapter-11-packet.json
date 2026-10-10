@@ -1,0 +1,518 @@
+{
+  "route": {
+    "unit_id": "11",
+    "title": "11 理论不一",
+    "sequence": 13,
+    "previous_unit": "10",
+    "next_unit": "12",
+    "pdf_pages": [
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "text_path": "references/units/11.md",
+    "text_sha256": "d876a87a3e492faae9b12141cfd72af9ac05b8c416f5f3f867ac0b98437470a8",
+    "segment_ids": [
+      "11-s0001",
+      "11-s0002",
+      "11-s0003",
+      "11-s0004",
+      "11-s0005",
+      "11-s0006",
+      "11-s0007",
+      "11-s0008",
+      "11-s0009",
+      "11-s0010",
+      "11-s0011",
+      "11-s0012",
+      "11-s0013",
+      "11-s0014",
+      "11-s0015",
+      "11-s0016",
+      "11-s0017",
+      "11-s0018"
+    ],
+    "material_counts": {
+      "h": 3,
+      "t": 4,
+      "d": 4,
+      "e": 5,
+      "c": 2
+    },
+    "figure_ids": [
+      "figure-page-0103"
+    ],
+    "concepts_located_in_unit": [
+      {
+        "term": "中介概念",
+        "definition": "不与任何物质现象对应的概念。",
+        "unitId": "11",
+        "segmentId": "11-s0007",
+        "page": 104
+      }
+    ],
+    "earlier_definition_candidates": [
+      {
+        "term": "物质世界",
+        "definition": "未经大脑处理的自然现象的集合。",
+        "unitId": "01",
+        "segmentId": "01-s0015",
+        "page": 11
+      },
+      {
+        "term": "概念",
+        "definition": "代表一群特定现象的类别。",
+        "unitId": "02",
+        "segmentId": "02-s0011",
+        "page": 16
+      },
+      {
+        "term": "渐构",
+        "definition": "学习的别名——迭代建构可泛化模型的行为。",
+        "unitId": "03",
+        "segmentId": "03-s0023",
+        "page": 29
+      },
+      {
+        "term": "物质",
+        "definition": "无法被言说的原始自然现象。",
+        "unitId": "06",
+        "segmentId": "06-s0003",
+        "page": 48
+      },
+      {
+        "term": "感知",
+        "definition": "在感觉基础上进一步加工的阶段。",
+        "unitId": "07",
+        "segmentId": "07-s0030",
+        "page": 70
+      },
+      {
+        "term": "先天概念",
+        "definition": "由演化出的生理预设所构造出的概念。",
+        "unitId": "10",
+        "segmentId": "10-s0019",
+        "page": 99
+      }
+    ],
+    "author_site_chapter_frame": {
+      "id": 11,
+      "title": "同一件事，可以有不同但都好用的理论。",
+      "intro": "只要都能解释现实现象，不同理论不一定非得有一个是假。有些理论里还会专门创造一些现实中看不见的“中间概念”，只是为了让整个解释更方便。"
+    },
+    "reconstruction_fields": [
+      "chapter_question",
+      "definitions_and_distinctions",
+      "argument_in_source_order",
+      "examples_and_analogies",
+      "figures_and_tables",
+      "conditions_and_limits",
+      "links_to_previous_and_next",
+      "author_editor_new_separation",
+      "unresolved_questions"
+    ]
+  },
+  "source_layer": "prior_page_transcription",
+  "source_blocks": [
+    {
+      "source": {
+        "id": "11-s0001",
+        "unit_id": "11",
+        "type": "h",
+        "title": "11 理论不一",
+        "prior_manifest_title": "11 理论不一",
+        "heading_alignment": "exact",
+        "pdf_page": 102,
+        "prior_manifest_page": 102,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 0,
+        "page_start_char": 0,
+        "end_char": 13,
+        "pdf_end": 102
+      },
+      "complete_original_text": "# 11 理论不一\r\n\r\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "11-s0002",
+        "unit_id": "11",
+        "type": "t",
+        "title": "文件体系",
+        "prior_manifest_title": "文件体系",
+        "heading_alignment": "exact",
+        "pdf_page": 102,
+        "prior_manifest_page": 102,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 13,
+        "page_start_char": 13,
+        "end_char": 216,
+        "pdf_end": 102
+      },
+      "complete_original_text": "#t 文件体系\r\n\r\n关于<u>理论体系是不是唯一</u>的问题，下面还是类比<u>文件夹的划分</u>。\r\n\r\n根据<u>文件夹划分方式</u>的不同，<u>文件夹</u>所代表的<u>文件群</u>就不同，使得<u>文件夹与文件夹之间的关系</u>也不相同。因此，即使是针对<u>同一群文件</u>，我们也会因为采用不同的<u>文件夹划分方式</u>，而得出不同的<u>文件夹组织体系</u>。\r\n\r\n",
+      "understanding_task": "还原类比或对比的双方；指出对应关系、保持和改变的条件，以及文本没有支持的外推。"
+    },
+    {
+      "source": {
+        "id": "11-s0003",
+        "unit_id": "11",
+        "type": "d",
+        "title": "建模不一",
+        "prior_manifest_title": "建模不一",
+        "heading_alignment": "exact",
+        "pdf_page": 102,
+        "prior_manifest_page": 102,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 216,
+        "page_start_char": 216,
+        "end_char": 349,
+        "pdf_end": 102
+      },
+      "complete_original_text": "#d 建模不一\r\n\r\n同样地，根据概念划分方式的不同，概念所代表的对象群就不同，使得<u>概念与概念之间的关系</u>也不相同。因此，即便是针对<u>同一群对象</u>，我们也可能因为采用<u>不同的概念划分方式</u>，而得出<u>不同的理论体系</u>。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "11-s0004",
+        "unit_id": "11",
+        "type": "e",
+        "title": "进程划分",
+        "prior_manifest_title": "进程划分",
+        "heading_alignment": "exact",
+        "pdf_page": 102,
+        "prior_manifest_page": 102,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 349,
+        "page_start_char": 349,
+        "end_char": 930,
+        "pdf_end": 103
+      },
+      "complete_original_text": "#e 进程划分\r\n\r\n为了方便说明，我们构造一个有限事件的例子。\r\n\r\n如图11-1所示，假设我们要建立概念体系，来反映下面的<u>8个事件</u>。\r\n\r\n我们可以采用<u>划分方式Ⅰ</u>，直接把<u>8个事件的起点状态</u>划分为一个概念——<u>概念A</u>，把终点状态也划分为一个概念——<u>概念B</u>，并建立<u>从A到B的关系</u>。\r\n\r\n我们也可以采用<u>划分方式Ⅱ</u>，把其中<u>4个事件的起点状态和终点状态</u>，划分成<u>概念A</u>和<u>概念B</u>，建立<u>从A到B的关系</u>。然后，把另<u>4个事件的起点状态和终点状态</u>，划分为<u>概念C</u>和<u>概念D</u>，再建立<u>从C到D的关系</u>。\r\n\r\n\n\n![[Assets/Pages/page-0103.png]]\n\n图11-1\n\n我们甚至可以采用<u>划分方式Ⅲ</u>，在<u>划分方式Ⅰ</u>的基础上，再创造一个中间概念——<u>概念E</u>，用<u>从A到E的关系</u>和<u>从E到B的关系</u>来共同表达<u>从A到B的关系</u>。其中，<u>概念E</u>可以不对应物质世界中的任何对象。\n\n除此之外，还可以划分出各式各样的概念体系，由此，你可以很好地体会<u>概念体系的不唯一性</u>。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "11-s0005",
+        "unit_id": "11",
+        "type": "e",
+        "title": "速度划分",
+        "prior_manifest_title": "速度划分",
+        "heading_alignment": "exact",
+        "pdf_page": 103,
+        "prior_manifest_page": 103,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 930,
+        "page_start_char": 233,
+        "end_char": 1049,
+        "pdf_end": 103
+      },
+      "complete_original_text": "#e 速度划分\n\n再以物理学为例。我们可以划分出<u>速度大小</u>和<u>速度方向</u>这两个概念，来描述物体运动，也可以划分出<u>既有大小、又有方向</u>的单个概念，即<u>速度矢量</u>，来描述<u>物体运动</u>。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "11-s0006",
+        "unit_id": "11",
+        "type": "e",
+        "title": "无力力学",
+        "prior_manifest_title": "无力力学",
+        "heading_alignment": "exact",
+        "pdf_page": 103,
+        "prior_manifest_page": 103,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1049,
+        "page_start_char": 352,
+        "end_char": 1211,
+        "pdf_end": 103
+      },
+      "complete_original_text": "#e 无力力学\n\n我们在义务教育阶段所学的牛顿力学，是围绕力所构造的力学理论。但<u>拉格朗日力学</u>、<u>哈密顿力学</u>没用<u>力</u>这个概念，通过<u>能量</u>、<u>作用量</u>、<u>广义坐标</u>等概念，同样构造出了力学理论。\n\n这三种力学很好地体现了<u>理论的不唯一性</u>。\n\n\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "11-s0007",
+        "unit_id": "11",
+        "type": "d",
+        "title": "中介概念",
+        "prior_manifest_title": "中介概念",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1211,
+        "page_start_char": 0,
+        "end_char": 1437,
+        "pdf_end": 104
+      },
+      "complete_original_text": "#d 中介概念\r\n\r\n另一方面，由于我们要反映的是<u>对象间的关系</u>，而非<u>对象的本貌</u>，因此，我们在构造概念时，是可以构造出一些“间接概念”，或者叫“中介概念”的，也就是<u>不与任何物质现象对应的概念</u>，只要这个<u>中介概念</u>有助于我们反映对象间的关系（正如图11-1中<u>划分方式Ⅲ</u>所创造的<u>概念E</u>）。\r\n\r\n这也是为什么在科学领域中，存在许多找不到对应的物质现象但又十分关键的概念。\r\n\r\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "11-s0008",
+        "unit_id": "11",
+        "type": "e",
+        "title": "时间",
+        "prior_manifest_title": "时间",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1437,
+        "page_start_char": 226,
+        "end_char": 1550,
+        "pdf_end": 104
+      },
+      "complete_original_text": "#e 时间\r\n\r\n例如，<u>时间</u>就是一个中介概念。从没有人<u>看见过时间</u>，我们只能看到<u>物体的运动变化</u>。<u>时间</u>就是在我们在描述物质运动的过程中所引入的<u>中介概念</u>。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "11-s0009",
+        "unit_id": "11",
+        "type": "e",
+        "title": "力",
+        "prior_manifest_title": "力",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1550,
+        "page_start_char": 339,
+        "end_char": 1633,
+        "pdf_end": 104
+      },
+      "complete_original_text": "#e 力\r\n\r\n在物理学中，<u>力和能量也是中介概念</u>，它们不直接对应于任何物质现象，看不见、摸不着，但在描述物体运动时十分有用，因此其存在是合理的。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "11-s0010",
+        "unit_id": "11",
+        "type": "t",
+        "title": "中间参数",
+        "prior_manifest_title": "中间参数",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1633,
+        "page_start_char": 422,
+        "end_char": 1753,
+        "pdf_end": 104
+      },
+      "complete_original_text": "#t 中间参数\r\n\r\n中介概念类似于在Photoshop等软件中创造的一些不存在于原始图片中的中间参数。这些参数虽然在原始图片中没有直接对应的对象，是计算出来的，但对于得到最终的处理结果十分有帮助，因此这些中间参数的存在也是合理的。\r\n\r\n",
+      "understanding_task": "还原类比或对比的双方；指出对应关系、保持和改变的条件，以及文本没有支持的外推。"
+    },
+    {
+      "source": {
+        "id": "11-s0011",
+        "unit_id": "11",
+        "type": "t",
+        "title": "中间结果",
+        "prior_manifest_title": "中间结果",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1753,
+        "page_start_char": 542,
+        "end_char": 1858,
+        "pdf_end": 104
+      },
+      "complete_original_text": "#t 中间结果\r\n\r\n假设文件夹A保存源文件，而文件夹B保存处理后的文件。有时候，为了方便，我们会创建一个文件夹C来保存中间处理结果。中介概念就相当于这里的文件夹C，它帮助我们更有效地推测对象间的关系。\r\n\r\n",
+      "understanding_task": "还原类比或对比的双方；指出对应关系、保持和改变的条件，以及文本没有支持的外推。"
+    },
+    {
+      "source": {
+        "id": "11-s0012",
+        "unit_id": "11",
+        "type": "c",
+        "title": "趋同何来",
+        "prior_manifest_title": "趋同何来",
+        "heading_alignment": "exact",
+        "pdf_page": 104,
+        "prior_manifest_page": 104,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 1858,
+        "page_start_char": 647,
+        "end_char": 2006,
+        "pdf_end": 105
+      },
+      "complete_original_text": "#c 说明 趋同何来\r\n\r\n然而，一旦我们理解<u>理论的渐构方式不唯一</u>后，就会产生一个问题：为什么不同的人在面对同一群现象时，常常会构造出相似甚至相同的概念？人类在构造\r\n\r\n\n\n概念时的这种趋同性该怎么解释？\n\n概念的趋同性其实是多种因素共同作用的结果。下面特别指出两个关键因素。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "11-s0013",
+        "unit_id": "11",
+        "type": "d",
+        "title": "多联约束",
+        "prior_manifest_title": "多联约束",
+        "heading_alignment": "exact",
+        "pdf_page": 105,
+        "prior_manifest_page": 105,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2006,
+        "page_start_char": 53,
+        "end_char": 2292,
+        "pdf_end": 105
+      },
+      "complete_original_text": "#d 多联约束\n\n首先，我们知道，当<u>A</u>和<u>B</u>建立关系时，<u>A</u>会受到<u>A和B间关系</u>的约束。此时，概念<u>A</u>的划分仍可能有多种方式。但随着<u>A</u>与<u>C</u>、<u>D</u>、<u>E</u>等更多概念建立关系后，施加在<u>A</u>上的约束就越来越多，最终便有可能导致<u>A</u>只有唯一的划分方式。\n\n这意味着，人类在最初建立理论体系时，是有较高自由度的，可以有很多种划分概念的方式。但随着概念间关系的逐渐增加，在这些既有关系的基础上，再对某些现象进行概念划分时，可能就只有唯一方式了。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "11-s0014",
+        "unit_id": "11",
+        "type": "t",
+        "title": "交通约束",
+        "prior_manifest_title": "交通约束",
+        "heading_alignment": "exact",
+        "pdf_page": 105,
+        "prior_manifest_page": 105,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2292,
+        "page_start_char": 339,
+        "end_char": 2391,
+        "pdf_end": 105
+      },
+      "complete_original_text": "#t 交通约束\n\n可以将趋同性类比为城市的道路系统。在一座新建的城市中，规划者是有较高自由度的。但随着道路的增多，每条新路都会受到原有道路网络的约束，有时会使得兼顾既有路线的新路成为唯一选择了。\n\n",
+      "understanding_task": "还原类比或对比的双方；指出对应关系、保持和改变的条件，以及文本没有支持的外推。"
+    },
+    {
+      "source": {
+        "id": "11-s0015",
+        "unit_id": "11",
+        "type": "d",
+        "title": "生物基础",
+        "prior_manifest_title": "生物基础",
+        "heading_alignment": "exact",
+        "pdf_page": 105,
+        "prior_manifest_page": 105,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2391,
+        "page_start_char": 438,
+        "end_char": 2547,
+        "pdf_end": 105
+      },
+      "complete_original_text": "#d 生物基础\n\n其次，人们共享着相似的生存偏好（例如害怕过冷、过热），相似的生理结构（例如两只眼睛、一张嘴），在感知极限上也相似（例如对可见光谱的感知极限）。这一切使得多数人从出生起就具有相似的先天概念。当这些人试图对同一群现象划分概念时，由于受到这些共有的先天概念的影响，所构造的概念自然会表现出趋同性。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "11-s0016",
+        "unit_id": "11",
+        "type": "c",
+        "title": "真理吗",
+        "prior_manifest_title": "真理吗",
+        "heading_alignment": "exact",
+        "pdf_page": 105,
+        "prior_manifest_page": 105,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2547,
+        "page_start_char": 594,
+        "end_char": 2586,
+        "pdf_end": 105
+      },
+      "complete_original_text": "#c 说明 真理吗\n\n我们现在知道理论不唯一了，那科学理论是永远正确的吗？\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "11-s0017",
+        "unit_id": "11",
+        "type": "h",
+        "title": "主干提要",
+        "prior_manifest_title": "主干提要",
+        "heading_alignment": "exact",
+        "pdf_page": 105,
+        "prior_manifest_page": 105,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2586,
+        "page_start_char": 633,
+        "end_char": 2702,
+        "pdf_end": 106
+      },
+      "complete_original_text": "### 主干提要\n\n1. 针对同一现象群，可搭建出多个正确的理论体系。\n\n\n\n2. 为方便搭建理论，可引入中介概念。\n3. 既有概念间关系的约束，会使人们构造出趋同的概念。\n4. 相同的生理基础和偏好，会使人们构造出趋同的概念。\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "11-s0018",
+        "unit_id": "11",
+        "type": "h",
+        "title": "概念提要",
+        "prior_manifest_title": "概念提要",
+        "heading_alignment": "exact",
+        "pdf_page": 106,
+        "prior_manifest_page": 106,
+        "unit_text_path": "references/units/11.md",
+        "start_char": 2702,
+        "page_start_char": 77,
+        "end_char": 2735,
+        "pdf_end": 106
+      },
+      "complete_original_text": "### 概念提要\n\n- 中介概念：不与任何物质现象对应的概念。\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    }
+  ],
+  "scan_pages": [
+    {
+      "pdf_page": 102,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0102.png"
+    },
+    {
+      "pdf_page": 103,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0103.png"
+    },
+    {
+      "pdf_page": 104,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0104.png"
+    },
+    {
+      "pdf_page": 105,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0105.png"
+    },
+    {
+      "pdf_page": 106,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0106.png"
+    }
+  ],
+  "original_figures": [
+    {
+      "id": "figure-page-0103",
+      "pdf_page": 103,
+      "labels": [
+        "11-1"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0103.png",
+      "sha256": "2922e6feda7305e87b9750cfc0faffa2f53f626cca78da65018df7e0828b1413",
+      "unit_id": "11",
+      "size_px": [
+        855,
+        526
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0103.png"
+    }
+  ],
+  "reading_order": [
+    "前言和所属部分任务",
+    "本章全部作者原文与扫描／原图",
+    "按原段顺序重构论证",
+    "复查实际需要的前章定义与跨章联系",
+    "独立编者批注与第一章作者带读",
+    "新情境作答、独立复核与勘误"
+  ],
+  "task_layer": "new_understanding_tasks",
+  "no_mastery_claim": true,
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "text": "## 第11章 理论不一\r\n\r\n> [!note] 编者解说\r\n> 本节为编者新增。不同组织方法仍须接受上一章的关系检验；多种体系可能成立，不等于任何体系都成立。\r\n\r\n### 本章脉络\r\n\r\n本章接住“有客观约束是否就有唯一体系”的问题。它先展示同一群材料可有不同划分，又可用中介概念连接结果；随后解释为何有选择空间的人仍会构造相似概念。两条线需要一起记住：体系不必唯一，但已有关系与共同的生物基础会影响新的构造。结尾把问题从“有几种”转向“能否永远正确”。\r\n\r\n### 文件体系：相同材料可以有不同组织\r\n\r\n原文定位：[原文·文件体系](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0002)。\r\n\r\n文件夹类比沿用前面的熟悉材料，帮助读者把体系理解为划分与关系的共同结果。划分不同，文件夹代表的文件群不同，文件夹之间的关系也随之不同。因此，不应仅凭原始文件相同，就认定组织体系必须相同。这个类比说明构造空间，仍需检查每种组织怎样服务实际处理目标。\r\n\r\n### 建模不一：概念划分改变理论结构\r\n\r\n原文定位：[原文·建模不一](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0003)。\r\n\r\n本段把文件类比翻译为知识命题：即使对象群相同，也可由于划分方式不同而得到不同理论体系。它不是撤回关系囊括性，而是指出这一约束未必把所有构造自由都消除。比较体系时应把各自的对象范围、概念判别和关系表达一起展开；名称不同既不直接证明冲突，名称相同也不保证两套体系表达同一关系。\r\n\r\n### 进程划分：合并、拆分和引入中间连接\r\n\r\n原文定位：[原文·进程划分](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0004)。\r\n\r\n图 11-1 给出有限事件，便于完整展示三种构造。方式Ⅰ把起点和终点各合成一类；方式Ⅱ细分为两组并分别建关系；方式Ⅲ在起终点之间加入 E，用两段连接表达原来的连接。读图时应逐一把具体事件映回各方案，看关系怎样囊括它们。\r\n\r\nE 不必直接对应一个物质对象，是下一段中介概念的伏笔。例子只展示这组给定事件上的不同组织可能性，不能将图中成立自动推广到无限新事件，也不能仅增加节点就声称预测更好。\r\n\r\n### 速度划分：合在一个量里，或分成两个方面\r\n\r\n原文定位：[原文·速度划分](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0005)。\r\n\r\n这个物理材料展示同一运动信息可由分开的大小与方向表达，也可用同时保留两者的速度矢量表达。它的论证作用是显示组织不同不必导致所需关系不同。理解时要保留方向这一属性；若将速度矢量换成只剩大小的量，那已丢失信息，不是本例所展示的等效组织。\r\n\r\n### 无力力学：换概念体系仍可研究同一任务\r\n\r\n原文定位：[原文·无力力学](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0006)。\r\n\r\n牛顿、拉格朗日和哈密顿力学作为已有理论材料，说明描述运动的体系不必全围绕同一个中心概念组织。本章借此支持理论不唯一，重点是所用概念与关系网络可以不同。由此不能推出任意拼接几个术语便获得等效力学；具体适用条件、模型映射和预测结果仍需分别检查。阅读本段只须把“研究对象相同”与“组织方式相同”分开。\r\n\r\n### 中介概念：让间接节点承担明确功能\r\n\r\n原文定位：[原文·中介概念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0007)。\r\n\r\n这里正式命名图中的 E。中介概念的合理性来自帮助表达对象关系，而非必须找到一个可直接指认的物质对象。这个条件也是边界：找不到直接对应物，不足以否定一个概念；反过来，仅声称它很抽象，也不能免除说明其作用和检验关系的责任。下一组材料分别从科学概念和软件处理上帮助理解这种功能。\r\n\r\n### 时间：从变化的描述理解所引入的量\r\n\r\n原文定位：[原文·时间](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0008)。\r\n\r\n作者把时间用于说明中介概念，要求读者从物体变化的描述来理解它承担的作用。这里不在完成有关时间本体的全面讨论，不能把“看不见时间本身”当成对所有时间研究问题的回答。其在章节中的位置，是把读者熟悉却难以当作一个孤立物件指认的概念，放回描述运动的关系里。\r\n\r\n### 力：看不见并非检验终点\r\n\r\n原文定位：[原文·力](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0009)。\r\n\r\n力和能量延续前一例，说明直接可见性与描述关系的用途是两回事。它也与第十章“接受力”相接：概念合理性的支撑，要到整个关系网络中寻找。读这段应追问如何由对象进入模型、又得到怎样的结果；“有用”若只停留在评价词上，仍未展示具体用途和其边界。\r\n\r\n### 中间参数：计算产物可服务最终结果\r\n\r\n原文定位：[原文·中间参数](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0010)。\r\n\r\n图像软件的类比让“原始对象中找不到一项现成对应物”变得容易理解：处理过程可以计算中间参数，以便取得结果。参数的用途由整个处理关系说明，不要求它在原图里像一个物件那样存在。类比解释的是间接表示的功能，并没有证明任何新加参数都必要或准确；仍需看它怎样帮助完成处理。\r\n\r\n### 中间结果：通过额外步骤连接起点与终点\r\n\r\n原文定位：[原文·中间结果](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0011)。\r\n\r\n源文件、结果文件与中间文件夹把图中的 A、B、E 再换成操作场景。中间结果的价值在于组织或支持从源到结果的处理，不在于它被额外保存了一份。将此类比带回理论时，应能指出中介概念连接了什么关系，而不是只说它处于两个节点中间。它与中间参数互补，分别显示内部计算和过程组织。\r\n\r\n### 趋同何来：自由构造为何仍会相似\r\n\r\n原文定位：[原文·趋同何来](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0012)。\r\n\r\n前半章展示差异，读者可能反问现实中为何经常出现相似概念。本段把这个事实性疑问纳入解释，避免“不唯一”被理解成构造全无约束。接下来的两项因素并非穷尽全部原因，而是分别从已建网络和认识者的共同基础，说明为何某些选择更可能出现。\r\n\r\n### 多联约束：一个节点要同时兼顾多条关系\r\n\r\n原文定位：[原文·多联约束](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0013)。\r\n\r\n只有 A—B 一条关系时可保留的选择，加入 A—C、A—D 等关系后未必仍可行。每条已建关系都增加需兼顾的条件，概念自由度因此可能缩小。正文说可能最终只剩一种划分，并非只要连接数量增加就必然唯一。关键还在新增关系实际施加了什么约束；重复画同一条关系，不能自动得到新的限制。\r\n\r\n### 交通约束：既有网络影响新增结构\r\n\r\n原文定位：[原文·交通约束](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0014)。\r\n\r\n城市道路的类比把多联约束变成可见组织问题：新城较自由，已有网络逐渐限制后续道路如何接入。它说明选择依赖此前的构造，并不表示既有方案永久不可更改。带回概念体系时，既可在现有网络内增补，也可能在付出重构成本后调整网络；后者正为下一章的革新问题保留空间。\r\n\r\n### 生物基础：共同起点也会推动相似划分\r\n\r\n原文定位：[原文·生物基础](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0015)。\r\n\r\n本段接回先天概念，提出相似生理结构、感知范围和生存偏好，使不同人具有相近的认识起点。它与多联约束分别承担两种解释：一个来自已建关系，一个来自认识者的共同基础。多数人的相似不排除具体个体差异，也不等于共享的类别天然唯一正确；仍应回到该划分所承担的任务和检验。\r\n\r\n### 真理吗：从体系数量转向适用变化\r\n\r\n原文定位：[原文·真理吗](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=11&segment=11-s0016)。\r\n\r\n最后提出理论能否永远正确的问题，转换了讨论维度。前面允许多种体系在指定对象和任务下成立，没有保证任何体系能覆盖所有未见与未来变化。主干提要可帮助回忆不唯一、中介概念和趋同因素，但需保留下一步的开放问题：当对象、目标或认识框架改变，原来的关系网络如何修订？\r\n\r\n### 消化后的判断\r\n\r\n我吸收的是，比较模型要先找相同任务，再看不同表征怎样完成它。知识库可以提供不同视角，也可以设置中介节点，但每项组织都应说明实际作用。已有网络的连接会限制新节点的含义，所以不能只修改一个词条定义，却假定它原来的全部链接仍然成立。多种体系的可能性给比较留空间，关系检验则防止比较退化成随意选名字。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n两种项目目录都保存同一批文件：一种按处理阶段组织，另一种按交付对象组织。团队成员说其中必有一种“天生正确”。根据本章怎样检查？\r\n\r\n先确定当前任务，例如追踪处理进度或查找某项交付所需全部材料，再把文件和需要追踪的关系映入各目录。两种方案可能分别适合不同任务，也可能都能完成同一任务而在操作成本上不同。比较不能只数文件夹。若引入索引作为中介，还需说明它怎样连接两种组织、怎样维护对应；索引存在不保证对应始终准确。\r\n\r\n"
+  },
+  "source_text_rule": "Concatenate source_blocks.complete_original_text in their given order to recover the exact complete unit text."
+}
