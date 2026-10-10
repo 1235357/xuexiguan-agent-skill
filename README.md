@@ -58,6 +58,8 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 
 [verification-report.json](skills/read-xuexiguan/references/verification-report.json) 包含与输入ZIP全部679文件的逐项新核验；[contract-test-report.json](skills/read-xuexiguan/references/contract-test-report.json) 为实际CLI／恢复／遗漏拒绝测试；[独立Agent试用](docs/evaluations/) 保存两项真实任务的读取范围和结果。
 
+[remote-verification.json](docs/remote-verification.json) 记录完整核心提交的远端逐文件核验。使用 `tools/verify_remote.py` 可再次比较当前提交的全部原始文件字节、Git对象、大小和远端模式；凭证从仓库外读取，报告写明其验证的确切提交，不把文件数当作完整性证据。
+
 ## 已知边界
 
 本次核验完整保存和读取组织；没有重新视觉校对350页，也没有证据表明某个Agent已吸收作者全部本意。原包39项校对疑点、旧索引差异和历史记录继续保存，新增说明另列。官网取得HTTP源码和数据，内置浏览器视觉检查未成功；只取得第一章作者带读与全书框架，未声称取得其他33章作者右栏。
