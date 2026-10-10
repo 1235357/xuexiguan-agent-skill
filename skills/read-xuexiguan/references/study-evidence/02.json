@@ -1,0 +1,596 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "02",
+  "source_sha256": "3d956c566cc80e560bb374229bdcca8e8841c3906bba79d27790e101f2c63cbe",
+  "attempt_identity": "2026-10-10 / read_remaining_a / shard-7",
+  "source_reconstruction": {
+    "chapter_question": "上一章以物质现象几乎处处未见使经验预测失效（01-s0013、01-s0016、01-s0020），本章问如何用已见经验指导未见，以及一套办法如何知道适用谁。02-s0002—0005以应对法＋适用判别回答；02-s0035解释从认知障碍理解整体框架的讲法。",
+    "definitions_and_distinctions": "抽象产物是共有属性、类化产物是正负概念（02-s0008、0016—0018）；概念代表现象群，依作者要求至少代表两个（0011、0015）；判别模型是完整归类规则，判别是执行规则（0022—0024）。外延是对象群，内涵是从概念视角说共有属性（0027—0031）。具象／抽象层分别放类化前对象及类化后代表（0032—0033）；正负是相对称谓。",
+    "argument_in_source_order": "02-s0002—0005从通用应对的需要推至适用判别及共性；0006—0010设置拾果任务并拆输入输出抽象；0011—0017由分类结果构造代表，区分类化与抽象；0018—0026说明正负同时生成、判模及学习目标；0027—0033区分外延内涵与两层；0034—0035用文件夹类比与教学说明整合；0036—0037回收论证与名称。",
+    "examples_and_analogies": "拾果完整经验为+3、+5、−2、+1，目标积100分（0006）；好果抽象忽略图案数量大小、加分抽象忽略数值（0009—0010）。“你”跨对话对象、“我”跨状态年龄（0013—0014）。蛋糕与俩文件夹显示划分两面同出（0020—0021）；七项文件类比区别结果与分类器（0034）。本轮改变精确总分目标的推问是应用边界，不归作者例子。",
+    "figures_and_tables": "六张原图已逐张打开。2-1把已见a,b,c与未见m,n括入同一应对法；2-2前三个圆圈果对应正分、波纹果对应−2，蓝色未见波纹果上为问号；2-3示抽象与判别流程；2-4示两群上指A／非A；2-5增加两层、内涵与外延标签；2-6用粉色已见和蓝色未见圆圈果共同括成外延（0002、0006、0008、0011、0027—0028）。本章无另列数据表。",
+    "conditions_and_limits": "判别输入范围为任意现象，负类不局限果子（0003、0029）；图案属性保留“果子”条件（0009、0023）。本章给建模路径，却未证明有限已见共性能可靠泛化，03将检验（0005）。概念至少两现象是作者约定（0015）；本能／基因等为作者科学陈述（0007），本轮未做外部核验。“信息”定义句是示例，不应盖过第三章的专门规定（0026）。",
+    "links_to_previous_and_next": "已实际补读01全章，使用01-s0008情况、0009现象、0011经验、0012经验预测和0015物质世界。02以类化应对解决01末问，再将“候选共性能否处理未见”的问题交给03模型预测。02-s0032—0033两层与0011类别视作对象，为04多次类对象化留入口；后章联系只作已定位导航，待对应正文读后复核。",
+    "author_editor_new_separation": "02全部37原段来自书的逐页转写，全部12扫描和6原图实际查看；原页的蓝／粉／棕段型由扫描核对。完整读references/annotations/02.md，其中“候选模型尚未证明可靠”及学习笔记检验为前阶段编者解释，不冒作作者右栏。本轮逐段问法、边界提示及新盲题标本轮带读／本次应用。网站章节框架仅导航，本轮未取得第二章作者逐段右栏。",
+    "unresolved_questions": "未发现本次打开页中另需补字的转写缺漏；02-s0019扫描题名为“真正的 X”，与保留旧manifest短题名区别。02-s0005从已见共性跃至未见适用的可靠性待03专门检查；02-s0026所用信息示例定义与03书内规定需保持来源区别。作者基因论断及至少两个现象的约定记录为书中说法，不宣称外部普遍定理。独立复核与盲答均pending。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "02-s0001",
+      "explanation": "【本轮带读】章名承接上一章“处处未见”的难题，提示本章转向把不同现象归成类后统一处理；标题本身不是已完成的知识定义。",
+      "source_citations": [
+        "02-s0001"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "segment_id": "02-s0002",
+      "explanation": "【本轮带读】先抓住目的：不是逐个记住前兆的处置，而是从过去经验概括一个能用于未见前兆的通用应对法。图2-1把已见和未见汇入同一办法，类化应对与统一应对在这里同义；通用不等于任意现象都适用。",
+      "source_citations": [
+        "02-s0002"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "segment_id": "02-s0003",
+      "explanation": "【本轮带读】通用办法必须配一个适用范围判断。作者把对任何现象作“能采用此办法／不能采用此办法”的区别称为类化；万能指规则能受理任意输入，不能直接理解为绝不误判。此段跨13—14页，结论是先类化才谈类化应对。",
+      "source_citations": [
+        "02-s0003"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "segment_id": "02-s0004",
+      "explanation": "【本轮带读】一句设问把“需要万能判别法”推进到“如何取得它”，后段将以已见适用对象的共性回答；不要把这一问当作方法已经建立。",
+      "source_citations": [
+        "02-s0004"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "segment_id": "02-s0005",
+      "explanation": "【本轮带读】依次辨明：分析已见适用对象、提取共有属性、构造是否具备属性的两分支，再搭配应对法。满足属性归适用、不满足归不适用是候选规则；仅有几个已见对象的共性，尚不能担保对未见对象有效，后章再谈验证。",
+      "source_citations": [
+        "02-s0005"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "segment_id": "02-s0006",
+      "explanation": "【本轮带读】完整条件是黑白二维异世界、每果不同、积100分、四个经验依次+3、+5、−2、+1。外观是前兆，加减分是后继，组合是情况，已见组合是经验。请先按“尽快积分”理解是否拾取，再观察图中圆圈与波纹；不能从外观直接得出未见果精确扣几分。",
+      "source_citations": [
+        "02-s0006"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "segment_id": "02-s0007",
+      "explanation": "【本轮带读】作者从实际任务转入拆解组件，列出抽象、概念、正负概念、判别模型、内涵外延和两个层面，模型预测留待后章。基因、本能的表述是作者论断；本轮记录其论证作用，不凭这一句独立证明生物学因果。",
+      "source_citations": [
+        "02-s0007"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        15
+      ]
+    },
+    {
+      "segment_id": "02-s0008",
+      "explanation": "【本轮带读】抽象同时做两件事：对一群不同现象忽略差异、提取共有属性。图2-3保留蓝色共性而丢弃粉色差异；产物首先是属性，尚不是概念，也不是一次归类结果。",
+      "source_citations": [
+        "02-s0008"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "segment_id": "02-s0009",
+      "explanation": "【本轮带读】输入端抽象：+3、+5、+1的果外观不同，忽略圆圈数量和大小，保留“有若干圆圈图案的果子”。这里仍保留“是果子”这个条件，不能简化成任何带圆圈的东西。",
+      "source_citations": [
+        "02-s0009"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        16
+      ]
+    },
+    {
+      "segment_id": "02-s0010",
+      "explanation": "【本轮带读】输出端同样抽象：忽略加分值1、3、5的区别，保留积分增加。若新任务要预测准确总分，这些被忽略的数值差异可能重获重要性；抽象的用途不是宣布差异永远无关。",
+      "source_citations": [
+        "02-s0010"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        16
+      ]
+    },
+    {
+      "segment_id": "02-s0011",
+      "explanation": "【本轮带读】对所有现象运行按共性判断的规则，产生A与非A两个类别；将构造出的类别当作现象群的代表，才能统一对待。这不是制造另一件物质对象。“不对待也是一种对待”保留了负类也有处理结果的意义。",
+      "source_citations": [
+        "02-s0011"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "segment_id": "02-s0012",
+      "explanation": "【本轮带读】把一般框架代回果例：满足完整属性的归加分果，其余全部归非加分果。名称暂定、类别是规则的结果；名字叫加分果并不额外证明所有符合图案者必然加分。",
+      "source_citations": [
+        "02-s0012"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        17
+      ]
+    },
+    {
+      "segment_id": "02-s0013",
+      "explanation": "【本轮带读】“你”说明跨不同对话对象的类化：忽略身份外貌等差异，保留当前指代所需共性，并隐含非你。它是有对话语境的例子，不能读成所有时间和说话者共享一个固定人员名单。",
+      "source_citations": [
+        "02-s0013"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        17,
+        18
+      ]
+    },
+    {
+      "segment_id": "02-s0014",
+      "explanation": "【本轮带读】“我”说明同一主体不同状态和年龄也可作为多个现象归到一类；不同现象不必是不同人。作者未在此给出我的完整判别条件，不应补造一份身份理论冒充原文。",
+      "source_citations": [
+        "02-s0014"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        18
+      ]
+    },
+    {
+      "segment_id": "02-s0015",
+      "explanation": "【本轮带读】作者规定概念至少代表两个现象，否则直接讨论单个现象即可。这是本书框架中的使用要求；不要用外部逻辑学对单元素概念的用法暗中改写它。",
+      "source_citations": [
+        "02-s0015"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        18
+      ]
+    },
+    {
+      "segment_id": "02-s0016",
+      "explanation": "【本轮带读】区分两种动作和产物：抽象剔除差异取得共有属性；类化依规则把对象划成A、非A概念。类化包含抽象不表示二者同义，也不表示写一句共性就已经完成任意输入的归类规则。",
+      "source_citations": [
+        "02-s0016"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        18
+      ]
+    },
+    {
+      "segment_id": "02-s0017",
+      "explanation": "【本轮带读】同一组三果是对照材料：抽象产物为“有若干圆圈图案的果子”，类化产物为加分果／非加分果。将属性用于完整判别法是二者相连的一步，不可把属性本身说成两个概念。",
+      "source_citations": [
+        "02-s0017"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        18
+      ]
+    },
+    {
+      "segment_id": "02-s0018",
+      "explanation": "【本轮带读】正负指一次划分的相对两面，没有好坏评价。以非A为正类时，A成为负类；类别外延不因换称呼而交换内容。负类未另取名字不意味着不存在，跨页的非非A即A要连读。",
+      "source_citations": [
+        "02-s0018"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "segment_id": "02-s0019",
+      "explanation": "【本轮带读】作者把“真正的X”看成额外划分出一个区别大众常用X的新概念，并以非真正的X为其另一面。这在本章用于说明定义边界，并非替作者列出真正爱情或勤奋的标准。原扫描标题确为“真正的 X”。",
+      "source_citations": [
+        "02-s0019"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        19
+      ]
+    },
+    {
+      "segment_id": "02-s0020",
+      "explanation": "【本轮带读】蛋糕类比对应的是划分的同时性：切出想要的那块，也留下其余部分。它只说明正负两面同出，不证明一刀的边界适合预测，更不要求概念一定具有空间形状。",
+      "source_citations": [
+        "02-s0020"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        19
+      ]
+    },
+    {
+      "segment_id": "02-s0021",
+      "explanation": "【本轮带读】文件夹类比中，选中的文件形成一类，未选中的剩余文件也构成另一类，即使操作系统没有真的建第二个目录。不要把无名称的负类误解为不存在或空集。",
+      "source_citations": [
+        "02-s0021"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        19
+      ]
+    },
+    {
+      "segment_id": "02-s0022",
+      "explanation": "【本轮带读】给前面的万能判别法正式命名为概念判别模型，专门区别任意现象归正概念还是负概念。“别”强调区别，模型是一套规则；它与后面一次运用规则的“判别”行为不同。",
+      "source_citations": [
+        "02-s0022"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        19
+      ]
+    },
+    {
+      "segment_id": "02-s0023",
+      "explanation": "【本轮带读】此例要求读完整条件分支：具备“有若干圆圈图案的果子”归加分果，否则归非加分果。第二分支续到20页；缺它会把模型误写成只列正例的提示。",
+      "source_citations": [
+        "02-s0023"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "segment_id": "02-s0024",
+      "explanation": "【本轮带读】判别是对一个现象执行概念归类的行为，也称概念判别或概念识别。判别模型提供可重复规则，判别则是一次应用；能说模型名称不能替代能执行。",
+      "source_citations": [
+        "02-s0024"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "segment_id": "02-s0025",
+      "explanation": "【本轮带读】学习概念的目标是建构能把对象归到正负两面的判别模型，概念本身是分类结果。只会正面的名称而不能区别负面，不符合本章“真正学会”的要求；这一目标不是把所有现象先穷举一次。",
+      "source_citations": [
+        "02-s0025"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "segment_id": "02-s0026",
+      "explanation": "【本轮带读】信息例对比背一句定义与具备任意现象的区分能力。把所有现象都算信息便丢失非信息边界。这里引用的是示例中的常见定义句，本章没有展开该句的完整内涵；第三章本书另规定信息，不能混作同一来源。",
+      "source_citations": [
+        "02-s0026"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "segment_id": "02-s0027",
+      "explanation": "【本轮带读】外延指被一个概念代表的整体现象群；A与非A各有外延。它不是名称、不是共有属性，也不是仅已收集到的样本清单；图2-5将两群放在具象层，用上方概念代表它们。",
+      "source_citations": [
+        "02-s0027"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "segment_id": "02-s0028",
+      "explanation": "【本轮带读】加分果的外延包括已见三果，也包括未见但满足完整属性的所有果。图2-6用粉／蓝和省略号展示这一范围，不给蓝果具体分数；请将成员范围与预测正确性分别检查。",
+      "source_citations": [
+        "02-s0028"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        21
+      ]
+    },
+    {
+      "segment_id": "02-s0029",
+      "explanation": "【本轮带读】负类范围是所有不满足属性的现象，不仅当前坏果，也包括卡车、面包、牛奶。带圆圈的卡车依然不满足“有若干圆圈图案的果子”整个条件；任意输入域不能悄悄缩成果篮。",
+      "source_citations": [
+        "02-s0029"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        21
+      ]
+    },
+    {
+      "segment_id": "02-s0030",
+      "explanation": "【本轮带读】内涵从概念视角命名抽象出的共有属性；共有属性从多个现象视角说同一内容。两词视角不同而内容相同；别将内涵说成外延里的全部例子，也别以名字的日常含义替换当前模型的属性。",
+      "source_citations": [
+        "02-s0030"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "segment_id": "02-s0031",
+      "explanation": "【本轮带读】代回果例，站在加分果这个构造类别上说是内涵，站在三果上说是共有属性，二者内容均为完整果子图案条件。请用换观察位置的办法辨别，而非寻找两个不同属性。",
+      "source_citations": [
+        "02-s0031"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        22
+      ]
+    },
+    {
+      "segment_id": "02-s0032",
+      "explanation": "【本轮带读】具象层是类化前所处理的所有现象的集合；层面在这里是多个对象组成的集合。物质世界是最底层具象层；A和非A外延合并相当于撤销本次划分，不是概念名称A与非A相加。",
+      "source_citations": [
+        "02-s0032"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        22
+      ]
+    },
+    {
+      "segment_id": "02-s0033",
+      "explanation": "【本轮带读】抽象层包含类化后的概念，作为处理未见对象的代表；至少有同一模型的正负两个，也可有多个模型形成的概念。不应把“至少两个”误读成整个抽象层永远只有两类。",
+      "source_citations": [
+        "02-s0033"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        22
+      ]
+    },
+    {
+      "segment_id": "02-s0034",
+      "explanation": "【本轮带读】逐一对应七项：文件—对象、文件夹—概念、夹属性—内涵、夹内文件整体—外延、分类器—判别模型、全文件所在层—具象层、全文件夹所在层—抽象层。文件夹与分类器尤其不能合并；类比支持组件区分，不证明现实目录行为等同认知机制。",
+      "source_citations": [
+        "02-s0034"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        23
+      ]
+    },
+    {
+      "segment_id": "02-s0035",
+      "explanation": "【本轮带读】作者交代改编框架的教学理由：从认识障碍切入，加入判别模型和两个层面，要求在整体关系中理解。左右类比只是提醒概念相互制约；保留脚注“浆果”为作者笔名，不把编者的消化判断归于作者。",
+      "source_citations": [
+        "02-s0035"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        23
+      ]
+    },
+    {
+      "segment_id": "02-s0036",
+      "explanation": "【本轮带读】六步提要回收全章链条：未见需要通用办法，办法需要适用判别，判别由共性和两分支形成，正负概念同出，概念学习建判模，遇未见先判别后应对。提要简化了细节，不能替代本轮前面各段及图的实际处理。",
+      "source_citations": [
+        "02-s0036"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        24
+      ]
+    },
+    {
+      "segment_id": "02-s0037",
+      "explanation": "【本轮带读】十五项概念提要是回想与互相定位的入口；仍须把抽象、类化、判模、判别、内涵、外延和两层接回同一任务。它不单列本书“至少两个”的概念要求，故解释不能只依提要遗漏18页限定。",
+      "source_citations": [
+        "02-s0037"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        24
+      ]
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0013",
+      "actually_viewed": true,
+      "observation": "图2-1左侧粉色已见现象a,b,c及省略点，下面蓝色未见m,n；右虚线括号整体向通用应对法的箭头，表达统一办法覆盖相应已见和未见输入，无具体后继数值。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0015",
+      "actually_viewed": true,
+      "observation": "图2-2从左至右圆圈果+3、五圆圈果+5、波纹果−2、单圆圈果+1；下方蓝色未见果有两组波纹，上为问号。颜色区分已见和未见，不能把问号补成确定−2。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0016",
+      "actually_viewed": true,
+      "observation": "图2-3左三不同外轮廓保留粉差异／蓝共有属性，虚线“抽象”指向右侧共有属性块；任意现象（已见＋未见）向上入万能判别法，再按具有／没有分到适用／不适用。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0017",
+      "actually_viewed": true,
+      "observation": "图2-4左任意现象→是否具有共性→是否适用，虚线横向对齐右对象群与概念；右大粉圆内有小蓝圆，蓝部分与剩余粉部分各向上指A及非A。不是说非A包括A，粉色剩余才是非A群。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0021-part-1",
+      "actually_viewed": true,
+      "observation": "图2-5在2-4结构上把共有属性框加“内涵”，把万能判别法加判别模型，小蓝群标A外延、剩余粉群标非A外延；上方两概念括为抽象层，下方对象群括为具象层。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0021-part-2",
+      "actually_viewed": true,
+      "observation": "图2-6粉色三颗已见圆圈果与蓝色未见圆圈果分左右括罩，中间蓝省略点，底部同一虚线大括标“加分果”的外延；外延含未见满足属性者，图没有给未见果分值。",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "02-Q1",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "02-Q2",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "02-Q3",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "尚待另一复核者实际对照原文、图与逐段解释；未虚填复核活动。",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 13,
+      "book_page": 7,
+      "actually_viewed": true,
+      "observation": "大号02与章名在上；蓝栏统一应对含图2-1，粉色已见点与蓝色未见点被同一虚线括住右指通用应对法；适用判别末句续下页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 14,
+      "book_page": 8,
+      "actually_viewed": true,
+      "observation": "页首续“出这种判断”；蓝栏类化与万能判别法，灰栏如何获得和提取共性，两个圈形项目符号为具备／不具备分支；粉栏拾取问题保留100分及四个得分。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 15,
+      "book_page": 9,
+      "actually_viewed": true,
+      "observation": "上方图2-2四粉果分别+3、+5、−2、+1，蓝色问号果为波纹；粉栏完成经验解释，灰栏梳理组成列九项，蓝栏抽象引图2-3到下一页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 16,
+      "book_page": 10,
+      "actually_viewed": true,
+      "observation": "图2-3左三个已见形块上粉差异下蓝共性，右从任意现象向上入共性判断分适用／不适用；下方两个粉栏分别果外观和加分数值抽象，再开始蓝栏概念。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 17,
+      "book_page": 11,
+      "actually_viewed": true,
+      "observation": "图2-4左判别流程与右小蓝圆／大粉圆剩余区域对应，上指A与非A；概念正文强调类别为构造对象及不对待也算对待；粉栏加分果后接“你”跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 18,
+      "book_page": 12,
+      "actually_viewed": true,
+      "observation": "页首先续“你”例；“我”有7岁／30岁状态；蓝栏概念要求清楚写最少两个，抽象类化有两项；正负概念末句“非非A”续下页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 19,
+      "book_page": 13,
+      "actually_viewed": true,
+      "observation": "页首续负概念；粉栏标题实际为“真正的 X”；棕栏一刀两块与俩文件夹是类比；蓝栏判别模型正式命名，粉栏好果判模只显示第一分支，第二续页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 20,
+      "book_page": 14,
+      "actually_viewed": true,
+      "observation": "页首续好果判模“不具备”分支；蓝栏判别与学概念，粉栏学信息含引号内定义句和任意现象判信息的反例；蓝栏外延列A与非A两个对象群。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 21,
+      "book_page": 15,
+      "actually_viewed": true,
+      "observation": "图2-5增加抽象层／具象层、共有属性内涵、两外延标注；图2-6粉已见三果与蓝未见圆圈果合括“加分果”的外延；非好外延正文列卡车面包牛奶，内涵续页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 22,
+      "book_page": 16,
+      "actually_viewed": true,
+      "observation": "页首完成内涵及两个观察视角，粉栏好果内涵重复完整果子属性；蓝栏具象层明示层面为集合、两外延合并，抽象层写至少两个也可基于多个判模。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 23,
+      "book_page": 17,
+      "actually_viewed": true,
+      "observation": "棕栏文件类比完整七项，灰栏框架理解用“可能”解释旧讲法不足而非断言；页脚脚注1为浆果作者笔名，不漏掉脚注身份。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 24,
+      "book_page": 18,
+      "actually_viewed": true,
+      "observation": "主干提要完整六条，概念提要十五项；此页“抽象”提要为提取共有属性的简写，前段忽略差异的限定应连看15—16页，不能只背提要。",
+      "uncertainties": []
+    }
+  ],
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "annotation_read": {
+    "source": "references/annotations/02.md",
+    "actually_read_complete": true,
+    "identity": "前阶段编者原创解说，非作者右栏"
+  },
+  "source_reading_evidence_sha256": "5b036f814d604f489a1ddba03aa328e07cd34ac9b25a23e22d4731e182bf7387"
+}

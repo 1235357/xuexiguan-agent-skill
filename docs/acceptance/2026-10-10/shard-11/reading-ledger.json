@@ -1,0 +1,43 @@
+{
+  "schema": "xuexiguan-reading-ledger/1",
+  "pages": {
+    "263": {
+      "text_read_sha256": "b7c6ffb1832489b23a9084063ef9bc027c024646980c042232d66d52ba1584e2",
+      "scan_viewed_sha256": "e7e090627fbe8d61108b9cb3b4ae610a54a8309a23d6d087b63ec96697d6ac66"
+    },
+    "264": {
+      "text_read_sha256": "44fafc5f93f534a1c583761bdc7f8d83da876cb99cf1f7b3ea323b72ed002612",
+      "scan_viewed_sha256": "8e7e96f73a32e9e957dd3f985e77651f88c7b6d1d4cee19ba25254529f7fef5c"
+    },
+    "265": {
+      "text_read_sha256": "957c5059cbefea4247dd0fa9fe7411249faa77d4d382ff32de046cee064c975a",
+      "scan_viewed_sha256": "e7482cbecf65b57b8247e617285382a45e51799412c0b04ddb0076b9028c8129"
+    },
+    "266": {
+      "text_read_sha256": "483b01b7b4cb981350914611d8fd6ffed3ee8b4cad0a559e5ab599f37ad3f17e",
+      "scan_viewed_sha256": "88d02607d5d2cc93bc347025fecb3c47a868fb509b187916b97c4a6e8eec6811"
+    },
+    "267": {
+      "text_read_sha256": "d365b6eaaf12fb7168526bba288f8c091d5e33a7050283fdc154cc4441607b94",
+      "scan_viewed_sha256": "5f731acc37a0fa5899b6cf0597ef080f5ee5d9c653310dab16c359e4ad01596e"
+    },
+    "268": {
+      "text_read_sha256": "e6c9e8ca70cca050c00db94290cdbf8c8fbfaebcbc60cec48d9f1400970c3a57",
+      "scan_viewed_sha256": "b687735f0e61f63455c630023e4fccac9ed9c2d314c094ff2d76f3e68ed12a84"
+    },
+    "269": {
+      "text_read_sha256": "2fb3515e455c8b36c7a91ee91297e3bd00eb2c0122c5ff8acd8c58a85785a0c6",
+      "scan_viewed_sha256": "677c35ff60f2da92711b2146591878d2c3236c735c3dab3fee702b335617ad25"
+    },
+    "270": {
+      "text_read_sha256": "6eb912cb256ab0ca4f7d1e0b1dea9f123d5df3d4165343ea83a74e62e26f2a4c",
+      "scan_viewed_sha256": "3a79a9be1dfa92fad9c3c045e3301a16193fb01e9e6a4ab3e4b6fc0413e01efe"
+    }
+  },
+  "notes": [
+    {
+      "pages": "263-270",
+      "note": "单元27全部原段与完整编者批注实际读取；每扫描实际view_image打开；逐页观察见chapter-27-evidence.json；独立复核/盲答pending"
+    }
+  ]
+}
