@@ -1,0 +1,1155 @@
+{
+  "schema": "modevol-author-guide/1",
+  "content_layer": "author_site_user_uploaded_snapshot",
+  "source_sha256": "bc4f0a0618466ea6633c0b8338e635989cc803630b65f6aae9df6d89169809ae",
+  "paragraph_metadata": [
+    {
+      "id": "p1",
+      "name": "什么不能少",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p2",
+      "name": "预测能力",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p3",
+      "name": "时刻预测",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p4",
+      "name": "翻页",
+      "type": "e",
+      "parent": "时刻预测",
+      "summary": false
+    },
+    {
+      "id": "p5",
+      "name": "让路",
+      "type": "e",
+      "parent": "时刻预测",
+      "summary": false
+    },
+    {
+      "id": "p6",
+      "name": "如何塑造",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p7",
+      "name": "情况",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p8",
+      "name": "现象对象",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p9",
+      "name": "触摸烫伤",
+      "type": "e",
+      "parent": "现象对象",
+      "summary": false
+    },
+    {
+      "id": "p10",
+      "name": "经验",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p11",
+      "name": "经验预测",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p12",
+      "name": "处处未见",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p13",
+      "name": "踏不进河",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p14",
+      "name": "物质世界",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p15",
+      "name": "经验失效",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p16",
+      "name": "非宏观",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p17",
+      "name": "仅有微观",
+      "type": "d",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p18",
+      "name": "看的过程",
+      "type": "e",
+      "parent": "仅有微观",
+      "summary": false
+    },
+    {
+      "id": "p19",
+      "name": "如何预测",
+      "type": "c",
+      "parent": null,
+      "summary": false
+    },
+    {
+      "id": "p20",
+      "name": "主干提要",
+      "type": "c",
+      "parent": null,
+      "summary": true
+    },
+    {
+      "id": "p21",
+      "name": "概念提要",
+      "type": "c",
+      "parent": null,
+      "summary": true
+    }
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "attrs": {
+        "class": "passage c",
+        "id": "p1",
+        "data-type": "c",
+        "aria-label": "什么不能少"
+      },
+      "start_char": 46539,
+      "end_char": 46854,
+      "html": "<section class=\"passage c\" id=\"p1\" data-type=\"c\" aria-label=\"什么不能少\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p1\" aria-pressed=\"false\">什么不能少</button></h2></div><div class=\"passage-body\"><p>现在，请你思考第一个问题：对生命而言，最不可或缺的一项能力是什么？</p><p>想象一下，如果你是女娲，要让人类生生不息，造人时，哪种能力是必须赐予的？</p></div></section>",
+      "title": "什么不能少",
+      "text": "什么不能少\n\n现在，请你思考第一个问题：对生命而言，最不可或缺的一项能力是什么？\n\n想象一下，如果你是女娲，要让人类生生不息，造人时，哪种能力是必须赐予的？",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "1f624c4119d0173b869ae62b87296a3ae00fe07534174e753ec1bedfffd05a10"
+    },
+    {
+      "id": "p2",
+      "attrs": {
+        "class": "passage c",
+        "id": "p2",
+        "data-type": "c",
+        "aria-label": "预测能力"
+      },
+      "start_char": 46854,
+      "end_char": 47411,
+      "html": "<section class=\"passage c\" id=\"p2\" data-type=\"c\" aria-label=\"预测能力\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p2\" aria-pressed=\"false\">预测能力</button></h2></div><div class=\"passage-body\"><p>你可能会说“无敌战力”“永不饥饿”“百毒不侵”，或是干脆“长生不老”。</p><p>这些能力虽然强大，但最不可或缺的，其实是预测能力。</p><p>有了预测能力，人就能避开敌不过的猛兽，不食有毒之物，提前种植食物。</p><p>倘若没有预测能力，个体将寸步难行，还未来得及衰老，就可能因车祸、中暑或冻伤而亡。我们之所以不会被车辆撞到，是因为大脑预测出了向哪个方向移动能避开车辆；我们之所以能避免被冻伤，也是因为大脑预测出了穿什么衣服可以保持体温。</p><p>想象一下，我们要如何消灭一个能够完美预知未来的人？除非他自己想被消灭，否则我们对他的任何不利行为，都会被他提前预知并规避。</p><p>因此，对生命而言，不可或缺的一项能力是预测。</p></div></section>",
+      "title": "预测能力",
+      "text": "预测能力\n\n你可能会说“无敌战力”“永不饥饿”“百毒不侵”，或是干脆“长生不老”。\n\n这些能力虽然强大，但最不可或缺的，其实是预测能力。\n\n有了预测能力，人就能避开敌不过的猛兽，不食有毒之物，提前种植食物。\n\n倘若没有预测能力，个体将寸步难行，还未来得及衰老，就可能因车祸、中暑或冻伤而亡。我们之所以不会被车辆撞到，是因为大脑预测出了向哪个方向移动能避开车辆；我们之所以能避免被冻伤，也是因为大脑预测出了穿什么衣服可以保持体温。\n\n想象一下，我们要如何消灭一个能够完美预知未来的人？除非他自己想被消灭，否则我们对他的任何不利行为，都会被他提前预知并规避。\n\n因此，对生命而言，不可或缺的一项能力是预测。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "dafc78484142ed563e1a1c59f840fa82df8ac6084ed56bdddb280fcaf46c00c2"
+    },
+    {
+      "id": "p3",
+      "attrs": {
+        "class": "passage d",
+        "id": "p3",
+        "data-type": "d",
+        "aria-label": "时刻预测"
+      },
+      "start_char": 47411,
+      "end_char": 47852,
+      "html": "<section class=\"passage d\" id=\"p3\" data-type=\"d\" aria-label=\"时刻预测\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p3\" aria-pressed=\"false\">时刻预测</button></h2><button class=\"relation\" data-family=\"p3\" aria-label=\"关联2个例子\" title=\"关联2个例子\">↗</button></div><div class=\"passage-body\"><p>之所以很多人没有第一时间想到预测能力，是因为它无时无刻不在运作，反而会像呼吸一样容易被人忽视。</p><p>预测能力时刻支撑着我们生存。我们的每一个决策——大到留学、就业、择偶、投资，小到走路、开灯、倒水、购物——都有预测能力在支撑。</p></div></section>",
+      "title": "时刻预测",
+      "text": "时刻预测\n↗\n之所以很多人没有第一时间想到预测能力，是因为它无时无刻不在运作，反而会像呼吸一样容易被人忽视。\n\n预测能力时刻支撑着我们生存。我们的每一个决策——大到留学、就业、择偶、投资，小到走路、开灯、倒水、购物——都有预测能力在支撑。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "f98e0c23abc427bb3b0594ac7627fbb94dd9be7ca707d911b013f43f8066b384"
+    },
+    {
+      "id": "p4",
+      "attrs": {
+        "class": "passage e",
+        "id": "p4",
+        "data-type": "e",
+        "aria-label": "翻页"
+      },
+      "start_char": 47852,
+      "end_char": 48271,
+      "html": "<section class=\"passage e\" id=\"p4\" data-type=\"e\" aria-label=\"翻页\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p4\" aria-pressed=\"false\">翻页</button></h2><button class=\"relation\" data-family=\"p3\" aria-label=\"关联时刻预测及其例子\" title=\"关联时刻预测及其例子\">↗</button></div><div class=\"passage-body\"><p>哪怕是不经意的翻页动作，也是你基于大脑预测翻页后将会看到后续内容而采取的行动。你平时不会注意到这些预测，但如果翻页后看到的是一片空白，你就会立刻察觉到异样，因为这与你大脑的预测不符。</p></div></section>",
+      "title": "翻页",
+      "text": "翻页\n↗\n哪怕是不经意的翻页动作，也是你基于大脑预测翻页后将会看到后续内容而采取的行动。你平时不会注意到这些预测，但如果翻页后看到的是一片空白，你就会立刻察觉到异样，因为这与你大脑的预测不符。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "a7ae88294f3e9db65d87f3a0e381f5b3bcafae38afc913491c82f8b035cd79c6"
+    },
+    {
+      "id": "p5",
+      "attrs": {
+        "class": "passage e",
+        "id": "p5",
+        "data-type": "e",
+        "aria-label": "让路"
+      },
+      "start_char": 48271,
+      "end_char": 48718,
+      "html": "<section class=\"passage e\" id=\"p5\" data-type=\"e\" aria-label=\"让路\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p5\" aria-pressed=\"false\">让路</button></h2><button class=\"relation\" data-family=\"p3\" aria-label=\"关联时刻预测及其例子\" title=\"关联时刻预测及其例子\">↗</button></div><div class=\"passage-body\"><p>还有一个现象更能说明大脑在时刻进行预测：当两个快要相撞的人为了避让对方时，常常同时移向同一侧，而且往往接着会同时移向另一侧，从而进入一个反复阻挡对方的怪圈。之所以出现这种情况，是因为双方的大脑始终在预测对方的走向，并据此下意识地做出反应。</p></div></section>",
+      "title": "让路",
+      "text": "让路\n↗\n还有一个现象更能说明大脑在时刻进行预测：当两个快要相撞的人为了避让对方时，常常同时移向同一侧，而且往往接着会同时移向另一侧，从而进入一个反复阻挡对方的怪圈。之所以出现这种情况，是因为双方的大脑始终在预测对方的走向，并据此下意识地做出反应。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "049f235434cb775fa507402e67e99d88ea4df8dd6abe24da30d45e5e356b3912"
+    },
+    {
+      "id": "p6",
+      "attrs": {
+        "class": "passage c",
+        "id": "p6",
+        "data-type": "c",
+        "aria-label": "如何塑造"
+      },
+      "start_char": 48718,
+      "end_char": 49074,
+      "html": "<section class=\"passage c\" id=\"p6\" data-type=\"c\" aria-label=\"如何塑造\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p6\" aria-pressed=\"false\">如何塑造</button></h2></div><div class=\"passage-body\"><p>成年人能够预测开水溅到身上会导致烫伤，而年幼的孩子却不能；医生能够预测心脏骤停的患者是否能够恢复，而普通人却无法做到……也就是说，人们对许多事物的预测能力并非先天具备。</p><p>那么，预测能力究竟从何而来？我们又该如何塑造预测能力呢？</p></div></section>",
+      "title": "如何塑造",
+      "text": "如何塑造\n\n成年人能够预测开水溅到身上会导致烫伤，而年幼的孩子却不能；医生能够预测心脏骤停的患者是否能够恢复，而普通人却无法做到……也就是说，人们对许多事物的预测能力并非先天具备。\n\n那么，预测能力究竟从何而来？我们又该如何塑造预测能力呢？",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "5a2eb2de03ccf8fb7d9a18fe3791ab019a7862345a0d6ba69141fe3537108636"
+    },
+    {
+      "id": "p7",
+      "attrs": {
+        "class": "passage d",
+        "id": "p7",
+        "data-type": "d",
+        "aria-label": "情况"
+      },
+      "start_char": 49074,
+      "end_char": 51027,
+      "html": "<section class=\"passage d\" id=\"p7\" data-type=\"d\" aria-label=\"情况\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p7\" aria-pressed=\"false\">情况</button></h2></div><div class=\"passage-body\"><p>一个办法是记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么。</p><p>这里的“情况”是指某件事发生前的前兆和之后出现的后继，如图1-1所示。</p><figure id=\"figure\" data-step=\"3\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 250\" role=\"img\" aria-labelledby=\"figure-title figure-description\"><title id=\"figure-title\">图1-1：情况由前兆与后继构成</title><desc id=\"figure-description\">虚线括线将前兆现象与后继现象统称为情况。紫红圆点表示前兆，向右箭头连接绿色的后继圆点。</desc><defs><marker id=\"figure-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M1 1 9 5 1 9 3 5Z\" fill=\"#39755d\"></path></marker></defs><g font-family=\"'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif\" text-anchor=\"middle\" fill=\"#293d3a\"><g id=\"fig-whole\"><text x=\"350\" y=\"40\" font-size=\"25\" font-weight=\"600\">情况</text><path d=\"M95 95 Q95 69 121 69 H579 Q605 69 605 95\" fill=\"none\" stroke=\"#687b73\" stroke-width=\"1.6\" stroke-dasharray=\"2 5\" stroke-linecap=\"round\"></path></g><g id=\"fig-link\"><path d=\"M109 184 H583\" fill=\"none\" stroke=\"#59716b\" stroke-width=\"2\" marker-end=\"url(#figure-arrow)\"></path></g><g id=\"fig-before\" fill=\"#86445d\"><text x=\"95\" y=\"125\" font-size=\"25\" font-weight=\"600\">前兆</text><text x=\"95\" y=\"152\" font-size=\"18\">（现象）</text><circle cx=\"95\" cy=\"184\" r=\"13\"></circle></g><g id=\"fig-after\" fill=\"#39755d\"><text x=\"605\" y=\"125\" font-size=\"25\" font-weight=\"600\">后继</text><text x=\"605\" y=\"152\" font-size=\"18\">（现象）</text><circle cx=\"605\" cy=\"184\" r=\"13\"></circle></g><text x=\"350\" y=\"232\" font-size=\"17\" fill=\"#6c7b73\">图 1-1</text></g></svg><div class=\"figure-tools\"><button data-figure=\"0\">重置图示</button><button data-figure=\"next\">逐步呈现 →</button><button data-figure=\"3\">完整图示</button><span id=\"figure-status\" aria-live=\"polite\">前兆 + 后继 = 情况</span></div></figure></div></section>",
+      "title": "情况",
+      "text": "情况\n\n一个办法是记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么。\n\n这里的“情况”是指某件事发生前的前兆和之后出现的后继，如图1-1所示。\n图1-1：情况由前兆与后继构成虚线括线将前兆现象与后继现象统称为情况。紫红圆点表示前兆，向右箭头连接绿色的后继圆点。\n情况\n\n前兆\n\n（现象）\n\n后继\n\n（现象）\n\n图 1-1\n重置图示逐步呈现 →完整图示前兆 + 后继 = 情况",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "2066538629281bdfa899ba17d0f66ae803ba9ff09bbef522601c3427052985b8"
+    },
+    {
+      "id": "p8",
+      "attrs": {
+        "class": "passage d",
+        "id": "p8",
+        "data-type": "d",
+        "aria-label": "现象对象"
+      },
+      "start_char": 51027,
+      "end_char": 51374,
+      "html": "<section class=\"passage d\" id=\"p8\" data-type=\"d\" aria-label=\"现象对象\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p8\" aria-pressed=\"false\">现象对象</button></h2><button class=\"relation\" data-family=\"p8\" aria-label=\"关联1个例子\" title=\"关联1个例子\">↗</button></div><div class=\"passage-body\"><p>某情况的前兆和后继都被称为“现象”或“对象”。</p></div></section>",
+      "title": "现象对象",
+      "text": "现象对象\n↗\n某情况的前兆和后继都被称为“现象”或“对象”。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "9f5c94c0961aff0b9bf2095707ef5451d0ae4bbd9e82ea95b3f0dc2ce44c08dc"
+    },
+    {
+      "id": "p9",
+      "attrs": {
+        "class": "passage e",
+        "id": "p9",
+        "data-type": "e",
+        "aria-label": "触摸烫伤"
+      },
+      "start_char": 51374,
+      "end_char": 51764,
+      "html": "<section class=\"passage e\" id=\"p9\" data-type=\"e\" aria-label=\"触摸烫伤\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p9\" aria-pressed=\"false\">触摸烫伤</button></h2><button class=\"relation\" data-family=\"p8\" aria-label=\"关联现象对象及其例子\" title=\"关联现象对象及其例子\">↗</button></div><div class=\"passage-body\"><p>例如，“小明触摸开水壶被烫伤了”是一个情况。其中，“小明触摸开水壶”是前兆，“被烫伤了”是后继。二者都是现象/对象。</p></div></section>",
+      "title": "触摸烫伤",
+      "text": "触摸烫伤\n↗\n例如，“小明触摸开水壶被烫伤了”是一个情况。其中，“小明触摸开水壶”是前兆，“被烫伤了”是后继。二者都是现象/对象。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "86091d7518cd0a0ae0b1586f8cb75424cdd5f94e5f74b7d322abf86ea9b67af9"
+    },
+    {
+      "id": "p10",
+      "attrs": {
+        "class": "passage d",
+        "id": "p10",
+        "data-type": "d",
+        "aria-label": "经验"
+      },
+      "start_char": 51764,
+      "end_char": 52063,
+      "html": "<section class=\"passage d\" id=\"p10\" data-type=\"d\" aria-label=\"经验\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p10\" aria-pressed=\"false\">经验</button></h2></div><div class=\"passage-body\"><p>已经历的情况，或者说，已见情况，被我们称为“经验”。</p><p>这里的“已见”并不局限于视觉范畴，听过和尝过等都属于“已见”。</p></div></section>",
+      "title": "经验",
+      "text": "经验\n\n已经历的情况，或者说，已见情况，被我们称为“经验”。\n\n这里的“已见”并不局限于视觉范畴，听过和尝过等都属于“已见”。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "ed74721e43ce7dd3cbf9b61ca28092a75b063ce43dd421b098f04264d6cf929a"
+    },
+    {
+      "id": "p11",
+      "attrs": {
+        "class": "passage d",
+        "id": "p11",
+        "data-type": "d",
+        "aria-label": "经验预测"
+      },
+      "start_char": 52063,
+      "end_char": 52374,
+      "html": "<section class=\"passage d\" id=\"p11\" data-type=\"d\" aria-label=\"经验预测\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p11\" aria-pressed=\"false\">经验预测</button></h2></div><div class=\"passage-body\"><p>我们将“先记忆经验，当再遇到相同的前兆时，通过回忆对应的后继来进行预测”这一方式称为“经验预测”。</p><p>经验预测是预测能力的第一处来源。</p></div></section>",
+      "title": "经验预测",
+      "text": "经验预测\n\n我们将“先记忆经验，当再遇到相同的前兆时，通过回忆对应的后继来进行预测”这一方式称为“经验预测”。\n\n经验预测是预测能力的第一处来源。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "b0486254fbeb5363a0a0a9ae2cc99235d154b8f5db3f35622c42b7e68c65993e"
+    },
+    {
+      "id": "p12",
+      "attrs": {
+        "class": "passage d",
+        "id": "p12",
+        "data-type": "d",
+        "aria-label": "处处未见"
+      },
+      "start_char": 52374,
+      "end_char": 52976,
+      "html": "<section class=\"passage d\" id=\"p12\" data-type=\"d\" aria-label=\"处处未见\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p12\" aria-pressed=\"false\">处处未见</button></h2></div><div class=\"passage-body\"><p>经验预测符合我们的直觉，然而在与自然直接交互的物质世界中，这种方式却行不通。</p><p>因为经验预测只能用于处理已见现象该如何应对。可当人类与自然直接交互时，处处都是未见现象。我们可以利用物理学得出这一结论：</p><ol><li>物质世界中的一切都是由大量的微观粒子所组成的。仅一滴水中就含有大约1.67×10²¹个水分子（即使以每秒一亿个水分子的速度计数，也需要约53万年才能数完）。</li><li>所有微观粒子每时每刻都在进行着无规则运动，因此在不同时刻，物体的微观粒子排列状态只有极小的概率是相同的。</li><li>只要任意两个物体存在着一个微观粒子（排列状态）的差异，它们就是不同的状态（物理学称之为微观态）。</li></ol><p>综上所述，在没有经过大脑处理的物质世界中，遇到完全相同现象的概率几乎为零。</p></div></section>",
+      "title": "处处未见",
+      "text": "处处未见\n\n经验预测符合我们的直觉，然而在与自然直接交互的物质世界中，这种方式却行不通。\n\n因为经验预测只能用于处理已见现象该如何应对。可当人类与自然直接交互时，处处都是未见现象。我们可以利用物理学得出这一结论：\n\n物质世界中的一切都是由大量的微观粒子所组成的。仅一滴水中就含有大约1.67×10²¹个水分子（即使以每秒一亿个水分子的速度计数，也需要约53万年才能数完）。\n\n所有微观粒子每时每刻都在进行着无规则运动，因此在不同时刻，物体的微观粒子排列状态只有极小的概率是相同的。\n\n只要任意两个物体存在着一个微观粒子（排列状态）的差异，它们就是不同的状态（物理学称之为微观态）。\n\n综上所述，在没有经过大脑处理的物质世界中，遇到完全相同现象的概率几乎为零。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "3fff90b54df6bb9b933b56418ca18da3a7d8a1488325fd71f684167df8b78fdb"
+    },
+    {
+      "id": "p13",
+      "attrs": {
+        "class": "passage c",
+        "id": "p13",
+        "data-type": "c",
+        "aria-label": "踏不进河"
+      },
+      "start_char": 52976,
+      "end_char": 53376,
+      "html": "<section class=\"passage c\" id=\"p13\" data-type=\"c\" aria-label=\"踏不进河\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p13\" aria-pressed=\"false\">踏不进河</button></h2></div><div class=\"passage-body\"><p>古希腊哲学家赫拉克利特曾说：人不能两次踏进同一条河流。</p><p>我们可以从物理学的角度重新诠释这句话：当一个人踏入河流时，脚下流水的微观粒子排列状态每时每刻都在变化。即使人站在那里不动，从概率上来看，再次遇到该河流具有相同微观粒子排列状态的情况，所需等待的时间可能远远超过人类的寿命，因此“人不能两次踏进同一条河流”。</p></div></section>",
+      "title": "踏不进河",
+      "text": "踏不进河\n\n古希腊哲学家赫拉克利特曾说：人不能两次踏进同一条河流。\n\n我们可以从物理学的角度重新诠释这句话：当一个人踏入河流时，脚下流水的微观粒子排列状态每时每刻都在变化。即使人站在那里不动，从概率上来看，再次遇到该河流具有相同微观粒子排列状态的情况，所需等待的时间可能远远超过人类的寿命，因此“人不能两次踏进同一条河流”。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "486903f6fe86ba0002afbeb8a930ac8d26d0f7999c8b39574c1f15e3470276ce"
+    },
+    {
+      "id": "p14",
+      "attrs": {
+        "class": "passage d",
+        "id": "p14",
+        "data-type": "d",
+        "aria-label": "物质世界"
+      },
+      "start_char": 53376,
+      "end_char": 53646,
+      "html": "<section class=\"passage d\" id=\"p14\" data-type=\"d\" aria-label=\"物质世界\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p14\" aria-pressed=\"false\">物质世界</button></h2></div><div class=\"passage-body\"><p>这里，我们将未经大脑加工的所有自然现象的集合称为“物质世界”。</p></div></section>",
+      "title": "物质世界",
+      "text": "物质世界\n\n这里，我们将未经大脑加工的所有自然现象的集合称为“物质世界”。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "cdd50539a2b5b9e8c584599af09d050a60015b807295612c5332e224731895c3"
+    },
+    {
+      "id": "p15",
+      "attrs": {
+        "class": "passage d",
+        "id": "p15",
+        "data-type": "d",
+        "aria-label": "经验失效"
+      },
+      "start_char": 53646,
+      "end_char": 53931,
+      "html": "<section class=\"passage d\" id=\"p15\" data-type=\"d\" aria-label=\"经验失效\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p15\" aria-pressed=\"false\">经验失效</button></h2></div><div class=\"passage-body\"><p>由于在物质世界中，我们每次遭遇的现象均为未见，即使我们记忆了上一刻的经验，也无法应用于未来。</p></div></section>",
+      "title": "经验失效",
+      "text": "经验失效\n\n由于在物质世界中，我们每次遭遇的现象均为未见，即使我们记忆了上一刻的经验，也无法应用于未来。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "1157c87d0d1ef7e20d6188fd3624f0d2be78055785bd66c9bca0651eddb38279"
+    },
+    {
+      "id": "p16",
+      "attrs": {
+        "class": "passage c",
+        "id": "p16",
+        "data-type": "c",
+        "aria-label": "非宏观"
+      },
+      "start_char": 53931,
+      "end_char": 54215,
+      "html": "<section class=\"passage c\" id=\"p16\" data-type=\"c\" aria-label=\"非宏观\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p16\" aria-pressed=\"false\">非宏观</button></h2></div><div class=\"passage-body\"><p>有人可能会认为，上面讨论的都是微观现象的特性，而我们在日常生活中看到的都是宏观现象，与之无关。</p></div></section>",
+      "title": "非宏观",
+      "text": "非宏观\n\n有人可能会认为，上面讨论的都是微观现象的特性，而我们在日常生活中看到的都是宏观现象，与之无关。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "782bdbde1827882d840bf99a0b67769f7eb1b8315e0340441914948df8f6e63b"
+    },
+    {
+      "id": "p17",
+      "attrs": {
+        "class": "passage d",
+        "id": "p17",
+        "data-type": "d",
+        "aria-label": "仅有微观"
+      },
+      "start_char": 54215,
+      "end_char": 54636,
+      "html": "<section class=\"passage d\" id=\"p17\" data-type=\"d\" aria-label=\"仅有微观\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p17\" aria-pressed=\"false\">仅有微观</button></h2><button class=\"relation\" data-family=\"p17\" aria-label=\"关联1个例子\" title=\"关联1个例子\">↗</button></div><div class=\"passage-body\"><p>事实上，我们的大脑从未真正“听到”或“看到”宏观现象。大脑是一个密闭、无光的舱室，外界的信息无法直接抵达其中。你我所感知到的宏观现象，其实是大脑在接收并处理微观现象后，生成的一种预测结果。</p></div></section>",
+      "title": "仅有微观",
+      "text": "仅有微观\n↗\n事实上，我们的大脑从未真正“听到”或“看到”宏观现象。大脑是一个密闭、无光的舱室，外界的信息无法直接抵达其中。你我所感知到的宏观现象，其实是大脑在接收并处理微观现象后，生成的一种预测结果。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "1b973a039d22908d22a7f5083b56673266d93df64a314eff83e969adc3f152de"
+    },
+    {
+      "id": "p18",
+      "attrs": {
+        "class": "passage e",
+        "id": "p18",
+        "data-type": "e",
+        "aria-label": "看的过程"
+      },
+      "start_char": 54636,
+      "end_char": 55306,
+      "html": "<section class=\"passage e\" id=\"p18\" data-type=\"e\" aria-label=\"看的过程\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p18\" aria-pressed=\"false\">看的过程</button></h2><button class=\"relation\" data-family=\"p17\" aria-label=\"关联仅有微观及其例子\" title=\"关联仅有微观及其例子\">↗</button></div><div class=\"passage-body\"><p>就拿“看”来说：</p><p>首先，物体的反光（现象）会通过瞳孔进入我们的眼睛，并经过屈光系统（包括角膜、晶状体等部分）折射后在视网膜上聚焦。</p><p>接着，视网膜上的一亿多个感光细胞会将物体的反光转换成神经电信号。</p><p>然后，这些神经电信号会被传递到大脑的视觉皮层，做进一步处理，才会得出关于宏观上意味着什么的预测结果。</p><p>也就是说，当大脑“看”世界时，真正接收到的就是微观现象。我们感知到的宏观现象，其实是大脑对微观现象意味着什么的一种猜测。</p><p>之所以是猜测，是因为神经电信号的组合太多，大脑几乎见不到相同的组合。即使看同一个人的脸，基于不同光照（强光、弱光等）、不同角度（正脸、侧脸等），大脑接收到的神经电信号组合也都是从未见过的。</p></div></section>",
+      "title": "看的过程",
+      "text": "看的过程\n↗\n就拿“看”来说：\n\n首先，物体的反光（现象）会通过瞳孔进入我们的眼睛，并经过屈光系统（包括角膜、晶状体等部分）折射后在视网膜上聚焦。\n\n接着，视网膜上的一亿多个感光细胞会将物体的反光转换成神经电信号。\n\n然后，这些神经电信号会被传递到大脑的视觉皮层，做进一步处理，才会得出关于宏观上意味着什么的预测结果。\n\n也就是说，当大脑“看”世界时，真正接收到的就是微观现象。我们感知到的宏观现象，其实是大脑对微观现象意味着什么的一种猜测。\n\n之所以是猜测，是因为神经电信号的组合太多，大脑几乎见不到相同的组合。即使看同一个人的脸，基于不同光照（强光、弱光等）、不同角度（正脸、侧脸等），大脑接收到的神经电信号组合也都是从未见过的。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "610fe7d61e4820e6fe4c46261d297ad2baf26c74f8129a660a249d23c13d5934"
+    },
+    {
+      "id": "p19",
+      "attrs": {
+        "class": "passage c",
+        "id": "p19",
+        "data-type": "c",
+        "aria-label": "如何预测"
+      },
+      "start_char": 55306,
+      "end_char": 55589,
+      "html": "<section class=\"passage c\" id=\"p19\" data-type=\"c\" aria-label=\"如何预测\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p19\" aria-pressed=\"false\">如何预测</button></h2></div><div class=\"passage-body\"><p>既然经验预测无法发挥作用，而人类又繁衍至今，那么大脑究竟是如何应对物质世界中的未见的呢？</p></div></section>",
+      "title": "如何预测",
+      "text": "如何预测\n\n既然经验预测无法发挥作用，而人类又繁衍至今，那么大脑究竟是如何应对物质世界中的未见的呢？",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "5fe7146f713c82f9cefc7285335d93b981e13b89aebb5e484aa11be9893bb5c9"
+    },
+    {
+      "id": "p20",
+      "attrs": {
+        "class": "passage c",
+        "id": "p20",
+        "data-type": "c",
+        "aria-label": "主干提要"
+      },
+      "start_char": 55628,
+      "end_char": 56002,
+      "html": "<section class=\"passage c\" id=\"p20\" data-type=\"c\" aria-label=\"主干提要\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p20\" aria-pressed=\"false\">主干提要</button></h2></div><div class=\"passage-body\"><ol><li>生命的存活时刻离不开预测。</li><li>可以通过记忆经历过的情况，等遇到相同情况时，通过回忆来实现经验预测。</li><li>在物质世界中，几乎都是未见情况，导致经验预测无处发力。</li><li>宏观现象是大脑对处处不同的微观现象的预测结果。</li></ol></div></section>",
+      "title": "主干提要",
+      "text": "主干提要\n\n生命的存活时刻离不开预测。\n\n可以通过记忆经历过的情况，等遇到相同情况时，通过回忆来实现经验预测。\n\n在物质世界中，几乎都是未见情况，导致经验预测无处发力。\n\n宏观现象是大脑对处处不同的微观现象的预测结果。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "b4b23b988d86b9c213f3a1bfd4e840d3c052c37bef7a698b1c6e0163e5884b3e"
+    },
+    {
+      "id": "p21",
+      "attrs": {
+        "class": "passage c",
+        "id": "p21",
+        "data-type": "c",
+        "aria-label": "概念提要"
+      },
+      "start_char": 56002,
+      "end_char": 56362,
+      "html": "<section class=\"passage c\" id=\"p21\" data-type=\"c\" aria-label=\"概念提要\"><div class=\"passage-head\"><h2><button class=\"paragraph-name\" data-name=\"p21\" aria-pressed=\"false\">概念提要</button></h2></div><div class=\"passage-body\"><p>情况：一件事的前兆加后继。</p><p>现象/对象：前兆和后继的统称。</p><p>经验：已经历的情况。</p><p>经验预测：先记忆经验，当遇到相同前兆时，通过回忆后继来进行预测的方式。</p><p>物质世界：未经大脑处理的自然现象的集合。</p></div></section>",
+      "title": "概念提要",
+      "text": "概念提要\n\n情况：一件事的前兆加后继。\n\n现象/对象：前兆和后继的统称。\n\n经验：已经历的情况。\n\n经验预测：先记忆经验，当遇到相同前兆时，通过回忆后继来进行预测的方式。\n\n物质世界：未经大脑处理的自然现象的集合。",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "85aba7807d9d5e6b5246c5ff81b952c3c895eb432d1f5749c13aa9ddb388958f"
+    }
+  ],
+  "guides": [
+    {
+      "id": "g1",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g1",
+        "data-targets": "p1 p2"
+      },
+      "start_char": 59611,
+      "end_char": 60498,
+      "html": "<section class=\"guide-step\" id=\"g1\" data-targets=\"p1 p2\"><header><span class=\"step-num\">01</span><h3>先看颜色，再读一问一答</h3></header><p>下面，咱们边读第一章，边展示怎么利用刚才说的排版。</p><p>每次读之前，不要直接扎进文字里，先扫一眼颜色，预判接下来要读什么。</p><p>可以看到，开篇是<button class=\"xref c\" data-ref=\"p1 p2\">两个灰段落</button>。</p><p><button class=\"xref c\" data-ref=\"p1 p2\">灰段落</button>一般是提问、回答或注释等内容，具体要读了才知道。那我们就实际读一下原文：</p><blockquote class=\"read-original\"><button class=\"xref c\" data-ref=\"p1 p2\">读原文 · 什么不能少 / 预测能力</button></blockquote><p>很明显，<button class=\"xref c\" data-ref=\"p1\">第一段</button>是提问：“要生存，什么能力不可少？”</p><p><button class=\"xref c\" data-ref=\"p2\">第二段</button>是回答：“预测能力不可少”。</p><p>两个段落一唱一和，表达了“生存离不开预测”，强调预测的重要性。</p><p>随后，我们就可以用<button class=\"xref c\" data-ref=\"p1\">“什么不能少”</button>和<button class=\"xref c\" data-ref=\"p2\">“预测能力”</button>这两个段落名，作为“钩子”，来回忆这两段讲了什么。</p><button class=\"demo-link\" data-demo=\"scan\">试一试：先扫颜色，预判段落任务</button></section>",
+      "title": "先看颜色，再读一问一答",
+      "text": "01\n先看颜色，再读一问一答\n\n下面，咱们边读第一章，边展示怎么利用刚才说的排版。\n\n每次读之前，不要直接扎进文字里，先扫一眼颜色，预判接下来要读什么。\n\n可以看到，开篇是两个灰段落。\n\n灰段落一般是提问、回答或注释等内容，具体要读了才知道。那我们就实际读一下原文：\n读原文 · 什么不能少 / 预测能力\n很明显，第一段是提问：“要生存，什么能力不可少？”\n\n第二段是回答：“预测能力不可少”。\n\n两个段落一唱一和，表达了“生存离不开预测”，强调预测的重要性。\n\n随后，我们就可以用“什么不能少”和“预测能力”这两个段落名，作为“钩子”，来回忆这两段讲了什么。\n试一试：先扫颜色，预判段落任务",
+      "inline_references": [
+        [
+          "p1",
+          "p2"
+        ],
+        [
+          "p1",
+          "p2"
+        ],
+        [
+          "p1",
+          "p2"
+        ],
+        [
+          "p1"
+        ],
+        [
+          "p2"
+        ],
+        [
+          "p1"
+        ],
+        [
+          "p2"
+        ]
+      ],
+      "targets": [
+        "p1",
+        "p2"
+      ],
+      "html_sha256": "b5491fad04abf0da4431e11b9793f78eef683af41dc7a6e4bcad21f9ff44da58"
+    },
+    {
+      "id": "g2",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g2",
+        "data-targets": "p3 p4 p5"
+      },
+      "start_char": 60498,
+      "end_char": 61979,
+      "html": "<section class=\"guide-step\" id=\"g2\" data-targets=\"p3 p4 p5\"><header><span class=\"step-num\">02</span><h3>让两个例子归到一个知识点</h3></header><p>好，继续往下扫，能看到<button class=\"xref d\" data-ref=\"p3\">一个蓝段落</button>，<button class=\"xref e\" data-ref=\"p4 p5\">两个红段落</button>。</p><p>此时不用读便能知道：接下来要读一个知识点，加两个例子。</p><p>读的时候，注意要把<button class=\"xref e\" data-ref=\"p4 p5\">两个红段落</button>向<button class=\"xref d\" data-ref=\"p3\">蓝段落</button>归纳。</p><p>带着这个预判，我们继续读原文：</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p3\">读原文 · 时刻预测</button><span> / </span><button class=\"xref e\" data-ref=\"p4 p5\">翻页 / 让路</button></blockquote><p>和预判的一样，<button class=\"xref d\" data-ref=\"p3\">蓝段落</button>开篇说了一个普遍结论：任何决策背后都有预测。接着，宽泛地罗列了一些场景，但没展开。</p><p>随后的<button class=\"xref e\" data-ref=\"p4 p5\">两个红段落</button>就补上了例子：</p><ul><li><button class=\"xref e\" data-ref=\"p4\">第一个</button>，描述了你连看书，都在预测翻页后有内容。</li><li><button class=\"xref e\" data-ref=\"p5\">第二个</button>，描述了你连走路，都在预测向哪躲避行人。</li></ul><p>读这三段，只要<button class=\"demo-link\" data-demo=\"merge\">把“翻页”和“走路”的例子，向「预测时刻发生」归纳理解</button>，就算读到位了。</p><p>以后再读这三段时，你只需要读<button class=\"xref d\" data-ref=\"p3\">蓝段落</button>，再瞥一眼<button class=\"xref e\" data-ref=\"p4 p5\">红段落的名称</button>，就能大致知道它讲了什么，省下读正文的时间。</p><div class=\"demo-actions\"><button data-demo=\"review\">试试：读蓝段落，瞥红段落名</button></div><p>为什么要讲一下<button class=\"xref d\" data-ref=\"p3\">“预测时刻发生”</button>呢？因为预测像呼吸一样容易被忽视，可书的后面要塑造和调整预测能力，所以必须先唤起读者对预测的敏感度，以便今后能自己发现生活中的预测。其实在课程里，我用了很多篇幅去唤起敏感度，还讲了视错觉和魔术都是预测失败的结果。但在书里就只保留了这几段。</p></section>",
+      "title": "让两个例子归到一个知识点",
+      "text": "02\n让两个例子归到一个知识点\n\n好，继续往下扫，能看到一个蓝段落，两个红段落。\n\n此时不用读便能知道：接下来要读一个知识点，加两个例子。\n\n读的时候，注意要把两个红段落向蓝段落归纳。\n\n带着这个预判，我们继续读原文：\n读原文 · 时刻预测 / 翻页 / 让路\n和预判的一样，蓝段落开篇说了一个普遍结论：任何决策背后都有预测。接着，宽泛地罗列了一些场景，但没展开。\n\n随后的两个红段落就补上了例子：\n\n第一个，描述了你连看书，都在预测翻页后有内容。\n\n第二个，描述了你连走路，都在预测向哪躲避行人。\n\n读这三段，只要把“翻页”和“走路”的例子，向「预测时刻发生」归纳理解，就算读到位了。\n\n以后再读这三段时，你只需要读蓝段落，再瞥一眼红段落的名称，就能大致知道它讲了什么，省下读正文的时间。\n试试：读蓝段落，瞥红段落名\n为什么要讲一下“预测时刻发生”呢？因为预测像呼吸一样容易被忽视，可书的后面要塑造和调整预测能力，所以必须先唤起读者对预测的敏感度，以便今后能自己发现生活中的预测。其实在课程里，我用了很多篇幅去唤起敏感度，还讲了视错觉和魔术都是预测失败的结果。但在书里就只保留了这几段。",
+      "inline_references": [
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p4"
+        ],
+        [
+          "p5"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p3"
+        ]
+      ],
+      "targets": [
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "html_sha256": "59942493e871d35cbb865115788f327051361d2c3e5c67626feecb442e89c9a9"
+    },
+    {
+      "id": "g3",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g3",
+        "data-targets": "p6 p7 p8 p9"
+      },
+      "start_char": 61979,
+      "end_char": 63797,
+      "html": "<section class=\"guide-step\" id=\"g3\" data-targets=\"p6 p7 p8 p9\"><header><span class=\"step-num\">03</span><h3>带着问题，拆开「情况」</h3></header><p>接着，我们再往下扫，能看到<button class=\"xref c\" data-ref=\"p6\">一个灰段落</button>。原文是：</p><blockquote class=\"read-original\"><button class=\"xref c\" data-ref=\"p6\">读原文 · 如何塑造</button></blockquote><p>又是一个提问。带着<button class=\"xref c\" data-ref=\"p6\">“如何塑造预测能力”</button>这个问题，我们继续读下面<button class=\"xref d\" data-ref=\"p7 p8\">两个蓝段落</button>和<button class=\"xref e\" data-ref=\"p9\">一个红段落</button>。</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p7 p8\">读原文 · 情况 / 现象、对象</button><span> / </span><button class=\"xref e\" data-ref=\"p9\">触摸烫伤</button></blockquote><p>可以看到，<button class=\"xref d\" data-ref=\"p7\">第一个蓝段落</button>一开始就回答了预测能力的一个来源：靠记忆曾发生的情况。</p><p>但这里有个问题。</p><p>“情况”这个词，看起来通俗易懂，但它的易懂，其实是建立在“一人一个理解”之上的，本质上是一个指代模糊的词。</p><p>如果我只是为了让你“听懂一个道理”，那这种模糊无伤大雅。</p><p>但这本书是帮你建立一套精准的描述体系，让你用它分析现实的。如果关键概念仍然模糊，就相当于一本医学教材，用“难受”这个词做诊断依据，让你去开药一样。</p><p>所以<button class=\"xref d\" data-ref=\"p7\">这一段</button>的后面立刻就给出了“情况”的定义，告诉你，在这本书里，<button class=\"xref d\" data-ref=\"p7\">“情况”是“前兆”加“后继”的组合</button>。</p><p>你也可以暂时把“前兆后继”理解为“前因后果”，但要注意，这只是近似理解，因为二者不需要有因果关系。</p><p>比如，燕子低飞可以作为下雨的前兆，但下雨并不是由燕子低飞导致的。</p><p>由于这一段的核心任务，是定义“情况”这个概念，所以它被标记为了<button class=\"xref d\" data-ref=\"p7\">蓝色知识点</button>。</p><p>你可能想问，为什么“情况”要包含两部分？</p><p>因为我们讨论的是预测，如果缺少其中一个，预测就无从谈起了。</p><p>网上有一个词叫“零帧起手”，形容的就是一种“没有任何前兆、让人无法预测，只能无奈承受的状况”。</p><p><button class=\"xref d\" data-ref=\"p8\">“现象”和“对象”</button>也是贯穿全书的两个概念，刚好可以把它定义为“前兆或后继的统称”。因此，该段落虽短，也被标记成了<button class=\"xref d\" data-ref=\"p8\">蓝色知识点</button>。</p><p>随后的<button class=\"xref e\" data-ref=\"p9\">红段落</button>，则用“小明触摸开水被烫伤了”这个场景，为<button class=\"xref d\" data-ref=\"p7 p8\">“情况”、“前兆/后继”、“现象/对象”</button>这几个概念，全都举了例子。</p><button class=\"demo-link\" data-demo=\"concept\">拆一拆：前兆 + 后继 = 一个情况</button></section>",
+      "title": "带着问题，拆开「情况」",
+      "text": "03\n带着问题，拆开「情况」\n\n接着，我们再往下扫，能看到一个灰段落。原文是：\n读原文 · 如何塑造\n又是一个提问。带着“如何塑造预测能力”这个问题，我们继续读下面两个蓝段落和一个红段落。\n读原文 · 情况 / 现象、对象 / 触摸烫伤\n可以看到，第一个蓝段落一开始就回答了预测能力的一个来源：靠记忆曾发生的情况。\n\n但这里有个问题。\n\n“情况”这个词，看起来通俗易懂，但它的易懂，其实是建立在“一人一个理解”之上的，本质上是一个指代模糊的词。\n\n如果我只是为了让你“听懂一个道理”，那这种模糊无伤大雅。\n\n但这本书是帮你建立一套精准的描述体系，让你用它分析现实的。如果关键概念仍然模糊，就相当于一本医学教材，用“难受”这个词做诊断依据，让你去开药一样。\n\n所以这一段的后面立刻就给出了“情况”的定义，告诉你，在这本书里，“情况”是“前兆”加“后继”的组合。\n\n你也可以暂时把“前兆后继”理解为“前因后果”，但要注意，这只是近似理解，因为二者不需要有因果关系。\n\n比如，燕子低飞可以作为下雨的前兆，但下雨并不是由燕子低飞导致的。\n\n由于这一段的核心任务，是定义“情况”这个概念，所以它被标记为了蓝色知识点。\n\n你可能想问，为什么“情况”要包含两部分？\n\n因为我们讨论的是预测，如果缺少其中一个，预测就无从谈起了。\n\n网上有一个词叫“零帧起手”，形容的就是一种“没有任何前兆、让人无法预测，只能无奈承受的状况”。\n\n“现象”和“对象”也是贯穿全书的两个概念，刚好可以把它定义为“前兆或后继的统称”。因此，该段落虽短，也被标记成了蓝色知识点。\n\n随后的红段落，则用“小明触摸开水被烫伤了”这个场景，为“情况”、“前兆/后继”、“现象/对象”这几个概念，全都举了例子。\n拆一拆：前兆 + 后继 = 一个情况",
+      "inline_references": [
+        [
+          "p6"
+        ],
+        [
+          "p6"
+        ],
+        [
+          "p6"
+        ],
+        [
+          "p7",
+          "p8"
+        ],
+        [
+          "p9"
+        ],
+        [
+          "p7",
+          "p8"
+        ],
+        [
+          "p9"
+        ],
+        [
+          "p7"
+        ],
+        [
+          "p7"
+        ],
+        [
+          "p7"
+        ],
+        [
+          "p7"
+        ],
+        [
+          "p8"
+        ],
+        [
+          "p8"
+        ],
+        [
+          "p9"
+        ],
+        [
+          "p7",
+          "p8"
+        ]
+      ],
+      "targets": [
+        "p6",
+        "p7",
+        "p8",
+        "p9"
+      ],
+      "html_sha256": "e8c7b72e123b0290db3f65654678c7e6437627a19abf29d07257cd961b7509d6"
+    },
+    {
+      "id": "g4",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g4",
+        "data-targets": "p10 p11"
+      },
+      "start_char": 63797,
+      "end_char": 64870,
+      "html": "<section class=\"guide-step\" id=\"g4\" data-targets=\"p10 p11\"><header><span class=\"step-num\">04</span><h3>从「情况」到「经验预测」</h3></header><p>再往下扫，能看到<button class=\"xref d\" data-ref=\"p10 p11\">两个蓝段落</button>。很简短，那大概率又是两个定义。我们实际读一下：</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p10 p11\">读原文 · 经验 / 经验预测</button></blockquote><p>果然，<button class=\"xref d\" data-ref=\"p10\">第一个蓝段落</button>是在定义“经验”。</p><p>因为“经验”又是一个人人都懂，但理解各不相同的模糊词。</p><p>所以，这一段告诉你，在这本书里，<button class=\"xref d\" data-ref=\"p10\">“经验”指的是已经见过的情况</button>。而前面已经定义了：<button class=\"xref d\" data-ref=\"p7\">“情况”是“前兆”加“后继”的组合</button>，也就意味着，“经验”也是“前兆”和“后继”的组合，只不过是我们已经见过的。</p><p>例如，你看到，小明扶起倒地的老人（前兆）被讹了（后继），就是一个经验。</p><p>同时，这段也特别提醒了一下，<button class=\"xref d\" data-ref=\"p10\">“已见”并不局限于视觉上的看见</button>。</p><p><button class=\"xref d\" data-ref=\"p11\">第二个蓝段落</button>，则是用前面定义好的概念，把“记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么”这句话，更精准地描述了一遍。</p><p>可以说，刚才这几个段落，都是在为这句话做注释和补充。最后，给它起了个名称，叫<button class=\"xref d\" data-ref=\"p11\">“经验预测”</button>。</p><button class=\"demo-link\" data-demo=\"memory\">走一遍：记忆经验 → 再遇前兆 → 回忆后继</button></section>",
+      "title": "从「情况」到「经验预测」",
+      "text": "04\n从「情况」到「经验预测」\n\n再往下扫，能看到两个蓝段落。很简短，那大概率又是两个定义。我们实际读一下：\n读原文 · 经验 / 经验预测\n果然，第一个蓝段落是在定义“经验”。\n\n因为“经验”又是一个人人都懂，但理解各不相同的模糊词。\n\n所以，这一段告诉你，在这本书里，“经验”指的是已经见过的情况。而前面已经定义了：“情况”是“前兆”加“后继”的组合，也就意味着，“经验”也是“前兆”和“后继”的组合，只不过是我们已经见过的。\n\n例如，你看到，小明扶起倒地的老人（前兆）被讹了（后继），就是一个经验。\n\n同时，这段也特别提醒了一下，“已见”并不局限于视觉上的看见。\n\n第二个蓝段落，则是用前面定义好的概念，把“记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么”这句话，更精准地描述了一遍。\n\n可以说，刚才这几个段落，都是在为这句话做注释和补充。最后，给它起了个名称，叫“经验预测”。\n走一遍：记忆经验 → 再遇前兆 → 回忆后继",
+      "inline_references": [
+        [
+          "p10",
+          "p11"
+        ],
+        [
+          "p10",
+          "p11"
+        ],
+        [
+          "p10"
+        ],
+        [
+          "p10"
+        ],
+        [
+          "p7"
+        ],
+        [
+          "p10"
+        ],
+        [
+          "p11"
+        ],
+        [
+          "p11"
+        ]
+      ],
+      "targets": [
+        "p10",
+        "p11"
+      ],
+      "html_sha256": "9a216889e62294fdc70c71189c0dd0313690f120e752829b2cb191f181bc9990"
+    },
+    {
+      "id": "g5",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g5",
+        "data-targets": "p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11"
+      },
+      "start_char": 64870,
+      "end_char": 66098,
+      "html": "<section class=\"guide-step\" id=\"g5\" data-targets=\"p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11\"><header><span class=\"step-num\">05</span><h3>用名称省力，用段落名回忆</h3></header><p>有人批评这本书“老是造新词”。</p><p>但这些词，真的不是用来为难大家的，而是为了降低后续的理解成本。</p><p>想象一下，如果不给刚才那句话命名，那以后每次提到它，都要重复一遍：“记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么”。</p><p>确实好懂，但文字变多后，阅读时大脑的工作记忆就被这些文字占满了，反而无暇顾及要理解的新内容了。</p><p>所以书里给它一个简短称呼，就跟你做数学题把三角形三边设为 a、b、c 一样，不是为了故弄玄虚，是为了集中精神处理核心问题。</p><p>如果你觉得我起的名很 Low，你可以替换成 A、B、C 任何名字，随你喜欢，只要保持前后指代一致就可以了。</p><p>现在，你可能忘了刚才读了什么，对吧？</p><p>很正常，因为我们刚才又读正文，又讲排版。</p><p>刚好，我们试试用段落名作为钩子，看看能不能大致回想出正文结构：</p><ol class=\"chapter-map\"><li><button class=\"xref c\" data-ref=\"p1 p2\">什么不能少 → 预测能力</button><p>一问一答，说明“生存离不开预测”。</p></li><li><button class=\"xref d\" data-ref=\"p3\">时刻预测</button><span> → </span><button class=\"xref e\" data-ref=\"p4 p5\">翻页、让路</button><p>说明“预测时刻发生”，并举了两个例子。</p></li><li><button class=\"xref c\" data-ref=\"p6\">如何塑造</button><span> → </span><button class=\"xref d\" data-ref=\"p7 p8\">情况、现象/对象</button><span>、</span><button class=\"xref e\" data-ref=\"p9\">触摸烫伤</button><span>、</span><button class=\"xref d\" data-ref=\"p10 p11\">经验、经验预测</button><p>一问一答，说明“记忆和回忆经验能获得预测能力”。然后依次定义了「情况」「现象/对象」「经验」「经验预测」，并用“触摸烫伤”这个例子把它们串了起来。</p></li></ol><p>这就是如何利用「段落名」来梳理文章结构。</p></section>",
+      "title": "用名称省力，用段落名回忆",
+      "text": "05\n用名称省力，用段落名回忆\n\n有人批评这本书“老是造新词”。\n\n但这些词，真的不是用来为难大家的，而是为了降低后续的理解成本。\n\n想象一下，如果不给刚才那句话命名，那以后每次提到它，都要重复一遍：“记忆曾经发生的情况，等遇到一模一样的情况时，通过回忆来预测会发生什么”。\n\n确实好懂，但文字变多后，阅读时大脑的工作记忆就被这些文字占满了，反而无暇顾及要理解的新内容了。\n\n所以书里给它一个简短称呼，就跟你做数学题把三角形三边设为 a、b、c 一样，不是为了故弄玄虚，是为了集中精神处理核心问题。\n\n如果你觉得我起的名很 Low，你可以替换成 A、B、C 任何名字，随你喜欢，只要保持前后指代一致就可以了。\n\n现在，你可能忘了刚才读了什么，对吧？\n\n很正常，因为我们刚才又读正文，又讲排版。\n\n刚好，我们试试用段落名作为钩子，看看能不能大致回想出正文结构：\n\n什么不能少 → 预测能力\n一问一答，说明“生存离不开预测”。\n\n时刻预测 → 翻页、让路\n说明“预测时刻发生”，并举了两个例子。\n\n如何塑造 → 情况、现象/对象、触摸烫伤、经验、经验预测\n一问一答，说明“记忆和回忆经验能获得预测能力”。然后依次定义了「情况」「现象/对象」「经验」「经验预测」，并用“触摸烫伤”这个例子把它们串了起来。\n\n这就是如何利用「段落名」来梳理文章结构。",
+      "inline_references": [
+        [
+          "p1",
+          "p2"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p6"
+        ],
+        [
+          "p7",
+          "p8"
+        ],
+        [
+          "p9"
+        ],
+        [
+          "p10",
+          "p11"
+        ]
+      ],
+      "targets": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11"
+      ],
+      "html_sha256": "c3d0ab84775cb142ff529ba66d7c6fb8d8831d98b62230be5a1bb17fabae5056"
+    },
+    {
+      "id": "g6",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g6",
+        "data-targets": "p12"
+      },
+      "start_char": 66098,
+      "end_char": 66733,
+      "html": "<section class=\"guide-step\" id=\"g6\" data-targets=\"p12\"><header><span class=\"step-num\">06</span><h3>遇见「重复」的矛盾</h3></header><p>好，我们继续往下读新的<button class=\"xref d\" data-ref=\"p12\">蓝段落</button>。原文是：</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p12\">读原文 · 处处未见</button></blockquote><p>这一段的核心是交代一个物理常识：<button class=\"xref d\" data-ref=\"p12\">“在未经大脑处理的自然世界里，遇到相同现象的概率几乎为零”</button>。</p><p>你可能会问：为什么要在这里，讲一个物理学常识？</p><p>因为它直接打脸了我们的学习常识。</p><p>我们总以为，学习就是“重复”。可物理学却说：在未经大脑处理的自然世界里，现象几乎从不重复。我们从没见过相同的树叶。</p><p>这个矛盾，就像我们第一次被告知“力不是维持运动的原因，而是改变运动的原因”一样，是重塑认识的起点。</p><p>当你跟着这本书，经历了“看山不是山，看山还是山”的过程后，你对学习的理解和方法都会焕然一新。</p></section>",
+      "title": "遇见「重复」的矛盾",
+      "text": "06\n遇见「重复」的矛盾\n\n好，我们继续往下读新的蓝段落。原文是：\n读原文 · 处处未见\n这一段的核心是交代一个物理常识：“在未经大脑处理的自然世界里，遇到相同现象的概率几乎为零”。\n\n你可能会问：为什么要在这里，讲一个物理学常识？\n\n因为它直接打脸了我们的学习常识。\n\n我们总以为，学习就是“重复”。可物理学却说：在未经大脑处理的自然世界里，现象几乎从不重复。我们从没见过相同的树叶。\n\n这个矛盾，就像我们第一次被告知“力不是维持运动的原因，而是改变运动的原因”一样，是重塑认识的起点。\n\n当你跟着这本书，经历了“看山不是山，看山还是山”的过程后，你对学习的理解和方法都会焕然一新。",
+      "inline_references": [
+        [
+          "p12"
+        ],
+        [
+          "p12"
+        ],
+        [
+          "p12"
+        ]
+      ],
+      "targets": [
+        "p12"
+      ],
+      "html_sha256": "359564e68c39a600dcf0de5cc5e8f49781be2d54be10595f6bcb23560dd34f4b"
+    },
+    {
+      "id": "g7",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g7",
+        "data-targets": "p12 p13"
+      },
+      "start_char": 66733,
+      "end_char": 67224,
+      "html": "<section class=\"guide-step\" id=\"g7\" data-targets=\"p12 p13\"><header><span class=\"step-num\">07</span><h3>辨认名言在文中的作用</h3></header><p>好，我们继续往下读，看到的是<button class=\"xref c\" data-ref=\"p13\">一个灰色段落</button>。原文是：</p><blockquote class=\"read-original\"><button class=\"xref c\" data-ref=\"p13\">读原文 · 踏不进河</button></blockquote><p>这段提到了一句名言，但没在解释名言的本意，而是作为话头，联想到<button class=\"xref c\" data-ref=\"p13\">“同一条河”的例子</button>，还是在讲<button class=\"xref d\" data-ref=\"p12\">“在未经大脑处理的自然世界里，现象几乎从不重复”</button>。</p></section>",
+      "title": "辨认名言在文中的作用",
+      "text": "07\n辨认名言在文中的作用\n\n好，我们继续往下读，看到的是一个灰色段落。原文是：\n读原文 · 踏不进河\n这段提到了一句名言，但没在解释名言的本意，而是作为话头，联想到“同一条河”的例子，还是在讲“在未经大脑处理的自然世界里，现象几乎从不重复”。",
+      "inline_references": [
+        [
+          "p13"
+        ],
+        [
+          "p13"
+        ],
+        [
+          "p13"
+        ],
+        [
+          "p12"
+        ]
+      ],
+      "targets": [
+        "p12",
+        "p13"
+      ],
+      "html_sha256": "e40ad1407eddf7d529eb025dc842c8182385ccfb294e1ff4c93c456080c80734"
+    },
+    {
+      "id": "g8",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g8",
+        "data-targets": "p14 p15"
+      },
+      "start_char": 67224,
+      "end_char": 68042,
+      "html": "<section class=\"guide-step\" id=\"g8\" data-targets=\"p14 p15\"><header><span class=\"step-num\">08</span><h3>一个定义，接着一个结论</h3></header><p>好，我们接着往下读原文：</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p14 p15\">读原文 · 物质世界 / 经验失效</button></blockquote><p>OK。读完了。</p><p>刚才，每当我说到“现象几乎从不重复”时，都要在前面加上“在未经大脑处理的自然世界里”，你估计都听烦了。</p><p>所以，紧跟着的<button class=\"xref d\" data-ref=\"p14\">这个蓝段落</button>，就是用“物质世界”来指代“未经大脑处理的自然世界”。</p><p>然后，<button class=\"xref d\" data-ref=\"p15\">第二个蓝段落</button>，就用刚定义好的<button class=\"xref d\" data-ref=\"p14\">“物质世界”</button>，给出了“经验预测在物质世界中派不上用场”的结论，因为没机会见到相同现象。</p><p>最后提醒一句：像<button class=\"xref d\" data-ref=\"p8\">“现象”</button>、<button class=\"xref d\" data-ref=\"p10\">“经验”</button>、<button class=\"xref d\" data-ref=\"p14\">“物质世界”</button>这些词，哲学中也有，且各家用法差异极大。千万别把别处的定义套到这本书上，也别把本书的定义套到别处。</p></section>",
+      "title": "一个定义，接着一个结论",
+      "text": "08\n一个定义，接着一个结论\n\n好，我们接着往下读原文：\n读原文 · 物质世界 / 经验失效\nOK。读完了。\n\n刚才，每当我说到“现象几乎从不重复”时，都要在前面加上“在未经大脑处理的自然世界里”，你估计都听烦了。\n\n所以，紧跟着的这个蓝段落，就是用“物质世界”来指代“未经大脑处理的自然世界”。\n\n然后，第二个蓝段落，就用刚定义好的“物质世界”，给出了“经验预测在物质世界中派不上用场”的结论，因为没机会见到相同现象。\n\n最后提醒一句：像“现象”、“经验”、“物质世界”这些词，哲学中也有，且各家用法差异极大。千万别把别处的定义套到这本书上，也别把本书的定义套到别处。",
+      "inline_references": [
+        [
+          "p14",
+          "p15"
+        ],
+        [
+          "p14"
+        ],
+        [
+          "p15"
+        ],
+        [
+          "p14"
+        ],
+        [
+          "p8"
+        ],
+        [
+          "p10"
+        ],
+        [
+          "p14"
+        ]
+      ],
+      "targets": [
+        "p14",
+        "p15"
+      ],
+      "html_sha256": "e4c825a445e19b5e1b5e7828bcc5ec52c072b170e1ac643c5a35534cd35eaed9"
+    },
+    {
+      "id": "g9",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g9",
+        "data-targets": "p16 p17 p18 p19"
+      },
+      "start_char": 68042,
+      "end_char": 69129,
+      "html": "<section class=\"guide-step\" id=\"g9\" data-targets=\"p16 p17 p18 p19\"><header><span class=\"step-num\">09</span><h3>质疑、回答、例子，再到新问题</h3></header><p>好，再扫一眼下文，还剩四个段落，我们就一口气全读了：</p><blockquote class=\"read-original\"><button class=\"xref c\" data-ref=\"p16\">读原文 · 非宏观</button><span> / </span><button class=\"xref d\" data-ref=\"p17\">仅有微观</button><span> / </span><button class=\"xref e\" data-ref=\"p18\">看的过程</button><span> / </span><button class=\"xref c\" data-ref=\"p19\">如何预测</button></blockquote><p><button class=\"xref c\" data-ref=\"p16\">第一个灰段落</button>是预判部分读者的反驳——“微观物理规律与日常生活无关”。这是一个非常合理的质疑。</p><p>所以，紧跟着的<button class=\"xref d\" data-ref=\"p17\">蓝段落</button>就直接回答了质疑，顺便澄清了一个误解：大脑从来没直接接触过宏观现象。人们以为与微观无关的宏观现象，恰恰就是大脑对微观现象加工后的结果。</p><p>不过，大脑要处理的现象也不会无限微观，所以接下来的<button class=\"xref e\" data-ref=\"p18\">红段落</button>，用“看”的过程，展开介绍了下，大脑处理的是神经电信号尺度上的微观，同时也作为<button class=\"xref d\" data-ref=\"p17\">蓝段落</button>的例子。</p><button class=\"demo-link\" data-demo=\"vision\">跟着“看”的过程：反光 → 信号 → 预测结果</button><p><button class=\"xref c\" data-ref=\"p19\">最后的灰段落</button>抛出了新的提问：既然经验预测在物质世界里行不通，那人类是怎么活下来的？</p><p>这也是第二章全篇都在解释的问题。</p></section>",
+      "title": "质疑、回答、例子，再到新问题",
+      "text": "09\n质疑、回答、例子，再到新问题\n\n好，再扫一眼下文，还剩四个段落，我们就一口气全读了：\n读原文 · 非宏观 / 仅有微观 / 看的过程 / 如何预测\n第一个灰段落是预判部分读者的反驳——“微观物理规律与日常生活无关”。这是一个非常合理的质疑。\n\n所以，紧跟着的蓝段落就直接回答了质疑，顺便澄清了一个误解：大脑从来没直接接触过宏观现象。人们以为与微观无关的宏观现象，恰恰就是大脑对微观现象加工后的结果。\n\n不过，大脑要处理的现象也不会无限微观，所以接下来的红段落，用“看”的过程，展开介绍了下，大脑处理的是神经电信号尺度上的微观，同时也作为蓝段落的例子。\n跟着“看”的过程：反光 → 信号 → 预测结果\n最后的灰段落抛出了新的提问：既然经验预测在物质世界里行不通，那人类是怎么活下来的？\n\n这也是第二章全篇都在解释的问题。",
+      "inline_references": [
+        [
+          "p16"
+        ],
+        [
+          "p17"
+        ],
+        [
+          "p18"
+        ],
+        [
+          "p19"
+        ],
+        [
+          "p16"
+        ],
+        [
+          "p17"
+        ],
+        [
+          "p18"
+        ],
+        [
+          "p17"
+        ],
+        [
+          "p19"
+        ]
+      ],
+      "targets": [
+        "p16",
+        "p17",
+        "p18",
+        "p19"
+      ],
+      "html_sha256": "095cf726983d44d4a99d3d046358dc45746f6ed189c81bfaf51598a3735695a0"
+    },
+    {
+      "id": "g10",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g10",
+        "data-targets": "p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19"
+      },
+      "start_char": 69129,
+      "end_char": 70645,
+      "html": "<section class=\"guide-step\" id=\"g10\" data-targets=\"p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19\"><header><span class=\"step-num\">10</span><h3>只靠段落名，回忆整章脉络</h3></header><p>OK，第一章读完了。</p><p>我们再用段落名，回忆一下整章的脉络。</p><ol class=\"chapter-map\"><li><button class=\"xref c\" data-ref=\"p1 p2\">什么不能少 → 预测能力</button><p>一问一答，说明“生存离不开预测”。</p></li><li><button class=\"xref d\" data-ref=\"p3\">时刻预测</button><span> → </span><button class=\"xref e\" data-ref=\"p4 p5\">翻页、让路</button><p>说明“预测时刻发生”，并举了两个例子。</p></li><li><button class=\"xref c\" data-ref=\"p6\">如何塑造</button><span> → </span><button class=\"xref d\" data-ref=\"p7 p8\">情况、现象/对象</button><span>、</span><button class=\"xref e\" data-ref=\"p9\">触摸烫伤</button><span>、</span><button class=\"xref d\" data-ref=\"p10 p11\">经验、经验预测</button><p>一问一答，说明“记忆和回忆经验能获得预测能力”。然后依次定义了「情况」「现象/对象」「经验」「经验预测」，并用“触摸烫伤”这个例子把它们串了起来。</p></li><li><button class=\"xref d\" data-ref=\"p12\">处处未见</button><span> → </span><button class=\"xref c\" data-ref=\"p13\">踏不进河</button><p>物质世界从不重复，举了“同一条河”的例子。</p></li><li><button class=\"xref d\" data-ref=\"p14 p15\">物质世界、经验失效</button><p>定义物质世界，说明物质世界中经验预测用不上。</p></li><li><button class=\"xref c\" data-ref=\"p16\">非宏观</button><span> → </span><button class=\"xref d\" data-ref=\"p17\">仅有微观</button><span> → </span><button class=\"xref e\" data-ref=\"p18\">看的过程</button><p>提出微观不是宏观的反驳，说明“大脑感知的宏观就是对微观的加工结果”，拿“看”的过程举例。</p></li><li><button class=\"xref c\" data-ref=\"p19\">如何预测</button><p>提问“经验预测失效，那人靠什么预测？”</p></li></ol><button class=\"demo-link\" data-demo=\"recap\">盖住正文，用段落名检验回忆</button></section>",
+      "title": "只靠段落名，回忆整章脉络",
+      "text": "10\n只靠段落名，回忆整章脉络\n\nOK，第一章读完了。\n\n我们再用段落名，回忆一下整章的脉络。\n\n什么不能少 → 预测能力\n一问一答，说明“生存离不开预测”。\n\n时刻预测 → 翻页、让路\n说明“预测时刻发生”，并举了两个例子。\n\n如何塑造 → 情况、现象/对象、触摸烫伤、经验、经验预测\n一问一答，说明“记忆和回忆经验能获得预测能力”。然后依次定义了「情况」「现象/对象」「经验」「经验预测」，并用“触摸烫伤”这个例子把它们串了起来。\n\n处处未见 → 踏不进河\n物质世界从不重复，举了“同一条河”的例子。\n\n物质世界、经验失效\n定义物质世界，说明物质世界中经验预测用不上。\n\n非宏观 → 仅有微观 → 看的过程\n提出微观不是宏观的反驳，说明“大脑感知的宏观就是对微观的加工结果”，拿“看”的过程举例。\n\n如何预测\n提问“经验预测失效，那人靠什么预测？”\n\n盖住正文，用段落名检验回忆",
+      "inline_references": [
+        [
+          "p1",
+          "p2"
+        ],
+        [
+          "p3"
+        ],
+        [
+          "p4",
+          "p5"
+        ],
+        [
+          "p6"
+        ],
+        [
+          "p7",
+          "p8"
+        ],
+        [
+          "p9"
+        ],
+        [
+          "p10",
+          "p11"
+        ],
+        [
+          "p12"
+        ],
+        [
+          "p13"
+        ],
+        [
+          "p14",
+          "p15"
+        ],
+        [
+          "p16"
+        ],
+        [
+          "p17"
+        ],
+        [
+          "p18"
+        ],
+        [
+          "p19"
+        ]
+      ],
+      "targets": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p16",
+        "p17",
+        "p18",
+        "p19"
+      ],
+      "html_sha256": "35cbeb42de44ae9820c02bc5b0bbdf88becb05fb15f9d1080332a6d66cc2c5f5"
+    },
+    {
+      "id": "g11",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g11",
+        "data-targets": "p20 p21"
+      },
+      "start_char": 70645,
+      "end_char": 71174,
+      "html": "<section class=\"guide-step\" id=\"g11\" data-targets=\"p20 p21\"><header><span class=\"step-num\">11</span><h3>章后总结是提醒，蓝段落是依据</h3></header><p>随后，我们再看一下章后总结。</p><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p20\">读原文 · 主干提要（4 条）</button></blockquote><blockquote class=\"read-original\"><button class=\"xref d\" data-ref=\"p21\">读原文 · 概念提要（5 个概念）</button></blockquote><p>注意：章后总结，用词并不精准（只有读完，才能知道在说什么）。精准表述还是要看<button class=\"xref d\" data-ref=\"p3 p7 p8 p10 p11 p12 p14 p15 p17\">蓝段落</button>。并且，章后总结有时也不是整章的全部知识点。</p></section>",
+      "title": "章后总结是提醒，蓝段落是依据",
+      "text": "11\n章后总结是提醒，蓝段落是依据\n\n随后，我们再看一下章后总结。\n读原文 · 主干提要（4 条）读原文 · 概念提要（5 个概念）\n注意：章后总结，用词并不精准（只有读完，才能知道在说什么）。精准表述还是要看蓝段落。并且，章后总结有时也不是整章的全部知识点。",
+      "inline_references": [
+        [
+          "p20"
+        ],
+        [
+          "p21"
+        ],
+        [
+          "p3",
+          "p7",
+          "p8",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p15",
+          "p17"
+        ]
+      ],
+      "targets": [
+        "p20",
+        "p21"
+      ],
+      "html_sha256": "0a564f5c2b20d7d786043643032e9c5d869e0e96f9fd6e0601aa534599a3ed24"
+    },
+    {
+      "id": "g12",
+      "attrs": {
+        "class": "guide-step",
+        "id": "g12",
+        "data-targets": "p3 p7 p8 p10 p11 p12 p14 p15 p17"
+      },
+      "start_char": 71174,
+      "end_char": 71571,
+      "html": "<section class=\"guide-step\" id=\"g12\" data-targets=\"p3 p7 p8 p10 p11 p12 p14 p15 p17\"><header><span class=\"step-num\">12</span><h3>再次阅读，只补没掌握牢的地方</h3></header><p>此外，如果你已经理清了讲解逻辑，日后再次阅读时，就没必要从头到尾再读一遍了，回到对应<button class=\"xref d\" data-ref=\"p3 p7 p8 p10 p11 p12 p14 p15 p17\">蓝段落</button>，看一下你没掌握牢的概念和命题即可。</p><p>其实回过头来看，这一章主要是从演化的生存需求出发，把古老的哲学认识论的问题，放在了预测加工理论的框架中提出。额外定义的概念，是为后面要融入的逻辑学做铺垫。</p></section>",
+      "title": "再次阅读，只补没掌握牢的地方",
+      "text": "12\n再次阅读，只补没掌握牢的地方\n\n此外，如果你已经理清了讲解逻辑，日后再次阅读时，就没必要从头到尾再读一遍了，回到对应蓝段落，看一下你没掌握牢的概念和命题即可。\n\n其实回过头来看，这一章主要是从演化的生存需求出发，把古老的哲学认识论的问题，放在了预测加工理论的框架中提出。额外定义的概念，是为后面要融入的逻辑学做铺垫。",
+      "inline_references": [
+        [
+          "p3",
+          "p7",
+          "p8",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p15",
+          "p17"
+        ]
+      ],
+      "targets": [
+        "p3",
+        "p7",
+        "p8",
+        "p10",
+        "p11",
+        "p12",
+        "p14",
+        "p15",
+        "p17"
+      ],
+      "html_sha256": "04817a32072b7944a49e41f5d6351451e270011798612eabc89c80dcd69a5e94"
+    }
+  ],
+  "preread": [
+    {
+      "id": "pre1",
+      "attrs": {
+        "class": "pre-card",
+        "data-preread": "0",
+        "id": "pre1"
+      },
+      "start_char": 42347,
+      "end_char": 44451,
+      "html": "<section class=\"pre-card\" data-preread=\"0\" id=\"pre1\"><h2>1　简介和序言</h2><p>你好，我是《学习观》的作者——浆果。</p><p>今天，我将亲自带你“啃”这本《学习观》。</p><p>这书是干嘛的？提高学习效率的。</p><p>但拿到书后，千万别着急翻正文。先看「内容简介」和「序言」。</p><p>这可不是走过场，是防止你带着错误的预设去读，从第一章就理解偏了。</p><p>因为一看到“高效学习”四个字，很多人就会不假思索地认为，这本书要么在给一套“照着做就行”的学习方法，要么在揭秘大脑的内部机制。</p><p>但只要你读了简介和序言就会发现，这本书完全绕开了这两个常规思路。</p><p>原因在于：</p><p>学习方法因人而异，很难普遍适用。</p><p>至于大脑学习的内部机制，人类死磕了几百年，只了解了冰山一角。我要是有脑科学的突破，还在这儿录视频？直接开直播带你去领诺奖了。</p><p>既不靠学习方法，也不靠脑科学规律，那这本书靠啥提高学习效率？</p><p>思路很简单。</p><p>假如你是一家餐厅老板，手下有一位厨师，每次做菜都会把自己锁进黑箱里。你没法进去干预他的烹饪。</p><p>但你还想提高餐厅效率，怎么办？</p><p>你能做的，就一件事：在黑箱外面，优化厨师拿到的食材：</p><ul><li>给他正确的食材——别让他拿菠萝去做麻婆豆腐，减少做错菜后的返工。</li><li>给他优质的食材——让他闭着眼炒，端出来也是米其林水准。</li></ul><p>这本书采用的就是这种思路。</p><p>既然人类对大脑所知甚少，已有结论还可能被推翻，那就直接视为“黑箱”，把精力放在确保这个黑箱获得正确、充分、优质的学习材料上。</p><p>本质上，就是把“如何高效学习”转变成一个“供应链优化问题”。</p><p>不过，供应链优化的思路虽然简单，实现起来却有前提，那就是必须能精准描述学习的每个环节，不然就不叫“供应链优化”了，叫“凭感觉碰运气”。</p><p>但遗憾的是，人们对学习的描述长期都处于模糊状态，学完一篇教材或视频，往往说不清：</p><ul><li>自己到底学到了什么？</li><li>哪些地方还没掌握？</li><li>想进一步学会，还缺什么？</li></ul><p>于是，下一步的学习只能交给感觉：</p><ul><li>感觉没懂，就再看一遍，还没懂？再来一遍。</li><li>感觉懂了，心满意足。可第二天醒来，又感觉自己啥都没学。</li></ul><p>大量时间，就耗在这些“不可靠的感觉”上，效率自然无从谈起。</p><p>所以，这本书是通过建立一套精准的描述体系，让学习的供应链优化得以实现。</p><p>至于这本书的应用，反而很简单，就是执行下图的流程。书中的那些概念，是为了让你更好地执行这个流程，就像医学概念是为了让医生更好执行“诊断、开方、治疗、复诊”的流程一样。</p><figure class=\"pre-cycle\" aria-labelledby=\"cycle-title\"><figcaption id=\"cycle-title\">学习诊断 · 五步循环</figcaption><ol><li>明确知识</li><li>诊断学生</li><li>制定材料</li><li>使用材料</li><li>验证成效</li></ol><div class=\"cycle-feedback\"><span>验证反馈 → 诊断学生</span><span>若需重新拆分 → 明确知识</span></div><p>学习方法：搭配「使用材料」环节。</p></figure><p>如果你还不清楚如何实操，就让 AI Agent 按<a href=\"https://www.modevol.com/p/xxg\" target=\"_blank\" rel=\"noopener noreferrer\">《学习观》框架介绍网页</a>的「学习诊断」五步循环，教你一个知识，观察 AI 是如何落地应用这本书的。但记住：这本书教你的不是被动跟着学，而是像 AI 那样时刻诊断自己要干什么、怎么干、干成了没，有客观依据地主导自己的学习步骤。</p><p>有些人难以理解本书，也是因为他们从小到大习惯了被动跟着学：于是，在他们看来，学习就是别人给材料，他“记忆和理解教材”，至于“规划、诊断、调节”是老师的事，跟学习无关。</p><p>当他们遇到一本教自己规划、诊断、调节学习的书时，就会困惑，书里为什么没在讲“如何快速记住教材”，却在讲一堆“跟学习无关”的东西？然而，这本书最有价值的部分，恰恰是他们眼中与学习无关的“明确知识”：因为“明确在学什么”是规划、诊断和调节后续学习步骤的依据。一旦失去这个依据，学习就会退回到凭感觉行事的状态。</p><button class=\"mark-read\" data-preread-done=\"0\">我已读完本节</button></section>",
+      "title": "1　简介和序言",
+      "text": "1　简介和序言\n\n你好，我是《学习观》的作者——浆果。\n\n今天，我将亲自带你“啃”这本《学习观》。\n\n这书是干嘛的？提高学习效率的。\n\n但拿到书后，千万别着急翻正文。先看「内容简介」和「序言」。\n\n这可不是走过场，是防止你带着错误的预设去读，从第一章就理解偏了。\n\n因为一看到“高效学习”四个字，很多人就会不假思索地认为，这本书要么在给一套“照着做就行”的学习方法，要么在揭秘大脑的内部机制。\n\n但只要你读了简介和序言就会发现，这本书完全绕开了这两个常规思路。\n\n原因在于：\n\n学习方法因人而异，很难普遍适用。\n\n至于大脑学习的内部机制，人类死磕了几百年，只了解了冰山一角。我要是有脑科学的突破，还在这儿录视频？直接开直播带你去领诺奖了。\n\n既不靠学习方法，也不靠脑科学规律，那这本书靠啥提高学习效率？\n\n思路很简单。\n\n假如你是一家餐厅老板，手下有一位厨师，每次做菜都会把自己锁进黑箱里。你没法进去干预他的烹饪。\n\n但你还想提高餐厅效率，怎么办？\n\n你能做的，就一件事：在黑箱外面，优化厨师拿到的食材：\n\n给他正确的食材——别让他拿菠萝去做麻婆豆腐，减少做错菜后的返工。\n\n给他优质的食材——让他闭着眼炒，端出来也是米其林水准。\n\n这本书采用的就是这种思路。\n\n既然人类对大脑所知甚少，已有结论还可能被推翻，那就直接视为“黑箱”，把精力放在确保这个黑箱获得正确、充分、优质的学习材料上。\n\n本质上，就是把“如何高效学习”转变成一个“供应链优化问题”。\n\n不过，供应链优化的思路虽然简单，实现起来却有前提，那就是必须能精准描述学习的每个环节，不然就不叫“供应链优化”了，叫“凭感觉碰运气”。\n\n但遗憾的是，人们对学习的描述长期都处于模糊状态，学完一篇教材或视频，往往说不清：\n\n自己到底学到了什么？\n\n哪些地方还没掌握？\n\n想进一步学会，还缺什么？\n\n于是，下一步的学习只能交给感觉：\n\n感觉没懂，就再看一遍，还没懂？再来一遍。\n\n感觉懂了，心满意足。可第二天醒来，又感觉自己啥都没学。\n\n大量时间，就耗在这些“不可靠的感觉”上，效率自然无从谈起。\n\n所以，这本书是通过建立一套精准的描述体系，让学习的供应链优化得以实现。\n\n至于这本书的应用，反而很简单，就是执行下图的流程。书中的那些概念，是为了让你更好地执行这个流程，就像医学概念是为了让医生更好执行“诊断、开方、治疗、复诊”的流程一样。\n\n学习诊断 · 五步循环\n\n明确知识\n\n诊断学生\n\n制定材料\n\n使用材料\n\n验证成效\n验证反馈 → 诊断学生若需重新拆分 → 明确知识\n学习方法：搭配「使用材料」环节。\n\n如果你还不清楚如何实操，就让 AI Agent 按《学习观》框架介绍网页的「学习诊断」五步循环，教你一个知识，观察 AI 是如何落地应用这本书的。但记住：这本书教你的不是被动跟着学，而是像 AI 那样时刻诊断自己要干什么、怎么干、干成了没，有客观依据地主导自己的学习步骤。\n\n有些人难以理解本书，也是因为他们从小到大习惯了被动跟着学：于是，在他们看来，学习就是别人给材料，他“记忆和理解教材”，至于“规划、诊断、调节”是老师的事，跟学习无关。\n\n当他们遇到一本教自己规划、诊断、调节学习的书时，就会困惑，书里为什么没在讲“如何快速记住教材”，却在讲一堆“跟学习无关”的东西？然而，这本书最有价值的部分，恰恰是他们眼中与学习无关的“明确知识”：因为“明确在学什么”是规划、诊断和调节后续学习步骤的依据。一旦失去这个依据，学习就会退回到凭感觉行事的状态。\n我已读完本节",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "802f95e1b9d710ceb3d3cb5b44681c87dac5203bb021435bd5d990c213bcff12"
+    },
+    {
+      "id": "pre2",
+      "attrs": {
+        "class": "pre-card",
+        "data-preread": "1",
+        "id": "pre2"
+      },
+      "start_char": 44451,
+      "end_char": 44972,
+      "html": "<section class=\"pre-card\" data-preread=\"1\" id=\"pre2\"><h2>2　第一部分概括</h2><p>读完「简介」和「序」，再读「第一部分概括」。</p><p>你会发现，这本书没有一上来就教你「怎么区分知识和选对材料」，而是先带你理解一个更底层的过程：如何认识世界。</p><p>我知道很多人着急要“实操干货”，但这就好比学画画前先啃透视和解剖，看似耽搁了实操，却能省下无数“画崩了重来”的时间。</p><p>为什么要先理解如何认识世界呢？</p><p>虽然我们最终是要选择学习材料，但只有搞清楚这些材料，在认识世界的过程中，起什么作用，才能真正选对和用对。</p><p>这就像医生开药，虽然处理的是药，但必须理解药物在人体中发挥什么作用，才能选对和用对。</p><p>不过，这部分也不涉及脑科学，因为书里只讨论「认识世界需要办到什么」，不讨论「大脑靠什么机制来办到」，就像只讨论「人运动需要吃东西」，不讨论「人体是怎么把食物变成能量的」一样。</p><button class=\"mark-read\" data-preread-done=\"1\">我已读完本节</button></section>",
+      "title": "2　第一部分概括",
+      "text": "2　第一部分概括\n\n读完「简介」和「序」，再读「第一部分概括」。\n\n你会发现，这本书没有一上来就教你「怎么区分知识和选对材料」，而是先带你理解一个更底层的过程：如何认识世界。\n\n我知道很多人着急要“实操干货”，但这就好比学画画前先啃透视和解剖，看似耽搁了实操，却能省下无数“画崩了重来”的时间。\n\n为什么要先理解如何认识世界呢？\n\n虽然我们最终是要选择学习材料，但只有搞清楚这些材料，在认识世界的过程中，起什么作用，才能真正选对和用对。\n\n这就像医生开药，虽然处理的是药，但必须理解药物在人体中发挥什么作用，才能选对和用对。\n\n不过，这部分也不涉及脑科学，因为书里只讨论「认识世界需要办到什么」，不讨论「大脑靠什么机制来办到」，就像只讨论「人运动需要吃东西」，不讨论「人体是怎么把食物变成能量的」一样。\n我已读完本节",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "b1e5b19c778e82826defd80d91d9b5362a7cb5fb757a512095624531e4e51e3e"
+    },
+    {
+      "id": "pre3",
+      "attrs": {
+        "class": "pre-card",
+        "data-preread": "2",
+        "id": "pre3"
+      },
+      "start_char": 44972,
+      "end_char": 46081,
+      "html": "<section class=\"pre-card\" data-preread=\"2\" id=\"pre3\"><h2>3　排版格式</h2><p>接着，我们来看一下这本书的排版。</p><p>前面说了，这本书并不是让你“听懂一个道理”就完事了，是要给你一套“精细的描述体系”。这就要求你概念的理解不能有偏差。</p><p>可越精细的概念，学起来就越需要花时间去体会差异。就像我们一眼就能学会区分苹果和香蕉，但要学会区分苹果中的红富士和国光，就得多花时间。</p><p>虽然书中的很多概念大家可能都学过，但未必像书里这样用过。</p><p>所以，除了那些非常厉害的人，新手读这本书，都得多次翻阅。</p><p>为了让大家在多次翻阅时，能节省时间，这本书在排版上做了专门的设计。</p><p>首先，这本书的段落，不是以「主题」划分的，是以「学习材料」划分的。这样你读第二遍的时候，就能知道哪些要读，哪些可以跳过。</p><h3>1. 段落类型</h3><p>这些学习材料在书里，都用不同颜色做了区分：</p><div class=\"pre-colors\"><div class=\"d\"><strong>蓝色 · 知识点</strong><span>概念定义、规律总结</span></div><div class=\"e\"><strong>红色 · 例子</strong><span>用具体场景理解知识点</span></div><div class=\"t\"><strong>黄色 · 类比或对比</strong><span>通过类比或对比帮助理解</span></div><div class=\"c\"><strong>灰色 · 其他</strong><span>提问、回答、注释等，需要结合上下文判断</span></div></div><h3>2. 段落名称</h3><p>每个段落上，都有个名称，第一遍看直接无视，那是等你读完后，用来当“记忆钩子”的，这就是为什么名称都尽量控制在4字以内。</p><p>比如，读完一页后，你想概括这一页的逻辑链条，就可以拿它作为“记忆钩子”，来回忆每段讲了什么。</p><h3>3. 不怕错过重点</h3><p>你也不用担心遗漏书中的重点。因为书里所有知识点的总结句子，全在蓝段落。有多少个蓝段落，就有多少个知识点。</p><p>相当于这本书已经提前帮你把重点都划好了。</p><p>并且，每章的最后，还有「主干提要」和「概念列表」。</p><button class=\"mark-read\" data-preread-done=\"2\">我已读完本节</button></section>",
+      "title": "3　排版格式",
+      "text": "3　排版格式\n\n接着，我们来看一下这本书的排版。\n\n前面说了，这本书并不是让你“听懂一个道理”就完事了，是要给你一套“精细的描述体系”。这就要求你概念的理解不能有偏差。\n\n可越精细的概念，学起来就越需要花时间去体会差异。就像我们一眼就能学会区分苹果和香蕉，但要学会区分苹果中的红富士和国光，就得多花时间。\n\n虽然书中的很多概念大家可能都学过，但未必像书里这样用过。\n\n所以，除了那些非常厉害的人，新手读这本书，都得多次翻阅。\n\n为了让大家在多次翻阅时，能节省时间，这本书在排版上做了专门的设计。\n\n首先，这本书的段落，不是以「主题」划分的，是以「学习材料」划分的。这样你读第二遍的时候，就能知道哪些要读，哪些可以跳过。\n\n1. 段落类型\n\n这些学习材料在书里，都用不同颜色做了区分：\n蓝色 · 知识点概念定义、规律总结红色 · 例子用具体场景理解知识点黄色 · 类比或对比通过类比或对比帮助理解灰色 · 其他提问、回答、注释等，需要结合上下文判断\n2. 段落名称\n\n每个段落上，都有个名称，第一遍看直接无视，那是等你读完后，用来当“记忆钩子”的，这就是为什么名称都尽量控制在4字以内。\n\n比如，读完一页后，你想概括这一页的逻辑链条，就可以拿它作为“记忆钩子”，来回忆每段讲了什么。\n\n3. 不怕错过重点\n\n你也不用担心遗漏书中的重点。因为书里所有知识点的总结句子，全在蓝段落。有多少个蓝段落，就有多少个知识点。\n\n相当于这本书已经提前帮你把重点都划好了。\n\n并且，每章的最后，还有「主干提要」和「概念列表」。\n我已读完本节",
+      "inline_references": [],
+      "targets": [],
+      "html_sha256": "4b57a1bd916234710183a86f9dd48f7472089dd01075d335db7fbe3032bf0709"
+    }
+  ],
+  "projection_boundary": "Exact HTML blocks and metadata plus readable text. SVG geometry and styling remain in HTML; visual layout was not inspected."
+}

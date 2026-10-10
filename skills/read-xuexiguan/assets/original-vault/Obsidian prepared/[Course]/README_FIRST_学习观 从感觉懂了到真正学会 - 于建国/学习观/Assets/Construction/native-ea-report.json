@@ -1,0 +1,39 @@
+{
+  "status": "created-and-native-visual-reviewed",
+  "created": [
+    {
+      "name": "全书关系总图",
+      "path": "知识网络/全书关系总图.excalidraw.md",
+      "svgPath": "知识网络/全书关系总图.svg",
+      "elements": 34,
+      "cards": 6,
+      "edges": 6,
+      "createdThrough": "native ExcalidrawAutomate"
+    },
+    {
+      "name": "模型靶图与诊断循环",
+      "path": "知识网络/模型靶图与诊断循环.excalidraw.md",
+      "svgPath": "知识网络/模型靶图与诊断循环.svg",
+      "elements": 45,
+      "cards": 9,
+      "edges": 9,
+      "createdThrough": "native ExcalidrawAutomate"
+    },
+    {
+      "name": "RAG证据诊断靶图",
+      "path": "知识网络/RAG证据诊断靶图.excalidraw.md",
+      "svgPath": "知识网络/RAG证据诊断靶图.svg",
+      "elements": 44,
+      "cards": 8,
+      "edges": 8,
+      "createdThrough": "native ExcalidrawAutomate"
+    }
+  ],
+  "native_review": {
+    "runtime": "2.27.3",
+    "scenes_opened": 3,
+    "node_jump_sample": "全书图→01 类化与对象层",
+    "note_embedding_sample": "首页与第34章折叠区",
+    "scope": "Representative visual and hyperlink inspection; not proof of learner mastery"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "schema": "xgr-continuous-annotations/1",
+  "createdAt": "2026-10-09T19:43:54.687595+00:00",
+  "status": "pass-original-prefix-and-integration",
+  "unitCount": 37,
+  "guidePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/全书解说与批注.md",
+  "guideSha256": "676c19e671648d60a7c7f75874b5c7009b6cdf327a2ee6714f9c3c78838501c0",
+  "units": [
+    {
+      "id": "front",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md",
+      "originalBytes": 10784,
+      "originalSha256": "b19c66bfaf7477ef34ee0ed08e2daf2c4ecac1a614c6d8ef2d32849d6116ed8f",
+      "bytes": 11141,
+      "newSha256": "9a46f0a25e57e32b04532e5f08c95a7f09f56c68f9b36af958c5aff574909b64",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "part-1",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md",
+      "originalBytes": 1859,
+      "originalSha256": "f3e69e57ab136b09dc099714d4adae7f37d5f49e90b70f950a098fb6069a7770",
+      "bytes": 2217,
+      "newSha256": "2f545a29ceed50abd6b47169d7044f5ac57bb44aea696907b04ba8ed1a9e2333",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "01",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md",
+      "originalBytes": 8265,
+      "originalSha256": "0da276153b4ba850d45213cdd2f1a5f6715c884950be9fb858c8d86c0af98724",
+      "bytes": 8609,
+      "newSha256": "03c511b7cb325752899d00df0dae4779f3673fc65db1c716d62db1ac76c9ff3f",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "02",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md",
+      "originalBytes": 18592,
+      "originalSha256": "712269beb0eccee6f4ec21c40da762b508d0064350ccd03def16931b6e6fe203",
+      "bytes": 18936,
+      "newSha256": "93e972d7870c671480f80b96d112c1168706e2353716af8e24f6663adf958866",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "03",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md",
+      "originalBytes": 11351,
+      "originalSha256": "fb6f609b0030c0fefb3ca0f49dd567bff51bcf5141315c11f20b7b76e490e2aa",
+      "bytes": 11695,
+      "newSha256": "060d8fdecb242c964c68834de386795d1d6536d18a09c5b96cc2173209c6b2a1",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "04",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md",
+      "originalBytes": 11646,
+      "originalSha256": "9ea6e0c8ad171eb5c5965bac7ffc601723dfafb6441a85098737771789e0ade5",
+      "bytes": 11990,
+      "newSha256": "e22e46cdf588ab083233e4982a0d9a6423daf1d0fec21dc7a5142293838af9b3",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "05",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md",
+      "originalBytes": 13666,
+      "originalSha256": "7ea58a186a55b0d382acc1f7a0224ce8926422c5a7a43396b29f15aa94d4b215",
+      "bytes": 14010,
+      "newSha256": "1322a4eb21ccc829a5b492d2d96e209a18f1ec86e237e8516c9fef42d56f1fb7",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "06",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md",
+      "originalBytes": 21265,
+      "originalSha256": "67578618d17932f6023c68a72590267c5819333a5334fb0afd4a1a0b570686cd",
+      "bytes": 21609,
+      "newSha256": "9807fd97d643228d4f8d56379185695a791579c843594e71b2bdbf3d3b73711e",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "07",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md",
+      "originalBytes": 19253,
+      "originalSha256": "5f87af4fe15f4ae165264e8e1d12f171d0f63a97a711afae6c94c7dab6427103",
+      "bytes": 19597,
+      "newSha256": "5e226742120383dd8b855dc67e0bbab3fdd0704625f4693434582b5280c0b295",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "08",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md",
+      "originalBytes": 18947,
+      "originalSha256": "80eb6e181d5d9829969580b2c5e0f3a39c33c11bcb8754f0a126d25898b2956a",
+      "bytes": 19291,
+      "newSha256": "6bd512e9c357721dcbf1c5ce7e404fc889e8f497ac2341c9e9560c719b41c7bd",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "09",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md",
+      "originalBytes": 24147,
+      "originalSha256": "03f2fc8b8fe20403084a1c9785a410c1710d0c2472c68a6586729abdf9bdf53d",
+      "bytes": 24491,
+      "newSha256": "70a36a64a4c503c62f9b8411fbd8c0c24d3a80105d4a8e3d5420d676db943389",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "10",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md",
+      "originalBytes": 15952,
+      "originalSha256": "aadd72ae8ecbfab3a65221109c5e1852e6ae106f9562b1ad71e0045a72e79712",
+      "bytes": 16296,
+      "newSha256": "79b36602def8ceefac5755cf6990680fa74ea55328c49633b8b5d84b61cb812a",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "11",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md",
+      "originalBytes": 7132,
+      "originalSha256": "192ba4a61eb62ff1e9212ce9efa1ccf17a0a3d2e8301d6dc812ce6deab36eedf",
+      "bytes": 7476,
+      "newSha256": "9ead85ab54fb3042f1b12618ec2c42916935074cb1d673a54c44cecd08f28465",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "12",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md",
+      "originalBytes": 22987,
+      "originalSha256": "ab15ecb9e7b2b39f4c7dbfbd962ed68e1466ed631db4316128afce2c26cbdf32",
+      "bytes": 23331,
+      "newSha256": "8baa153ada4b120260bbdb0ff0955b3c97d1b2a0a7c6f3cba0eec54eae1a49f4",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "13",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md",
+      "originalBytes": 10382,
+      "originalSha256": "864cfcb0222f945813f86dc0c659efec9495a5993390444c4e5bd000abfa9b79",
+      "bytes": 10726,
+      "newSha256": "392a4340a6438b4682590a2a9d0779d3df1f77a36d547eda9d2615521881e458",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "14",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md",
+      "originalBytes": 14870,
+      "originalSha256": "9aba5cd436d7bf1a0945266ad701aa890fd118cc41f76215833a91cd9685adc2",
+      "bytes": 15214,
+      "newSha256": "0589883f98ac87c4301f7e08e7697a559dc18e90d5ef55a5184131ba47b54f0d",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "15",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md",
+      "originalBytes": 14045,
+      "originalSha256": "217fe12a39b786d13e85cc37f739d3a461992058a094a2b17f829c8a90962eb0",
+      "bytes": 14389,
+      "newSha256": "a5e66cc8e1b0f126a9d263f897f1c71e59b1d91af644e33f93750dcc470ed78c",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "16",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md",
+      "originalBytes": 23617,
+      "originalSha256": "ea5ce8264bd5c99ba915e9a78876394bcc92a6fa1309d6e116c9287b0ca93108",
+      "bytes": 23961,
+      "newSha256": "276654af2ed84b3332165f50d1a27d8990f6d862838d4bc76567791f8d760887",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "part-2",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md",
+      "originalBytes": 1355,
+      "originalSha256": "4531bca94827845850530ad20486addc9f0b6ee07b0b40975846294a95ede3fb",
+      "bytes": 1713,
+      "newSha256": "fd23f3e5c1c17ecf3d8e2846c8899d7cd721880ba76e92567784366c4cf7b17b",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "17",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md",
+      "originalBytes": 24441,
+      "originalSha256": "b012d43a1a7f2facecadb5a11137948b347293db5567c5d6d0c08574530018d7",
+      "bytes": 24785,
+      "newSha256": "f3ed4ff67b187a4a555f0f485f33e7861fed183a6eda96d6ca60dc811c5c570f",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "18",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md",
+      "originalBytes": 14108,
+      "originalSha256": "45b248e71669b58f98f93959b0e710b49dc2af352056e54d76d2f2681de601c7",
+      "bytes": 14452,
+      "newSha256": "ee9d933a416b12d26fff53127480712468ecaf34cf4dbf1b340a31d39d7fbeed",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "19",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md",
+      "originalBytes": 22068,
+      "originalSha256": "bcc6a50099294cc629d12921ecd765911f67131e4929baf56103743311ded63a",
+      "bytes": 22412,
+      "newSha256": "a45eaa73f45356edf4aa232e959d80b4a120c9b0b696549b790aa5b1afe31ca9",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "20",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md",
+      "originalBytes": 22198,
+      "originalSha256": "5c2c575f9b88bdd9e01250a0422be4b84dc517b0ad7012657b5d6dc65a81bde2",
+      "bytes": 22542,
+      "newSha256": "8753668f2eeb1aec05e8abe5978e35e4994fc324e72ac711f582f7d2e9767c48",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "21",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md",
+      "originalBytes": 30188,
+      "originalSha256": "0187d36ae3fbf31f62ed968caacdab25621334961c53c68c4285298d3d1c8b58",
+      "bytes": 30532,
+      "newSha256": "b92d8f038de5cab23c5a07ee70482c17d07c119cff1f22809b1e4d5c2ff00995",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "22",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md",
+      "originalBytes": 9540,
+      "originalSha256": "f0993c4bcd5e5c16271ef14b40275b6713552a6e4ad81945cc90d56de6d258b7",
+      "bytes": 9884,
+      "newSha256": "aaf115daf704a37d721d475b05b255350050a85bf1b10d51893e0b6f41a8d46c",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "23",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md",
+      "originalBytes": 19003,
+      "originalSha256": "4b22fe0945837a5ce5edb07c32266a3fc1373c1662d0a8f03c773570c3bf3926",
+      "bytes": 19347,
+      "newSha256": "18f765bd0d243d2a23fd3d8f70e0594d1c536412c23b24096996db47a4cfd2e1",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "24",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md",
+      "originalBytes": 11613,
+      "originalSha256": "961c9c3320f9500499c459a16ad45cd45496bec5152bf94bcc53ab1c66d50ab3",
+      "bytes": 11957,
+      "newSha256": "7836fc1dac8c3bae45e618f6efae5ac1ca429dc860654ba1ec5255da63ba02b5",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "25",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md",
+      "originalBytes": 21496,
+      "originalSha256": "7cbac3666763fe2c977ffa3311149c659813236262915aeaac808ee2a1738d5c",
+      "bytes": 21840,
+      "newSha256": "88b4edcfba9ed93fff229eb8d0e1f4f4578a24c4b037aa9603f7e5e89640a3fd",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "26",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md",
+      "originalBytes": 20814,
+      "originalSha256": "d5385bc144c714c117ab634fd141ab45675b1ab04db88644c0e89fdb2ccfad27",
+      "bytes": 21158,
+      "newSha256": "6e2833792099c4a59f0b8efd4103b1fdefb566a762052fd6862c525cd5717f19",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "27",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md",
+      "originalBytes": 12752,
+      "originalSha256": "bd15c8a9f1d5e93b26802eaf4d073f43caab396c331b211b9e2872bf10cf0c04",
+      "bytes": 13096,
+      "newSha256": "ae7f88285b8330dfed0d2c46ff0bd3953b10f00d8e8aca4f92015e4f4a1b09e2",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "28",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md",
+      "originalBytes": 12140,
+      "originalSha256": "ed18f8d75cd462ffd3554a0540a2b212c1ec6eae16f4b6f45f8af7f81565f197",
+      "bytes": 12484,
+      "newSha256": "7c78426169f9000c515a5824568e66f887de27699a6fc2f8e19d35f9874452ba",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "29",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md",
+      "originalBytes": 17755,
+      "originalSha256": "480b8b18704ca4ebfad0d42428092b7274fd2fbe2f6557d580e59a5f0acbcede",
+      "bytes": 18099,
+      "newSha256": "2871fb9557f70d53e02828da5ebc263c022eab5e2e5110aec0976fe68be298c0",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "30",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md",
+      "originalBytes": 12120,
+      "originalSha256": "9c4086f804514cb0627cf85409a145cfcf9684ac788896dc11b23417c06ee7d8",
+      "bytes": 12464,
+      "newSha256": "fc68f78c9504b8930fe2a2d4d7128552788f4feddd146a599b2cab035a27e076",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "31",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md",
+      "originalBytes": 11194,
+      "originalSha256": "97479c099e04c707b1a18d5d1671fea4fd43f14c3f17d119aad0c3cb694cbd65",
+      "bytes": 11538,
+      "newSha256": "7a163fcb4fea9744e40c63b5edb1ab5653a0b27ed6c9518e3274a921c925f71f",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "32",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md",
+      "originalBytes": 35567,
+      "originalSha256": "5a62ddec9d169c5f6e52bbf4a6e19960cde2e81a3158332fce201bb704559306",
+      "bytes": 35911,
+      "newSha256": "3c9a776aa2775be6334f7d3114f5de65f6c4765494ed561d7243853fad24cd96",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "33",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md",
+      "originalBytes": 36109,
+      "originalSha256": "99ac1cabf0d1b13ea405599e62cb9f8a4246d33706c97ed755120d6918225b8c",
+      "bytes": 36453,
+      "newSha256": "bf12975b1e9cd9f1f4e342d044d80c477ccb66db6ae0e6a7e7eed5425dc8ba6e",
+      "originalPrefixUnchanged": true
+    },
+    {
+      "id": "34",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md",
+      "originalBytes": 25320,
+      "originalSha256": "aa376489dd121354f0ab56930cf757a68367544f1ed21f6abee6055a95a974f9",
+      "bytes": 25664,
+      "newSha256": "8917e3f47bfec4663fe02f184c5943c6867e724f34e255347e948281cec61982",
+      "originalPrefixUnchanged": true
+    }
+  ],
+  "installedPluginFiles": [
+    {
+      "file": "main.js",
+      "sha256": "0c2022ade1c7302fac5155ea2abae4700afc10deb72276933952e1becfd0c414"
+    },
+    {
+      "file": "styles.css",
+      "sha256": "5f6804fcb0f081f0b695e9381a5725c19a47914dc2b39c51676ae1cdc1d699cf"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "2b79825886eda7ccad9b2e93cb8b2ede20f0a8b67d072b627df46d47db8075ec"
+    }
+  ],
+  "nativeAcceptance": "pending",
+  "semanticReview": "partial-independent-review; see revision reports",
+  "coverageReport": "全书解说覆盖.json"
+}

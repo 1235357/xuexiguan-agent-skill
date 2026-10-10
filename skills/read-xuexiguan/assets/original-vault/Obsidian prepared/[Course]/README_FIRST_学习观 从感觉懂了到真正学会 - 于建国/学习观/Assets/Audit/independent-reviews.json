@@ -1,0 +1,4000 @@
+{
+  "review-0001-0012.json": [
+    {
+      "pdf": 1,
+      "visual_compare": true,
+      "findings": [
+        "封面标题、副标题、作者及出版机构逐项相符，整页图引用存在"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5eb064855242557927ab3b614df5f68a62220debe709efde28bcbfc0f7e09710"
+    },
+    {
+      "pdf": 2,
+      "visual_compare": true,
+      "findings": [
+        "内容简介、CIP、ISBN、出版印装信息、电话与三项邮箱逐行核对；无遗漏；版权文字仅作为原书内容"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "0686b0cb7e31dc4ff92b5999047128a64dafd21ce521c82aae84a223f2d926bc"
+    },
+    {
+      "pdf": 3,
+      "visual_compare": true,
+      "findings": [
+        "序言的自检函数材料及周围正文完整；无下画线遗漏"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c1f2771e4940e6d563729823236d8eaff5937d0bb9f26982692a8c353e4c6aa4"
+    },
+    {
+      "pdf": 4,
+      "visual_compare": true,
+      "findings": [
+        "序言正文完整，但原书“担子越重”下画线漏录"
+      ],
+      "corrections": [
+        "补回担子越重的<u>下画线"
+      ],
+      "markdown_sha256_after": "b8a74975bd112c9a7d73b67e47aaa27d1ae5112a2fd6e5d7664e69c3bf832ea9"
+    },
+    {
+      "pdf": 5,
+      "visual_compare": true,
+      "findings": [
+        "目录第一部分16章名称与页码逐项核对相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "bf1e8c4f4f7de020d4e26c094d3d7019b43dfef515bf21945ab6e2a35b2ca943"
+    },
+    {
+      "pdf": 6,
+      "visual_compare": true,
+      "findings": [
+        "目录第二部分18章名称与页码逐项核对相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "1a2bff4f8bd7c04b009ee01ac857bab51bb7db6a1b2bd0964e2756fbcfb25538"
+    },
+    {
+      "pdf": 7,
+      "visual_compare": true,
+      "findings": [
+        "扉页图、三段文字与颜色标记注完整；粗体对应原图"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "33f652c618adc9e576d2e399fbff9fb74227ddd5bc380da5d41980fd96fa4b13"
+    },
+    {
+      "pdf": 8,
+      "visual_compare": true,
+      "findings": [
+        "01章两段灰色说明与蓝色时刻预测完整；预测能力下画线相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "cf9b31843f705680860791a66a7d08a3b65cd822c54e9fb09806fc37503047ab"
+    },
+    {
+      "pdf": 9,
+      "visual_compare": true,
+      "findings": [
+        "翻页、让路、情况与现象对象各段完整；图1-1存在且图号正确"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "50c4ff699e234670994173ce42df4a88d4e2f7f9718c8c22ea73eb33fc6efb98"
+    },
+    {
+      "pdf": 10,
+      "visual_compare": true,
+      "findings": [
+        "物理数量1.67×10^21与53万年、三项步骤完整；听过和尝过在原图没有下画线"
+      ],
+      "corrections": [
+        "移除听过和尝过的多加下画线"
+      ],
+      "markdown_sha256_after": "87c7700c3f0325195a177b0a097857efaa36477feb2b74be7a577074fbf2f0c0"
+    },
+    {
+      "pdf": 11,
+      "visual_compare": true,
+      "findings": [
+        "六个分段与视觉过程三步完整；第二次物体的反光原书下画线遗漏"
+      ],
+      "corrections": [
+        "补回感光细胞段中第二处物体的反光下画线"
+      ],
+      "markdown_sha256_after": "c22c5229cc3ac184dd571fd1dac125b2c559994c6a673dea26674b778e45a8d8"
+    },
+    {
+      "pdf": 12,
+      "visual_compare": true,
+      "findings": [
+        "接前页视觉说明、如何预测、主干四项、概念五项完整，无脚注"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "570c90e96ca98d0191fb766a63e3eab221d6fb0d6f32a8a8bb906603fc717081"
+    }
+  ],
+  "review-0013-0024.json": [
+    {
+      "pdf": 13,
+      "visual_compare": true,
+      "findings": [
+        "页末都做与PDF14出这种判断跨页，应连续合并。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "ef07ac85f42e0d13f71a3601dde547f6aab49f46f0c8643490cfd339d471f88b"
+    },
+    {
+      "pdf": 14,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "1f04cafbd6a6f8d6e4feaf83e1658e910a8f825316496cc873bcd7eda002d260"
+    },
+    {
+      "pdf": 15,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "f398e5fa5bdecef17579e9d21c2f8f043d2b7583ad8c46984e00eb0c6d70c8fa"
+    },
+    {
+      "pdf": 16,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "52d26243a1622bf7b445b2e2cbf50cc6e0f5030d757a0bd30e408653f1383b7a"
+    },
+    {
+      "pdf": 17,
+      "visual_compare": true,
+      "findings": [
+        "末段你例子跨页接PDF18因为大脑。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "323bd395dc2fb8c540336c85683e51e3f73f944b5771e519bcf38abed1fd44eb"
+    },
+    {
+      "pdf": 18,
+      "visual_compare": true,
+      "findings": [
+        "页末便接PDF19是负概念；作者概念要求最少代表两个现象的表述原样保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "911c025dc4767e5bfd83aaa3be48cb5829a9175f12969d25081abe2275588c24"
+    },
+    {
+      "pdf": 19,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "<u>把部分文件</u>",
+          "after": "把<u>部分文件</u>",
+          "reason": "实际扫描下划线范围复核"
+        },
+        {
+          "before": "没被放到文件夹的<u>剩余文件</u>",
+          "after": "<u>没被放到文件夹的剩余文件</u>",
+          "reason": "实际扫描下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "ba2e6118f065b4a6e7acf185b2db59b515ed58f76818922751a7a099a919b506"
+    },
+    {
+      "pdf": 20,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "<u>被划分到A之下的所有现象的整体是A的外延</u>",
+          "after": "被划分到<u>A</u>之下的所有现象的整体是<u>A的外延</u>",
+          "reason": "实际扫描下划线范围复核"
+        },
+        {
+          "before": "<u>被划分到非A之下的所有现象的整体是非A的外延</u>",
+          "after": "被划分到<u>非A</u>之下的所有现象的整体是<u>非A的外延</u>",
+          "reason": "实际扫描下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "6a11d23ad63d6fc68fd67b395798084afbd817279041e76a216ed50a72c5d6a4"
+    },
+    {
+      "pdf": 21,
+      "visual_compare": true,
+      "findings": [
+        "页末也有接PDF22自己的属性；本页两张图保持整页扫描。"
+      ],
+      "corrections": [
+        {
+          "before": "既然我们将划分出来的概念也视作一个对象 / 现象",
+          "after": "既然我们将<u>划分出来的概念</u>也视作一个<u>对象 / 现象</u>",
+          "reason": "实际扫描下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "eb685ba6e76c70d6dd9f7e7d53528b23a7e0f861abdf36721dcf4da12affc43f"
+    },
+    {
+      "pdf": 22,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "具象层中包含我们需要",
+          "after": "<u>具象层</u>中包含我们需要",
+          "reason": "实际扫描下划线范围复核"
+        },
+        {
+          "before": "抽象层中包含着我们为了处理未见的研究对象而构造出来的“现象的代表”，也就是概念。",
+          "after": "<u>抽象层</u>中包含着<u>我们为了处理未见的研究对象而构造出来的“现象的代表”，也就是概念</u>。",
+          "reason": "实际扫描下划线范围复核"
+        },
+        {
+          "before": "抽象层至少包含基于一个判别模型所划分出的两个概念，但也可以包含基于多个判别模型所划分出的概念。",
+          "after": "<u>抽象层</u>至少包含<u>基于一个判别模型所划分出的两个概念</u>，但也可以包含<u>基于多个判别模型所划分出的概念</u>。",
+          "reason": "实际扫描下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "2fdaac6f289c6ca0319777678483fafd303d892f8ab9a681178243c71485fd23"
+    },
+    {
+      "pdf": 23,
+      "visual_compare": true,
+      "findings": [
+        "作者脚注笔名浆果原样保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "eda70a536e64ec3f1d2c7b76cef3d4ea6a36b56dbca4f6f35a129eeffc49cfdd"
+    },
+    {
+      "pdf": 24,
+      "visual_compare": true,
+      "findings": [
+        "原书正负概念提要写必出，忠实保留，未代作者改为必然造出。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "e4f56ca519b5d38b63d019ef6043897b7c09bb0ec56bd6656f04d0d9dc2792be"
+    }
+  ],
+  "review-0025-0036.json": [
+    {
+      "pdf": 25,
+      "visual_compare": true,
+      "findings": [
+        "页末进与PDF26行成功预测为同句，需连字。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "dfa598f7bb74401239e81fe9df75b443beea28c4741869f12166b0453e323398"
+    },
+    {
+      "pdf": 26,
+      "visual_compare": true,
+      "findings": [
+        "原书拾新果子写在将它与实际，按原图保留在；本页压缩能力段后PDF27继续无新节标题。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9c5661228dbc6cfcb1c11ca1b4c8a9e1079d85722e412aa49bf9c8c880774b81"
+    },
+    {
+      "pdf": 27,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "b805b8107f400c10ff4ebac8a546126e7bbd18ac9f4b1939a667441465bb7f9c"
+    },
+    {
+      "pdf": 28,
+      "visual_compare": true,
+      "findings": [
+        "定义不同段末逗号接PDF29而非日常用法，须合并。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b39f45ab934d666366b1ecc74f2388e6979ffab56d2f6d6f165f2698b495d264"
+    },
+    {
+      "pdf": 29,
+      "visual_compare": true,
+      "findings": [
+        "渐构末段将建改为渐接PDF30意为。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "565905ee1f74b7184343156789d14ef53ed6bc4ee9d38e64974f7c55d69f053b"
+    },
+    {
+      "pdf": 30,
+      "visual_compare": true,
+      "findings": [
+        "概念提要连续到PDF31五条，应连续列表。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "51e868f3298513c086440dc57338db47f581786f09db937ba8b8fa48f3b5a72c"
+    },
+    {
+      "pdf": 31,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "e9e35852d24ad20da2a2e4d6b83a29b08a05fb629c2644756b98157e248f2964"
+    },
+    {
+      "pdf": 32,
+      "visual_compare": true,
+      "findings": [
+        "作者无限正整数集写{1,2,3,…,∞}，按图保留，不自行校正数学表述。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "d7ea7113e4328088892fc1e875db2361a6036f9a393a6ce88d79eef00a4173af"
+    },
+    {
+      "pdf": 33,
+      "visual_compare": true,
+      "findings": [
+        "对象现象句末冒号接PDF34两项列表，应连贯排版。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5c775f9c06657b852899c3c7640d1c93b5ed86b5470bcc13b85508d2dbfbd434"
+    },
+    {
+      "pdf": 34,
+      "visual_compare": true,
+      "findings": [
+        "类对象化后的单个概念跨页从类对象接PDF35化后的，合并时同一underline范围。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "4df32bfaa9c23ee05730ec9aeb240231164bbcd72818dc8fb1b1e128ee4eddd8"
+    },
+    {
+      "pdf": 35,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "fb3cdb7e25ef810ca12628d97a6d481eed886f1ef4b653c6bdfd0553b15e4233"
+    },
+    {
+      "pdf": 36,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "c2b66a644a80254398df8ed148e5a4ba8628a2b9f26edb868afea6334e3ccf40"
+    }
+  ],
+  "review-0037-0048.json": [
+    {
+      "pdf": 37,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "所谓相对层级，就是",
+          "after": "所谓<u>相对层级</u>，就是",
+          "reason": "扫描下划线范围遗漏或过宽"
+        },
+        {
+          "before": "第二、第三层。如果",
+          "after": "<u>第二、第三层</u>。如果",
+          "reason": "扫描下划线范围遗漏或过宽"
+        }
+      ],
+      "markdown_sha256_after": "fd703c9af51f3d9c539331d84a2d8a54c87e673f5e8b44a9df1b71d28d6013e3"
+    },
+    {
+      "pdf": 38,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "既然任何层级的概念都可以",
+          "after": "既然<u>任何层级的概念</u>都可以",
+          "reason": "扫描下划线范围遗漏或过宽"
+        }
+      ],
+      "markdown_sha256_after": "9f220e50c8817fa3f8ffbacda7ea963480cbc2f865f483a454862b80c7f00b69"
+    },
+    {
+      "pdf": 39,
+      "visual_compare": true,
+      "findings": [
+        "对象层标签延续至PDF40首两段，不能新增节标题；层面固定规则逐句保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "cbe735ae7f9b2a5576cf08ad110bdb33f010e27b10b055a5cd21b7d4d9f36e63"
+    },
+    {
+      "pdf": 40,
+      "visual_compare": true,
+      "findings": [
+        "万物是概念跨页从万接PDF41物是概念，应连字。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "0517852b0894df3f3bcef153c800a0f1647e44b838a35686ea6cfe7e4fd6b1ee"
+    },
+    {
+      "pdf": 41,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "62cf5871aa2e36b170f6069afa80a81fff5f5c14247896a39a6787866ddd1d68"
+    },
+    {
+      "pdf": 42,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "<u>上层中的前兆概念到后继概念的通用关系</u>",
+          "after": "上层中的<u>前兆概念到后继概念的通用关系</u>",
+          "reason": "扫描下划线范围遗漏或过宽"
+        },
+        {
+          "before": "<u>下层中的前兆对象到后继对象的关系</u>",
+          "after": "下层中的<u>前兆对象到后继对象的关系</u>",
+          "reason": "扫描下划线范围遗漏或过宽"
+        }
+      ],
+      "markdown_sha256_after": "2cb6ee778fc92101d303392610f3635cfd88f4783d2582a7b0c9f0c3ca6b5ff6"
+    },
+    {
+      "pdf": 43,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "ca61744943e6014914a7d39c3bf7205c187cb0f9879c2cbc1e8f21cd69d29d75"
+    },
+    {
+      "pdf": 44,
+      "visual_compare": true,
+      "findings": [
+        "旗杆高末句接PDF45两项必须条件；根式公式sqrt(c²-b²)=a正确保留。"
+      ],
+      "corrections": [
+        {
+          "before": "以及“从前兆概念到<u>后继概念</u>",
+          "after": "以及“<u>从前兆概念</u>到<u>后继概念</u>",
+          "reason": "扫描下划线范围遗漏或过宽"
+        }
+      ],
+      "markdown_sha256_after": "ffbca474be5529117f18636f9a0efbff688a637e5fc4141f4e9c5f006b89d77c"
+    },
+    {
+      "pdf": 45,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "d8eef64770d7cfcea312220bbf43c04f15c1487000dacb7b610f285d874aca51"
+    },
+    {
+      "pdf": 46,
+      "visual_compare": true,
+      "findings": [
+        "主干提要第3条源文本应用阶段…而非应用阶段，实际扫描确有重复，忠实保留并列为原书疑误。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "1d60b8f91a59fbeade88f322be3e0070ecd3c3aeba40bbe4407967e9fa658690"
+    },
+    {
+      "pdf": 47,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "580a2d595ddf27beaf10e42c2f2480b729e7d6627a5c2c206b1eadcbbae5baba"
+    },
+    {
+      "pdf": 48,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "1e0ddd702e11b99e394975ee73d30e4df6c9c965f8a5c8e1d9919bd42f98aa28"
+    }
+  ],
+  "review-0049-0060.json": [
+    {
+      "pdf": 49,
+      "visual_compare": true,
+      "findings": [
+        "同一个敌人跨页同一接PDF50个敌人。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>桌子、树、猫这些类别</u>",
+          "after": "<u>桌子、树、猫</u>这些类别",
+          "reason": "扫描原有下划线范围复核"
+        },
+        {
+          "before": "<u>事物的原始样貌（类比现实）</u>转换成<u>其他形式（类比概念）</u>",
+          "after": "事物的<u>原始样貌</u>（<u>类比现实</u>）转换成<u>其他形式</u>（<u>类比概念</u>）",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "5956a79734e2040ea9b31516fb208a1f9aa8fcb365dd2356bfaf4cf69403bee4"
+    },
+    {
+      "pdf": 50,
+      "visual_compare": true,
+      "findings": [
+        "本页包含图6-3与图6-4；海豚情侣正文延至PDF51首3段。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "faf17ec16a6148989c2a32cfea3f6fee79b43931fe89cc942357524890192725"
+    },
+    {
+      "pdf": 51,
+      "visual_compare": true,
+      "findings": [
+        "跨服争吵标注本页仅导语，例子继续PDF52，不加重复标签。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f471637aecb79a620597ac69e3468522a0ed592257859c4d3e52a9b432dd3e7d"
+    },
+    {
+      "pdf": 52,
+      "visual_compare": true,
+      "findings": [
+        "王德峰对话引号/单引号完整；例子论述继续PDF53前两段。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>关心、着急和保护</u>",
+          "after": "<u>关心</u>、<u>着急</u>和<u>保护</u>",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "f5bfc7f3bdc590074775898ddd5fa685688e2ac000dc854092d8f0ae72e1c981"
+    },
+    {
+      "pdf": 53,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "导致对预测至关重要的属性被剔除了",
+          "after": "导致<u>对预测至关重要的属性</u>被剔除了",
+          "reason": "扫描原有下划线范围复核"
+        },
+        {
+          "before": "<u>归到恶意讨薪的范畴</u>",
+          "after": "归到<u>恶意讨薪</u>的范畴",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "7c9ab8c0a3e1c3e0a17faaeb2238aabaa064fd62a1b4e6320369e0d7ccd1d5f3"
+    },
+    {
+      "pdf": 54,
+      "visual_compare": true,
+      "findings": [
+        "大类小类概念标签继续PDF55第一段。"
+      ],
+      "corrections": [
+        {
+          "before": "也被套进了恶意讨薪的概念体系内",
+          "after": "也被套进了<u>恶意讨薪</u>的概念体系内",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "45b0e6d7ee295ca748ab246d6f8f4165d031aaa3c13d437860f684489c21b45b"
+    },
+    {
+      "pdf": 55,
+      "visual_compare": true,
+      "findings": [
+        "大小箱子类比继续PDF56第一段。"
+      ],
+      "corrections": [
+        {
+          "before": "真的是由外延大小决定的吗",
+          "after": "真的是由<u>外延大小</u>决定的吗",
+          "reason": "扫描原有下划线范围复核"
+        },
+        {
+          "before": "是概念的<u>运用者</u>引起的",
+          "after": "是<u>概念的运用者</u>引起的",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "272cd753c2b3be116b9ea04e725e4f30890f51f7b57e51b484aba9149ae785e4"
+    },
+    {
+      "pdf": 56,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "75c22a2ca142ccac7b0c1022333255a07bd028ac92b06c8cedf7c945e218a6a8"
+    },
+    {
+      "pdf": 57,
+      "visual_compare": true,
+      "findings": [
+        "狼烟与骰子对数分别log₂16与log₆216，原表述保留；第6章到PDF58结束。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "817d17ea32e48783b030aaaafe68c7d5b46301474dce32d8491e84c3eb768bf5"
+    },
+    {
+      "pdf": 58,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "d31120ce5cec650e5b204aa237fb4bef0786dfac5466cf924201631a22a2bf34"
+    },
+    {
+      "pdf": 59,
+      "visual_compare": true,
+      "findings": [
+        "电影译名类比继续PDF60第一段。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>给现象选择某种形式用于记忆</u>",
+          "after": "给<u>现象</u>选择<u>某种形式</u>用于记忆",
+          "reason": "扫描原有下划线范围复核"
+        }
+      ],
+      "markdown_sha256_after": "c1907904421443a32a5277aecf67359bedf49d8d243d89da562b5c383dee1703"
+    },
+    {
+      "pdf": 60,
+      "visual_compare": true,
+      "findings": [
+        "最后视觉编码列表项接PDF61高层概念的小宝宝；列表需持续同一项。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9b9edfdf9c73cfc33bdeb379283787758b5a70f7c5616c5b37641865aa25a2c3"
+    }
+  ],
+  "review-0061-0072.json": [
+    {
+      "pdf": 61,
+      "visual_compare": true,
+      "findings": [
+        "第60页视觉编码条目继续本页首段，原文高层概念的小宝宝；三个阶段两列表项后第62页第三项。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "e1fa3eabbf992d115b5fa757412102324ab2160274bea8d138f4c95af83c239a"
+    },
+    {
+      "pdf": 62,
+      "visual_compare": true,
+      "findings": [
+        "表7-1四列三数据行逐单元格核对一致；颜色判别图在PDF63。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "2047a3779c8563202c419d2d378c101df3cba280704b543a3d7e1e815e8f646e"
+    },
+    {
+      "pdf": 63,
+      "visual_compare": true,
+      "findings": [
+        "棋盘RGB(120,120,120)为作者原文，转写准确，不意味着独立核验图像色值。"
+      ],
+      "corrections": [
+        {
+          "before": "#c 说明潜意识",
+          "after": "#c 说明 潜意识",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "3c71cf9249926c6e928e3ba788a04a2003c2787b49f1058509ddbc4bd20719db"
+    },
+    {
+      "pdf": 64,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "110d8e8d70e3b38f693cacc8b7413fc7a9f7cd8caaddb81031bf0008452edee6"
+    },
+    {
+      "pdf": 65,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "越是低层的记忆编码",
+          "after": "越是<u>低层的记忆编码</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "越是高层的记忆编码",
+          "after": "越是<u>高层的记忆编码</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "越低层意味着越具象",
+          "after": "越低层意味着<u>越具象</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "需要保留的细节就越多",
+          "after": "需要保留的细节就<u>越多</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "689e09976b1d9374995936d37583ec562978cd1d09616171790e0987c2301af1"
+    },
+    {
+      "pdf": 66,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "变成<u>神经电信号</u>组合",
+          "after": "变成<u>神经电信号组合</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "<u>神经电信号</u>组合经过",
+          "after": "<u>神经电信号组合</u>经过",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "029f94a2ca46bb69333d013452e828ae2866ac3296e870c0a0cb243887d11c1b"
+    },
+    {
+      "pdf": 67,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "before": "当我们回忆真实苹果时",
+          "after": "当我们回忆<u>真实苹果</u>时",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "<u>归类结果是概念/表征/记忆</u>",
+          "after": "<u>归类结果</u>是<u>概念/表征/记忆</u>",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "1ffa59bdb1c99a2387671459552d1b579644e03d48cde7d43c7c6500344554ff"
+    },
+    {
+      "pdf": 68,
+      "visual_compare": true,
+      "findings": [
+        "英语听力页末时接PDF69区分二者。"
+      ],
+      "corrections": [
+        {
+          "before": "按照上述区别来使用",
+          "after": "按照<u>上述区别</u>来使用",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "ac4afd662e06408d1db072c9050dddf3dec16b4a3ad3c325e3b0dbec62363766"
+    },
+    {
+      "pdf": 69,
+      "visual_compare": true,
+      "findings": [
+        "忆型转变首句延至PDF70转变成自主处理，需合并；英文[th]为原书写法。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "904ede9c75b1894e7c1b5de9c60b840a863fd3d66df4a40a6c378f7fad8b47c9"
+    },
+    {
+      "pdf": 70,
+      "visual_compare": true,
+      "findings": [
+        "概念提要多次写能被意识和控制/不能被意识和控制，确属原书文本，原样保留疑误。"
+      ],
+      "corrections": [
+        {
+          "before": "3.人脑的多层加工",
+          "after": "3. 人脑的多层加工",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "1302a4f6ee868d20a07f293d0f98773d704d49124ed3756096d8a1b484b4d61a"
+    },
+    {
+      "pdf": 71,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "a9e059b178074469b581dafd7006bfa4ec82add96ebde7d8b9e2077cf15d3b7f"
+    },
+    {
+      "pdf": 72,
+      "visual_compare": true,
+      "findings": [
+        "多少钱例故意加来起/少多钱字序颠倒，保留；页末应对误判句延至PDF73。"
+      ],
+      "corrections": [
+        {
+          "before": "#c 说明自主优劣",
+          "after": "#c 说明 自主优劣",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "#c 说明多少钱",
+          "after": "#c 说明 多少钱",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        },
+        {
+          "before": "#c 说明几大缺点",
+          "after": "#c 说明 几大缺点",
+          "reason": "视觉下划线复核或Modevol标注/列表合法格式修复；不改变原文"
+        }
+      ],
+      "markdown_sha256_after": "2fe80f37d61d0d8093c15cec80cfd76679a2a713f86337d5bd959953e3d3fc1f"
+    }
+  ],
+  "review-0073-0084.json": [
+    {
+      "pdf": 73,
+      "visual_compare": true,
+      "findings": [
+        "接PDF72问题判别段。知识诅咒全部段落与引号已看图逐行对照。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "eac0686a12422a15d033a7b4c3b64bdbd8f61298674c907108999444e4974831"
+    },
+    {
+      "pdf": 74,
+      "visual_compare": true,
+      "findings": [
+        "读者自述的多段引语在本页末闭合，半瓶水的方程与结果一致；老板指责示例后两段接PDF75。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "deaeb36e4c36bd41a04fce56ae39ece7c172a08073154d6e92462fed33d9593a"
+    },
+    {
+      "pdf": 75,
+      "visual_compare": true,
+      "findings": [
+        "母语遮蔽英文例句逐字核对；回撤转码说明接PDF76；图8-2保留原页资产。"
+      ],
+      "corrections": [
+        {
+          "before": "那个被归为“自私”的现象",
+          "after": "那个被归为“<u>自私</u>”的现象",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        }
+      ],
+      "markdown_sha256_after": "14ba78af5ea051cc508cb86e5ff0e23e3b16121bd2ed0283b78dd22e57f24bd0"
+    },
+    {
+      "pdf": 76,
+      "visual_compare": true,
+      "findings": [
+        "图8-3及上下正文核对；关系回撤示例接PDF77首段。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "dd2bb30cc713d5909b985132bd612e2947e8b85c607b6b1dc001cc9ad0d11853"
+    },
+    {
+      "pdf": 77,
+      "visual_compare": true,
+      "findings": [
+        "图8-4字符串43DC65FE87HG及五种分组方案核对，保留作者原始数字换序示例。"
+      ],
+      "corrections": [
+        {
+          "before": "对<u>薪水</u>、<u>雇佣</u>、<u>资本</u>、<u>劳动</u>等概念",
+          "after": "对薪水、雇佣、资本、劳动等概念",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        },
+        {
+          "before": "将<u>资本主义</u>被",
+          "after": "将资本主义被",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        },
+        {
+          "before": "将社会视角下的“<u>学习</u>”",
+          "after": "将<u>社会视角下的“学习”</u>",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        }
+      ],
+      "markdown_sha256_after": "bbeda0f38b7e4b954c9a8a01c80a543d8ccc76bb134254708718df4d27f2f1c8"
+    },
+    {
+      "pdf": 78,
+      "visual_compare": true,
+      "findings": [
+        "3～4个工作记忆单元及组块论述逐句核对；组块代价说明接PDF79前四段。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "30c90ee97bf3a773fd45a5000c3bc58648b504055d367b523dd6142372374f5d"
+    },
+    {
+      "pdf": 79,
+      "visual_compare": true,
+      "findings": [
+        "组块启示接PDF80首两段，未误立新节。"
+      ],
+      "corrections": [
+        {
+          "before": "但仅仅知道组块化这个概念",
+          "after": "但仅仅知道<u>组块化</u>这个概念",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        }
+      ],
+      "markdown_sha256_after": "a905a1c886a0b02c459ae9efc32561f16a97fda3b3062d133c696fa702c5bb2e"
+    },
+    {
+      "pdf": 80,
+      "visual_compare": true,
+      "findings": [
+        "第8章全部概念提要核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "bbbe6556e1bcf8672860bd6fe6a70a02dd672db582e7dbb47e45979ba0fa0f6d"
+    },
+    {
+      "pdf": 81,
+      "visual_compare": true,
+      "findings": [
+        "第9章标题、类化原理、遮蔽与迂回方法逐行核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "03c6b774ae8fb5dc8ebf3da40d95026cdda99f20144e9f6f97b3b7e2bf49a741"
+    },
+    {
+      "pdf": 82,
+      "visual_compare": true,
+      "findings": [
+        "图9-1两层及四个类化步骤与正文位置核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "6e1bef04bec08258ae7318541971f7458fe368904f934d3420f9c2c1a73a05e5"
+    },
+    {
+      "pdf": 83,
+      "visual_compare": true,
+      "findings": [
+        "如何划分跨页接PDF84概念，需合并同一连续下划线。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>区分处理不同文件</u>",
+          "after": "区分处理不同文件",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        },
+        {
+          "before": "<u>划分文件夹的行为</u>",
+          "after": "划分文件夹的行为",
+          "reason": "按扫描页实际下划线恢复标记范围"
+        }
+      ],
+      "markdown_sha256_after": "f6a0b3d7f0dea8bfebabe32fff66a9e2e744a3b904050e4450d0b2bab66bba6c"
+    },
+    {
+      "pdf": 84,
+      "visual_compare": true,
+      "findings": [
+        "正数类化三个示例保留9.9原文；作者对类固有观的讨论保持原文；扫描末行划分方式是接PDF85否天然存在。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>划分方式是否</u>",
+          "after": "<u>划分方式是</u>",
+          "reason": "否实际印在PDF85页首，将跨页字回放至其原页，完整合并正文不增删字"
+        }
+      ],
+      "markdown_sha256_after": "f491854d88559bc900f03b491c9c60dc2f650fb71c7f08ff92f1c60a37a8fbf8"
+    }
+  ],
+  "review-0085-0096.json": [
+    {
+      "pdf": 85,
+      "visual_compare": true,
+      "findings": [
+        "逐行核对沙漠固有与四个衍生观念条目；页首否属于PDF84是否的第二字，已复位。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>天然存在</u>。",
+          "after": "<u>否天然存在</u>。",
+          "reason": "跨页是否的否实际在PDF85页首，与PDF84配对复位"
+        }
+      ],
+      "markdown_sha256_after": "58f26ebfb1950c7bdc26e7028470680ba127b7ee2a1c3e11bb67b723f5317fd9"
+    },
+    {
+      "pdf": 86,
+      "visual_compare": true,
+      "findings": [
+        "观念影响四条、移交他人及双标排斥逐行核对；末段接PDF87首段。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>持有类固有观的人</u>从自身剥离出去的<u>对类别的划分权</u>",
+          "after": "<u>持有类固有观的人从自身剥离出去的对类别的划分权</u>",
+          "reason": "按扫描实际下划线恢复范围"
+        }
+      ],
+      "markdown_sha256_after": "e85a3360fc38d0e23beed2d2f46d84d11ef7ecc6f8b9ef7164a21816713ddaa9"
+    },
+    {
+      "pdf": 87,
+      "visual_compare": true,
+      "findings": [
+        "借真袒权、让渡话权、两个极端、类天然化逐句核对；类天然化尾段接PDF88首段。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "716f42dd0fc1215869b7f651f4981890eb4e66bc17f56f2a2b642528d2156f3f"
+    },
+    {
+      "pdf": 88,
+      "visual_compare": true,
+      "findings": [
+        "神化古类及神化今类全文逐句核对，作者的熵增和观察者效应表述照录，未以校对名义改写观点。"
+      ],
+      "corrections": [
+        {
+          "before": "被归类为<u>内向性格</u>时",
+          "after": "被归类为内向性格时",
+          "reason": "按扫描实际下划线恢复范围"
+        }
+      ],
+      "markdown_sha256_after": "bc7301129d505ac2387ae23958b1798935fca8b72d1a1a2133a9d8e399988f12"
+    },
+    {
+      "pdf": 89,
+      "visual_compare": true,
+      "findings": [
+        "四个灰色说明标题及阅历不足四条全部逐句核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c360bbc6d036ffdbaa6211ab39c1214d6cb5a53dca3b10110f404656e0aeb58b"
+    },
+    {
+      "pdf": 90,
+      "visual_compare": true,
+      "findings": [
+        "应试环境四个条目及浆果看法逐句核对；最后引号内多接PDF91元模型思维。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "ef5fcba9a780b59a9bcadaf3c2bf8b1eb8af315eadb10c0b68b8f31decc0a13f"
+    },
+    {
+      "pdf": 91,
+      "visual_compare": true,
+      "findings": [
+        "继承PDF90的长段与引号闭合核对；主干提要1至5接PDF92的6至8。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "60b86cd46de4d2d3239ff0d562da1f0e7c8fae51596593f631402570547072b6"
+    },
+    {
+      "pdf": 92,
+      "visual_compare": true,
+      "findings": [
+        "主干6的a/b/c子项与7、8项，两个概念提要已看图核对；第9章结束。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b165b8a7783671300871cba182203f93d4e44be215c3873272997b51961ed18d"
+    },
+    {
+      "pdf": 93,
+      "visual_compare": true,
+      "findings": [
+        "图10-1与全部正文核对，A和非A不能混为关系对，图10-2在下一页承接。"
+      ],
+      "corrections": [
+        {
+          "before": "受到了来自关系的约束",
+          "after": "受到了<u>来自关系的约束</u>",
+          "reason": "按扫描实际下划线恢复范围"
+        }
+      ],
+      "markdown_sha256_after": "f4b6fbce103f9437d785bf9a1c0771f49072ee3deb7328ae6967be494be7373f"
+    },
+    {
+      "pdf": 94,
+      "visual_compare": true,
+      "findings": [
+        "图10-2及图例已看图；接受力尾句固接PDF95有类别，同一词语须连续合并。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "d6eb445cd6244c113b58343b072039bbc5d1b7604f8a0cac177c8b59859259d2"
+    },
+    {
+      "pdf": 95,
+      "visual_compare": true,
+      "findings": [
+        "F、m、a及F=ma两处公式，拒绝阴虚三条、原书肾阴例句、先后错位说明逐行核对，保留原文。"
+      ],
+      "corrections": [
+        {
+          "before": "不能模棱两可",
+          "after": "不能<u>模棱两可</u>",
+          "reason": "按扫描实际下划线恢复范围"
+        }
+      ],
+      "markdown_sha256_after": "1ac8ce04fad2fc75bc5b1696be4ac12eb0623e0b10c35961d09e88dc1f3da559"
+    },
+    {
+      "pdf": 96,
+      "visual_compare": true,
+      "findings": [
+        "拆解认识两条与先后颠倒全文核对；扫描下划线仅覆盖状态词，不含静止瞬间括号。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>起点状态（静止瞬间）</u>",
+          "after": "<u>起点状态</u>（静止瞬间）",
+          "reason": "按扫描实际下划线恢复范围"
+        },
+        {
+          "before": "<u>终点状态（静止瞬间）</u>",
+          "after": "<u>终点状态</u>（静止瞬间）",
+          "reason": "按扫描实际下划线恢复范围"
+        },
+        {
+          "before": "<u>未被连接的两个点无法表达线</u>",
+          "after": "<u>未被连接的两个点</u>无法表达线",
+          "reason": "按扫描实际下划线恢复范围"
+        },
+        {
+          "before": "以状态为<u>始</u>、以状态为<u>终</u>",
+          "after": "<u>以状态为始</u>、<u>以状态为终</u>",
+          "reason": "按扫描实际下划线恢复范围"
+        }
+      ],
+      "markdown_sha256_after": "aa351af83a8040faf185d699c85f654ee042370e7f0fffc3810761582d0d590b"
+    }
+  ],
+  "review-0097-0108.json": [
+    {
+      "pdf": 97,
+      "visual_compare": true,
+      "findings": [
+        "图10-3全部标签与关系箭头看图核对；对象关系与概念关系逐句比对，图后两段接PDF98。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>从起点状态到终点状态的关系</u>便是<u>对象间关系</u>",
+          "after": "<u>从起点状态到终点状态的关系便是对象间关系</u>",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        },
+        {
+          "before": "<u>认识同一类对象间关系</u>",
+          "after": "认识<u>同一类对象间关系</u>",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        }
+      ],
+      "markdown_sha256_after": "165857a636b85fa7c5a042a60fda5b373b8dc642a82b0a247ffeb2bf62a4b4e5"
+    },
+    {
+      "pdf": 98,
+      "visual_compare": true,
+      "findings": [
+        "虚实颠倒、客观依据、所唯之物逐句核对；末句事接PDF99物的原貌，需合并事物。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "71e001cd6ba2ce382973274581a4e4888c5e3d064ce627522da36368751f8c79"
+    },
+    {
+      "pdf": 99,
+      "visual_compare": true,
+      "findings": [
+        "先天概念与相互依存两说明及消息结构全文核对；保留作者对先天概念的原始说法。"
+      ],
+      "corrections": [
+        {
+          "before": "将哪些物质归为<u>食物</u>",
+          "after": "将哪些物质归为食物",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        },
+        {
+          "before": "反映了<u>驶来的卡车、人类、被撞</u>的关系",
+          "after": "反映了<u>驶来的卡车、人类、被撞的关系</u>",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        },
+        {
+          "before": "若发信者或消息被消解",
+          "after": "若<u>发信者或消息</u>被消解",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        }
+      ],
+      "markdown_sha256_after": "fd9009930c0ff0262ef7806fb6229276dc95ac0f35a025f8571c5a2adc08b5d1"
+    },
+    {
+      "pdf": 100,
+      "visual_compare": true,
+      "findings": [
+        "对数x、底数a、真数N及x=log_aN核对；原书确印三者共同表达了了，保留重复了不擅改。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "dae7f1f8eb2b6042a4a378ac1ae5b296fa788adee20be1f357ea0a22f3ed6085"
+    },
+    {
+      "pdf": 101,
+      "visual_compare": true,
+      "findings": [
+        "11条主干、4条概念提要全部看图逐句比对；主干第2条原书拒绝接受概念的表述保持。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "a28743efe3ef12abe85b6f9911e30f0ce68d016c631497f81e795038dc2e02b3"
+    },
+    {
+      "pdf": 102,
+      "visual_compare": true,
+      "findings": [
+        "划分方式Ⅰ和Ⅱ的8事件/4事件、四个概念及关系表述核对。"
+      ],
+      "corrections": [
+        {
+          "before": "根据<u>概念划分方式</u>的不同，<u>概念</u>所代表的<u>对象群</u>就不同",
+          "after": "根据概念划分方式的不同，概念所代表的对象群就不同",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        }
+      ],
+      "markdown_sha256_after": "17b6a124e1071a40199b3706ed847427b6d6bf2c91b330bf0bb63e695a0f2055"
+    },
+    {
+      "pdf": 103,
+      "visual_compare": true,
+      "findings": [
+        "图11-1四格的三种划分方式及新增中介E核对；速度划分、无力力学全文核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "765099a1dd62fb523af714ac7ee05bee24cbcfcb1ce8e8b226b96a36d4693938"
+    },
+    {
+      "pdf": 104,
+      "visual_compare": true,
+      "findings": [
+        "时间段原书时间就是在我们在描述保留；趋同何来末句人类在构造接PDF105概念时。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>力</u>和<u>能量</u>也是<u>中介概念</u>",
+          "after": "<u>力和能量也是中介概念</u>",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        }
+      ],
+      "markdown_sha256_after": "f854c6b34cd5c4ca32e22a9a8bf9b0d6f46ddbce028839eb45d3ad05445cb085"
+    },
+    {
+      "pdf": 105,
+      "visual_compare": true,
+      "findings": [
+        "多联约束、交通约束、生物基础及理论不唯一章节结尾核对；主干第1条接PDF106的2至4条。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "96543853cfe02f47bd5bad4618c37775eb24c199f88e88f40eef0fcebc5797a2"
+    },
+    {
+      "pdf": 106,
+      "visual_compare": true,
+      "findings": [
+        "三项主干续文及中介概念提要核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "a3bd2d2117a465451049411a9466364764551c932b341061e1cbe53b426ecd02"
+    },
+    {
+      "pdf": 107,
+      "visual_compare": true,
+      "findings": [
+        "第12章仅模型全文与三体段落核对；末行科接PDF108学理论，需合并科学。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "651abcd6ac0d92a39e4670409f9afb436924c4539419b326c9886be6f43e5326"
+    },
+    {
+      "pdf": 108,
+      "visual_compare": true,
+      "findings": [
+        "双因素与绘制地图全文核对；地图类比在PDF109续述。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>所划分的概念之间形成的关系</u>能否反映<u>现实对象间的普遍关系</u>",
+          "after": "<u>所划分的概念之间形成的关系能否反映现实对象间的普遍关系</u>",
+          "reason": "依扫描恢复下划线范围或补遗漏下划线"
+        }
+      ],
+      "markdown_sha256_after": "6882acf66782cf15f2d5a2370d4f62efd9b81504795e78845f40c808a70097d9"
+    }
+  ],
+  "review-0109-0116.json": [
+    {
+      "pdf": 109,
+      "visual_compare": true,
+      "findings": [
+        "绘制地图续文与世界规律全文逐句核对；两个物质世界定义及对象间关系表述完整。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "96dbaf48fc6b5d0e0f26dcfff0549ae5a350c1011afc91427e30330d2714dac2"
+    },
+    {
+      "pdf": 110,
+      "visual_compare": true,
+      "findings": [
+        "中西差异例与人的定义前三条逐句核对；此处医学论述仅为作者原文，未擅改为临床结论；人的定义列表接PDF111后两条。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "95dff37a3b0d4e91ce8e57ecc15a5b33ccc8e46bfa1173214eae4f250829651d"
+    },
+    {
+      "pdf": 111,
+      "visual_compare": true,
+      "findings": [
+        "人的定义与异化的人全文逐句核对；末句自己推理时所用的“人”接PDF112的抽象，同一下划线句连续。"
+      ],
+      "corrections": [
+        {
+          "before": "<u>某个社会关系中的“人”的抽象</u>误当成<u>人先天本质的定义</u>",
+          "after": "<u>某个社会关系中的“人”的抽象误当成人先天本质的定义</u>",
+          "reason": "按扫描实际下划线恢复连续范围或遗漏标记"
+        },
+        {
+          "before": "<u>演化生物学中的“人”的抽象</u>误当成<u>“人”先天的定义</u>",
+          "after": "<u>演化生物学中的“人”的抽象误当成“人”先天的定义</u>",
+          "reason": "按扫描实际下划线恢复连续范围或遗漏标记"
+        }
+      ],
+      "markdown_sha256_after": "1d73b1c4635b85cc28d25be484276067cfa8b08c5ee2e7a2f4e46b423172bc71"
+    },
+    {
+      "pdf": 112,
+      "visual_compare": true,
+      "findings": [
+        "关于费尔巴哈提纲引语的引号、破折号、省略号逐字核对；两种推动及客体含义、客体/主体推动全文核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b71bbcd8d3f100066b2d1fda44220c3a8a3f1dd909809935b31bdbb615de5457"
+    },
+    {
+      "pdf": 113,
+      "visual_compare": true,
+      "findings": [
+        "主体框架与学论更新三个长段逐行核对；学、思、习、行及记、诵的六个概念标记未漏，学论更新接PDF114。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "35d0af22ef10480da984aca2a2deefbba9859f5d11a180f0bb436fee23f4eabc"
+    },
+    {
+      "pdf": 114,
+      "visual_compare": true,
+      "findings": [
+        "学论更新全部续文逐句核对；终生为原书此页用词；末行识别伪装成知接PDF115识的消费诱导，知识必须并为连续词。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5f724f9cc81d6ff8a8dc4cbcc3185cd41241654fba889c68f4c0a9c68e55416a"
+    },
+    {
+      "pdf": 115,
+      "visual_compare": true,
+      "findings": [
+        "PDF114知接页首识；举例目的、科学范式、范式转换全文核对，范式转换说明最后一段接PDF116首段。"
+      ],
+      "corrections": [
+        {
+          "before": "重新划分信息、<u>知识</u>",
+          "after": "重新划分<u>信息</u>、<u>知识</u>",
+          "reason": "按扫描实际下划线恢复连续范围或遗漏标记"
+        },
+        {
+          "before": "当你理解了主体的划分方式同样会影响科学理论的形成时",
+          "after": "当你理解了<u>主体的划分方式同样会影响科学理论的形成</u>时",
+          "reason": "按扫描实际下划线恢复连续范围或遗漏标记"
+        },
+        {
+          "before": "<u>同一组研究对象</u>便会在<u>新的主体框架</u>",
+          "after": "<u>同一组研究对象便会在新的主体框架</u>",
+          "reason": "按扫描实际下划线恢复连续范围或遗漏标记"
+        }
+      ],
+      "markdown_sha256_after": "242c238c2cbf65b7bc54bca71d7a4d94030d1b5b3f4c6f9c0d965daed4efe743"
+    },
+    {
+      "pdf": 116,
+      "visual_compare": true,
+      "findings": [
+        "第12章主干7条、概念7条全部核对；页首承接PDF115范式转换，章末完整结束；仅额外查看PDF117页首确认新章13概念代理，无跨页残句。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "372af3ada359bccba11c15e1fcc041c3c1b072795672c1e8c4c00eaccb4091a2"
+    }
+  ],
+  "review-0117-0128.json": [
+    {
+      "pdf": 117,
+      "visual_compare": true,
+      "findings": [
+        "第13章正文、条目、下画线逐行相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "103f1cfdcdba2e1e8e24215e899c62904f5b92734c49c72ccee90a17075304c0"
+    },
+    {
+      "pdf": 118,
+      "visual_compare": true,
+      "findings": [
+        "段落及蓝红灰标记相符；末句跨页认知空间须接PDF119首字间"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "74c55753d9da172c0e446c0336f8462816a316ed1368022618ad83cb81769826"
+    },
+    {
+      "pdf": 119,
+      "visual_compare": true,
+      "findings": [
+        "鱼/苹果/渔网/花生及句中鱼的下画线放大确认相符；跨页接句完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "74331088059a9b8765fc3f22651f9767d8fcb49d36a8cd030c93313aa481ff8a"
+    },
+    {
+      "pdf": 120,
+      "visual_compare": true,
+      "findings": [
+        "读书段中汇成体系为原图黑字正文，保留；竖式计算与语音环完整；末尾原因跨页"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "d5efd0b940288d0290e3a849377597272f9e71f1c4317400948f252381523c86"
+    },
+    {
+      "pdf": 121,
+      "visual_compare": true,
+      "findings": [
+        "接原因句、写作与文字视频正文及下画线完整；组织规则相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "3db63bf7937423dd9eac5f7c61d7d29d2550d89fa54e057b54b4994264c5abf7"
+    },
+    {
+      "pdf": 122,
+      "visual_compare": true,
+      "findings": [
+        "日语勉強する、英语句及主干五项完整；原文动词＋する与从名词概念转换的说法原样保留"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "0025a96d032c2f02263bb7f9982ef5c62c1f70571ae1fb6f31d7e3e66c171b1b"
+    },
+    {
+      "pdf": 123,
+      "visual_compare": true,
+      "findings": [
+        "章14全部段及下画线完整；是否说话跨PDF124"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "40806e30cf8df65686ba566d8e0c132ade9ac86fde5ab596e1e70d4f1eabeb94"
+    },
+    {
+      "pdf": 124,
+      "visual_compare": true,
+      "findings": [
+        "日语いいです、指代概念限制、图14-1及周围正文完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "476875a52922ca398f68f721f2e91a1f03497bc3f9a74c837cbe243b6313d748"
+    },
+    {
+      "pdf": 125,
+      "visual_compare": true,
+      "findings": [
+        "R/E字母与下画线相符；图14-2及年号映射说明完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "02440cdc8833a518d9ce5b6a384d1fa1f0a015557472b3de839fa9e376d0c260"
+    },
+    {
+      "pdf": 126,
+      "visual_compare": true,
+      "findings": [
+        "图14-3/14-4同页整页引用保留，多个两处下画线放大确认；具体的天数跨接完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "63e4e56fa6d8fc8a90889a3a28c02945f678969e091f91bd135dbd9d05b16191"
+    },
+    {
+      "pdf": 127,
+      "visual_compare": true,
+      "findings": [
+        "苹果下画线放大确认；りんご、便捷/易懂、个人遵守正文完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "35329857d9ba53301c0bd355e13380c462b0d7872a9c078425c3d181615d9486"
+    },
+    {
+      "pdf": 128,
+      "visual_compare": true,
+      "findings": [
+        "图14-5左右植物位置完整；网络争论末尾有两跨PDF129待接"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "ed70824fd2cd677ee36d25d9ee9fc380dffbffc1706777866107e45b7c7e9707"
+    }
+  ],
+  "review-0129-0140.json": [
+    {
+      "pdf": 129,
+      "visual_compare": true,
+      "findings": [
+        "接两种含义句完整；日语はちみ是原图拼写，保留；偷换概念段及对话逐行相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "12cff0721f6d91fc9a36a9bfd6250881157ca521f3dc7a55bce09f24170b9d90"
+    },
+    {
+      "pdf": 130,
+      "visual_compare": true,
+      "findings": [
+        "外交故事原书已标真假未知；三句light粗体相符；论证两种不存在完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f50ee276e6fc0fddbce787b1008dabdcfae7848cd390587d46cc0493a8b31f0a"
+    },
+    {
+      "pdf": 131,
+      "visual_compare": true,
+      "findings": [
+        "意思意思八句对话完整；主干十项完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "1acc2b2ec0c3f800af39d2f6ebe2f7419402624e079612831f5d3a0fcf8aa0b8"
+    },
+    {
+      "pdf": 132,
+      "visual_compare": true,
+      "findings": [
+        "七项概念提要逐项核对相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "3e1f5b3fec3d1d56554d54934d3bd5f9204b00de5ed8fb2a091d6ebe982dc084"
+    },
+    {
+      "pdf": 133,
+      "visual_compare": true,
+      "findings": [
+        "第15章各段及下画线相符；语言定义没有加不属于原书的限定"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "0ce0b17b898d11b15872325ca5ea7ee908add924677541ef38cfb2dc4473e1c9"
+    },
+    {
+      "pdf": 134,
+      "visual_compare": true,
+      "findings": [
+        "本质盲求与不统咋办全文相符；类固有观/脱离关系/编码/相同认知能力下画线正确"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "6323d23854f9a60981491d2f4256e2bab9b80d65541e1e01b45ccaf16cf6fe3c"
+    },
+    {
+      "pdf": 135,
+      "visual_compare": true,
+      "findings": [
+        "v=gt、P/D/f映射正文及数学符号正确；漏从人的下画线"
+      ],
+      "corrections": [
+        "数学例句表示从人到是否永生中补回从人的<u>下画线"
+      ],
+      "markdown_sha256_after": "331b15821ba1dc95252f5df67965e2b86a0e954a6c5e1db50d30ef04129ce04b"
+    },
+    {
+      "pdf": 136,
+      "visual_compare": true,
+      "findings": [
+        "非永生全称公式、编程图形语言段与两条概念区分完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b721b1d744f7f7b5fdd368e0fda28bc7fabadaf3384a147c82fa41dc5255961b"
+    },
+    {
+      "pdf": 137,
+      "visual_compare": true,
+      "findings": [
+        "两种符号说明及苹果名称/概念区别、图15-1正确"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "1a96c53667354a293e61158a7b9715de4198cbb1ff1b18f728333972215aeced"
+    },
+    {
+      "pdf": 138,
+      "visual_compare": true,
+      "findings": [
+        "三大世界图15-2与现象世界说明完整；最后经验跨页续和知识"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "ca8ec48a4be54f41092b1d9a7d4b192eee11d6e16b0f535a220e6a0ca2e1f54d"
+    },
+    {
+      "pdf": 139,
+      "visual_compare": true,
+      "findings": [
+        "传递/传授及分析学习正文全部相符；主干提要1–4应和下页5–6成同一列表"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c68671e54d03793395304a6ae9e0de75b2b17c0e76289969bb728ed066cc2273"
+    },
+    {
+      "pdf": 140,
+      "visual_compare": true,
+      "findings": [
+        "主干5–6、11项概念提要完整；××下画线与引号区分相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "524e7bd9607ee8f5230d3860cc81a1cb3282c2161070b1a59c82bf0dc6e7a689"
+    }
+  ],
+  "review-0141-0152.json": [
+    {
+      "pdf": 141,
+      "visual_compare": true,
+      "findings": [
+        "第16章正文完整；两处关系下画线范围漏录"
+      ],
+      "corrections": [
+        "扩展对象与概念之间的关系和不同概念之间的映射关系的下画线至完整范围"
+      ],
+      "markdown_sha256_after": "257e25bd417ace689802ce3b31076ca96efaf9f273b0b4eaa0473bc1383c9e8a"
+    },
+    {
+      "pdf": 142,
+      "visual_compare": true,
+      "findings": [
+        "熵增材料引文、四步说明及续段完整；数处下画线范围须按扫描修正"
+      ],
+      "corrections": [
+        "补任意现象下画线；第三步从/到关系词不画线；第四步所渐构的概念和概念间关系与孤立系统到熵变化范围按图校正"
+      ],
+      "markdown_sha256_after": "227f0805a6b3f76637bf03026b763612b8881df360150cf630e2e5e20c4d074e"
+    },
+    {
+      "pdf": 143,
+      "visual_compare": true,
+      "findings": [
+        "只记名称与费曼鸟故事全文、棕喉鸫字形完整；不认识人跨页"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "d2db97e3e63365b0ce38499b7ed029a58db7a4661f84f43c467d4178e05aeb56"
+    },
+    {
+      "pdf": 144,
+      "visual_compare": true,
+      "findings": [
+        "空名掩实/只记描述/照本宣科及别人的不同表述完整；不可能跨PDF145"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5744555aeb0b3c23ba8534dc11d33acb7f5034f975b681bea4d36515ae206396"
+    },
+    {
+      "pdf": 145,
+      "visual_compare": true,
+      "findings": [
+        "地理案例引文及言存义空完整；下画线范围不全"
+      ],
+      "corrections": [
+        "概念和知识下画线扩为符号所对应的概念和知识"
+      ],
+      "markdown_sha256_after": "39f80563f91a4235290c7fd1bea40f74e42ae5f003c43cff4999293e82296b6b"
+    },
+    {
+      "pdf": 146,
+      "visual_compare": true,
+      "findings": [
+        "图16-1、作者的LLM论断、诗句及视频标题完整，作者论断原样保留"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "8a1e3dd28a46b446b1ad18838677f280c6c80af34c56b51525d3ddc4bc1f7776"
+    },
+    {
+      "pdf": 147,
+      "visual_compare": true,
+      "findings": [
+        "图16-2与义存言空完整；末段所学知识漏画线，其他概念间关系范围漏其他"
+      ],
+      "corrections": [
+        "补所学知识，扩其他概念间关系下画线"
+      ],
+      "markdown_sha256_after": "fff3b2b482da0580d4f631204695731ff97c087a989569b0cfb8f7f199cbcbe0"
+    },
+    {
+      "pdf": 148,
+      "visual_compare": true,
+      "findings": [
+        "费曼Fitch-Cronin对话与语言失效、期望偏颇正文完整；意识到跨PDF149"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f1b6facf555425c9171cec1c383ad08f2284a2280aa9f659a086f4ba919abb7b"
+    },
+    {
+      "pdf": 149,
+      "visual_compare": true,
+      "findings": [
+        "知识坍缩全段完整；首段下层/具体现象/上层/判别模型下画线遗漏，知识范围多带坍缩"
+      ],
+      "corrections": [
+        "补四处下画线，知识坍缩一处仅保留知识下画线"
+      ],
+      "markdown_sha256_after": "c4bdb11db1c5bffb19a072820c67149e1344b39b7c4a9cdb0d648132dac87243"
+    },
+    {
+      "pdf": 150,
+      "visual_compare": true,
+      "findings": [
+        "干货跨接、下上三类误区及系统混乱引文完整；本书丢上红色/蓝色漏下画线"
+      ],
+      "corrections": [
+        "补红色、蓝色下画线"
+      ],
+      "markdown_sha256_after": "0c2dacac1672077aa2fa57fa0fb3e0187234f3569b981db8cbec07beb2a9a15a"
+    },
+    {
+      "pdf": 151,
+      "visual_compare": true,
+      "findings": [
+        "微观粒子说明、现实脱离及量化描述完整，没有将作者例子改写为外部事实"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "69506a42c25e957700fbaa72cced809bce54803f7eeba51bf9e67df484630f16"
+    },
+    {
+      "pdf": 152,
+      "visual_compare": true,
+      "findings": [
+        "十一项主干与九项概念提要逐项相符，第16章在本页结束"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "8afe6844989b00f32449e10e4bcb10206883572385e52fcba739e23cf7b961f7"
+    }
+  ],
+  "review-0153-0164.json": [
+    {
+      "pdf": 153,
+      "visual_compare": true,
+      "findings": [
+        "第二部分扉页图与四段引言相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "fc8cbd514c38f048ba9841e4e14e187af29aa25b857189817c658ad99029b482"
+    },
+    {
+      "pdf": 154,
+      "visual_compare": true,
+      "findings": [
+        "打车、羽球例子与图17-1及首尾跨页完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "375fc41208227cece8f80b4e43054ac4f50a4cdabb8fc8ac2ca8b28c04dd7f8f"
+    },
+    {
+      "pdf": 155,
+      "visual_compare": true,
+      "findings": [
+        "预测五例、两类推测及下画线正确"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "40bdf7435f655b6f20518120c495c424b5da0ba26e59ccc4796d7150071672f3"
+    },
+    {
+      "pdf": 156,
+      "visual_compare": true,
+      "findings": [
+        "经验/模型两种是及苏格拉底/H₂O完整；两处下画线问题"
+      ],
+      "corrections": [
+        "补第二条被归于下画线；与哲学家范围缩至哲学家"
+      ],
+      "markdown_sha256_after": "485b0a2a21859e585d58d96a782de67f964d6e46950ff589149bebad07293237"
+    },
+    {
+      "pdf": 157,
+      "visual_compare": true,
+      "findings": [
+        "图17-2及形式/内容约束正文完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "46b4ae0d88fe891fc2f74ea83027a1a3b85f7fa55fbc935dc426319abf45ed8e"
+    },
+    {
+      "pdf": 158,
+      "visual_compare": true,
+      "findings": [
+        "动名词例句、关系A函数输入及多维段完整；首段内容/关系漏下画线"
+      ],
+      "corrections": [
+        "补内容和关系下画线"
+      ],
+      "markdown_sha256_after": "f8470f5e1f7e9201ffdedac8d15353a285d73d89855ad53844c95e9a814a94e0"
+    },
+    {
+      "pdf": 159,
+      "visual_compare": true,
+      "findings": [
+        "矢量/打球维度、图17-3及常量段相符；常量段末跨页"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "2ccb6e93f2bb60f5b750c52569e5e02f79304dd3c27901a94bbf67531f767518"
+    },
+    {
+      "pdf": 160,
+      "visual_compare": true,
+      "findings": [
+        "3−1=2、对应关系、苹果酸的与可食用的两层区别完整；从输入跨页"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "ada8d9b1f6838106fc2ea3b78ad0e222837827a9bbae55b4e814e2437c2e5510"
+    },
+    {
+      "pdf": 161,
+      "visual_compare": true,
+      "findings": [
+        "图17-4图注原图为如图17-4，保留；变量/酸碱/空间正文完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f5cb80ff07e78a4f33e864ee55a989e5210dcbb7d4343124e35604ad015d177e"
+    },
+    {
+      "pdf": 162,
+      "visual_compare": true,
+      "findings": [
+        "到达域/值域、寿命/映射完整；及格推测下画线含多余关系词"
+      ],
+      "corrections": [
+        "及格例句从/到移出下画线，保留两端概念"
+      ],
+      "markdown_sha256_after": "a660334258ead9084316c98f32965c859892f9f3b30c1ec648090538998795c0"
+    },
+    {
+      "pdf": 163,
+      "visual_compare": true,
+      "findings": [
+        "经验/知识描述及续句完整；标点半角逗号和150分两处下画线漏录"
+      ],
+      "corrections": [
+        "改就相当于前的逗号为全角；补150分规则不及格/及格下画线"
+      ],
+      "markdown_sha256_after": "e403e3c90626f6cc53d6f7acb8b815c421c8ec4690714065882e8c5bd02d9e56"
+    },
+    {
+      "pdf": 164,
+      "visual_compare": true,
+      "findings": [
+        "知识要点及惯性定律全部相符；几处概念下画线范围或位置错"
+      ],
+      "corrections": [
+        "惯性推测从/到移出下画线；适用范围物体下画线移回如果对象不属于物体；浮力末句同样移出从/到，待PDF165继续物体所受浮力"
+      ],
+      "markdown_sha256_after": "f5aa9f36694951538cebf5144b682a11a2ac5b964b8659626daa07d270442781"
+    }
+  ],
+  "review-0165-0176.json": [
+    {
+      "pdf": 165,
+      "visual_compare": true,
+      "findings": [
+        "浮力跨页字与ρ液/V排下标相符；表17-1十三行双列内容逐格完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "261c9e047e1a8880c68166b264d372fbec996fc617fb9eec5b84e9102ec270a7"
+    },
+    {
+      "pdf": 166,
+      "visual_compare": true,
+      "findings": [
+        "明确输入输出第一原则、主干十一项及概念前六项相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "815f76626344b21ad09dff64a9c2eb3c105ad318d96d0f73095b76e8a4f17e63"
+    },
+    {
+      "pdf": 167,
+      "visual_compare": true,
+      "findings": [
+        "概念续八项完整，应并入PDF166概念列表"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f3619a06b33d802bdf855404ae178853b90de9c1ed85702bf2e9796ccd6bf391"
+    },
+    {
+      "pdf": 168,
+      "visual_compare": true,
+      "findings": [
+        "第18章反射定律例子与图18-1完整，下画线相符"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "fd7d2b6549a60855401a79026cc951e3e650de4d5e7e4dc78ae7e01935fe6ceb"
+    },
+    {
+      "pdf": 169,
+      "visual_compare": true,
+      "findings": [
+        "绝对/相对输入与图18-2相符，现象跨PDF170"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b92073ddc1d8ce3731cdb2f2e270448c27330902c180899eee4167059338ad2d"
+    },
+    {
+      "pdf": 170,
+      "visual_compare": true,
+      "findings": [
+        "偶数/经济领域、相对优势完整；第一处偶数误画线，第二处漏画线，整数漏画线"
+      ],
+      "corrections": [
+        "移偶数下画线至任意东西是偶数处；補整数下画线"
+      ],
+      "markdown_sha256_after": "f10302e400560a327baf543885d3880ccf24ec0359d5e6141cd64c4199c05702"
+    },
+    {
+      "pdf": 171,
+      "visual_compare": true,
+      "findings": [
+        "图18-3/18-4同页整图保留，经济活动与二类输出完整"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "7618b3858032a677fe7376ed85012b444c6b20babec961007d28febc97f55ff7"
+    },
+    {
+      "pdf": 172,
+      "visual_compare": true,
+      "findings": [
+        "概率向量数值相符；括号开闭不一致，外句半角逗号，第一条件画线位置错"
+      ],
+      "corrections": [
+        "100%向量统一匹配方括号；外句100%/30%后逗号全角；此概念下画线移到归为的标签"
+      ],
+      "markdown_sha256_after": "11308f3c369aaa5c665fd663355cd12c84ed919f9a796cef2b0b42c244ddf58f"
+    },
+    {
+      "pdf": 173,
+      "visual_compare": true,
+      "findings": [
+        "图18-5完整；太极两仪原图黄色类比非紫色引申；划分依据判别模型下画线位置错"
+      ],
+      "corrections": [
+        "太极两仪Modevol标记改#t；下画线移回末句归为判别模型"
+      ],
+      "markdown_sha256_after": "ca62411741070f09011c91ecef0de5918e52b83cad248304eff7fdd46890629b"
+    },
+    {
+      "pdf": 174,
+      "visual_compare": true,
+      "findings": [
+        "图18-6及实例—类语义完整；三处下画线漏录"
+      ],
+      "corrections": [
+        "补现实意义、2是偶数处偶数、给压岁钱是非偶数处非偶数下画线"
+      ],
+      "markdown_sha256_after": "4b4972902e53211d29e18c01444c92ae551c0dd8098f416406db59da703104a7"
+    },
+    {
+      "pdf": 175,
+      "visual_compare": true,
+      "findings": [
+        "暴毙跨页与判别能力、难举例子、主干八项完整；嬴政漏下画线"
+      ],
+      "corrections": [
+        "补而嬴政处下画线"
+      ],
+      "markdown_sha256_after": "149209c3d341a221e5b3b613472fc834309f7f6b6b5418bdf344ba0f97f8919f"
+    },
+    {
+      "pdf": 176,
+      "visual_compare": true,
+      "findings": [
+        "八项概念提要及概率分布画线相符，第18章结束"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "2be3ec5fe0d608802c50f361bbb20a5a7b2495e6afc4ea714239db1ff0863150"
+    }
+  ],
+  "review-0177-0188.json": [
+    {
+      "pdf": 177,
+      "visual_compare": true,
+      "findings": [
+        "概念a后逗号原扫描为全角；a和非a分别强调，和字不下画线。"
+      ],
+      "corrections": [
+        "逗号全角；拆分a与非a的下画线。"
+      ],
+      "markdown_sha256_after": "21e81f3d44b438535ba88e1ab191b4a72ba3cdbce63f8e9803e4881336dd7253"
+    },
+    {
+      "pdf": 178,
+      "visual_compare": true,
+      "findings": [
+        "任意常量后逗号为全角；末句残疾人的判别模型跨178→179。"
+      ],
+      "corrections": [
+        "逗号全角。"
+      ],
+      "markdown_sha256_after": "0e392252f0b5dbf049ca6dff81dcd44465cb31a5120712cc70bdb265783a2f98"
+    },
+    {
+      "pdf": 179,
+      "visual_compare": true,
+      "findings": [
+        "非残疾人到手指数的联结模型各概念分别下画线；唯一的正确输出常量有下画线；人包含男人的初次引用无下画线，次句中的人/男人分别有。"
+      ],
+      "corrections": [
+        "按扫描拆分/补充下画线并移人、男人强调至第二句。"
+      ],
+      "markdown_sha256_after": "eec648e0f55fef01756f613161229a9ef8349912d837e662cf3ca1f93cec0dea"
+    },
+    {
+      "pdf": 180,
+      "visual_compare": true,
+      "findings": [
+        "所有男人都是人原文下画线；三处男人/人或是否为人分别强调；输入空间中的每个常量与哪个输出常量强调，对应不强调；所有已见的起整段强调。",
+        "两条圆点列表原印为黄色侧边框，工作稿承接红色标题；交付渲染需保留黄色属性且不增加虚构原文标题。"
+      ],
+      "corrections": [
+        "补/拆引用中的下画线；调整归纳段下画线范围。"
+      ],
+      "markdown_sha256_after": "4d143a2ef43bf18f961fbc833c3da6317c336cbf0d5af216c5c2717dc2abbf56"
+    },
+    {
+      "pdf": 181,
+      "visual_compare": true,
+      "findings": [
+        "注意后漏冒号；集合分隔为全角逗号；人体数据的表征、人体数据——C和T组合、特征、推测是否患某种疾病时和人体数据原有下画线；某些字母（输入变量）的取值跨181→182。"
+      ],
+      "corrections": [
+        "补冒号并统一原全角逗号；修正CT组合、低烧两节强调范围。"
+      ],
+      "markdown_sha256_after": "7359ca04561f72f1a80796b554c4a039614ba960d7473b4d144326601a387752"
+    },
+    {
+      "pdf": 182,
+      "visual_compare": true,
+      "findings": [
+        "引句后的联结模型无下画线；具体状态是苏格拉底/状态是不能永生整段下画线含是字；三段论文字、引号完整。"
+      ],
+      "corrections": [
+        "删误下画线；合并两处跨是字强调范围。"
+      ],
+      "markdown_sha256_after": "a9b9d5b451191163448e0a7ef903a140aef5e09f51a9cfc5eacd9e95e131a84f"
+    },
+    {
+      "pdf": 183,
+      "visual_compare": true,
+      "findings": [
+        "联结模型引用中的人/能否永生分别下画线；独立段强调任何两个概念之间；用途、成分、被判别模型划分出来的概念之间的映射与全集（万物）下画线位置需修正。"
+      ],
+      "corrections": [
+        "修正六处概念强调范围。"
+      ],
+      "markdown_sha256_after": "4b898e49461eb3b53c6a7a4440249f45228aaed54468887b4f030c713dc5a224"
+    },
+    {
+      "pdf": 184,
+      "visual_compare": true,
+      "findings": [
+        "血液酒精浓度与是否饮酒分别下画线；判别模型、该模型、表格中的哪个类别有下画线；表19-1跨184→185同一表。"
+      ],
+      "corrections": [
+        "拆关系变量下画线；补漏强调。"
+      ],
+      "markdown_sha256_after": "ee071c2e39298047cd7649d843c3a240dc3edaf5ca78673ad40201d415a47134"
+    },
+    {
+      "pdf": 185,
+      "visual_compare": true,
+      "findings": [
+        "续表输入与输出空间强调划分出的概念的外延完整；渐构两个判别模型、软件图标（类比概念）之间完整强调；A图标的数值不包含变化。"
+      ],
+      "corrections": [
+        "修复续表与结合应用、软件界面段下画线边界。"
+      ],
+      "markdown_sha256_after": "70ae685d8516b3db6d867429ca94f60ebbebac18cbb1fdd8b20d2e1164bbb87b"
+    },
+    {
+      "pdf": 186,
+      "visual_compare": true,
+      "findings": [
+        "两处从正常人到手指数的从/到不下画线；原文输出空间例子为8根手指，虽该知识说正常人10根仍保留作者原例。",
+        "模型的输入/输出列表跨186→187映射关系续接。"
+      ],
+      "corrections": [
+        "拆正常人与手指数下画线。"
+      ],
+      "markdown_sha256_after": "c6c6330930914759eed4d321e346a5216f2e291275e7ae4e656f97cdf613ba17"
+    },
+    {
+      "pdf": 187,
+      "visual_compare": true,
+      "findings": [
+        "映射关系强调所有正常人、10根手指，关系词都对应不强调；其他三个段落与定义判别逐行相符。"
+      ],
+      "corrections": [
+        "拆映射关系下画线。"
+      ],
+      "markdown_sha256_after": "b0399f9c4fb8a43d9126b5a2023f735b6c8dc40b36492ccdded8f694f41f8df8"
+    },
+    {
+      "pdf": 188,
+      "visual_compare": true,
+      "findings": [
+        "一个概念无下画线；所有整数整段有；自由判别模型与自由联结模型仅自由有强调；最后先渐构自由也有。"
+      ],
+      "corrections": [
+        "删/补/缩四处强调。"
+      ],
+      "markdown_sha256_after": "1f814e881fa827f373da33d731ec2fe6c47732d69b8b057ef3e4839f71e818d3"
+    }
+  ],
+  "review-0189-0200.json": [
+    {
+      "pdf": 189,
+      "visual_compare": true,
+      "findings": [
+        "188→189主干提要5→6同列表；概念提要联结模型项强调已划分出的类别。"
+      ],
+      "corrections": [
+        "顺序列表点后补Markdown空格；补概念提要下画线。"
+      ],
+      "markdown_sha256_after": "5d7ae36325b923524838a357cdfc75b139d4151b2ee970d9c490dcf38c6d74e0"
+    },
+    {
+      "pdf": 190,
+      "visual_compare": true,
+      "findings": [
+        "第20章四种未能结合情况及双模均无、仅有判模两节逐句相符。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f7a88e7c275e988553daac77776ab3fcaa8594af0a2c0a505ce6da0a2f0a4e14"
+    },
+    {
+      "pdf": 191,
+      "visual_compare": true,
+      "findings": [
+        "分无意义两处逗号、末段映射后逗号应全角；也学了的学有下画线；下层与上层分别强调；判别模型是联结模型的前提跨191→192。"
+      ],
+      "corrections": [
+        "修标点；补学强调；拆下层上层下画线。"
+      ],
+      "markdown_sha256_after": "10f5e10c737423c67aef9a88e9a99a6ee77c57fb1579dd13774440075a15bb37"
+    },
+    {
+      "pdf": 192,
+      "visual_compare": true,
+      "findings": [
+        "联结模型、单个经验、特定现象群、代表、问题分别强调；执行经验推测强调经验推测而不是现实；末现实问题无强调。"
+      ],
+      "corrections": [
+        "修正九处下画线边界及位置。"
+      ],
+      "markdown_sha256_after": "d5e74259ea0ad9da8592d6171550a1d71e633503cb8faaedb2fb5971bd31dd87"
+    },
+    {
+      "pdf": 193,
+      "visual_compare": true,
+      "findings": [
+        "贝叶斯公式P(A|B)=P(A)P(B|A)/P(B)各符号、分子分母与扫描相符；对数公式三概念及段落顺序完整。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "96903373bbeaa379f5dfcdc26fd794fe5a14304528ad555bba87c5ecfda3a616"
+    },
+    {
+      "pdf": 194,
+      "visual_compare": true,
+      "findings": [
+        "错配后逗号应全角；不适用的对象和联结模型的概念分别强调；人到是否会衰老关系词不下画线；数字人会衰老结句无强调。"
+      ],
+      "corrections": [
+        "修标点及四处下画线。"
+      ],
+      "markdown_sha256_after": "87cfec1566a13c7e581ab3e44561d76a9fbdca5e5090405cdbb63ee1d7d31e5a"
+    },
+    {
+      "pdf": 195,
+      "visual_compare": true,
+      "findings": [
+        "图20-3、三段论三条、修改衰老判别模型说明及女去女组段逐行相符；保留作者原例和原判断。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5431bd8dac7268e7fe3b437fe2dc59e83550ea200a4566f273616229ffcdc15a"
+    },
+    {
+      "pdf": 196,
+      "visual_compare": true,
+      "findings": [
+        "第一有人泛指无下画线；分类概念人、女性有；熵增定律这一概念之下完整下画线；第一机制套用项后逗号全角。"
+      ],
+      "corrections": [
+        "移除误强调，扩大概念下画线，修逗号。"
+      ],
+      "markdown_sha256_after": "0ce1786e2fb3a13862f542f1458826ca4c5c2d6711566ec47f57a8338bb770b7"
+    },
+    {
+      "pdf": 197,
+      "visual_compare": true,
+      "findings": [
+        "这其实是将熵作为指代负面事物中的熵无下画线，负面事物有；末逗号续198。"
+      ],
+      "corrections": [
+        "移下画线至负面事物。"
+      ],
+      "markdown_sha256_after": "70e0788a3af9071c1eeff1745f67266bfc43ef160f53ce3e41fdf8a091543c66"
+    },
+    {
+      "pdf": 198,
+      "visual_compare": true,
+      "findings": [
+        "乱猜概念、不接受两节逐句相符；末个人自→199建体系跨词，不得插段落。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9f57693277f5bb5d96306edca22f40aaeb17d6b908f52da9b2502826cc3f6444"
+    },
+    {
+      "pdf": 199,
+      "visual_compare": true,
+      "findings": [
+        "放大原图确认人为规定的特点/两处质点已有下画线无须更改；第二个人自建体系、第二做功、判联错配引句物理学定律、首次自己悟出来的概念、第二错配均无下画线；作用力方向的位移有；渐构新的联结模型完整。"
+      ],
+      "corrections": [
+        "删六处误强调；补作用力方向的位移；扩渐构新的联结模型。"
+      ],
+      "markdown_sha256_after": "fb3fa166313bf2ac93b95396eb3a8c46846684139d73ff7dc9453e2e9679780b"
+    },
+    {
+      "pdf": 200,
+      "visual_compare": true,
+      "findings": [
+        "明确输入输出原定义与三种误解完整；主干提要8条和概念提要原句相符。"
+      ],
+      "corrections": [
+        "八条顺序列表补点后空格供Markdown正确渲染。"
+      ],
+      "markdown_sha256_after": "8681a050d75323a00eaf872662dda1329b988954dd16ffaf41b96bb86f5b2023"
+    }
+  ],
+  "review-0201-0212.json": [
+    {
+      "pdf": 201,
+      "visual_compare": true,
+      "findings": [
+        "第21章两种日常定义、学习等号下画线、手机键盘例逐句相符；末而字→202物理键盘同段。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "e062137ba673c47e05c0f131e96821d0836c59e83254b2e144cb10d45283042a"
+    },
+    {
+      "pdf": 202,
+      "visual_compare": true,
+      "findings": [
+        "首次引号内信息量无下画线，香农重新定义信息量处有；其余两节完整。"
+      ],
+      "corrections": [
+        "去首次信息量误下画线。"
+      ],
+      "markdown_sha256_after": "95b7a981ade6fb5f619fb3b8ecb3ddf6a41a11ed284496f2fb9f47c406de8bdd"
+    },
+    {
+      "pdf": 203,
+      "visual_compare": true,
+      "findings": [
+        "学会后分隔逗号全角；一般定义区别在于后跨204双项定义；五节原文完整。"
+      ],
+      "corrections": [
+        "修全角逗号。"
+      ],
+      "markdown_sha256_after": "1c67c6309038ca5ed7a47bbb1790cbe71cc92b104aa059e997b56ffe3b0492f6"
+    },
+    {
+      "pdf": 204,
+      "visual_compare": true,
+      "findings": [
+        "记忆/学习两项、AI学习现象A-F及日常学习G逐句相符；泛化未见情况原强调保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "43d74b074c1c03ec951e0b2a059f47a3b0c47862501318cf381de1a6810d6c12"
+    },
+    {
+      "pdf": 205,
+      "visual_compare": true,
+      "findings": [
+        "现象H、I、记住学会、标准定义完整；内隐模型与标准定义处学习下画线相符。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "894fd4abd69b84124c148199cab25d186c9234faafc211d707f3c5d3725e9752"
+    },
+    {
+      "pdf": 206,
+      "visual_compare": true,
+      "findings": [
+        "H.M.原例逐句相符；熟面孔后逗号全角；末闭上→207眼后同句。"
+      ],
+      "corrections": [
+        "修全角逗号。"
+      ],
+      "markdown_sha256_after": "95a44662fcc57a415d3c5c9019751d4d996a2764ccf8bb873c0a3de2f20cc841"
+    },
+    {
+      "pdf": 207,
+      "visual_compare": true,
+      "findings": [
+        "H.M.续段、Kim Peek/Kimputer字母与9000/80数字相符；两成果列表、绘画雕刻类比原文完整；末故宫→208画跨词。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "4c90fd450a5d7c37b0d22dd3ac76a48965be9d4c6822f1a18821b0c350a375a8"
+    },
+    {
+      "pdf": 208,
+      "visual_compare": true,
+      "findings": [
+        "学习程度两例、记忆与学习各自验证标准、考前焦虑三段逐句相符；原下画线为感觉安全背诵完整短语。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "bc82318e6fadcfafe0a738ad3723a2685f89bdae3cac1004b34c5b51a705599d"
+    },
+    {
+      "pdf": 209,
+      "visual_compare": true,
+      "findings": [
+        "高中白读、以为会了、职业考核两例、费曼学习及机械记忆定义完整；末本该用→210于学习跨词。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "8404887cc62aec3adffa14d5b6b7f646ab33a39bcf6526cbbbdd027320db017b"
+    },
+    {
+      "pdf": 210,
+      "visual_compare": true,
+      "findings": [
+        "不会改变结果后逗号应全角；首次引用习得性无助无下画线，形成习得性无助处有。"
+      ],
+      "corrections": [
+        "修标点；删首次引用误强调。"
+      ],
+      "markdown_sha256_after": "c89b49bc379cf21f8b496cea1d3e8b06186fb9c246f1e0b604b83b2e39fe2cdf"
+    },
+    {
+      "pdf": 211,
+      "visual_compare": true,
+      "findings": [
+        "电影《三傻大闹宝莱坞》对白、E（Exhausted）/T（Talented）名称正确；浆果原文确为浆果，保留作者称谓。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "4169d98bb15d96b6616d79bf96f75990974e0ab99bf63aa68ea6636bb4ab1d1b"
+    },
+    {
+      "pdf": 212,
+      "visual_compare": true,
+      "findings": [
+        "E的认识三项、归因解释及E的习惯四段逐句相符；首E类学生下画线保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c5c67941d68810c880fd1dc173b41181b14ec8ae745297983372231e4ce93fc0"
+    }
+  ],
+  "review-0213-0224.json": [
+    {
+      "pdf": 213,
+      "visual_compare": true,
+      "findings": [
+        "T的认识、两条回答和T的习惯逐句相符；末英→214语的不规则动词跨词。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "29bd52ce28fb651e3bc95e03c47364ab55af982f7e4654a4bb5fcdb8367e648f"
+    },
+    {
+      "pdf": 214,
+      "visual_compare": true,
+      "findings": [
+        "天赋后逗号全角；T转E两项后果和四维优点六项完整。"
+      ],
+      "corrections": [
+        "修全角逗号。"
+      ],
+      "markdown_sha256_after": "c8747b3a429a73505f3fd35c12c8636e3dcc0bb8dc8a868bfeb299d15c729940"
+    },
+    {
+      "pdf": 215,
+      "visual_compare": true,
+      "findings": [
+        "优势续段、注意搭配、细分类型及主干8项逐句相符；原可泛化模型强调正确。"
+      ],
+      "corrections": [
+        "主干八条点后补Markdown空格。"
+      ],
+      "markdown_sha256_after": "f3116110d56fe7c2f39fb7ab81e4e563a8e390e955405d02e216028c4a53b366"
+    },
+    {
+      "pdf": 216,
+      "visual_compare": true,
+      "findings": [
+        "215→216主干第9项同列表；九条概念提要及Exhausted/Talented英文相符。"
+      ],
+      "corrections": [
+        "第9项点后补Markdown空格。"
+      ],
+      "markdown_sha256_after": "a27cf4e9cc9856b970fd317b27f7e07dd14e598953b5b256ec759ff4d8f0424a"
+    },
+    {
+      "pdf": 217,
+      "visual_compare": true,
+      "findings": [
+        "四维框架与两个维度定义完整；继承学习、重建他人的可泛化模型及可泛化模型有下画线，创验学习名本身无；放大图确认。"
+      ],
+      "corrections": [
+        "补三处概念定义强调；去首次补入的创验学习名误强调。"
+      ],
+      "markdown_sha256_after": "a19892fe20425e9f8572281c0888fce6b82dd1c40854cc21ac5ad17db18712aa"
+    },
+    {
+      "pdf": 218,
+      "visual_compare": true,
+      "findings": [
+        "主体维度四项、人脑学习两段与机学人学说明完整；机器学习引号后全角逗号；末正因为目标相同→219对于…同段。"
+      ],
+      "corrections": [
+        "修全角逗号。"
+      ],
+      "markdown_sha256_after": "cc7c1c40c54a37c15a3f04475b143e15623a110a877f7e308b5db8218b282b37"
+    },
+    {
+      "pdf": 219,
+      "visual_compare": true,
+      "findings": [
+        "首次描述其任务目标无下画线，分清任务目标/技术实现及AI早教两项有；其余原句相符。"
+      ],
+      "corrections": [
+        "去首次任务目标误强调。"
+      ],
+      "markdown_sha256_after": "9b87e82b1cc8e8a624fa5a24a2d324826c6c212509080e6ab7219eba6c0741a9"
+    },
+    {
+      "pdf": 220,
+      "visual_compare": true,
+      "findings": [
+        "复用维度四项、四维充分及语言划分完整；第三次基于非语言材料的学习无下画线。"
+      ],
+      "corrections": [
+        "去第三次误强调。"
+      ],
+      "markdown_sha256_after": "df60fee220b3ed566e6c1cea37525bc77c08863001aa2edf4283be88bc5776e6"
+    },
+    {
+      "pdf": 221,
+      "visual_compare": true,
+      "findings": [
+        "主干8项和概念13项完整；创验定义可泛化模型和继承定义两强调原有下画线。"
+      ],
+      "corrections": [
+        "顺序列表空格；补定义下画线。"
+      ],
+      "markdown_sha256_after": "7ff4667502d58750185f2b5e86a3203030affe23ac895b297cb74db799582bd7"
+    },
+    {
+      "pdf": 222,
+      "visual_compare": true,
+      "findings": [
+        "枯草3/5/7根数字原例相符；引句干植物根数越多的根数无下画线。"
+      ],
+      "corrections": [
+        "去引句根数误强调。"
+      ],
+      "markdown_sha256_after": "bc9043fff2003c1c6b884e14bdfd7084dbd7a61dab5f41f4fc41008a4010054a"
+    },
+    {
+      "pdf": 223,
+      "visual_compare": true,
+      "findings": [
+        "两个四步流程与1~3迭代原文完整；数据后全角逗号；对象/这些对象/根数与实际结果下画线缺；输入到输出关系完整强调；引句根数无强调；某→224一步跨词。"
+      ],
+      "corrections": [
+        "顺序列表空格、全角逗号；补四漏强调，扩输入到输出关系，删引句根数误强调。"
+      ],
+      "markdown_sha256_after": "04a331798f7b949de98e93d76dcd6b0d358f1e7fb1a4d1658a978a81ed16309b"
+    },
+    {
+      "pdf": 224,
+      "visual_compare": true,
+      "findings": [
+        "继承流程五项与枯草继承五项完整；所代表的现象群有下画线；从干植物是否拧在一起与根数分别下画线，和不强调；继承联结模型原强调。"
+      ],
+      "corrections": [
+        "两个列表空格；补/拆三处下画线。"
+      ],
+      "markdown_sha256_after": "0e86e54f68372181b969437a8b714f3151e64da3bb89d1dc7ae9c7754751d702"
+    }
+  ],
+  "review-0225-0232.json": [
+    {
+      "pdf": 225,
+      "visual_compare": true,
+      "findings": [
+        "quote得要细长的干植物无下画线；无须教师第二接受学习无；无须完美第一/第二学习无；并非科研第二科研无。"
+      ],
+      "corrections": [
+        "删五处重复词误强调。"
+      ],
+      "markdown_sha256_after": "e0a90fc4ebdc9a56304747c5b36df5be89bea8002de1ebb0f153aacff5089c70"
+    },
+    {
+      "pdf": 226,
+      "visual_compare": true,
+      "findings": [
+        "建从未有过的模型、儿童创验两段、娱乐四项与数字5逐句相符；作者原多巴胺说明保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "7e6cc1105848937e0c9dd1230618d207e9856ed00f21d5cd76780eb48b4cba0e"
+    },
+    {
+      "pdf": 227,
+      "visual_compare": true,
+      "findings": [
+        "娱乐续段、远古创验/社会分工四段、读研任务及创继特点完整；末创验劣势问题引出228四项。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "66bcb4109ac5d871c761282f683e6bbc6d4756f8d5786554ff3bc465210b3429"
+    },
+    {
+      "pdf": 228,
+      "visual_compare": true,
+      "findings": [
+        "开放问题四项与成功/努力/选择例、继承优势完整；不解原由两问题完整。"
+      ],
+      "corrections": [
+        "两条顺序列表点后补Markdown空格。"
+      ],
+      "markdown_sha256_after": "968a7689b4002e2e09f490d1edf9bf8ccc42c41b511082a10efecfea8b904c9c"
+    },
+    {
+      "pdf": 229,
+      "visual_compare": true,
+      "findings": [
+        "相应后果两项、不解功、哪高效、发收协议、申请效率完整；定义引句力和力方向上的位移分别强调；最后做功无强调。"
+      ],
+      "corrections": [
+        "顺序列表空格；拆定义概念强调；删结句功误强调。"
+      ],
+      "markdown_sha256_after": "08a42cf9c96c4ab4713c880de815771702ba0dcb8e5c48f8978f98ff4385ec4c"
+    },
+    {
+      "pdf": 230,
+      "visual_compare": true,
+      "findings": [
+        "放大明确类型段确认定义（内涵）、特征、正反例、属性、相关性、关系表述、数学公式均无下画线；单边协议中概念定义/特征/正反例/性质有；这些材料无；会接收到哪些材料整段有。"
+      ],
+      "corrections": [
+        "删八处误强调；扩会接收到哪些材料下画线。"
+      ],
+      "markdown_sha256_after": "992251767d4c0fa615f08dd11e472027f549a0df7ea891b34e9d626bef41cb19"
+    },
+    {
+      "pdf": 231,
+      "visual_compare": true,
+      "findings": [
+        "主干7项和概念5项完整；第6项哪些类型的材料以及材料的用法连续强调；原继承流程概念提要仅四环节未列理解语义，按原书保留。"
+      ],
+      "corrections": [
+        "顺序列表空格；合并第6项强调。"
+      ],
+      "markdown_sha256_after": "964d14925d1dd4158446afdc4770091ec24420b6539b3c26c0144ff3945823ca"
+    },
+    {
+      "pdf": 232,
+      "visual_compare": true,
+      "findings": [
+        "第24章章首四节逐句相符；学习能力分类首次先天学习能力/后天学习能力有下画线，随后六处重复词没有；利用语言来学习有。"
+      ],
+      "corrections": [
+        "删后六处重复词误强调。"
+      ],
+      "markdown_sha256_after": "6372c36249ce24ebafa2d65d3abc519b7430d8fe75a2dbf3d2e86a0fd92393ae"
+    }
+  ],
+  "review-0233-0244.json": [
+    {
+      "pdf": 233,
+      "visual_compare": true,
+      "findings": [
+        "末句由／于方法错误跨233–234连接"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "4e2d1a6c0154616dcd55d549c6a7a07fbaa6e2b57acb89bd1186fd1e732ac04b"
+    },
+    {
+      "pdf": 234,
+      "visual_compare": true,
+      "findings": [
+        "结尾引语跨234–235，保留引号边界"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "67837c69e404cad8564dafb3f8e91819457d973f206d72a919621d42d60cd2f8"
+    },
+    {
+      "pdf": 235,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "460c3a892b7718080c94de574bb896e87aec96b2785509c6cabd0f9f7b4ae947"
+    },
+    {
+      "pdf": 236,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "正确的学习方式是运用<u>学习材料</u>来渐构知识。",
+          "new": "正确的学习方式是运用学习材料来渐构知识。",
+          "reason": "该次学习材料在扫描中无下划线"
+        }
+      ],
+      "markdown_sha256_after": "78fefbfd869ee054f660e631830e8235b80885f7e9c8ec01d7229c2df8bf07f2"
+    },
+    {
+      "pdf": 237,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "e4cdca7db9ffee0c0a6cee4410a7c743eb9d8b33118f5b281447788976c4a59c"
+    },
+    {
+      "pdf": 238,
+      "visual_compare": true,
+      "findings": [
+        "干植物、根数、拽断费劲程度列举跨238–239"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "d29647b5d0ba8f7903d0c0b8f0ef6c93287bcee7756d4455ae69ad1f721c2563"
+    },
+    {
+      "pdf": 239,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "最终都会服务于对目标知识的归纳。",
+          "new": "最终都会服务于<u>对目标知识的归纳</u>。",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "107b9af46434f2c2e8551d538e57ccaa45ef8d92dc6fe458ac59a430f69ad4be"
+    },
+    {
+      "pdf": 240,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "e864442b760cc6a4af56ea8761546140c2fc97feb431b573708304a5ab74014e"
+    },
+    {
+      "pdf": 241,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "当<u>概念间关系</u>发生变化时",
+          "new": "当概念间关系发生变化时",
+          "reason": "第二次该词扫描无下划线"
+        }
+      ],
+      "markdown_sha256_after": "110c88f37a70c3b265aacb4006968de9405d131bab06026d3f819fbf27d8cd69"
+    },
+    {
+      "pdf": 242,
+      "visual_compare": true,
+      "findings": [
+        "图25-1全页扫描已嵌入；末段证明说明跨242–243"
+      ],
+      "corrections": [
+        {
+          "old": "新的数学知识主要是通过<u>自上学习</u>来创造的。",
+          "new": "新的数学知识主要是通过自上学习来创造的。",
+          "reason": "扫描此行无下划线"
+        },
+        {
+          "old": "新的科学知识主要是通过<u>自下学习</u>来创造的。",
+          "new": "新的科学知识主要是通过自下学习来创造的。",
+          "reason": "扫描此行无下划线"
+        }
+      ],
+      "markdown_sha256_after": "79fbe7931a0899d66f5af7db1eeddc65ee5b773f00d692a72168d4802ed8c02e"
+    },
+    {
+      "pdf": 243,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "结论就对”,便觉得",
+          "new": "结论就对”，便觉得",
+          "reason": "恢复中文逗号"
+        },
+        {
+          "old": "把不同知识的<u>归纳</u>和<u>演绎</u>混在一起比较",
+          "new": "把<u>不同知识</u>的<u>归纳</u>和<u>演绎</u>混在一起比较",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "9dd577c38f7daec54945f60c92f32604f61ec3c49e64d86486f13fdbbbd8e8a1"
+    },
+    {
+      "pdf": 244,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "这种<u>凭空构思的公理</u>就不算",
+          "new": "这种凭空构思的公理就不算",
+          "reason": "第二次该词扫描无下划线"
+        }
+      ],
+      "markdown_sha256_after": "5cbe5d66fdbaa128143873c74116fa05403b0b44794b03751244dbd2c4087605"
+    }
+  ],
+  "review-0245-0256.json": [
+    {
+      "pdf": 245,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>用具体对象叙述一个事件</u>",
+          "new": "用<u>具体对象</u>叙述一个事件",
+          "reason": "扫描仅具体对象有下划线"
+        }
+      ],
+      "markdown_sha256_after": "eb3726095645c7b876ac406b33239f61c10eeeaf513e085e039bd1e4e99c32d0"
+    },
+    {
+      "pdf": 246,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>用抽象概念表达一种通用关系</u>",
+          "new": "用抽象概念表达一种通用关系",
+          "reason": "扫描该短语无下划线"
+        },
+        {
+          "old": "、<u>和</u>等概念",
+          "new": "、和等概念",
+          "reason": "扫描和字无下划线"
+        }
+      ],
+      "markdown_sha256_after": "c8184679dccdab014bb8c11f234eb852fac09056ae34409173e2ab96d8a68f65"
+    },
+    {
+      "pdf": 247,
+      "visual_compare": true,
+      "findings": [
+        "末句抽／象跨247–248，必须连为抽象概念"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "abc445380e3d4f8e00d7056e51d8046f2dd76f5f5cdec8eb189ffc99ab462749"
+    },
+    {
+      "pdf": 248,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>下层的实践结果</u>",
+          "new": "下层的<u>实践结果</u>",
+          "reason": "扫描下划线范围为实践结果"
+        }
+      ],
+      "markdown_sha256_after": "56a479f9386eabc257f2dd94e4acbaf7c30aefbff5a2caa15710651642fb3ce0"
+    },
+    {
+      "pdf": 249,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "ce3251828fc2793f94b2643e19acffd826912153ccf7b774f0427526d423306b"
+    },
+    {
+      "pdf": 250,
+      "visual_compare": true,
+      "findings": [
+        "原文记忆材料目的要求全部信息原样保存，已对照无遗漏"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "05050aa17769925d5847a0c9fabe14ecf1eb055f3304a1a085260e71ecf975ee"
+    },
+    {
+      "pdf": 251,
+      "visual_compare": true,
+      "findings": [
+        "属／于继承学习跨251–252，必须连字"
+      ],
+      "corrections": [
+        {
+          "old": "然而，在使用<u>学习材料</u>时",
+          "new": "然而，在使用学习材料时",
+          "reason": "扫描此处无下划线，后面辨析中才有"
+        }
+      ],
+      "markdown_sha256_after": "13d8de547a0206557421e21d5cb71284178ca656ca66e30d4d00b3cc47a5da7c"
+    },
+    {
+      "pdf": 252,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "体现<u>某个规律的具体推测过程</u>",
+          "new": "体现<u>某个规律</u>的<u>具体推测过程</u>",
+          "reason": "对齐表格下划线范围"
+        },
+        {
+          "old": "体现<u>某个输入常量如何根据映射规律推测出对应的输出常量</u>",
+          "new": "体现<u>某个输入常量</u>如何根据映射规律<u>推测出对应的输出常量</u>",
+          "reason": "对齐表格下划线范围"
+        }
+      ],
+      "markdown_sha256_after": "b01aed8150592bba3882c4bdac66406ef07a5a9e118ba2ef9fcffc195b3ab7f1"
+    },
+    {
+      "pdf": 253,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "煮面8分钟为输出常量",
+          "new": "<u>煮面8分钟</u>为输出常量",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "（学习）材料是扁平的",
+          "new": "（学习）<u>材料</u>是扁平的",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "a44313cec4472d4dd46d86585eb60f03680619ef4ee32172467518373c515626"
+    },
+    {
+      "pdf": 254,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "需要将学习材料进行合理",
+          "new": "需要将<u>学习材料</u>进行合理",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "ae07586c8b0d2cd189b63b16420038dad4c04731e2d29183c8d2c44838379d44"
+    },
+    {
+      "pdf": 255,
+      "visual_compare": true,
+      "findings": [
+        "图26-1已保存全扫描页；图内人的身份/能否永生、未见的人、全部不能永生无正文伪造"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "74bc10f0623a3c0a11c86d21a52600c70d510c528098b25f752a6f6d30fb93b9"
+    },
+    {
+      "pdf": 256,
+      "visual_compare": true,
+      "findings": [
+        "图26-2已保存全扫描页；原式r=d−1以及两条例子逐个核对"
+      ],
+      "corrections": [
+        {
+          "old": "“整数除法中，",
+          "new": "“<u>整数除法中</u>，",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "912f257cb697682bc476e384182fb1705f95dbce99b7714a74e607074befd3a1"
+    }
+  ],
+  "review-0257-0268.json": [
+    {
+      "pdf": 257,
+      "visual_compare": true,
+      "findings": [
+        "图26-3全页保留；图内压岁钱也为非偶数实例"
+      ],
+      "corrections": [
+        {
+          "old": "“偶数需要是整数”",
+          "new": "“偶数需要是<u>整数</u>”",
+          "reason": "补扫描整数下划线"
+        },
+        {
+          "old": "“偶数是能被2整除的整数”",
+          "new": "“偶数是能被2整除的<u>整数</u>”",
+          "reason": "补扫描整数下划线"
+        }
+      ],
+      "markdown_sha256_after": "cd3051118f03f106edfb75ef993970f4be18acada9b856fe11fef04540c44560"
+    },
+    {
+      "pdf": 258,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "0480780eca06a52dd25f0fe91fbcc72edc2e7ced19ad5e3b0377c70930394511"
+    },
+    {
+      "pdf": 259,
+      "visual_compare": true,
+      "findings": [
+        "对要学的知识的演／绎证明跨259–260，需合并连续下划线"
+      ],
+      "corrections": [
+        {
+          "old": "<u>比较关系的共性和差异性</u>",
+          "new": "比较<u>关系的共性和差异性</u>",
+          "reason": "对齐下划线起始"
+        },
+        {
+          "old": "<u>从输入常量到输出常量之间的对应关系</u>",
+          "new": "从<u>输入常量到输出常量之间的对应关系</u>",
+          "reason": "对齐下划线起始"
+        },
+        {
+          "old": "这段材料不仅说明了<u>输入常量</u>（直角边3米和4米）和<u>输出常量</u>",
+          "new": "这段材料不仅说明了输入常量（直角边3米和4米）和输出常量",
+          "reason": "扫描此段输入输出词无下划线"
+        }
+      ],
+      "markdown_sha256_after": "7c28c2e8e3d042a3f14a52fcfa421e5c80b73a395422999abe802363095a318c"
+    },
+    {
+      "pdf": 260,
+      "visual_compare": true,
+      "findings": [
+        "原书加法结合漏律，按扫描保留；同页两图26-4/26-5在全页扫描中均完整"
+      ],
+      "corrections": [
+        {
+          "old": "<u>加法结合律</u>",
+          "new": "<u>加法结合</u>",
+          "reason": "扫描原文确为加法结合，不能擅自补律字"
+        }
+      ],
+      "markdown_sha256_after": "510fbf46058d85fa800ba81fb3a60288449cc30a717f1e9128056e3a4d406165"
+    },
+    {
+      "pdf": 261,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "323082c21a4d429d61f23b2ab47d4222b00411bf2ca5b8a03ecb004d5273c53c"
+    },
+    {
+      "pdf": 262,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "已明确信息推测任务但未必必要体现规律",
+          "new": "已明确信息推测任务但未必要体现规律",
+          "reason": "扫描未必要，移除OCR多出的必"
+        }
+      ],
+      "markdown_sha256_after": "e2a400adbee568990652ba3f2af7d287ee9b9574eb51c74c8349dde0ba95c262"
+    },
+    {
+      "pdf": 263,
+      "visual_compare": true,
+      "findings": [
+        "故事B带引号段落跨263–264，需接续同一引用块"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "b7c6ffb1832489b23a9084063ef9bc027c024646980c042232d66d52ba1584e2"
+    },
+    {
+      "pdf": 264,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "44fafc5f93f534a1c583761bdc7f8d83da876cb99cf1f7b3ea323b72ed002612"
+    },
+    {
+      "pdf": 265,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "寻找可由一方推测另一方的",
+          "new": "寻找可<u>由一方推测另一方</u>的",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "957c5059cbefea4247dd0fa9fe7411249faa77d4d382ff32de046cee064c975a"
+    },
+    {
+      "pdf": 266,
+      "visual_compare": true,
+      "findings": [
+        "推／测目标下划线跨266–267，需连续合并"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "483b01b7b4cb981350914611d8fd6ffed3ee8b4cad0a559e5ab599f37ad3f17e"
+    },
+    {
+      "pdf": 267,
+      "visual_compare": true,
+      "findings": [
+        "判／别模型跨267–268，需连为判别模型；表27-2数据逐行核对"
+      ],
+      "corrections": [
+        {
+          "old": "对表达结构和理解难度这两个词进行归纳",
+          "new": "对<u>表达结构</u>和<u>理解难度</u>这两个词进行归纳",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "因为没有连接下层。",
+          "new": "因为没有连接<u>下层</u>。",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "d365b6eaaf12fb7168526bba288f8c091d5e33a7050283fdc154cc4441607b94"
+    },
+    {
+      "pdf": 268,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "e6c9e8ca70cca050c00db94290cdbf8c8fbfaebcbc60cec48d9f1400970c3a57"
+    }
+  ],
+  "review-0269-0280.json": [
+    {
+      "pdf": 269,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "2fb3515e455c8b36c7a91ee91297e3bd00eb2c0122c5ff8acd8c58a85785a0c6"
+    },
+    {
+      "pdf": 270,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "6eb912cb256ab0ca4f7d1e0b1dea9f123d5df3d4165343ea83a74e62e26f2a4c"
+    },
+    {
+      "pdf": 271,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>定语＋名词</u>",
+          "new": "<u>定语</u>＋<u>名词</u>",
+          "reason": "扫描两个概念各自下划线"
+        }
+      ],
+      "markdown_sha256_after": "c8a63a423fddfd5eed364abc8ba9a46e70d574bc4f9f39956291f5934d14ca85"
+    },
+    {
+      "pdf": 272,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>从吸血鬼被光照</u>",
+          "new": "从<u>吸血鬼被光照</u>",
+          "reason": "扫描从字无下划线"
+        }
+      ],
+      "markdown_sha256_after": "d596db67ac87e444bd070dc8ce050a32f80a2d7173fc3df5f12779642a28a85e"
+    },
+    {
+      "pdf": 273,
+      "visual_compare": true,
+      "findings": [
+        "自然而然／地跨273–274，段落接续"
+      ],
+      "corrections": [
+        {
+          "old": "<u>与众多其他词形成一个关系网络</u>",
+          "new": "<u>与众多其他词</u>形成一个关系网络",
+          "reason": "对齐下划线范围"
+        }
+      ],
+      "markdown_sha256_after": "21d6d63d363913a5307553db46bb8b64605a6d3f3b2430445165fd898deb24ef"
+    },
+    {
+      "pdf": 274,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>通过归纳哪些行为受到了夸奖</u>",
+          "new": "通过归纳<u>哪些行为受到了夸奖</u>",
+          "reason": "对齐下划线范围"
+        },
+        {
+          "old": "<u>家长和老师的话</u>",
+          "new": "<u>家长和老师</u>的话",
+          "reason": "对齐此页下划线范围"
+        }
+      ],
+      "markdown_sha256_after": "95ec9fe4ad9a21187c0a6827ab5f3fc979aaa02165de9023e5f0538f5c4a9b38"
+    },
+    {
+      "pdf": 275,
+      "visual_compare": true,
+      "findings": [
+        "月龄5／个月跨275–276，需合并"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "70268a3ee58e300a29e2e840ac8f1665440e4cbaec784794e8c29c168facabaf"
+    },
+    {
+      "pdf": 276,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "db0f6fd38908fea4e185258af2b9f8b1769e56cecff32826c2ef69af71db61ac"
+    },
+    {
+      "pdf": 277,
+      "visual_compare": true,
+      "findings": [
+        "熵增举例表述为作者原文，不将其改为另一个版本的定义"
+      ],
+      "corrections": [
+        {
+          "old": "解读成不跟他人来往",
+          "new": "解读成<u>不跟他人来往</u>",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "解读成糟糕的或不良的状态",
+          "new": "解读成<u>糟糕的或不良的状态</u>",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "解读成主动去做某事",
+          "new": "解读成<u>主动去做某事</u>",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "把本该学到的科学定律<u>判联错配</u>成",
+          "new": "把<u>本该学到的科学定律</u>判联错配成",
+          "reason": "扫描下划线实际范围为本该学到的科学定律"
+        }
+      ],
+      "markdown_sha256_after": "d96b37acdca2d871307d47ea00fad4fe98fa8f0eb643dd1d5a515e200a86381e"
+    },
+    {
+      "pdf": 278,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "若将乘法竖式计算中的",
+          "new": "若将<u>乘法竖式计算</u>中的",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "需要提前<u>渐构概念</u>",
+          "new": "需要<u>提前渐构概念</u>",
+          "reason": "对齐下划线起始"
+        }
+      ],
+      "markdown_sha256_after": "896cbd5de7c9d2adbcd90c889c60382837dac7090057566800eb3c0df7c46f67"
+    },
+    {
+      "pdf": 279,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "0cce76f5500de65e4f8442422e7efee6d95fd2a57916c23e58b9ea751b296e41"
+    },
+    {
+      "pdf": 280,
+      "visual_compare": true,
+      "findings": [
+        "渐／构模型跨280–281"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9caf4756d5b241c0131305e78f62c2c27f487a07b671136d659dbc4eafa8d1d9"
+    }
+  ],
+  "review-0281-0292.json": [
+    {
+      "pdf": 281,
+      "visual_compare": true,
+      "findings": [
+        "作者原文非偶数／奇数并称且任意事物，按原文保留；引语卡诺跨281–282"
+      ],
+      "corrections": [
+        {
+          "old": "下面是一段对熵的介绍",
+          "new": "下面是一段对<u>熵</u>的介绍",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "109a2e42c8317a69783a5bd3f8e6301434aa2481be6ec2b392319b8e4347acdd"
+    },
+    {
+      "pdf": 282,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "a3cc3dfb2a983e76e16be8859c1d48338d901b395b6ae9765d0619defbd75656"
+    },
+    {
+      "pdf": 283,
+      "visual_compare": true,
+      "findings": [
+        "末项还会出／现跨283–284"
+      ],
+      "corrections": [
+        {
+          "old": "由于意识所能处理的概念数量存在限制",
+          "new": "由于<u>意识所能处理的概念数量</u>存在限制",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "4d230e18e05e5c7571b8576c68cbce42ea9d6bf5df0671cd504956c87fa766c5"
+    },
+    {
+      "pdf": 284,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "94c802b87f97155f65ab2aa0da789cd40196ac3ae01ecff98cd934cb075ed83b"
+    },
+    {
+      "pdf": 285,
+      "visual_compare": true,
+      "findings": [
+        "主干提要4–8承284页1–3，章节合并不可重置编号"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "5e21449189e9071204d5e27dfad3011927bd2980ce54801a225e9fddd876bae4"
+    },
+    {
+      "pdf": 286,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "68e24b8637aa60ecac7f4736dcbcfbff16b238e2f739ef181971939643c72c72"
+    },
+    {
+      "pdf": 287,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "8fe40784e0e2acfbb13fc69d979d07f2b6c465e5e7abc2229dbaa677fb389212"
+    },
+    {
+      "pdf": 288,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "教材由于要让学生以知识所代表的那一类现象为学习目标",
+          "new": "教材由于要让学生<u>以知识所代表的那一类现象为学习目标</u>",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "dedff0f5cf79103dd3dc8e4ee460b998cf840bc50ed3a2f8df5c4fa38afa28e7"
+    },
+    {
+      "pdf": 289,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "dadc2cf51c44c1c3136e5a51897580d0c356220b1ee1f22e7c2b07eb6694a4eb"
+    },
+    {
+      "pdf": 290,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "21c4b6f625b6f36ffa0d5bd14db5976d440c70871b88eb135b50a4d3f5a5f792"
+    },
+    {
+      "pdf": 291,
+      "visual_compare": true,
+      "findings": [
+        "首次读取稿为自下学习和自上学习相结合；修正前重读已为自上学习和自下学习相结合，当前与扫描一致。变更来源未经确认，仅保留实读状态。"
+      ],
+      "corrections": [
+        {
+          "old": "下上结合：自下学习和自上学习相结合。",
+          "new": "下上结合：自上学习和自下学习相结合。",
+          "reason": "扫描概念提要顺序为自上后自下；首次稿相反，执行修正前重读已正确，保留当前正确状态，不推断变更来源"
+        }
+      ],
+      "markdown_sha256_after": "6985079c3c02e63bac5ac7535c63da017de00eda804943a06f1b56965f0245ff"
+    },
+    {
+      "pdf": 292,
+      "visual_compare": true,
+      "findings": [
+        "应用场／景跨292–293"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "7b0d0529300730be32e159dbb923cabe095590aa22151fafc02b79ea9a0fdccd"
+    }
+  ],
+  "review-0293-0304.json": [
+    {
+      "pdf": 293,
+      "visual_compare": true,
+      "findings": [
+        "承292应用场／景；末句一个知识，接294页。"
+      ],
+      "corrections": [
+        {
+          "old": "这也引出了学习中",
+          "new": "这也引出了<u>学习</u>中",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "在塑造<u>解决单一现象</u>",
+          "new": "在<u>塑造解决单一现象</u>",
+          "reason": "扫描原下划线包含塑造"
+        },
+        {
+          "old": "<u>所记信息</u>是否被保存",
+          "new": "所记信息是否被保存",
+          "reason": "删除扫描没有的下划线"
+        }
+      ],
+      "markdown_sha256_after": "2ff8db6eb73005360fca385b7175ec79b590c04714d5db178188227aa1d04159"
+    },
+    {
+      "pdf": 294,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "e56042e03bb2db937a5467d93e0824440a1b9f365b92fd95e796299842ffc951"
+    },
+    {
+      "pdf": 295,
+      "visual_compare": true,
+      "findings": [
+        "例习循环方法列表在296页续。"
+      ],
+      "corrections": [
+        {
+          "old": "<u>抽象、编码、寻因和归纳</u>",
+          "new": "<u>抽象</u>、<u>编码</u>、<u>寻因</u>和<u>归纳</u>",
+          "reason": "扫描原下划线分别标四行为"
+        },
+        {
+          "old": "和<u>实际的输出</u>进行比较",
+          "new": "和实际的输出进行比较",
+          "reason": "删除扫描没有的第二处下划线"
+        },
+        {
+          "old": "其<u>输入</u>是<u>发球的视觉信号</u>，其<u>输出</u>是",
+          "new": "其输入是<u>发球的视觉信号</u>，其输出是",
+          "reason": "删除扫描没有的输入输出下划线"
+        }
+      ],
+      "markdown_sha256_after": "ceed08e0c715ea9622002ca59084b9b00480d77a0139373b84c8b0f7d5f321fe"
+    },
+    {
+      "pdf": 296,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "不能用已读的例子作为习题",
+          "new": "不能用<u>已读的例子</u>作为习题",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "d78ee53be3d16d7ea9dce46ae8b8f5f8a2d4e7037d7400e2eb8d0cb3c080c2f2"
+    },
+    {
+      "pdf": 297,
+      "visual_compare": true,
+      "findings": [
+        "主干提要5–9承296页1–4，合并不可重置编号。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c2a3052eb8c97a1324741df24173e60313ad48e24c6a7c9ff805848c2ebdb1d9"
+    },
+    {
+      "pdf": 298,
+      "visual_compare": true,
+      "findings": [
+        "间／接表达共有属性的材料跨298–299且下划线跨页。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "42be141fa384db98af69ce40d396039d3cf959018143ef03d6a7dc3dceecd971"
+    },
+    {
+      "pdf": 299,
+      "visual_compare": true,
+      "findings": [
+        "词／络约束跨299–300且下划线跨页；苹果归为非偶数按作者原文保留。"
+      ],
+      "corrections": [
+        {
+          "old": "转换为“属于整数”或“具备整数所具备的属性”",
+          "new": "转换为“<u>属于整数</u>”或“具备<u>整数</u>所具备的属性”",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "接着搭配固定格式来形成",
+          "new": "接着搭配<u>固定格式</u>来形成",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "b5c01544b4013f554b305673c0489316746e9681b86492286965c76f0b50ca11"
+    },
+    {
+      "pdf": 300,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "对“集合A中不能存在",
+          "new": "对“<u>集合A</u>中不能存在",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "拆解为一个个属性，分别呈现",
+          "new": "拆解为一个个<u>属性</u>，分别呈现",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "f292a7bcdf2ac6a391d8126607c2ae311161aafc1ed3fbc2e14d36c5270a0d06"
+    },
+    {
+      "pdf": 301,
+      "visual_compare": true,
+      "findings": [
+        "映射内涵引语跨301–302，合并同一引语。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "79921f6bf4241d13ae67df10d15eba63b235d18874cbc59ec57c6b57ecd837f8"
+    },
+    {
+      "pdf": 302,
+      "visual_compare": true,
+      "findings": [
+        "某些概念／的异同时跨302–303。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "7d64451edef7fd6cdc7d55ee8e9498a25a2c9a142b3dd2dd1b101c4de24efd13"
+    },
+    {
+      "pdf": 303,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "6c4d5b4d7a98b8274a44a48abfc0d9eeab48ff1d43bda3c1a8706bf414d12b28"
+    },
+    {
+      "pdf": 304,
+      "visual_compare": true,
+      "findings": [
+        "作者首处非A（概念）与后面非A（负概念）表述不同，均按扫描；末段反例释义续305。"
+      ],
+      "corrections": [
+        {
+          "old": "根据例述所展示的输出结果是",
+          "new": "根据<u>例述所展示的输出结果</u>是",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "还是<u>非A（负概念）</u>，将判别例述",
+          "new": "还是<u>非A（概念）</u>，将判别例述",
+          "reason": "此处扫描原文没有负字，保留原始用词；下方负例定义有负字"
+        }
+      ],
+      "markdown_sha256_after": "197659ecb31948d8d618b180972db5603c990327d935c5c3948090fd01e5d46e"
+    }
+  ],
+  "review-0305-0316.json": [
+    {
+      "pdf": 305,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "cde21c9718a48a9eb807cadae0eafa9f7835230c4bfd8c35ac2d39fa046c35bf"
+    },
+    {
+      "pdf": 306,
+      "visual_compare": true,
+      "findings": [
+        "对比例组的两例P/N承305页；外延关系列表续307。"
+      ],
+      "corrections": [
+        {
+          "old": "各自代表的现象群之间",
+          "new": "各自代表的<u>现象群</u>之间",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "c550ef464c9a38cc18ecb9aefaa42a3b908ba47e92e266f22d97bfe20e3aafa1"
+    },
+    {
+      "pdf": 307,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "- <u>互斥</u>关系：",
+          "new": "- 互斥关系：",
+          "reason": "删除扫描没有的下划线"
+        }
+      ],
+      "markdown_sha256_after": "a53067bfaf4cdd0a8a4bbad7f880a55e59e922d75230ac107f9c252edb906310"
+    },
+    {
+      "pdf": 308,
+      "visual_compare": true,
+      "findings": [
+        "主干提要3–12承307页1–2；概念提要续309。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "dc1eca16c8da3163581c5533910d392ff7a440773c79301ccd142e660221ce10"
+    },
+    {
+      "pdf": 309,
+      "visual_compare": true,
+      "findings": [
+        "网络材料引语人或／动物跨309–310；引用材料中的强化定义问题保留作者实际引文。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9cd75f8a99491e8aa5a36d8ff1b00626bb1e7866157d579416529ad8721a399c"
+    },
+    {
+      "pdf": 310,
+      "visual_compare": true,
+      "findings": [
+        "判／别条件跨310–311。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "a4b3963f0ee06a7318c49d913f4c682c347dff69f8e228d15926b7aef985e58b"
+    },
+    {
+      "pdf": 311,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "<u>强化定义中的“后果”</u>",
+          "new": "强化定义中的“后果”",
+          "reason": "删除扫描没有的下划线"
+        },
+        {
+          "old": "还要靠<u>词络约束</u>去",
+          "new": "还要靠词络约束去",
+          "reason": "删除扫描没有的此处下划线"
+        },
+        {
+          "old": "是<u>同一主体</u>吗",
+          "new": "是同一主体吗",
+          "reason": "删除扫描没有的下划线"
+        }
+      ],
+      "markdown_sha256_after": "774caba8f8531d903a084ce9f15fc1570f51a5067bf69b7c06af4c5049e87891"
+    },
+    {
+      "pdf": 312,
+      "visual_compare": true,
+      "findings": [
+        "待明确列表第5项承311页1–4；刺激（外部变化）句续313。"
+      ],
+      "corrections": [
+        {
+          "old": "“<u>正强化</u>的方法”",
+          "new": "“正强化的方法”",
+          "reason": "删除扫描没有的此处下划线"
+        }
+      ],
+      "markdown_sha256_after": "75d2ee2f2b1175c618693cf1da4453a62d0cdedf505b5794bbb6947b0dc52dfe"
+    },
+    {
+      "pdf": 313,
+      "visual_compare": true,
+      "findings": [
+        "第五段长引语跨313–314。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "8bdd75f0229d34e0abc76c4bf0dfe13f113edf889b87d184cf189f8d4c19fb2b"
+    },
+    {
+      "pdf": 314,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "d4d947f5b343c50cedfe50a3be07d4dc3c4efaf4a81fa7e33d3ff1410e0fc52c"
+    },
+    {
+      "pdf": 315,
+      "visual_compare": true,
+      "findings": [
+        "验证现象列表第2–3项承314页第1项；验3的判别依据列表续316。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "323fef063a382c786120230601cf4e8bda33317c9fa07faaeeb21bec914bbcab"
+    },
+    {
+      "pdf": 316,
+      "visual_compare": true,
+      "findings": [
+        "32章结束，全部案例总结原文已核对。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "e1a1e2cb4f1426733b7a0864408d51a75cf35e94c274052bb534a6efb54e2487"
+    }
+  ],
+  "review-0317-0328.json": [
+    {
+      "pdf": 317,
+      "visual_compare": true,
+      "findings": [
+        "因素材料释义引语跨317–318，合并时保留同一引语；a→r→b公式与扫描一致。"
+      ],
+      "corrections": [
+        {
+          "old": "<u>描述有向线段</u>是什么",
+          "new": "描述<u>有向线段是什么</u>",
+          "reason": "按扫描下划线实际范围调整"
+        }
+      ],
+      "markdown_sha256_after": "f8d191585f42f3566bb4cee0b644f6fe38f9249ccd12fb35af306c0ad94c9296"
+    },
+    {
+      "pdf": 318,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "描述<u>总和生育率</u>的内涵",
+          "new": "描述<u>总和生育率的内涵</u>",
+          "reason": "扫描下划线包含的内涵"
+        }
+      ],
+      "markdown_sha256_after": "c705d8021323c87eba4433ed03c6b45f0b790ee40908b80908c62abd3b1d45a7"
+    },
+    {
+      "pdf": 319,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "3780d9fc130384541d7a87f20962d5c42f0d92d33d78133acb1342a22e1dd7c3"
+    },
+    {
+      "pdf": 320,
+      "visual_compare": true,
+      "findings": [
+        "知识定义案例续321；作者明确自己的知识／信息操作定义，应与一般术语区别。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "9a2c9d47424cf79c77e3a69e749905e44561c36e3f4766a7d2ee59171fcc391c"
+    },
+    {
+      "pdf": 321,
+      "visual_compare": true,
+      "findings": [
+        "英语三种时态句逐字核对；指称区分列表在322续。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "684893b4b214b7d024e8808db0b311d612f7a5bf0534e49b76cf84c3101ddfc2"
+    },
+    {
+      "pdf": 322,
+      "visual_compare": true,
+      "findings": [
+        "Everyone is not immortal等英语句按作者原文；物理F=-kx符号与扫描一致。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "3af86d259f11fb07de07b688b0d9bd7562072a042ef1ebadaf788e4720275d20"
+    },
+    {
+      "pdf": 323,
+      "visual_compare": true,
+      "findings": [
+        "表述C/D承322A/B；常量映射例续324。"
+      ],
+      "corrections": [
+        {
+          "old": "<u>输入空间</u>中的每个元素",
+          "new": "<u>输入空间中的每个元素</u>",
+          "reason": "扫描下划线包含中的每个元素"
+        },
+        {
+          "old": "<u>常量映射的知识</u>或<u>可被拆分成多个常量映射的知识</u>",
+          "new": "<u>常量映射的知识或可被拆分成多个常量映射的知识</u>",
+          "reason": "恢复原连续下划线"
+        }
+      ],
+      "markdown_sha256_after": "b6fe1988d49a259bd3169bbb3b088766b35e74647af80589c88d4d813790b231"
+    },
+    {
+      "pdf": 324,
+      "visual_compare": true,
+      "findings": [
+        "两个子空间并集、补集表述均按扫描保留，未擅自重写数学。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "48118a0f69b78b09dde1a7b123fbc8a099ad46b092959dc91099a4e48a0274ba"
+    },
+    {
+      "pdf": 325,
+      "visual_compare": true,
+      "findings": [
+        "作者用恒定比例解释线性关系，按原文保留；末句数学中的线性续326。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "488c4dd275fa12d0192ae3f2b1c551dc92bbbd24094595aa7f6d4d367b5c7498"
+    },
+    {
+      "pdf": 326,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "57bd55fb7c1a3fc161fb9d755a728d43c5b5a2cc164fde730b32bba23be1705a"
+    },
+    {
+      "pdf": 327,
+      "visual_compare": true,
+      "findings": [
+        "表33-1四列两行全部核对；正常阶段为超出距离×2元/km，未擅加起步费；输入－输／出及下划线跨327–328。"
+      ],
+      "corrections": [
+        {
+          "old": "数学就是<u>关于数字与计算</u>",
+          "new": "<u>数学就是关于数字与计算</u>",
+          "reason": "扫描原下划线包括数学就是"
+        },
+        {
+          "old": "<u>一门描述世界的语言</u>",
+          "new": "一门描述世界的语言",
+          "reason": "删除扫描没有的下划线"
+        }
+      ],
+      "markdown_sha256_after": "6d0cf457e1efcf8500317fff49313721518068994affa34a2e5cf16c6c375adc"
+    },
+    {
+      "pdf": 328,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "72aab4d2137ad39c36cca01183843184f29c881e208948c47dbddcdd468d8a82"
+    }
+  ],
+  "review-0329-0340.json": [
+    {
+      "pdf": 329,
+      "visual_compare": true,
+      "findings": [
+        "贝叶斯公式分子P(A)P(B|A)、分母P(B)及行内条件概率全与扫描核对一致。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "cf3ca827e026efd2d678acd3b2cde10258b435f15e590204656cbac45068fe26"
+    },
+    {
+      "pdf": 330,
+      "visual_compare": true,
+      "findings": [
+        "根据应／用时跨330–331；两种保存方式的优缺点均按作者原文保留。"
+      ],
+      "corrections": [
+        {
+          "old": "<u>直接形成概念间的映射</u>",
+          "new": "直接形成<u>概念间的映射</u>",
+          "reason": "扫描下划线仅概念间的映射"
+        }
+      ],
+      "markdown_sha256_after": "7dcdf6df2bebe8ad65c1381d021d7d880f5a289bdc8b59b6507597ba1b627252"
+    },
+    {
+      "pdf": 331,
+      "visual_compare": true,
+      "findings": [
+        "对不同联结模型／的映射关系…定义跨331–332且下划线跨页。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "fe477cd32df68e5e7e4595588e13606143e7c798eda22656a8be7decb6fa49dd"
+    },
+    {
+      "pdf": 332,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [
+        {
+          "old": "在某个类别与可推结论之间",
+          "new": "在<u>某个类别</u>与<u>可推结论</u>之间",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "542083cf8b9a474af002a97094ce42ecefab1ba0130e5132570ddc6a68ac92e7"
+    },
+    {
+      "pdf": 333,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "12eab63fd00e42e21d9de8caa53a76114e9925731c670b1fa9be294436f3fa17"
+    },
+    {
+      "pdf": 334,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "699eee65eb827fafbb77721e2c6964f55ded617d0942dfd267a088e89e2a80fd"
+    },
+    {
+      "pdf": 335,
+      "visual_compare": true,
+      "findings": [
+        "主干提要8–15承334页1–7；第15项扫描原文为某属性是特征还是属性，虽疑应为性质仍保留属性。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "cffef3326f87dbf6703633aa9eaa0cc35fe978562d95f7445a3c8262f303e223"
+    },
+    {
+      "pdf": 336,
+      "visual_compare": true,
+      "findings": [
+        "34章开篇明确五步诊断以模型为单位；原著说明的AI展望仅为作者主张，不等于用户已掌握或目前工具能力。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "418f4c79d7eb73c4113ef643bddd1cc34fedb5388b5b01e7186302779a3cacec"
+    },
+    {
+      "pdf": 337,
+      "visual_compare": true,
+      "findings": [
+        "图34-1全部五节点及反馈边实读；评估学况项目列表在338页续。"
+      ],
+      "corrections": [
+        {
+          "old": "是以模型为单位进行的",
+          "new": "是以<u>模型为单位</u>进行的",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "<u>迁移学习</u>中的知识拆分",
+          "new": "<u>迁移学习中的知识拆分</u>",
+          "reason": "扫描下划线包括中的知识拆分"
+        }
+      ],
+      "markdown_sha256_after": "e9b2142f59fb15c04cbc8fa375fc74ad3d41e3f1656d62dcc07e54a79a7a31a0"
+    },
+    {
+      "pdf": 338,
+      "visual_compare": true,
+      "findings": [],
+      "corrections": [],
+      "markdown_sha256_after": "2107eaad6a382204eeae16799dd5e78a1476f7f8bcec9e9ff7a7517926fae4ae"
+    },
+    {
+      "pdf": 339,
+      "visual_compare": true,
+      "findings": [
+        "图34-2树图全部文字实读，学习材料→判别／联结两支及所有末端标签已核对；图内文字通过整页嵌入保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "f4d856d8d3434933f9f77560a5a4673f96f8f28b4dcd21ebc878051d18d2786e"
+    },
+    {
+      "pdf": 340,
+      "visual_compare": true,
+      "findings": [
+        "作者AI展望与继承模型方法原文已核对；此页没有要求代理向外部AI传送原书的用户授权。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "652e0ebc3ee5db3cfd727a90b5135dd2be53a877393cd3f854da292762e879fa"
+    }
+  ],
+  "review-0341-0350.json": [
+    {
+      "pdf": 341,
+      "visual_compare": true,
+      "findings": [
+        "靶图基本要素最后一项跨341–342：若干个从输入常量到输出常量的具体推测，合并下划线。"
+      ],
+      "corrections": [
+        {
+          "old": "指的是依靠验证材料来评估",
+          "new": "指的是依靠<u>验证材料</u>来评估",
+          "reason": "补扫描原下划线"
+        },
+        {
+          "old": "若干个从<u>输入常量到输出常量的</u>",
+          "new": "<u>若干个从输入常量到输出常量的</u>",
+          "reason": "扫描原下划线包含若干个从"
+        }
+      ],
+      "markdown_sha256_after": "c32d64db545690cae1befc444a7432375983097a77b8689c3cc77a6ff562718d"
+    },
+    {
+      "pdf": 342,
+      "visual_compare": true,
+      "findings": [
+        "图34-3全部标签、映射方向、输入／输出内涵表述、两个具体推测、下层输出额外点均实读；输出虚线框代表陪域非值域，按正文保留。"
+      ],
+      "corrections": [
+        {
+          "old": "同时，<u>映射规律</u>有一条线",
+          "new": "同时，映射规律有一条线",
+          "reason": "删除扫描没有的此处下划线"
+        },
+        {
+          "old": "线段上标有具体推测过程。",
+          "new": "线段上标有<u>具体推测过程</u>。",
+          "reason": "补扫描原下划线"
+        }
+      ],
+      "markdown_sha256_after": "c75caddd4145135c2e3d3813ff0c8e5b15fe3f119c17b0af464dd7366b65af84"
+    },
+    {
+      "pdf": 343,
+      "visual_compare": true,
+      "findings": [
+        "图34-4/34-5同页均实读并以同一页嵌入保留；末句扩展建议续344。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "6a8e24c87694612a156b2e4a4da4cf20edd067d7bfb8c69b9d9133eb112ed73b"
+    },
+    {
+      "pdf": 344,
+      "visual_compare": true,
+      "findings": [
+        "验证新情况末段跨344–345；记录表述不能代替验证，新情况验证后才加入下层。"
+      ],
+      "corrections": [
+        {
+          "old": "<u>有结构地</u>组织",
+          "new": "<u>有结构地组织</u>",
+          "reason": "扫描原下划线包含组织"
+        }
+      ],
+      "markdown_sha256_after": "989b3d6272691f8ae9de99a18c341abe71cbc020505df28dc5632787db88d1ab"
+    },
+    {
+      "pdf": 345,
+      "visual_compare": true,
+      "findings": [
+        "图34-6原图输入内涵第二句为后续位移与时间的比，与正文原始运动速度表述存在差异；图扫描保留原貌，忠实重绘应保留并单独注明疑误。"
+      ],
+      "corrections": [
+        {
+          "old": "以合外力和<u>原始运动速度</u>为方向",
+          "new": "以<u>合外力和原始运动速度</u>为方向",
+          "reason": "扫描原下划线包含合外力和"
+        }
+      ],
+      "markdown_sha256_after": "c4383dbd8bf9cbdd60416982a87f0cf62b412729f861b4524a00e4839163c463"
+    },
+    {
+      "pdf": 346,
+      "visual_compare": true,
+      "findings": [
+        "图34-7实读：输入1和输入3→A，输入2→非A；输出为两个类别而非三个输出点。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "3278e6e0ca72797483ef1faa74ca392fa43c5765bb9d0411a2527401760b8a7a"
+    },
+    {
+      "pdf": 347,
+      "visual_compare": true,
+      "findings": [
+        "图34-8实读三个例子：某公司研发流感疫苗、在自家院子种植花卉为正例，买大闸蟹享用为负例；规则表与正文均核对。渐构段落规则列表续348。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "8972c7ffd042cdd8dfbcbd6db2ffa3636e47502edd4ef7da853fdd5e1de9561f"
+    },
+    {
+      "pdf": 348,
+      "visual_compare": true,
+      "findings": [
+        "表34-1五行四列D/E/T/V/C及English含义全核对；原文格式写成#＋空格＋段落名而未写字母，按作者原文保留。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "603f71be42b2f1de9b8caca8696ee7b32c764205b8e73ccdf37bcdf9bfa3bf1f"
+    },
+    {
+      "pdf": 349,
+      "visual_compare": true,
+      "findings": [
+        "表34-2五行源字符与解析效果全核对；第二行扫描原文为4是整数，因为4能被2整除，未擅改成4是偶数。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "102ba6453d9adcf5aa06d9b4a4ee57cae8aaa2f5bfdea50fddd262a5d993e103"
+    },
+    {
+      "pdf": 350,
+      "visual_compare": true,
+      "findings": [
+        "最后一页344正文、六类未展开内容、作者后续渠道及感谢阅读全核对，无尾页遗漏。"
+      ],
+      "corrections": [],
+      "markdown_sha256_after": "c0e760c580840b06fcc7f6dc47aaaed00be1147cb51923fb135fad661a3604db"
+    }
+  ]
+}

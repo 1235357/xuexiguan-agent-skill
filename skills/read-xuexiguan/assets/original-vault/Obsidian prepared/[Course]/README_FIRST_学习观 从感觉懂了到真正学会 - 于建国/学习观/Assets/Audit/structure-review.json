@@ -1,0 +1,339 @@
+{
+  "review_role": "independent structure and practice review; no original transcription mutations or UI operations",
+  "created_at": "2026-10-09T03:00:58.906717+00:00",
+  "vault": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\交付\\学习观_原书与渐构知识库",
+  "snapshot_markdown_files": 54,
+  "ignored_working_files_to_be_removed_by_root": [],
+  "ignored_plugin_documentation_to_be_removed_by_root": [],
+  "wikilinks_checked": 1271,
+  "wikilink_embeds_checked": 86,
+  "markdown_local_links_checked": 0,
+  "block_anchor_links_checked": 128,
+  "original_page_index": {
+    "anchors": 350,
+    "unique": 350,
+    "expected": 350,
+    "unexpected": [],
+    "scan_files": 350
+  },
+  "reading_units": {
+    "count": 37,
+    "chapter_count": 34,
+    "second_part_title": "如何量化学习",
+    "continuous_navigation": [
+      {
+        "source": "正文/00 书名版权序言目录.md",
+        "previous": null,
+        "next": "正文/第一部分 如何认识世界"
+      },
+      {
+        "source": "正文/第一部分 如何认识世界.md",
+        "previous": "正文/00 书名版权序言目录",
+        "next": "正文/01 何以避害"
+      },
+      {
+        "source": "正文/01 何以避害.md",
+        "previous": "正文/第一部分 如何认识世界",
+        "next": "正文/02 类化应对"
+      },
+      {
+        "source": "正文/02 类化应对.md",
+        "previous": "正文/01 何以避害",
+        "next": "正文/03 模型预测"
+      },
+      {
+        "source": "正文/03 模型预测.md",
+        "previous": "正文/02 类化应对",
+        "next": "正文/04 抽象层级"
+      },
+      {
+        "source": "正文/04 抽象层级.md",
+        "previous": "正文/03 模型预测",
+        "next": "正文/05 下上结构"
+      },
+      {
+        "source": "正文/05 下上结构.md",
+        "previous": "正文/04 抽象层级",
+        "next": "正文/06 概念世界"
+      },
+      {
+        "source": "正文/06 概念世界.md",
+        "previous": "正文/05 下上结构",
+        "next": "正文/07 记忆编码"
+      },
+      {
+        "source": "正文/07 记忆编码.md",
+        "previous": "正文/06 概念世界",
+        "next": "正文/08 自主优劣"
+      },
+      {
+        "source": "正文/08 自主优劣.md",
+        "previous": "正文/07 记忆编码",
+        "next": "正文/09 类固有观"
+      },
+      {
+        "source": "正文/09 类固有观.md",
+        "previous": "正文/08 自主优劣",
+        "next": "正文/10 创类依据"
+      },
+      {
+        "source": "正文/10 创类依据.md",
+        "previous": "正文/09 类固有观",
+        "next": "正文/11 理论不一"
+      },
+      {
+        "source": "正文/11 理论不一.md",
+        "previous": "正文/10 创类依据",
+        "next": "正文/12 知识革新"
+      },
+      {
+        "source": "正文/12 知识革新.md",
+        "previous": "正文/11 理论不一",
+        "next": "正文/13 概念代理"
+      },
+      {
+        "source": "正文/13 概念代理.md",
+        "previous": "正文/12 知识革新",
+        "next": "正文/14 能指所指"
+      },
+      {
+        "source": "正文/14 能指所指.md",
+        "previous": "正文/13 概念代理",
+        "next": "正文/15 语言世界"
+      },
+      {
+        "source": "正文/15 语言世界.md",
+        "previous": "正文/14 能指所指",
+        "next": "正文/16 脱离现实"
+      },
+      {
+        "source": "正文/16 脱离现实.md",
+        "previous": "正文/15 语言世界",
+        "next": "正文/第二部分 如何量化学习"
+      },
+      {
+        "source": "正文/第二部分 如何量化学习.md",
+        "previous": "正文/16 脱离现实",
+        "next": "正文/17 信息推测"
+      },
+      {
+        "source": "正文/17 信息推测.md",
+        "previous": "正文/第二部分 如何量化学习",
+        "next": "正文/18 判别模型"
+      },
+      {
+        "source": "正文/18 判别模型.md",
+        "previous": "正文/17 信息推测",
+        "next": "正文/19 联结模型"
+      },
+      {
+        "source": "正文/19 联结模型.md",
+        "previous": "正文/18 判别模型",
+        "next": "正文/20 坍缩原因"
+      },
+      {
+        "source": "正文/20 坍缩原因.md",
+        "previous": "正文/19 联结模型",
+        "next": "正文/21 学习记忆"
+      },
+      {
+        "source": "正文/21 学习记忆.md",
+        "previous": "正文/20 坍缩原因",
+        "next": "正文/22 四维框架"
+      },
+      {
+        "source": "正文/22 四维框架.md",
+        "previous": "正文/21 学习记忆",
+        "next": "正文/23 创继视角"
+      },
+      {
+        "source": "正文/23 创继视角.md",
+        "previous": "正文/22 四维框架",
+        "next": "正文/24 不适教育"
+      },
+      {
+        "source": "正文/24 不适教育.md",
+        "previous": "正文/23 创继视角",
+        "next": "正文/25 下上视角"
+      },
+      {
+        "source": "正文/25 下上视角.md",
+        "previous": "正文/24 不适教育",
+        "next": "正文/26 下上材料"
+      },
+      {
+        "source": "正文/26 下上材料.md",
+        "previous": "正文/25 下上视角",
+        "next": "正文/27 下料用法"
+      },
+      {
+        "source": "正文/27 下料用法.md",
+        "previous": "正文/26 下上材料",
+        "next": "正文/28 上料用法"
+      },
+      {
+        "source": "正文/28 上料用法.md",
+        "previous": "正文/27 下料用法",
+        "next": "正文/29 上料前提"
+      },
+      {
+        "source": "正文/29 上料前提.md",
+        "previous": "正文/28 上料用法",
+        "next": "正文/30 下上结合"
+      },
+      {
+        "source": "正文/30 下上结合.md",
+        "previous": "正文/29 上料前提",
+        "next": "正文/31 验证环节"
+      },
+      {
+        "source": "正文/31 验证环节.md",
+        "previous": "正文/30 下上结合",
+        "next": "正文/32 判别材料"
+      },
+      {
+        "source": "正文/32 判别材料.md",
+        "previous": "正文/31 验证环节",
+        "next": "正文/33 联结材料"
+      },
+      {
+        "source": "正文/33 联结材料.md",
+        "previous": "正文/32 判别材料",
+        "next": "正文/34 渐构靶图"
+      },
+      {
+        "source": "正文/34 渐构靶图.md",
+        "previous": "正文/33 联结材料",
+        "next": null
+      }
+    ]
+  },
+  "footnotes": [
+    {
+      "source": "正文/02 类化应对.md",
+      "definitions": 1,
+      "references": 1
+    }
+  ],
+  "markdown_tables_checked": 20,
+  "math_delimiter_checks": [
+    {
+      "source": "正文/01 何以避害.md",
+      "display_blocks": 0,
+      "inline_expressions": 1
+    },
+    {
+      "source": "正文/05 下上结构.md",
+      "display_blocks": 0,
+      "inline_expressions": 4
+    },
+    {
+      "source": "正文/06 概念世界.md",
+      "display_blocks": 0,
+      "inline_expressions": 2
+    },
+    {
+      "source": "正文/08 自主优劣.md",
+      "display_blocks": 0,
+      "inline_expressions": 6
+    },
+    {
+      "source": "正文/10 创类依据.md",
+      "display_blocks": 0,
+      "inline_expressions": 9
+    },
+    {
+      "source": "正文/13 概念代理.md",
+      "display_blocks": 0,
+      "inline_expressions": 1
+    },
+    {
+      "source": "正文/15 语言世界.md",
+      "display_blocks": 1,
+      "inline_expressions": 7
+    },
+    {
+      "source": "正文/20 坍缩原因.md",
+      "display_blocks": 1,
+      "inline_expressions": 0
+    },
+    {
+      "source": "正文/25 下上视角.md",
+      "display_blocks": 0,
+      "inline_expressions": 18
+    },
+    {
+      "source": "正文/26 下上材料.md",
+      "display_blocks": 0,
+      "inline_expressions": 5
+    },
+    {
+      "source": "正文/29 上料前提.md",
+      "display_blocks": 0,
+      "inline_expressions": 3
+    },
+    {
+      "source": "正文/30 下上结合.md",
+      "display_blocks": 0,
+      "inline_expressions": 1
+    },
+    {
+      "source": "正文/32 判别材料.md",
+      "display_blocks": 0,
+      "inline_expressions": 1
+    },
+    {
+      "source": "正文/33 联结材料.md",
+      "display_blocks": 1,
+      "inline_expressions": 22
+    }
+  ],
+  "assembly_report_crosscheck": {
+    "units": 37,
+    "pages": 350,
+    "all_reported_visible_identity": true,
+    "original_body_hash_mismatches": []
+  },
+  "scan_copy_integrity": {
+    "files_compared": 350,
+    "sha256_mismatches": []
+  },
+  "original_pdf_integrity": {
+    "sha256": "73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2",
+    "matches_supplied": true
+  },
+  "math_and_footnote_totals": {
+    "footnote_definitions": 1,
+    "footnote_references": 1,
+    "display_math_blocks": 3,
+    "inline_math_expressions": 80
+  },
+  "practice_independent_review": {
+    "CS设计与代理诊断": {
+      "classification": "编者独立练习；新编模拟题，与课程作业、真实系统行为明确分开",
+      "novel_transfer": "库存副作用、同订单行/不同请求标识、缓存未过期/过期三种情况要求逐步状态预测；代理题要求目标环境版本与订单流程验收分开",
+      "discriminative_test": "保留多个原因假设，要求设计可推翻假设或区分环境版本来源的检查；未把首个缺口当唯一根因",
+      "answer_contamination_control": "先保存独立预测；参考判据为默认折叠callout；每个变化重置状态；提示需进入检验记录",
+      "personal_mastery_claim": false,
+      "limitation": "这些题尚未由用户实际独立作答；若预先展开答案，后续同题不能计入独立未见表现；具体实现未完成，仅能验证题面规则内预测",
+      "review_result": "pass_with_scope"
+    },
+    "检验记录模板": {
+      "classification": "编者操作模板；不将填表等同于已掌握",
+      "novel_transfer": "要求每轮换未展示答案的具体输入，冻结验收规则，保存输入判别/输出判别/联结及实际结果，限定复测支持的对象范围",
+      "discriminative_test": "保存至少两个解释并逐项预测检查结果；预测同形时需新情境；最早失效环节不能证明唯一原因",
+      "answer_contamination_control": "见过题面/答案、提示、代理完成均单独标记；先保留原始预测再写修正；三种练习日志身份有正确判据",
+      "personal_mastery_claim": false,
+      "limitation": "知识范围与可重复测量的验收判据仍需学习者按具体目标填写；该模板的存在不证明个人泛化或就业能力",
+      "review_result": "pass_with_scope"
+    }
+  },
+  "issues": [],
+  "deferred": [],
+  "informational_notes": [],
+  "status": "pass",
+  "limits": [
+    "Link and structural checks do not establish independent word-for-word visual fidelity, source scientific validity, rendered math correctness, or native plugin acceptance.",
+    "Snapshot can change while root finishes delivery; rerun this script after final appendix and working-file cleanup."
+  ]
+}

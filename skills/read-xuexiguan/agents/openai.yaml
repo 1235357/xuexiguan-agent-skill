@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习观 · 全书原文与证据阅读"
+  short_description: "逐页保留《学习观》全书原文、插图和编者批注，支持可追溯阅读与学习诊断"
+  default_prompt: "使用 $read-xuexiguan 从全书原文与原页证据出发，解释我的问题并给出可验证的学习目标。"

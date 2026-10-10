@@ -1,0 +1,3559 @@
+{
+  "status": "applied-await-independent-verification",
+  "scope": [
+    "Excalidraw/全书目录.excalidraw.md",
+    "知识网络/全书关系总图.excalidraw.md",
+    "知识网络/模型靶图与诊断循环.excalidraw.md",
+    "知识网络/RAG证据诊断靶图.excalidraw.md"
+  ],
+  "files": [
+    {
+      "file": "Excalidraw/全书目录.excalidraw.md",
+      "absolutePath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Excalidraw\\全书目录.excalidraw.md",
+      "backupPath": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\正楷前原生图\\Excalidraw\\全书目录.excalidraw.md",
+      "beforeSHA256": "0c78c2857275fef6c304f24fb56399e59879e6ce3323b93075db200b6a7b4178",
+      "afterSHA256": "e331425fdfd80a58f0cf89c50f87c54386c48e8c725e68545a8e8f848553dbdd",
+      "beforeBytes": 44698,
+      "afterBytes": 43958,
+      "elements": 114,
+      "liveTextElements": 77,
+      "changes": [
+        {
+          "id": "Md2WFng0",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Md2WFng0",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Md2WFng0",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "SiOEualx",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "SiOEualx",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "SiOEualx",
+          "field": "width",
+          "before": 98.39013671875,
+          "after": 103.5
+        },
+        {
+          "id": "SiOEualx",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "zJf1ITDW",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "zJf1ITDW",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "zJf1ITDW",
+          "field": "width",
+          "before": 266.650390625,
+          "after": 350
+        },
+        {
+          "id": "zJf1ITDW",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "XTX1uLwX",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "XTX1uLwX",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "XTX1uLwX",
+          "field": "width",
+          "before": 108.63232421875,
+          "after": 102
+        },
+        {
+          "id": "XTX1uLwX",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "38anCYvJ",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "38anCYvJ",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "38anCYvJ",
+          "field": "width",
+          "before": 256.94580078125,
+          "after": 262.5
+        },
+        {
+          "id": "38anCYvJ",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "n5UvCUop",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "n5UvCUop",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "n5UvCUop",
+          "field": "width",
+          "before": 82.177734375,
+          "after": 76.5
+        },
+        {
+          "id": "n5UvCUop",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "VZfxTTnw",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "VZfxTTnw",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "VZfxTTnw",
+          "field": "width",
+          "before": 256.94580078125,
+          "after": 262.5
+        },
+        {
+          "id": "VZfxTTnw",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "G0hhUU2m",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "G0hhUU2m",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "G0hhUU2m",
+          "field": "width",
+          "before": 101.0869140625,
+          "after": 93.5
+        },
+        {
+          "id": "G0hhUU2m",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "LQkafhuI",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "LQkafhuI",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "LQkafhuI",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "LQkafhuI",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "8uZ462jP",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "8uZ462jP",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "8uZ462jP",
+          "field": "width",
+          "before": 232.38037109375,
+          "after": 238
+        },
+        {
+          "id": "8uZ462jP",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "3sJdafar",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "3sJdafar",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "3sJdafar",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "3sJdafar",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "ySeIEcOe",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ySeIEcOe",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ySeIEcOe",
+          "field": "width",
+          "before": 251.28955078125,
+          "after": 255
+        },
+        {
+          "id": "ySeIEcOe",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "0JvKp6ob",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "0JvKp6ob",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "0JvKp6ob",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "0JvKp6ob",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "VzY4PH3r",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "VzY4PH3r",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "VzY4PH3r",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "VzY4PH3r",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "54TzKhcQ",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "54TzKhcQ",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "54TzKhcQ",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "54TzKhcQ",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "uPDtvIGi",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "uPDtvIGi",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "uPDtvIGi",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "uPDtvIGi",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "ME29Hu7i",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ME29Hu7i",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ME29Hu7i",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "ME29Hu7i",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "Sot3I3Ez",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Sot3I3Ez",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Sot3I3Ez",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "Sot3I3Ez",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "HMsFDkfs",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "HMsFDkfs",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "HMsFDkfs",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "HMsFDkfs",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "W8x5yhs8",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "W8x5yhs8",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "W8x5yhs8",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "W8x5yhs8",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "prI1XnXn",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "prI1XnXn",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "prI1XnXn",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "prI1XnXn",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "3YuDWWBe",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "3YuDWWBe",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "3YuDWWBe",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "3YuDWWBe",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "VKLcHRRd",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "VKLcHRRd",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "VKLcHRRd",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "VKLcHRRd",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "xD1eAafC",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "xD1eAafC",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "xD1eAafC",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "xD1eAafC",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "xobqyvyK",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "xobqyvyK",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "xobqyvyK",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "xobqyvyK",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "2lZEwVMv",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "2lZEwVMv",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "2lZEwVMv",
+          "field": "width",
+          "before": 260.744140625,
+          "after": 263.5
+        },
+        {
+          "id": "2lZEwVMv",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "JTUFmXfs",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "JTUFmXfs",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "JTUFmXfs",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "JTUFmXfs",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "0iIZFzi3",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "0iIZFzi3",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "0iIZFzi3",
+          "field": "width",
+          "before": 270.19873046875,
+          "after": 272
+        },
+        {
+          "id": "0iIZFzi3",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "WDSMxvpo",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "WDSMxvpo",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "WDSMxvpo",
+          "field": "width",
+          "before": 200.9521484375,
+          "after": 200
+        },
+        {
+          "id": "WDSMxvpo",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "xSYJ7y3U",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "xSYJ7y3U",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "xSYJ7y3U",
+          "field": "width",
+          "before": 289.10791015625,
+          "after": 289
+        },
+        {
+          "id": "xSYJ7y3U",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "f1JquaIo",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "f1JquaIo",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "f1JquaIo",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "f1JquaIo",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "ZMhhNjUk",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ZMhhNjUk",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ZMhhNjUk",
+          "field": "width",
+          "before": 296.0390625,
+          "after": 297.5
+        },
+        {
+          "id": "ZMhhNjUk",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "WjrYVhGs",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "WjrYVhGs",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "WjrYVhGs",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "WjrYVhGs",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "QOHku9sj",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "QOHku9sj",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "QOHku9sj",
+          "field": "width",
+          "before": 293.515625,
+          "after": 297.5
+        },
+        {
+          "id": "QOHku9sj",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "qdiVYXog",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qdiVYXog",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qdiVYXog",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "qdiVYXog",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "PywxEiYH",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "PywxEiYH",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "PywxEiYH",
+          "field": "width",
+          "before": 297.30078125,
+          "after": 297.5
+        },
+        {
+          "id": "PywxEiYH",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "ggEp4nek",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ggEp4nek",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ggEp4nek",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "ggEp4nek",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "efnuqJ29",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "efnuqJ29",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "efnuqJ29",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "efnuqJ29",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "aYyzqTA2",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "aYyzqTA2",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "aYyzqTA2",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "aYyzqTA2",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "n7rJFipO",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "n7rJFipO",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "n7rJFipO",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "n7rJFipO",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "2ZaJ6VKs",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "2ZaJ6VKs",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "2ZaJ6VKs",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "2ZaJ6VKs",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "51xPmFfY",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "51xPmFfY",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "51xPmFfY",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "51xPmFfY",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "z5jtBI4C",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "z5jtBI4C",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "z5jtBI4C",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "z5jtBI4C",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "wWlcGnsW",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "wWlcGnsW",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "wWlcGnsW",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "wWlcGnsW",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "fRiev4RI",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "fRiev4RI",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "fRiev4RI",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "fRiev4RI",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "jnMucwMr",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "jnMucwMr",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "jnMucwMr",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "jnMucwMr",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "Tokz18UC",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Tokz18UC",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Tokz18UC",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "Tokz18UC",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "fpnn2Zk9",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "fpnn2Zk9",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "fpnn2Zk9",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "fpnn2Zk9",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "xezojCtr",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "xezojCtr",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "xezojCtr",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "xezojCtr",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "pYTNRx20",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "pYTNRx20",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "pYTNRx20",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "pYTNRx20",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "WSigb6FW",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "WSigb6FW",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "WSigb6FW",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "WSigb6FW",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "jtJYf6IY",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "jtJYf6IY",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "jtJYf6IY",
+          "field": "width",
+          "before": 297.30078125,
+          "after": 297.5
+        },
+        {
+          "id": "jtJYf6IY",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "RhklvODE",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "RhklvODE",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "RhklvODE",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "RhklvODE",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "h8ejjljz",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "h8ejjljz",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "h8ejjljz",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "h8ejjljz",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "M2ISClND",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "M2ISClND",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "M2ISClND",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "M2ISClND",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "gPhZMbTH",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "gPhZMbTH",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "gPhZMbTH",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "gPhZMbTH",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "qld6LhyP",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qld6LhyP",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qld6LhyP",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "qld6LhyP",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "psNHkb3T",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "psNHkb3T",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "psNHkb3T",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "psNHkb3T",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "AbTP2zXK",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "AbTP2zXK",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "AbTP2zXK",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "AbTP2zXK",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "GrDK6Dyx",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "GrDK6Dyx",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "GrDK6Dyx",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "GrDK6Dyx",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "OZwpPlMd",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "OZwpPlMd",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "OZwpPlMd",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "OZwpPlMd",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "VK7slk0I",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "VK7slk0I",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "VK7slk0I",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "VK7slk0I",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "vsSmiPjI",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "vsSmiPjI",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "vsSmiPjI",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "vsSmiPjI",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "VUvPlxQA",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "VUvPlxQA",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "VUvPlxQA",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "VUvPlxQA",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "MVZGYJB8",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "MVZGYJB8",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "MVZGYJB8",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "MVZGYJB8",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "6itcfJFN",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "6itcfJFN",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "6itcfJFN",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "6itcfJFN",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "XQAb4YfM",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "XQAb4YfM",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "XQAb4YfM",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "XQAb4YfM",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "GOcEeFxL",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "GOcEeFxL",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "GOcEeFxL",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "GOcEeFxL",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "veONytkJ",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "veONytkJ",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "veONytkJ",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "veONytkJ",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "nD6ll1zH",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "nD6ll1zH",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "nD6ll1zH",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "nD6ll1zH",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "cEsDuSxy",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "cEsDuSxy",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "cEsDuSxy",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "cEsDuSxy",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "Q6N6RmI8",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Q6N6RmI8",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Q6N6RmI8",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "Q6N6RmI8",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "27ccOot5",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "27ccOot5",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "27ccOot5",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "27ccOot5",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "5Sb4H8ce",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "5Sb4H8ce",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "5Sb4H8ce",
+          "field": "width",
+          "before": 297.30078125,
+          "after": 297.5
+        },
+        {
+          "id": "5Sb4H8ce",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "WKeOmLJ9",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "WKeOmLJ9",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "WKeOmLJ9",
+          "field": "width",
+          "before": 202.8076171875,
+          "after": 200
+        },
+        {
+          "id": "WKeOmLJ9",
+          "field": "height",
+          "before": 28.749999999999996,
+          "after": 25
+        },
+        {
+          "id": "BN0UW55C",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "BN0UW55C",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "BN0UW55C",
+          "field": "width",
+          "before": 298.5625,
+          "after": 297.5
+        },
+        {
+          "id": "BN0UW55C",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "qr15dbkP",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qr15dbkP",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qr15dbkP",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        }
+      ],
+      "codeBodyOnly": true,
+      "sceneNonWhitelistedFieldsPreserved": true
+    },
+    {
+      "file": "知识网络/全书关系总图.excalidraw.md",
+      "absolutePath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\全书关系总图.excalidraw.md",
+      "backupPath": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\正楷前原生图\\知识网络\\全书关系总图.excalidraw.md",
+      "beforeSHA256": "e3376a17bad0b1044d9eb5c8df10d6e3e0be795313f07f7c43b9b0477a5e0296",
+      "afterSHA256": "38d3cddc7cd4981533d9888137622d71fa3cc188726db25a2786e267f2c8ec6a",
+      "beforeBytes": 19953,
+      "afterBytes": 19677,
+      "elements": 34,
+      "liveTextElements": 22,
+      "changes": [
+        {
+          "id": "19w8xpF8",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "19w8xpF8",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "19w8xpF8",
+          "field": "height",
+          "before": 39.099999999999994,
+          "after": 34
+        },
+        {
+          "id": "BGvU7qiA",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "BGvU7qiA",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "BGvU7qiA",
+          "field": "width",
+          "before": 477.79296875,
+          "after": 520
+        },
+        {
+          "id": "BGvU7qiA",
+          "field": "height",
+          "before": 23,
+          "after": 20
+        },
+        {
+          "id": "yDhqrKFZ",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "yDhqrKFZ",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "yDhqrKFZ",
+          "field": "width",
+          "before": 284.99560546875,
+          "after": 310.5
+        },
+        {
+          "id": "yDhqrKFZ",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "IZLkvo2O",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "IZLkvo2O",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "IZLkvo2O",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "4VTc4Q9n",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "4VTc4Q9n",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "4VTc4Q9n",
+          "field": "width",
+          "before": 343.787109375,
+          "after": 368
+        },
+        {
+          "id": "4VTc4Q9n",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "Gcda3tkN",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Gcda3tkN",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Gcda3tkN",
+          "field": "width",
+          "before": 311.11328125,
+          "after": 320
+        },
+        {
+          "id": "Gcda3tkN",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "FMvPqHcW",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "FMvPqHcW",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "FMvPqHcW",
+          "field": "width",
+          "before": 333.57861328125,
+          "after": 356.5
+        },
+        {
+          "id": "FMvPqHcW",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "IFPDu3ps",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "IFPDu3ps",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "IFPDu3ps",
+          "field": "width",
+          "before": 291.11328125,
+          "after": 300
+        },
+        {
+          "id": "IFPDu3ps",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "A3cZR6fs",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "A3cZR6fs",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "A3cZR6fs",
+          "field": "width",
+          "before": 264.57861328125,
+          "after": 287.5
+        },
+        {
+          "id": "A3cZR6fs",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "1AaX2ier",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "1AaX2ier",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "1AaX2ier",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "Jq2cDjJo",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Jq2cDjJo",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Jq2cDjJo",
+          "field": "width",
+          "before": 333.57861328125,
+          "after": 356.5
+        },
+        {
+          "id": "Jq2cDjJo",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "SvHjyU3y",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "SvHjyU3y",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "SvHjyU3y",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "4t3wTaHu",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "4t3wTaHu",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "4t3wTaHu",
+          "field": "width",
+          "before": 333.57861328125,
+          "after": 356.5
+        },
+        {
+          "id": "4t3wTaHu",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "875RnCzq",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "875RnCzq",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "875RnCzq",
+          "field": "width",
+          "before": 324.453125,
+          "after": 360
+        },
+        {
+          "id": "875RnCzq",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "6ROAfzVU",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "6ROAfzVU",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "6ROAfzVU",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "8ntCVUH0",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "8ntCVUH0",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "8ntCVUH0",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "47Qrn6By",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "47Qrn6By",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "47Qrn6By",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "j9b6e4JN",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "j9b6e4JN",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "j9b6e4JN",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "zgX4biKi",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "zgX4biKi",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "zgX4biKi",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "MJjdQtz7",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "MJjdQtz7",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "MJjdQtz7",
+          "field": "width",
+          "before": 179.4462890625,
+          "after": 187
+        },
+        {
+          "id": "MJjdQtz7",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "MJjdQtz7",
+          "field": "x",
+          "before": 1120.27685546875,
+          "after": 1230
+        },
+        {
+          "id": "x56YYGLb",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "x56YYGLb",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "x56YYGLb",
+          "field": "width",
+          "before": 498.2490234375,
+          "after": 513
+        },
+        {
+          "id": "x56YYGLb",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        },
+        {
+          "id": "X830Dc8f",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "X830Dc8f",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "X830Dc8f",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        }
+      ],
+      "codeBodyOnly": true,
+      "sceneNonWhitelistedFieldsPreserved": true
+    },
+    {
+      "file": "知识网络/模型靶图与诊断循环.excalidraw.md",
+      "absolutePath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\模型靶图与诊断循环.excalidraw.md",
+      "backupPath": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\正楷前原生图\\知识网络\\模型靶图与诊断循环.excalidraw.md",
+      "beforeSHA256": "79e76f84ebdca3eb5fd2e7ecbf3195955960cc1719c3920fe823bcf631f0a7f5",
+      "afterSHA256": "52fbe500875a92710519e439daed1ce495bea7288e06c0be8455c4ff06ac5d90",
+      "beforeBytes": 23452,
+      "afterBytes": 23214,
+      "elements": 45,
+      "liveTextElements": 27,
+      "changes": [
+        {
+          "id": "U0sGJkcF",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "U0sGJkcF",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "U0sGJkcF",
+          "field": "width",
+          "before": 464.64453125,
+          "after": 510
+        },
+        {
+          "id": "U0sGJkcF",
+          "field": "height",
+          "before": 39.099999999999994,
+          "after": 34
+        },
+        {
+          "id": "0XLxHDCQ",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "0XLxHDCQ",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "0XLxHDCQ",
+          "field": "width",
+          "before": 764.638671875,
+          "after": 770
+        },
+        {
+          "id": "0XLxHDCQ",
+          "field": "height",
+          "before": 23,
+          "after": 20
+        },
+        {
+          "id": "1kEdiAIY",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "1kEdiAIY",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "1kEdiAIY",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "YK1HfsAI",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "YK1HfsAI",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "YK1HfsAI",
+          "field": "width",
+          "before": 243.33984375,
+          "after": 240
+        },
+        {
+          "id": "YK1HfsAI",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "fdggxUpG",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "fdggxUpG",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "fdggxUpG",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "ykieFqOb",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ykieFqOb",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ykieFqOb",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "gFwopiYr",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "gFwopiYr",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "gFwopiYr",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "AMtHthPz",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "AMtHthPz",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "AMtHthPz",
+          "field": "width",
+          "before": 233.33984375,
+          "after": 230
+        },
+        {
+          "id": "AMtHthPz",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "QwyEygDU",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "QwyEygDU",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "QwyEygDU",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "vHcUAAHq",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "vHcUAAHq",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "vHcUAAHq",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "AGl5sRME",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "AGl5sRME",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "AGl5sRME",
+          "field": "width",
+          "before": 111.181640625,
+          "after": 115
+        },
+        {
+          "id": "AGl5sRME",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "E6WdV20o",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "E6WdV20o",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "E6WdV20o",
+          "field": "width",
+          "before": 146.6796875,
+          "after": 140
+        },
+        {
+          "id": "E6WdV20o",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "XieSpB1N",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "XieSpB1N",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "XieSpB1N",
+          "field": "width",
+          "before": 111.181640625,
+          "after": 115
+        },
+        {
+          "id": "XieSpB1N",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "jbpF6tgT",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "jbpF6tgT",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "jbpF6tgT",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "4NauWL3c",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "4NauWL3c",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "4NauWL3c",
+          "field": "width",
+          "before": 111.181640625,
+          "after": 115
+        },
+        {
+          "id": "4NauWL3c",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "ZmbRdjtk",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ZmbRdjtk",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ZmbRdjtk",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "5HMsHldu",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "5HMsHldu",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "5HMsHldu",
+          "field": "width",
+          "before": 111.181640625,
+          "after": 115
+        },
+        {
+          "id": "5HMsHldu",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "KrMz4pvx",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "KrMz4pvx",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "KrMz4pvx",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "305BbM6O",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "305BbM6O",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "305BbM6O",
+          "field": "width",
+          "before": 111.181640625,
+          "after": 115
+        },
+        {
+          "id": "305BbM6O",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "hTdkKQym",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "hTdkKQym",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "hTdkKQym",
+          "field": "height",
+          "before": 46,
+          "after": 40
+        },
+        {
+          "id": "hUzQYs6g",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "hUzQYs6g",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "hUzQYs6g",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "rBvjcyOR",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "rBvjcyOR",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "rBvjcyOR",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "4POqIf6r",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "4POqIf6r",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "4POqIf6r",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "4POqIf6r",
+          "field": "x",
+          "before": 574,
+          "after": 662
+        },
+        {
+          "id": "AddbRP2J",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "AddbRP2J",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "AddbRP2J",
+          "field": "width",
+          "before": 145.4462890625,
+          "after": 153
+        },
+        {
+          "id": "AddbRP2J",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "5OF2FKXh",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "5OF2FKXh",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "5OF2FKXh",
+          "field": "width",
+          "before": 145.4462890625,
+          "after": 153
+        },
+        {
+          "id": "5OF2FKXh",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "LVKI1WH3",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "LVKI1WH3",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "LVKI1WH3",
+          "field": "width",
+          "before": 767.39404296875,
+          "after": 750.5
+        },
+        {
+          "id": "LVKI1WH3",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        },
+        {
+          "id": "oeBv2TI8",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "oeBv2TI8",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "oeBv2TI8",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        }
+      ],
+      "codeBodyOnly": true,
+      "sceneNonWhitelistedFieldsPreserved": true
+    },
+    {
+      "file": "知识网络/RAG证据诊断靶图.excalidraw.md",
+      "absolutePath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\RAG证据诊断靶图.excalidraw.md",
+      "backupPath": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\正楷前原生图\\知识网络\\RAG证据诊断靶图.excalidraw.md",
+      "beforeSHA256": "608b0d8c7f3a6ca82d086e61a11226330b71eea5f98525d45ef8b8c57c0d600c",
+      "afterSHA256": "1e3e5aba59de279ae319f5fdbf5ebd115e660ae2538a06b0c783b32dfc1921ba",
+      "beforeBytes": 23852,
+      "afterBytes": 23738,
+      "elements": 44,
+      "liveTextElements": 28,
+      "changes": [
+        {
+          "id": "D6xi1mEB",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "D6xi1mEB",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "D6xi1mEB",
+          "field": "width",
+          "before": 515.677734375,
+          "after": 493
+        },
+        {
+          "id": "D6xi1mEB",
+          "field": "height",
+          "before": 39.099999999999994,
+          "after": 34
+        },
+        {
+          "id": "CrkL96IK",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "CrkL96IK",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "CrkL96IK",
+          "field": "width",
+          "before": 637.7734375,
+          "after": 660
+        },
+        {
+          "id": "CrkL96IK",
+          "field": "height",
+          "before": 23,
+          "after": 20
+        },
+        {
+          "id": "nSL5IFc5",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "nSL5IFc5",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "nSL5IFc5",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "8gvWzKfy",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "8gvWzKfy",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "8gvWzKfy",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "yiPEsete",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "yiPEsete",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "yiPEsete",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "wRz6It5M",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "wRz6It5M",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "wRz6It5M",
+          "field": "height",
+          "before": 69,
+          "after": 60
+        },
+        {
+          "id": "4BCh2MO4",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "4BCh2MO4",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "4BCh2MO4",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "AMaYbdc2",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "AMaYbdc2",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "AMaYbdc2",
+          "field": "height",
+          "before": 69,
+          "after": 60
+        },
+        {
+          "id": "ydNLeUc1",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ydNLeUc1",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ydNLeUc1",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "qr4F5e3w",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qr4F5e3w",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qr4F5e3w",
+          "field": "height",
+          "before": 69,
+          "after": 60
+        },
+        {
+          "id": "KSJGdaz5",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "KSJGdaz5",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "KSJGdaz5",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "dBX7oOAM",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "dBX7oOAM",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "dBX7oOAM",
+          "field": "height",
+          "before": 115,
+          "after": 100
+        },
+        {
+          "id": "ZELGgWAh",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ZELGgWAh",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ZELGgWAh",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "Gj74P1Vp",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Gj74P1Vp",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Gj74P1Vp",
+          "field": "width",
+          "before": 504.453125,
+          "after": 510
+        },
+        {
+          "id": "Gj74P1Vp",
+          "field": "height",
+          "before": 115,
+          "after": 100
+        },
+        {
+          "id": "IFzoZgia",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "IFzoZgia",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "IFzoZgia",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "pOCT9VGm",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "pOCT9VGm",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "pOCT9VGm",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "Y0GLT7pa",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Y0GLT7pa",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Y0GLT7pa",
+          "field": "height",
+          "before": 26.45,
+          "after": 23
+        },
+        {
+          "id": "ZTmI7b0I",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ZTmI7b0I",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ZTmI7b0I",
+          "field": "width",
+          "before": 431.11328125,
+          "after": 440
+        },
+        {
+          "id": "ZTmI7b0I",
+          "field": "height",
+          "before": 92,
+          "after": 80
+        },
+        {
+          "id": "tf0IIEaH",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "tf0IIEaH",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "tf0IIEaH",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "y4ao2eI2",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "y4ao2eI2",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "y4ao2eI2",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "6LuNuS2m",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "6LuNuS2m",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "6LuNuS2m",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "Ab4hhgay",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Ab4hhgay",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Ab4hhgay",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "ZyyqS5pt",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "ZyyqS5pt",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "ZyyqS5pt",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "ZyyqS5pt",
+          "field": "x",
+          "before": 274,
+          "after": 345
+        },
+        {
+          "id": "Dj3gbBTS",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Dj3gbBTS",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Dj3gbBTS",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "Dj3gbBTS",
+          "field": "x",
+          "before": 1064,
+          "after": 1135
+        },
+        {
+          "id": "Z15oYKq9",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "Z15oYKq9",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "Z15oYKq9",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "xzQeuSlT",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "xzQeuSlT",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "xzQeuSlT",
+          "field": "height",
+          "before": 19.549999999999997,
+          "after": 17
+        },
+        {
+          "id": "qkP0G9by",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qkP0G9by",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qkP0G9by",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        },
+        {
+          "id": "qEH1QK2C",
+          "field": "fontFamily",
+          "before": 2,
+          "after": 4
+        },
+        {
+          "id": "qEH1QK2C",
+          "field": "lineHeight",
+          "before": 1.15,
+          "after": 1
+        },
+        {
+          "id": "qEH1QK2C",
+          "field": "height",
+          "before": 21.849999999999998,
+          "after": 19
+        },
+        {
+          "id": "Um03occN",
+          "field": "points",
+          "before": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              -435,
+              85
+            ],
+            [
+              -435,
+              -395
+            ],
+            [
+              -790,
+              -395
+            ],
+            [
+              -790,
+              -420
+            ]
+          ],
+          "after": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              -1175,
+              85
+            ],
+            [
+              -1175,
+              -408
+            ],
+            [
+              -790,
+              -408
+            ],
+            [
+              -790,
+              -420
+            ]
+          ]
+        },
+        {
+          "id": "Um03occN",
+          "field": "width",
+          "before": 790,
+          "after": 1175
+        }
+      ],
+      "codeBodyOnly": true,
+      "sceneNonWhitelistedFieldsPreserved": true
+    }
+  ],
+  "fonts": {
+    "fontFamily": 4,
+    "lineHeight": 1
+  },
+  "nativeRenderingVerified": false,
+  "otherFormalPathsWritten": false
+}

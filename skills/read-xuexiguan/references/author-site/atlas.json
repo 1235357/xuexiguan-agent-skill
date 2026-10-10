@@ -1,0 +1,7297 @@
+{
+  "concepts": [
+    {
+      "id": "c001",
+      "name": "情况",
+      "definitions": [
+        {
+          "chapter": 1,
+          "text": "一件事的前兆加后继。",
+          "kind": "原文定义",
+          "paragraph": 7
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        1
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        5,
+        16,
+        21,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c002",
+      "name": "现象/对象",
+      "definitions": [
+        {
+          "chapter": 1,
+          "text": "前兆和后继的统称。",
+          "kind": "原文定义",
+          "paragraph": 8
+        },
+        {
+          "chapter": 5,
+          "text": "对象层中的元素。",
+          "kind": "原文定义",
+          "paragraph": 79
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        1,
+        5
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        25,
+        26,
+        30,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "c003",
+      "name": "经验",
+      "definitions": [
+        {
+          "chapter": 1,
+          "text": "已经历的情况。",
+          "kind": "原文定义",
+          "paragraph": 9
+        },
+        {
+          "chapter": 17,
+          "text": "（反映现实的）输入常量到输出常量的对应。",
+          "kind": "原文定义",
+          "paragraph": 301
+        },
+        {
+          "chapter": 26,
+          "text": "已明确信息推测任务但未必要体现规律的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 454
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        1,
+        17,
+        26
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        16,
+        17,
+        18,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "c004",
+      "name": "经验预测",
+      "definitions": [
+        {
+          "chapter": 1,
+          "text": "先记忆经验，当遇到相同前兆时，通过回忆后继，来预测的方式。",
+          "kind": "原文定义",
+          "paragraph": 10
+        },
+        {
+          "chapter": 5,
+          "text": "对象层自身的预测。",
+          "kind": "原文定义",
+          "paragraph": 81
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        1,
+        5
+      ],
+      "mentions": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c005",
+      "name": "物质世界",
+      "definitions": [
+        {
+          "chapter": 1,
+          "text": "未经大脑处理的自然现象的集合。",
+          "kind": "原文定义",
+          "paragraph": 11
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        1
+      ],
+      "mentions": [
+        1,
+        4,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "c006",
+      "name": "类化应对",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "对一类情况采取的统一应对方法。",
+          "kind": "原文定义",
+          "paragraph": 21
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2
+      ]
+    },
+    {
+      "id": "c007",
+      "name": "万能判别法",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "判断任意现象属于哪个类别的通用判别方法。",
+          "kind": "原文定义",
+          "paragraph": 22
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2
+      ]
+    },
+    {
+      "id": "c008",
+      "name": "类化",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "对现象群进行类别划分的过程。",
+          "kind": "原文定义",
+          "paragraph": 23
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        4,
+        9,
+        14,
+        17,
+        23,
+        33
+      ]
+    },
+    {
+      "id": "c009",
+      "name": "抽象",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "提取一群现象的共有属性的过程。",
+          "kind": "原文定义",
+          "paragraph": 24
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        5,
+        17,
+        26,
+        27,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c010",
+      "name": "共有属性",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "一群特定现象都共有的一组属性。",
+          "kind": "原文定义",
+          "paragraph": 25
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        32
+      ]
+    },
+    {
+      "id": "c011",
+      "name": "类化vs抽象",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "产物是概念vs产物是共有属性。",
+          "kind": "原文辨析",
+          "paragraph": 26
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2
+      ]
+    },
+    {
+      "id": "c012",
+      "name": "概念",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "代表一群特定现象的类别。",
+          "kind": "原文定义",
+          "paragraph": 27
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c013",
+      "name": "正概念",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "对一群现象类化时必出两个概念中的一个。",
+          "kind": "原文定义",
+          "paragraph": 28
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        18,
+        32
+      ]
+    },
+    {
+      "id": "c014",
+      "name": "负概念",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "对一群现象类化时必出两个概念中的另一个。",
+          "kind": "原文定义",
+          "paragraph": 29
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        18,
+        32
+      ]
+    },
+    {
+      "id": "c015",
+      "name": "判别模型",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "万能判别法的正式称呼。",
+          "kind": "原文定义",
+          "paragraph": 30
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        14,
+        18,
+        19,
+        20,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c016",
+      "name": "判别",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "运用判别模型对一个现象进行归类的行为。",
+          "kind": "原文定义",
+          "paragraph": 31
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        14,
+        16,
+        18,
+        19,
+        20,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c017",
+      "name": "概念的外延",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "一个概念所代表的现象群的整体。",
+          "kind": "原文定义",
+          "paragraph": 32
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        18,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c018",
+      "name": "概念的内涵",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "概念所代表的所有现象的共有属性。",
+          "kind": "原文定义",
+          "paragraph": 33
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        28
+      ]
+    },
+    {
+      "id": "c019",
+      "name": "具象层",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "类化前所有现象组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 34
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2
+      ]
+    },
+    {
+      "id": "c020",
+      "name": "抽象层",
+      "definitions": [
+        {
+          "chapter": 2,
+          "text": "类化后所有概念组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 35
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        2
+      ],
+      "mentions": [
+        2,
+        5,
+        26,
+        34
+      ]
+    },
+    {
+      "id": "c021",
+      "name": "模型预测",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "利用模型的泛化能力来实现的预测。",
+          "kind": "原文定义",
+          "paragraph": 44
+        },
+        {
+          "chapter": 5,
+          "text": "上层指导对象层的预测。",
+          "kind": "原文定义",
+          "paragraph": 82
+        }
+      ],
+      "stages": [
+        0,
+        4,
+        2
+      ],
+      "chapters": [
+        3,
+        5
+      ],
+      "mentions": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "c022",
+      "name": "模型",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "以虚构类别（概念）代替和模拟实际现象的结构。",
+          "kind": "原文定义",
+          "paragraph": 45
+        },
+        {
+          "chapter": 27,
+          "text": "可反映现实的下上两层结构。",
+          "kind": "原文定义",
+          "paragraph": 466
+        }
+      ],
+      "stages": [
+        0,
+        4,
+        3
+      ],
+      "chapters": [
+        3,
+        27
+      ],
+      "mentions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c023",
+      "name": "模型的压缩能力",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "模型适用于已见情况的能力。",
+          "kind": "原文定义",
+          "paragraph": 46
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3
+      ],
+      "mentions": [
+        3
+      ]
+    },
+    {
+      "id": "c024",
+      "name": "模型的泛化能力",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "模型适用于未见情况的能力。",
+          "kind": "原文定义",
+          "paragraph": 47
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3
+      ],
+      "mentions": [
+        3,
+        34
+      ]
+    },
+    {
+      "id": "c025",
+      "name": "知识",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "普适能力足够强的模型。",
+          "kind": "原文定义",
+          "paragraph": 48
+        },
+        {
+          "chapter": 17,
+          "text": "（反映现实的）输入变量到输出变量的映射关系。",
+          "kind": "原文定义",
+          "paragraph": 302
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3,
+        17
+      ],
+      "mentions": [
+        3,
+        8,
+        12,
+        16,
+        17,
+        18,
+        20,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c026",
+      "name": "信息",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "不表达普遍性的单一情况或现象。",
+          "kind": "原文定义",
+          "paragraph": 49
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3
+      ],
+      "mentions": [
+        3,
+        17,
+        21,
+        26,
+        31,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c027",
+      "name": "记忆",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "塑造重现已见情况的能力的行为。",
+          "kind": "原文定义",
+          "paragraph": 50
+        },
+        {
+          "chapter": 21,
+          "text": "塑造重现已见情况的能力的行为。",
+          "kind": "原文定义",
+          "paragraph": 364
+        }
+      ],
+      "stages": [
+        0,
+        4,
+        1
+      ],
+      "chapters": [
+        3,
+        21
+      ],
+      "mentions": [
+        1,
+        3,
+        7,
+        8,
+        13,
+        16,
+        21,
+        26,
+        29,
+        31,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c028",
+      "name": "学习",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "塑造泛化未见情况的能力的行为。",
+          "kind": "原文定义",
+          "paragraph": 51
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3
+      ],
+      "mentions": [
+        2,
+        3,
+        9,
+        10,
+        15,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c029",
+      "name": "渐构",
+      "definitions": [
+        {
+          "chapter": 3,
+          "text": "学习的别名——迭代建构可泛化模型的行为。",
+          "kind": "原文定义",
+          "paragraph": 52
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        3
+      ],
+      "mentions": [
+        3,
+        7,
+        8,
+        14,
+        16,
+        19,
+        21,
+        22,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c030",
+      "name": "类对象化",
+      "definitions": [
+        {
+          "chapter": 4,
+          "text": "将类化得到的概念视为对象进行类化的行为。",
+          "kind": "原文定义",
+          "paragraph": 64
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        4
+      ],
+      "mentions": [
+        4
+      ]
+    },
+    {
+      "id": "c031",
+      "name": "概念金字塔",
+      "definitions": [
+        {
+          "chapter": 4,
+          "text": "不断类对象化后得到的多层级认知结构。",
+          "kind": "原文定义",
+          "paragraph": 65
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        4
+      ],
+      "mentions": [
+        4
+      ]
+    },
+    {
+      "id": "c032",
+      "name": "绝对层级",
+      "definitions": [
+        {
+          "chapter": 4,
+          "text": "以物质世界为第一层，向上累计的层数。",
+          "kind": "原文定义",
+          "paragraph": 66
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        4
+      ],
+      "mentions": [
+        4
+      ]
+    },
+    {
+      "id": "c033",
+      "name": "相对层级",
+      "definitions": [
+        {
+          "chapter": 4,
+          "text": "以相对最具象的一层为第一层，向上累计的层数。",
+          "kind": "原文定义",
+          "paragraph": 67
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        4
+      ],
+      "mentions": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c034",
+      "name": "对象层",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "相对层级中的第一层。",
+          "kind": "原文定义",
+          "paragraph": 78
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        5,
+        26
+      ]
+    },
+    {
+      "id": "c035",
+      "name": "概念/范畴",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "比对象更抽象的元素。",
+          "kind": "原文定义",
+          "paragraph": 80
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c036",
+      "name": "下上结构",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "模型预测的两个抽象层面形成的结构。",
+          "kind": "原文定义",
+          "paragraph": 83
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        5
+      ]
+    },
+    {
+      "id": "c037",
+      "name": "构造阶段",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "构造可泛化模型的阶段。",
+          "kind": "原文定义",
+          "paragraph": 84
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        5
+      ]
+    },
+    {
+      "id": "c038",
+      "name": "应用阶段",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "应用可泛化模型的阶段。",
+          "kind": "原文定义",
+          "paragraph": 85
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        5
+      ]
+    },
+    {
+      "id": "c039",
+      "name": "共象层",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "下上结构中用于指导对象层的上层。",
+          "kind": "原文定义",
+          "paragraph": 86
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        5,
+        26
+      ]
+    },
+    {
+      "id": "c040",
+      "name": "已见情况",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "对象层中已见的情况。",
+          "kind": "原文定义",
+          "paragraph": 87
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        3,
+        5,
+        16,
+        21,
+        34
+      ]
+    },
+    {
+      "id": "c041",
+      "name": "未见情况",
+      "definitions": [
+        {
+          "chapter": 5,
+          "text": "对象层中未见得情况。",
+          "kind": "原文定义",
+          "paragraph": 88
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        5
+      ],
+      "mentions": [
+        1,
+        2,
+        3,
+        5,
+        21,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c042",
+      "name": "概念世界",
+      "definitions": [
+        {
+          "chapter": 6,
+          "text": "一个人脑中所有概念构成的集合。",
+          "kind": "原文定义",
+          "paragraph": 102
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        4
+      ],
+      "chapters": [
+        6
+      ],
+      "mentions": [
+        6,
+        13
+      ]
+    },
+    {
+      "id": "c043",
+      "name": "物质",
+      "definitions": [
+        {
+          "chapter": 6,
+          "text": "无法被言说的原始自然现象。",
+          "kind": "原文定义",
+          "paragraph": 103
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        4
+      ],
+      "chapters": [
+        6
+      ],
+      "mentions": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "c044",
+      "name": "概念遮蔽",
+      "definitions": [
+        {
+          "chapter": 6,
+          "text": "在某个预测中，因对现象的不当归类，导致关键属性被剔除。",
+          "kind": "原文定义",
+          "paragraph": 104
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        4
+      ],
+      "chapters": [
+        6
+      ],
+      "mentions": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "c045",
+      "name": "大类概念",
+      "definitions": [
+        {
+          "chapter": 6,
+          "text": "外延相对较大的概念。",
+          "kind": "原文定义",
+          "paragraph": 105
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        4
+      ],
+      "chapters": [
+        6
+      ],
+      "mentions": [
+        6
+      ]
+    },
+    {
+      "id": "c046",
+      "name": "小类概念",
+      "definitions": [
+        {
+          "chapter": 6,
+          "text": "外延相对较小的概念。",
+          "kind": "原文定义",
+          "paragraph": 106
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        4
+      ],
+      "chapters": [
+        6
+      ],
+      "mentions": [
+        6
+      ]
+    },
+    {
+      "id": "c047",
+      "name": "记忆编码",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "用对现象的归类，来记忆原始现象的行为。",
+          "kind": "原文定义",
+          "paragraph": 119
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c048",
+      "name": "感觉",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "器官的加工阶段。",
+          "kind": "原文定义",
+          "paragraph": 120
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        10,
+        24,
+        34
+      ]
+    },
+    {
+      "id": "c049",
+      "name": "感知",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "在感觉基础上进一步加工的阶段。",
+          "kind": "原文定义",
+          "paragraph": 121
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        6,
+        7,
+        12,
+        34
+      ]
+    },
+    {
+      "id": "c050",
+      "name": "认知",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "在感知基础上进一步加工的阶段。",
+          "kind": "原文定义",
+          "paragraph": 122
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        4,
+        7,
+        13,
+        15,
+        21,
+        29,
+        34
+      ]
+    },
+    {
+      "id": "c051",
+      "name": "自主处理",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "不能被意识和控制的大脑处理过程。",
+          "kind": "原文定义",
+          "paragraph": 123
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "c052",
+      "name": "意识处理",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "能被意识和控制的大脑处理过程。",
+          "kind": "原文定义",
+          "paragraph": 124
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "c053",
+      "name": "自主编码",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "不能被意识和控制的编码。",
+          "kind": "原文定义",
+          "paragraph": 125
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "c054",
+      "name": "意识编码",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "能被意识和控制的编码。",
+          "kind": "原文定义",
+          "paragraph": 126
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c055",
+      "name": "内隐记忆",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "不能被意识和控制的记忆。",
+          "kind": "原文定义",
+          "paragraph": 127
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c056",
+      "name": "外显记忆",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "能被意识和控制的记忆。",
+          "kind": "原文定义",
+          "paragraph": 128
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c057",
+      "name": "内隐模型",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "不能被意识和控制的模型。",
+          "kind": "原文定义",
+          "paragraph": 129
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        33
+      ]
+    },
+    {
+      "id": "c058",
+      "name": "外显模型",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "能被意识和控制的模型。",
+          "kind": "原文定义",
+          "paragraph": 130
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7,
+        33
+      ]
+    },
+    {
+      "id": "c059",
+      "name": "概念vs记忆vs表征",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "用于区别现象vs用于重现现象vs用于代替现象",
+          "kind": "原文辨析",
+          "paragraph": 131
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c060",
+      "name": "模型vs概念/记忆/表征",
+      "definitions": [
+        {
+          "chapter": 7,
+          "text": "关系vs状态。",
+          "kind": "原文辨析",
+          "paragraph": 132
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        7
+      ],
+      "mentions": [
+        7
+      ]
+    },
+    {
+      "id": "c061",
+      "name": "自主化/内隐化",
+      "definitions": [
+        {
+          "chapter": 8,
+          "text": "从只能意识处理到可以自主处理的转变。",
+          "kind": "原文定义",
+          "paragraph": 141
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        8
+      ],
+      "mentions": [
+        8
+      ]
+    },
+    {
+      "id": "c062",
+      "name": "知识的诅咒",
+      "definitions": [
+        {
+          "chapter": 8,
+          "text": "因内隐化而意识不到自己的编码有异于他人的编码。",
+          "kind": "原文定义",
+          "paragraph": 142
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        8
+      ],
+      "mentions": [
+        8
+      ]
+    },
+    {
+      "id": "c063",
+      "name": "现象还原/编码回撤",
+      "definitions": [
+        {
+          "chapter": 8,
+          "text": "将编码后的概念还原到编码前的原现象。",
+          "kind": "原文定义",
+          "paragraph": 143
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        8
+      ],
+      "mentions": [
+        8
+      ]
+    },
+    {
+      "id": "c064",
+      "name": "重新归类/编码转换",
+      "definitions": [
+        {
+          "chapter": 8,
+          "text": "对还原后的现象重新进行编码。",
+          "kind": "原文定义",
+          "paragraph": 144
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        8
+      ],
+      "mentions": [
+        8
+      ]
+    },
+    {
+      "id": "c065",
+      "name": "组块化",
+      "definitions": [
+        {
+          "chapter": 8,
+          "text": "通过有意优化编码，降低编码所需的概念数量，减少工作记忆所需。",
+          "kind": "原文定义",
+          "paragraph": 145
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        8
+      ],
+      "mentions": [
+        8
+      ]
+    },
+    {
+      "id": "c066",
+      "name": "类固有观",
+      "definitions": [
+        {
+          "chapter": 9,
+          "text": "物质世界中存在天然固有的类别，科学地创造概念就是去发现它们。",
+          "kind": "原文定义",
+          "paragraph": 160
+        }
+      ],
+      "stages": [
+        0,
+        1
+      ],
+      "chapters": [
+        9
+      ],
+      "mentions": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "c067",
+      "name": "借真袒权",
+      "definitions": [
+        {
+          "chapter": 9,
+          "text": "类固有观者以维护“大自然/上帝/真理”为名，对权威的偏袒。",
+          "kind": "原文定义",
+          "paragraph": 161
+        }
+      ],
+      "stages": [
+        0,
+        1
+      ],
+      "chapters": [
+        9
+      ],
+      "mentions": [
+        9
+      ]
+    },
+    {
+      "id": "c068",
+      "name": "关系囊括性",
+      "definitions": [
+        {
+          "chapter": 10,
+          "text": "“概念间关系能囊括其代表的所有对象间关系”的特性。",
+          "kind": "原文定义",
+          "paragraph": 176
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        10
+      ],
+      "mentions": [
+        10
+      ]
+    },
+    {
+      "id": "c069",
+      "name": "类别固有性",
+      "definitions": [
+        {
+          "chapter": 10,
+          "text": "“概念脱离于人而天然固有” 的特性。",
+          "kind": "原文定义",
+          "paragraph": 177
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        10
+      ],
+      "mentions": [
+        10
+      ]
+    },
+    {
+      "id": "c070",
+      "name": "先天概念",
+      "definitions": [
+        {
+          "chapter": 10,
+          "text": "由演化出的生理预设所形成的概念。",
+          "kind": "原文定义",
+          "paragraph": 178
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        10
+      ],
+      "mentions": [
+        10
+      ]
+    },
+    {
+      "id": "c071",
+      "name": "依存概念",
+      "definitions": [
+        {
+          "chapter": 10,
+          "text": "相互依存的多个概念。",
+          "kind": "原文定义",
+          "paragraph": 179
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        10
+      ],
+      "mentions": [
+        10
+      ]
+    },
+    {
+      "id": "c072",
+      "name": "中介概念",
+      "definitions": [
+        {
+          "chapter": 11,
+          "text": "不与任何物质现象对应的概念。",
+          "kind": "原文定义",
+          "paragraph": 187
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        11
+      ],
+      "mentions": [
+        11
+      ]
+    },
+    {
+      "id": "c073",
+      "name": "主体",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "认识行为的实施者。",
+          "kind": "原文定义",
+          "paragraph": 198
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12,
+        22,
+        26,
+        34
+      ]
+    },
+    {
+      "id": "c074",
+      "name": "客体",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "被主体认识的事物。",
+          "kind": "原文定义",
+          "paragraph": 199
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12,
+        15,
+        26
+      ]
+    },
+    {
+      "id": "c075",
+      "name": "规律",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "多个对象间关系所共享的关系。",
+          "kind": "原文定义",
+          "paragraph": 200
+        },
+        {
+          "chapter": 27,
+          "text": "能被下层中所有对应关系所共享的映射规律。",
+          "kind": "原文定义",
+          "paragraph": 465
+        }
+      ],
+      "stages": [
+        0,
+        4,
+        3
+      ],
+      "chapters": [
+        12,
+        27
+      ],
+      "mentions": [
+        10,
+        12,
+        25,
+        26,
+        27,
+        34
+      ]
+    },
+    {
+      "id": "c076",
+      "name": "异化",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "要求事物按照不属于它所处关系的类别进行转变。",
+          "kind": "原文定义",
+          "paragraph": 201
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12
+      ]
+    },
+    {
+      "id": "c077",
+      "name": "主体框架",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "影响个人如何划分概念的习惯和信仰等因素的整体。",
+          "kind": "原文定义",
+          "paragraph": 202
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12
+      ]
+    },
+    {
+      "id": "c078",
+      "name": "科学范式",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "由已建理论体系和特定时期的方法论所形成的群体科研约束。",
+          "kind": "原文定义",
+          "paragraph": 203
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12
+      ]
+    },
+    {
+      "id": "c079",
+      "name": "范式转换",
+      "definitions": [
+        {
+          "chapter": 12,
+          "text": "科学范式的更换。",
+          "kind": "原文定义",
+          "paragraph": 204
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        12
+      ],
+      "mentions": [
+        12
+      ]
+    },
+    {
+      "id": "c080",
+      "name": "能指",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "指代物。",
+          "kind": "原文定义",
+          "paragraph": 225
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "c081",
+      "name": "所指",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "被指代物。",
+          "kind": "原文定义",
+          "paragraph": 226
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        14
+      ]
+    },
+    {
+      "id": "c082",
+      "name": "符号",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "指代物。",
+          "kind": "原文定义",
+          "paragraph": 227
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        13,
+        14,
+        15,
+        16,
+        28,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c083",
+      "name": "含义",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "被指代物。",
+          "kind": "原文定义",
+          "paragraph": 228
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        34
+      ]
+    },
+    {
+      "id": "c084",
+      "name": "指代关系",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "指代物与被指代物之间建立的关系",
+          "kind": "原文定义",
+          "paragraph": 229
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        14
+      ]
+    },
+    {
+      "id": "c085",
+      "name": "语义变迁",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "一个符号的所指，从一种约定俗成变成另一种约定俗成。",
+          "kind": "原文定义",
+          "paragraph": 230
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        14
+      ]
+    },
+    {
+      "id": "c086",
+      "name": "概念替换",
+      "definitions": [
+        {
+          "chapter": 14,
+          "text": "在对话中，隐蔽地改变符号的所指。",
+          "kind": "原文定义",
+          "paragraph": 231
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        14
+      ],
+      "mentions": [
+        14
+      ]
+    },
+    {
+      "id": "c087",
+      "name": "语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "代理其它概念的符号及其组织规则所构成的系统。",
+          "kind": "原文定义",
+          "paragraph": 241
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        14,
+        15,
+        16,
+        17,
+        21,
+        24,
+        27,
+        28,
+        29,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c088",
+      "name": "自然语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "由人们的约定俗成自然演化出来的语言。",
+          "kind": "原文定义",
+          "paragraph": 242
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "c089",
+      "name": "数学语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "用符号、公理和逻辑规则描述关系的语言。",
+          "kind": "原文定义",
+          "paragraph": 243
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "c090",
+      "name": "编程语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "用于向计算机描述算法和控制其执行的语言。",
+          "kind": "原文定义",
+          "paragraph": 244
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15
+      ]
+    },
+    {
+      "id": "c091",
+      "name": "图形语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "用图形来代表不同概念和概念间关系的语言。",
+          "kind": "原文定义",
+          "paragraph": 245
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15
+      ]
+    },
+    {
+      "id": "c092",
+      "name": "概念vs语言",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "对现象的扩展vs对概念的代理。",
+          "kind": "原文辨析",
+          "paragraph": 246
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15
+      ]
+    },
+    {
+      "id": "c093",
+      "name": "引号标记（强调语言）",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "强调语言。",
+          "kind": "原文定义",
+          "paragraph": 247
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": []
+    },
+    {
+      "id": "c094",
+      "name": "无引号标记（强调概念）",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "强调概念。",
+          "kind": "原文定义",
+          "paragraph": 248
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": []
+    },
+    {
+      "id": "c095",
+      "name": "语言世界/符号世界",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "所有符号构成的集合。",
+          "kind": "原文定义",
+          "paragraph": 249
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "c096",
+      "name": "意义世界/含义世界",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "所有含义构成的集合。",
+          "kind": "原文定义",
+          "paragraph": 250
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15
+      ]
+    },
+    {
+      "id": "c097",
+      "name": "现象世界",
+      "definitions": [
+        {
+          "chapter": 15,
+          "text": "可被认识的所有客体组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 251
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        15
+      ],
+      "mentions": [
+        15
+      ]
+    },
+    {
+      "id": "c098",
+      "name": "记言代学",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "以记忆语言材料来代替学习知识本身。分为只记名称和只记描述。",
+          "kind": "原文定义",
+          "paragraph": 266
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16,
+        34
+      ]
+    },
+    {
+      "id": "c099",
+      "name": "只记名称",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "只记知识的名称，没学知识。",
+          "kind": "原文定义",
+          "paragraph": 267
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16
+      ]
+    },
+    {
+      "id": "c100",
+      "name": "只记描述",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "只记知识的描述，没学知识。",
+          "kind": "原文定义",
+          "paragraph": 268
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16
+      ]
+    },
+    {
+      "id": "c101",
+      "name": "言存义空",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "符号存在，含义缺失的状态。",
+          "kind": "原文定义",
+          "paragraph": 269
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16
+      ]
+    },
+    {
+      "id": "c102",
+      "name": "义存言空",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "知识存在，指代物缺失的状态。",
+          "kind": "原文定义",
+          "paragraph": 270
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16
+      ]
+    },
+    {
+      "id": "c103",
+      "name": "知识坍缩",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "双层结构的知识未被成功渐构。",
+          "kind": "原文定义",
+          "paragraph": 271
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16,
+        20,
+        34
+      ]
+    },
+    {
+      "id": "c104",
+      "name": "下层丢失",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "仅有上层概念，缺失下层对象。",
+          "kind": "原文定义",
+          "paragraph": 272
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16,
+        20,
+        34
+      ]
+    },
+    {
+      "id": "c105",
+      "name": "上层丢失",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "仅有下层对象，缺失上层概念。",
+          "kind": "原文定义",
+          "paragraph": 273
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16,
+        20,
+        34
+      ]
+    },
+    {
+      "id": "c106",
+      "name": "下上错配",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "下层对象被判别到了错误的上层概念。",
+          "kind": "原文定义",
+          "paragraph": 274
+        }
+      ],
+      "stages": [
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16,
+        20,
+        34
+      ]
+    },
+    {
+      "id": "c107",
+      "name": "信息推测",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "从一堆信息到另一堆信息的推测。",
+          "kind": "原文定义",
+          "paragraph": 289
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        26
+      ]
+    },
+    {
+      "id": "c108",
+      "name": "输入",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "推测依据",
+          "kind": "原文定义",
+          "paragraph": 290
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        18,
+        19,
+        26,
+        29,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c109",
+      "name": "输出",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "推测目标",
+          "kind": "原文定义",
+          "paragraph": 291
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        18,
+        19,
+        26,
+        29,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c110",
+      "name": "维度",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "描述一个状态时所需的独立参数。",
+          "kind": "原文定义",
+          "paragraph": 292
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c111",
+      "name": "常量",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "确定的唯一可能状态。",
+          "kind": "原文定义",
+          "paragraph": 293
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        26,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c112",
+      "name": "经验推测",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "由输入常量到输出常量的对应所实施的推测。",
+          "kind": "原文定义",
+          "paragraph": 294
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17
+      ]
+    },
+    {
+      "id": "c113",
+      "name": "对应关系",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "一个常量和另一个常量之间的对应。",
+          "kind": "原文定义",
+          "paragraph": 295
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "c114",
+      "name": "模型推测",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "由输入变量到输出变量的映射关系所实施的推测。",
+          "kind": "原文定义",
+          "paragraph": 296
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17
+      ]
+    },
+    {
+      "id": "c115",
+      "name": "变量",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "可在特定范围内任意取值的状态。",
+          "kind": "原文定义",
+          "paragraph": 297
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        18,
+        19,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c116",
+      "name": "空间",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "变量可取值的范围。",
+          "kind": "原文定义",
+          "paragraph": 298
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        4,
+        13,
+        17,
+        18,
+        26,
+        33
+      ]
+    },
+    {
+      "id": "c117",
+      "name": "映射关系",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "输入变量到输出变量的一种关系，条件是：输入空间的每个取值，有且仅有唯一对应的输出常量。",
+          "kind": "原文定义",
+          "paragraph": 299
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17,
+        33
+      ]
+    },
+    {
+      "id": "c118",
+      "name": "思维过程",
+      "definitions": [
+        {
+          "chapter": 17,
+          "text": "从输入到输出的推测。",
+          "kind": "原文定义",
+          "paragraph": 300
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        17
+      ],
+      "mentions": [
+        17
+      ]
+    },
+    {
+      "id": "c119",
+      "name": "判别模型绝对输入空间",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "所有现象组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 313
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c120",
+      "name": "判别模型相对输入空间",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "特定范畴的所有现象组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 314
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c121",
+      "name": "判别模型二类输出空间",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "正概念和负概念两个类别组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 315
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c122",
+      "name": "判别模型多类输出空间",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "多个类别组成的集合。",
+          "kind": "原文定义",
+          "paragraph": 316
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c123",
+      "name": "判别模型概率输出变量",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "一个代表所有类别的概率分布的向量。",
+          "kind": "原文定义",
+          "paragraph": 317
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c124",
+      "name": "判别模型用途",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "对现象进行类别划分的模型。",
+          "kind": "原文定义",
+          "paragraph": 318
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c125",
+      "name": "判别能力",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "给定一个现象，对其进行概念判别的能力。",
+          "kind": "原文定义",
+          "paragraph": 319
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18,
+        32
+      ]
+    },
+    {
+      "id": "c126",
+      "name": "具象能力",
+      "definitions": [
+        {
+          "chapter": 18,
+          "text": "给定一个概念，联想此概念的具体实例的能力。",
+          "kind": "原文定义",
+          "paragraph": 320
+        }
+      ],
+      "stages": [
+        0,
+        4
+      ],
+      "chapters": [
+        18
+      ],
+      "mentions": [
+        18
+      ]
+    },
+    {
+      "id": "c127",
+      "name": "联结模型",
+      "definitions": [
+        {
+          "chapter": 19,
+          "text": "在已划分出的类别之间的映射。",
+          "kind": "原文定义",
+          "paragraph": 332
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        19
+      ],
+      "mentions": [
+        19,
+        20,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c128",
+      "name": "归纳",
+      "definitions": [
+        {
+          "chapter": 19,
+          "text": "寻找多个对象间关系所共享的关系。",
+          "kind": "原文定义",
+          "paragraph": 333
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        19
+      ],
+      "mentions": [
+        19,
+        24,
+        25,
+        27,
+        34
+      ]
+    },
+    {
+      "id": "c129",
+      "name": "表征",
+      "definitions": [
+        {
+          "chapter": 19,
+          "text": "由输入计算而来的可完全代表输入来推测特定输出的变量。",
+          "kind": "原文定义",
+          "paragraph": 334
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        19
+      ],
+      "mentions": [
+        7,
+        19,
+        34
+      ]
+    },
+    {
+      "id": "c130",
+      "name": "联结模型的用途",
+      "definitions": [
+        {
+          "chapter": 19,
+          "text": "用于从一个类别的具体状态，推测另一个类别的具体状态。",
+          "kind": "原文定义",
+          "paragraph": 335
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        19
+      ],
+      "mentions": [
+        19
+      ]
+    },
+    {
+      "id": "c131",
+      "name": "独立",
+      "definitions": [
+        {
+          "chapter": 19,
+          "text": "一个变量的取值不影响另一个变量的取值。",
+          "kind": "原文定义",
+          "paragraph": 336
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        19
+      ],
+      "mentions": [
+        9,
+        17,
+        19,
+        21
+      ]
+    },
+    {
+      "id": "c132",
+      "name": "判联错配",
+      "definitions": [
+        {
+          "chapter": 20,
+          "text": "判别模型和联结模型产生了错误的搭配。",
+          "kind": "原文定义",
+          "paragraph": 348
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        20
+      ],
+      "mentions": [
+        20
+      ]
+    },
+    {
+      "id": "c133",
+      "name": "学习（一般定义）",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "塑造泛化未见情况的能力的行为。",
+          "kind": "原文定义",
+          "paragraph": 362
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c134",
+      "name": "学习（标准定义）",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "渐构可泛化模型的行为。",
+          "kind": "原文定义",
+          "paragraph": 363
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c135",
+      "name": "学习的验证",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "能否泛化未见情况。",
+          "kind": "原文定义",
+          "paragraph": 365
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c136",
+      "name": "记忆的验证",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "能否重现已见情况。",
+          "kind": "原文定义",
+          "paragraph": 366
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c137",
+      "name": "机械记忆",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "把本该用于学习的语言材料，仅用来记忆了。",
+          "kind": "原文定义",
+          "paragraph": 367
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c138",
+      "name": "习得性无助",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "长期努力却不见效的经历，使当事人渐构出“即使努力，也不会改变成绩”的模型，进而做出不再尝试的决策。",
+          "kind": "原文定义",
+          "paragraph": 368
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c139",
+      "name": "E（Exhausted）类学生",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "看似“勤奋但不聪明”但实际因错误的学习认识和习惯导致成绩不佳的学生。",
+          "kind": "原文定义",
+          "paragraph": 369
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c140",
+      "name": "T（Talented）类学生",
+      "definitions": [
+        {
+          "chapter": 21,
+          "text": "看似“聪明但不勤奋”但实际因不自知的高效学习习惯导致成绩不差的学生。",
+          "kind": "原文定义",
+          "paragraph": 370
+        }
+      ],
+      "stages": [
+        1,
+        4
+      ],
+      "chapters": [
+        21
+      ],
+      "mentions": [
+        21
+      ]
+    },
+    {
+      "id": "c141",
+      "name": "四维框架",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "划分学习类型的四个维度：创继、下上、主体、复用。",
+          "kind": "原文定义",
+          "paragraph": 382
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c142",
+      "name": "创验学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "创造并验证可泛化模型。",
+          "kind": "原文定义",
+          "paragraph": 383
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        23,
+        25,
+        34
+      ]
+    },
+    {
+      "id": "c143",
+      "name": "继承学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "重建他人的可泛化模型。",
+          "kind": "原文定义",
+          "paragraph": 384
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        23,
+        24,
+        34
+      ]
+    },
+    {
+      "id": "c144",
+      "name": "自下学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "自下层出发，向上层连接的渐构。",
+          "kind": "原文定义",
+          "paragraph": 385
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        25,
+        29,
+        30,
+        34
+      ]
+    },
+    {
+      "id": "c145",
+      "name": "自上学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "自上层出发，向下层连接的渐构。",
+          "kind": "原文定义",
+          "paragraph": 386
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        25,
+        28,
+        29,
+        30,
+        34
+      ]
+    },
+    {
+      "id": "c146",
+      "name": "机器学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "由机器作为实施者的渐构。",
+          "kind": "原文定义",
+          "paragraph": 387
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c147",
+      "name": "人脑学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "由人脑作为实施者的渐构。",
+          "kind": "原文定义",
+          "paragraph": 388
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c148",
+      "name": "内隐学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "由人脑自主系统作为实施者的渐构。",
+          "kind": "原文定义",
+          "paragraph": 389
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c149",
+      "name": "外显学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "由人脑意识系统作为实施者的渐构。",
+          "kind": "原文定义",
+          "paragraph": 390
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c150",
+      "name": "零基学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "不复用既有模型的渐构。",
+          "kind": "原文定义",
+          "paragraph": 391
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c151",
+      "name": "迁移学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "复用既有模型的渐构。",
+          "kind": "原文定义",
+          "paragraph": 392
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c152",
+      "name": "正迁移学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "改造和重组既有模型，来加快速度、降低难度和成本的渐构。",
+          "kind": "原文定义",
+          "paragraph": 393
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c153",
+      "name": "负迁移学习",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "错误地复用既有模型，使速度变慢、难度增加、结果错误的渐构。",
+          "kind": "原文定义",
+          "paragraph": 394
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22
+      ]
+    },
+    {
+      "id": "c154",
+      "name": "创验学习流程",
+      "definitions": [
+        {
+          "chapter": 23,
+          "text": "搜集数据、类化概念、建构模型、验证模型的循环。",
+          "kind": "原文定义",
+          "paragraph": 405
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        23
+      ],
+      "mentions": [
+        23
+      ]
+    },
+    {
+      "id": "c155",
+      "name": "继承学习流程",
+      "definitions": [
+        {
+          "chapter": 23,
+          "text": "获取材料、继承判模、继承联模、比对模型的循环。",
+          "kind": "原文定义",
+          "paragraph": 406
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        23
+      ],
+      "mentions": [
+        23
+      ]
+    },
+    {
+      "id": "c156",
+      "name": "继承学习vs被动学习",
+      "definitions": [
+        {
+          "chapter": 23,
+          "text": "继承学习与被动还是主动无关。",
+          "kind": "原文辨析",
+          "paragraph": 407
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        23
+      ],
+      "mentions": [
+        23
+      ]
+    },
+    {
+      "id": "c157",
+      "name": "继承学习vs有老师学习",
+      "definitions": [
+        {
+          "chapter": 23,
+          "text": "继承学习可以没有老师教。",
+          "kind": "原文辨析",
+          "paragraph": 408
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        23
+      ],
+      "mentions": [
+        23
+      ]
+    },
+    {
+      "id": "c158",
+      "name": "创验学习vs科研",
+      "definitions": [
+        {
+          "chapter": 23,
+          "text": "科研是创验学习的子集，要求必须创造未有的知识。",
+          "kind": "原文辨析",
+          "paragraph": 409
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        23
+      ],
+      "mentions": [
+        23
+      ]
+    },
+    {
+      "id": "c159",
+      "name": "先天学习能力",
+      "definitions": [
+        {
+          "chapter": 24,
+          "text": "出生便有的探索、观察和归纳冲动等学习能力。",
+          "kind": "原文定义",
+          "paragraph": 418
+        }
+      ],
+      "stages": [
+        1
+      ],
+      "chapters": [
+        24
+      ],
+      "mentions": [
+        24
+      ]
+    },
+    {
+      "id": "c160",
+      "name": "后天学习能力",
+      "definitions": [
+        {
+          "chapter": 24,
+          "text": "以语言材料为主的、需要后天训练才有的学习能力。",
+          "kind": "原文定义",
+          "paragraph": 419
+        }
+      ],
+      "stages": [
+        1
+      ],
+      "chapters": [
+        24
+      ],
+      "mentions": [
+        24
+      ]
+    },
+    {
+      "id": "c161",
+      "name": "自下学习vs仅用归纳的学习",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "自下学习可同时运用归纳和演绎。",
+          "kind": "原文辨析",
+          "paragraph": 431
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25
+      ]
+    },
+    {
+      "id": "c162",
+      "name": "自上学习vs仅用演绎的学习",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "自下学习可同时运用归纳和演绎。",
+          "kind": "原文辨析",
+          "paragraph": 432
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25
+      ],
+      "note": "该条原文的释义写成“自下学习可同时运用归纳和演绎”；这里保留原文，不擅自改动。"
+    },
+    {
+      "id": "c163",
+      "name": "自下学习vs基于直接经验的学习",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "自下学习无关经验的直接或间接。",
+          "kind": "原文辨析",
+          "paragraph": 433
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25
+      ]
+    },
+    {
+      "id": "c164",
+      "name": "定理",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "运用公理和已知定理证明出的知识（自上创验学习得出的知识）。",
+          "kind": "原文定义",
+          "paragraph": 434
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25
+      ]
+    },
+    {
+      "id": "c165",
+      "name": "公理",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "用于证明其它定理的前提知识（本身不被其它知识证明）。",
+          "kind": "原文定义",
+          "paragraph": 435
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        15,
+        25
+      ]
+    },
+    {
+      "id": "c166",
+      "name": "定律",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "由大量经验归纳和验证的来的普遍规律（自下创验学习所造的知识）。",
+          "kind": "原文定义",
+          "paragraph": 436
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25,
+        34
+      ]
+    },
+    {
+      "id": "c167",
+      "name": "认识材料",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "主体认识客体时所用的材料（记忆材料和学习材料的统称）。",
+          "kind": "原文定义",
+          "paragraph": 447
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26
+      ]
+    },
+    {
+      "id": "c168",
+      "name": "记忆材料",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "被用于原封不动地保存的材料。",
+          "kind": "原文定义",
+          "paragraph": 448
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c169",
+      "name": "学习材料",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "被用于渐构可泛化模型的材料。",
+          "kind": "原文定义",
+          "paragraph": 449
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        23,
+        26,
+        29,
+        30,
+        31,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c170",
+      "name": "下层材料",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "展现知识中输入常量到输出常量对应关系的学习材料。",
+          "kind": "原文定义",
+          "paragraph": 450
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        27,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c171",
+      "name": "上层材料",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "展现知识中输入空间到输出空间映射规律的学习材料。",
+          "kind": "原文定义",
+          "paragraph": 451
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c172",
+      "name": "上层材料vs全面描述",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "上层材料不必是充分而全面的完整描述。",
+          "kind": "原文辨析",
+          "paragraph": 452
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26
+      ]
+    },
+    {
+      "id": "c173",
+      "name": "数据",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "尚未明确信息推测任务的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 453
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        23,
+        26
+      ]
+    },
+    {
+      "id": "c174",
+      "name": "例子",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "某个知识的具体推测过程的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 455
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c175",
+      "name": "例子层级",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "下层材料的抽象层级。",
+          "kind": "原文定义",
+          "paragraph": 456
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26
+      ]
+    },
+    {
+      "id": "c176",
+      "name": "规述",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "描述规律的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 457
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        34
+      ]
+    },
+    {
+      "id": "c177",
+      "name": "例述",
+      "definitions": [
+        {
+          "chapter": 26,
+          "text": "叙述例子的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 458
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        26
+      ],
+      "mentions": [
+        26,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c178",
+      "name": "抽编寻归",
+      "definitions": [
+        {
+          "chapter": 27,
+          "text": "用抽象、编码、寻因、归纳来加工下层材料，以渐构知识的方法。",
+          "kind": "原文定义",
+          "paragraph": 467
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        27
+      ],
+      "mentions": [
+        27,
+        34
+      ]
+    },
+    {
+      "id": "c179",
+      "name": "旧义重组",
+      "definitions": [
+        {
+          "chapter": 28,
+          "text": "依照材料给出的组合方式，对已有概念进行重组，渐构出待学知识。",
+          "kind": "原文定义",
+          "paragraph": 477
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        28
+      ],
+      "mentions": [
+        28,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c180",
+      "name": "指令",
+      "definitions": [
+        {
+          "chapter": 28,
+          "text": "给出如何用旧概念重组出新知识的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 478
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        28
+      ],
+      "mentions": [
+        28
+      ]
+    },
+    {
+      "id": "c181",
+      "name": "词络约束",
+      "definitions": [
+        {
+          "chapter": 28,
+          "text": "用一个词在众多句中受到多重约束，为概念赋予足够的属性，直至形成概念的内涵。",
+          "kind": "原文定义",
+          "paragraph": 479
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        28
+      ],
+      "mentions": [
+        28,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c182",
+      "name": "旧义重组vs词络约束",
+      "definitions": [
+        {
+          "chapter": 28,
+          "text": "给出重组方式vs没给重组方式。",
+          "kind": "原文辨析",
+          "paragraph": 480
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        28
+      ],
+      "mentions": [
+        28
+      ]
+    },
+    {
+      "id": "c183",
+      "name": "语料",
+      "definitions": [
+        {
+          "chapter": 28,
+          "text": "包含待学词的语言用法的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 481
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        28
+      ],
+      "mentions": [
+        28
+      ]
+    },
+    {
+      "id": "c184",
+      "name": "前置知识",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "学习材料在解释新知识时所用到的知识。",
+          "kind": "原文定义",
+          "paragraph": 493
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29
+      ]
+    },
+    {
+      "id": "c185",
+      "name": "表述转换",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "将知识的一种表述转换为另一种表述。",
+          "kind": "原文定义",
+          "paragraph": 494
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c186",
+      "name": "言不尽性",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "语言材料无法知识的全部侧面的特性。",
+          "kind": "原文定义",
+          "paragraph": 495
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29
+      ],
+      "note": "释义保留原文，“语言材料无法知识的全部侧面”疑有漏字；可结合第29章关于语言解释极限的主干提要阅读。"
+    },
+    {
+      "id": "c187",
+      "name": "解释链",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "B解释A，C解释B，D解释C的链条。",
+          "kind": "原文定义",
+          "paragraph": 496
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29
+      ]
+    },
+    {
+      "id": "c188",
+      "name": "解释链循环",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "A解释B，B解释A的局面。",
+          "kind": "原文定义",
+          "paragraph": 497
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29
+      ]
+    },
+    {
+      "id": "c189",
+      "name": "解释链触底",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "无更基础的概念去解释链的末端。",
+          "kind": "原文定义",
+          "paragraph": 498
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        29
+      ],
+      "mentions": [
+        29
+      ]
+    },
+    {
+      "id": "c190",
+      "name": "下上结合",
+      "definitions": [
+        {
+          "chapter": 30,
+          "text": "自上学习和自下学习的结合。",
+          "kind": "原文定义",
+          "paragraph": 510
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        30
+      ],
+      "mentions": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "c191",
+      "name": "模型验证",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "用未见情况验证所建模型可泛化性的环节。",
+          "kind": "原文定义",
+          "paragraph": 523
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31
+      ]
+    },
+    {
+      "id": "c192",
+      "name": "验证材料",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "用于验证所建模型可泛化性的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 524
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c193",
+      "name": "验证反馈",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "验证模型可泛化性时获得的用于指导下次学习方向的反馈。",
+          "kind": "原文定义",
+          "paragraph": 525
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c194",
+      "name": "习题",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "可被文字化的验证材料。",
+          "kind": "原文定义",
+          "paragraph": 526
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c195",
+      "name": "例习循环",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "将多余的例子作为习题，验完后再作为例子。",
+          "kind": "原文定义",
+          "paragraph": 527
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c196",
+      "name": "遗例转习",
+      "definitions": [
+        {
+          "chapter": 31,
+          "text": "曾用过但遗忘了的例子作为习题。",
+          "kind": "原文定义",
+          "paragraph": 528
+        }
+      ],
+      "stages": [
+        2,
+        4
+      ],
+      "chapters": [
+        31
+      ],
+      "mentions": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c197",
+      "name": "判别材料",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "专门渐构判别模型的学习材料。",
+          "kind": "原文定义",
+          "paragraph": 544
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": "c198",
+      "name": "联结材料",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "专门渐构联结模型的学习材料。",
+          "kind": "原文定义",
+          "paragraph": 545
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": "c199",
+      "name": "判别上料",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "专门渐构判别模型的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 546
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c200",
+      "name": "判别下料",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "专门渐构判别模型的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 547
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c201",
+      "name": "判别模型固定格式",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "如果某现象x满足共有属性，则归为A，如果某现象x不满足共有属性，则归为非A。",
+          "kind": "原文定义",
+          "paragraph": 548
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c202",
+      "name": "内涵描述",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "直接表述共有属性（内涵）的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 549
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c203",
+      "name": "内涵用法",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "运用旧义重组和词络约束，获得能判别任意现象是不是特定概念的共有属性（内涵），再搭配固定格式，渐构判别模型。",
+          "kind": "原文定义",
+          "paragraph": 550
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c204",
+      "name": "特征",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "共有属性（内涵）中的单个判别依据。",
+          "kind": "原文定义",
+          "paragraph": 551
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c205",
+      "name": "特征描述",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "直接描述特征的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 552
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c206",
+      "name": "特征用法",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "用特征，搭配“满足此特征，未必是此概念；不满足，一定不是”的格式，渐构部分判别能力。不断积累特征，直至变成内涵，再搭配固定格式，完成判别模型的渐构。",
+          "kind": "原文定义",
+          "paragraph": 553
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c207",
+      "name": "特征拆分",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "从内涵描述中拆解出特征描述的行为。",
+          "kind": "原文定义",
+          "paragraph": 554
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c208",
+      "name": "特征对比",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "通过对比不同概念的相同和不同特征，来帮助学习的行为或材料。",
+          "kind": "原文定义",
+          "paragraph": 555
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c209",
+      "name": "特征类比",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "通过类比不同概念的相似特征，来帮助学习的行为或材料。",
+          "kind": "原文定义",
+          "paragraph": 556
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c210",
+      "name": "判别例述",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "交代一个现象是（或不是）特定概念的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 557
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c211",
+      "name": "正例",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "展示的输出结果是正概念的判别例述。",
+          "kind": "原文定义",
+          "paragraph": 558
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c212",
+      "name": "负例",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "展示的输出结果是负概念的判别例述。",
+          "kind": "原文定义",
+          "paragraph": 559
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c213",
+      "name": "对比例组",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "一组特定的例子。其中一个既是A概念的正例，又是B概念的负例。另一个既是B概念的正例，又是A概念的负例。",
+          "kind": "原文定义",
+          "paragraph": 560
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c214",
+      "name": "外延对比",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "对比不同概念的外延的行为或材料。",
+          "kind": "原文定义",
+          "paragraph": 561
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "c215",
+      "name": "相等关系",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "两个概念的外延完全重合。",
+          "kind": "原文定义",
+          "paragraph": 562
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c216",
+      "name": "包含关系",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "一个概念的外延包含于另一个概念的外延。",
+          "kind": "原文定义",
+          "paragraph": 563
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c217",
+      "name": "相交关系",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "两个概念的外延存在交集。",
+          "kind": "原文定义",
+          "paragraph": 564
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c218",
+      "name": "互斥关系",
+      "definitions": [
+        {
+          "chapter": 32,
+          "text": "两个概念的外延没有交集。",
+          "kind": "原文定义",
+          "paragraph": 565
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        32
+      ],
+      "mentions": [
+        32
+      ]
+    },
+    {
+      "id": "c219",
+      "name": "联结上料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "专门渐构联结模型的上层材料。",
+          "kind": "原文定义",
+          "paragraph": 592
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c220",
+      "name": "联结下料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "专门渐构联结模型的下层材料。",
+          "kind": "原文定义",
+          "paragraph": 593
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c221",
+      "name": "因素材料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "交代某知识的输入变量、输出变量和中介变量是哪些的联结材料。",
+          "kind": "原文定义",
+          "paragraph": 594
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c222",
+      "name": "因素材料vs判别材料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "指明概念vs讲解概念。",
+          "kind": "原文辨析",
+          "paragraph": 595
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c223",
+      "name": "关系材料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "交代某知识的输出变量如何随输入变量而变的材料。",
+          "kind": "原文定义",
+          "paragraph": 596
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c224",
+      "name": "常量映射",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "输入空间中的每个元素都对应同一个输出元素的映射.",
+          "kind": "原文定义",
+          "paragraph": 597
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c225",
+      "name": "关系类型",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "对不同映射关系所划分出的子类。",
+          "kind": "原文定义",
+          "paragraph": 598
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c226",
+      "name": "常见基本关系类型",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "常量映射、正相关、负相关、线性、非线性、正比、反比、指数关系、对数关系、周期性关系（如三角函数）、平方关系、反比关系。",
+          "kind": "原文定义",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c227",
+      "name": "复合关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "基本关系类型复合而成的关系。",
+          "kind": "原文定义",
+          "paragraph": 600
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c228",
+      "name": "依托语言",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "通过记忆映射关系的语言表述来保存映射关系。",
+          "kind": "原文定义",
+          "paragraph": 601
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c229",
+      "name": "直接渐构",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "不借助语言符号，直接渐构映射关系。",
+          "kind": "原文定义",
+          "paragraph": 602
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c230",
+      "name": "关系对比",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "对不同知识的映射关系进行对比的行为或材料。",
+          "kind": "原文定义",
+          "paragraph": 603
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c231",
+      "name": "关系类比",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "对不同知识的映射关系进行类比的行为或材料。",
+          "kind": "原文定义",
+          "paragraph": 604
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c232",
+      "name": "性质/特性",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "可被附属于类别上、使类别中的对象必然能推出特定结论的东西。",
+          "kind": "原文定义",
+          "paragraph": 605
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        10,
+        29,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c233",
+      "name": "性质材料",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "交代特定类别（概念）具有的性质的材料。",
+          "kind": "原文定义",
+          "paragraph": 606
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c234",
+      "name": "分段例组",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "一组例子，分别展现复合关系中每个子关系的联结下料。",
+          "kind": "原文定义",
+          "paragraph": 607
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c235",
+      "name": "工作记忆",
+      "definitions": [
+        {
+          "chapter": 13,
+          "text": "第13章指出，代理机制借助外部存储，可以在有限的工作记忆下增加大脑处理能力；第8章还讨论用组块化降低工作记忆所需。",
+          "kind": "整理释义",
+          "paragraph": 210
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        13
+      ],
+      "mentions": [
+        8,
+        13
+      ]
+    },
+    {
+      "id": "c236",
+      "name": "普遍性",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "比较学习路径时的一个维度：自下学习容易以偏概全，需要反复验证；自上学习不易以偏概全。",
+          "kind": "整理释义",
+          "paragraph": 427
+        }
+      ],
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        3,
+        25,
+        34
+      ]
+    },
+    {
+      "id": "c237",
+      "name": "理解性",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "比较学习路径时的一个维度：自下学习较易理解，自上学习容易缺失对象。",
+          "kind": "整理释义",
+          "paragraph": 428
+        }
+      ],
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25,
+        34
+      ]
+    },
+    {
+      "id": "c238",
+      "name": "脱节性",
+      "definitions": [
+        {
+          "chapter": 25,
+          "text": "比较学习路径时的一个维度：自下学习易丢失上层，自上学习易丢失下层并丧失验证能力。",
+          "kind": "整理释义",
+          "paragraph": 429
+        }
+      ],
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        25
+      ],
+      "mentions": [
+        25
+      ]
+    },
+    {
+      "id": "c239",
+      "name": "代理机制",
+      "definitions": [
+        {
+          "chapter": 13,
+          "text": "以代理线索唤起概念，汇集、整合与加工概念，并借助外部存储增强处理能力。",
+          "kind": "整理释义",
+          "paragraph": 209
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        13
+      ],
+      "mentions": [
+        13
+      ]
+    },
+    {
+      "id": "c240",
+      "name": "代理线索",
+      "definitions": [
+        {
+          "chapter": 13,
+          "text": "为概念建立的代理，用来代替感官线索唤起概念。",
+          "kind": "整理释义",
+          "paragraph": 208
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        13
+      ],
+      "mentions": [
+        13
+      ]
+    },
+    {
+      "id": "c241",
+      "name": "判联搭配",
+      "definitions": [
+        {
+          "chapter": 20,
+          "text": "将判别模型与联结模型搭配使用；搭配状况关联上层丢失、下层丢失和下上错配。",
+          "kind": "整理释义",
+          "paragraph": 346
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "chapters": [
+        20
+      ],
+      "mentions": [
+        20
+      ]
+    },
+    {
+      "id": "c242",
+      "name": "知识结构",
+      "definitions": [
+        {
+          "chapter": 29,
+          "text": "学习者已有知识的组织状况；上层材料的效果取决于它，也是评估学况的重要依据。",
+          "kind": "整理释义",
+          "paragraph": 491
+        },
+        {
+          "chapter": 34,
+          "text": "评估学况时，首次接触待学知识可依据学习者的知识结构（历史信息）推测；有验证反馈后需结合反馈更新判断。",
+          "kind": "整理释义",
+          "paragraph": 622
+        }
+      ],
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "chapters": [
+        29,
+        34
+      ],
+      "mentions": [
+        29,
+        34
+      ]
+    },
+    {
+      "id": "c243",
+      "name": "创继维度",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "关注模型的渐构是创造还是继承。",
+          "kind": "整理释义",
+          "paragraph": 374
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c244",
+      "name": "下上维度",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "关注模型的渐构是自下而上还是自上而下。",
+          "kind": "整理释义",
+          "paragraph": 375
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c245",
+      "name": "主体维度",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "关注渐构模型的实施者是谁。",
+          "kind": "整理释义",
+          "paragraph": 376
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c246",
+      "name": "复用维度",
+      "definitions": [
+        {
+          "chapter": 22,
+          "text": "关注模型的渐构是否以及如何复用既有模型。",
+          "kind": "整理释义",
+          "paragraph": 378
+        }
+      ],
+      "stages": [
+        1,
+        3
+      ],
+      "chapters": [
+        22
+      ],
+      "mentions": [
+        22,
+        34
+      ]
+    },
+    {
+      "id": "c247",
+      "name": "例规编排",
+      "definitions": [
+        {
+          "chapter": 30,
+          "text": "先例子、后规律；观感多为熟悉→疑惑→明朗。",
+          "kind": "整理释义",
+          "paragraph": 502
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        30
+      ],
+      "mentions": [
+        30
+      ]
+    },
+    {
+      "id": "c248",
+      "name": "规例编排",
+      "definitions": [
+        {
+          "chapter": 30,
+          "text": "先规律、后例子；观感多为定向→空泛→印证。",
+          "kind": "整理释义",
+          "paragraph": 504
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        30
+      ],
+      "mentions": [
+        30
+      ],
+      "note": "第30章“规例编排”的后一句写为“例规编排适合教材和汇报”，存在用词不一致；此处不据此断定适用场景。"
+    },
+    {
+      "id": "c249",
+      "name": "下上对齐",
+      "definitions": [
+        {
+          "chapter": 30,
+          "text": "让下层现象与上层概念对应起来，避免下上结合失败。",
+          "kind": "整理释义",
+          "paragraph": 506
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        30
+      ],
+      "mentions": [
+        30,
+        34
+      ]
+    },
+    {
+      "id": "c250",
+      "name": "排版对齐",
+      "definitions": [
+        {
+          "chapter": 30,
+          "text": "借助排版帮助学习者判断哪个现象对应哪个概念。",
+          "kind": "整理释义",
+          "paragraph": 508
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        30
+      ],
+      "mentions": [
+        30
+      ]
+    },
+    {
+      "id": "c251",
+      "name": "理解语义",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "使用语言学习的第一环节，先理解语言材料的含义。",
+          "kind": "整理释义",
+          "paragraph": 254
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        16
+      ]
+    },
+    {
+      "id": "c252",
+      "name": "组织材料",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "语言学习的环节之一；第34章进一步要求按不同待学模型分开组织材料。",
+          "kind": "整理释义",
+          "paragraph": 254
+        },
+        {
+          "chapter": 34,
+          "text": "将针对不同模型的学习材料分门别类。",
+          "kind": "整理释义",
+          "paragraph": 646
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        16,
+        34
+      ],
+      "mentions": [
+        16,
+        34
+      ]
+    },
+    {
+      "id": "c253",
+      "name": "建立指代",
+      "definitions": [
+        {
+          "chapter": 16,
+          "text": "使用语言学习时的可选环节，为所学知识建立符号与含义的联系。",
+          "kind": "整理释义",
+          "paragraph": 254
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        16
+      ],
+      "mentions": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "c254",
+      "name": "寻因",
+      "definitions": [
+        {
+          "chapter": 27,
+          "text": "“抽编寻归”中的“寻”；与抽象、编码、归纳共同加工下层材料。",
+          "kind": "整理释义",
+          "paragraph": 467
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        27
+      ],
+      "mentions": [
+        27
+      ]
+    },
+    {
+      "id": "c255",
+      "name": "编码",
+      "definitions": [
+        {
+          "chapter": 27,
+          "text": "“抽编寻归”中的“编”；结合第7章的记忆编码理解如何对现象归类。",
+          "kind": "整理释义",
+          "paragraph": 467
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        27
+      ],
+      "mentions": [
+        7,
+        8,
+        27
+      ]
+    },
+    {
+      "id": "c256",
+      "name": "描述知识",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "描述和分析待学知识，以判别模型和联结模型表示，并按需要拆分成子模型。",
+          "kind": "整理释义",
+          "paragraph": 617
+        }
+      ],
+      "stages": [
+        0
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c257",
+      "name": "评估学况",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "根据知识结构和验证反馈，评估学习者学习待学知识时所处的状态。",
+          "kind": "整理释义",
+          "paragraph": 622
+        }
+      ],
+      "stages": [
+        1
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c258",
+      "name": "制定材料",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "根据所处状态分析学习者当前最适合的学习材料。",
+          "kind": "整理释义",
+          "paragraph": 634
+        }
+      ],
+      "stages": [
+        2
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c259",
+      "name": "继承模型",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "正确地使用学习材料，在脑中重建待学知识。",
+          "kind": "整理释义",
+          "paragraph": 661
+        }
+      ],
+      "stages": [
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c260",
+      "name": "验证模型",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "依靠验证材料评估学习者对待学知识的掌握情况。",
+          "kind": "整理释义",
+          "paragraph": 665
+        }
+      ],
+      "stages": [
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        23,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "c261",
+      "name": "渐构诊断基本流程",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "描述知识→评估学况→制定材料→继承模型→验证模型；通常验证后回到评估学况，需要拆分知识时回到描述知识。",
+          "kind": "整理释义",
+          "paragraph": 612
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c262",
+      "name": "知识拆分",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "把待学知识拆成若干子知识（子模型），分别渐构。文中说明本书未展开知识分类与迁移学习中的知识拆分分支。",
+          "kind": "整理释义",
+          "paragraph": 620
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        2
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c263",
+      "name": "中介变量",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "因素材料所交代的变量之一，与输入变量、输出变量并列。",
+          "kind": "整理释义",
+          "paragraph": 594
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "c264",
+      "name": "关系组合",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "图34-2中列于关系类型下的分支；正文第33章使用“复合关系”描述基本关系类型的复合。",
+          "kind": "整理释义",
+          "paragraph": 645
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [],
+      "note": "来自第34章图34-2；第33章正文使用“复合关系”描述基本关系类型的复合。"
+    },
+    {
+      "id": "c265",
+      "name": "正相关",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c266",
+      "name": "负相关",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c267",
+      "name": "线性",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        12,
+        33
+      ]
+    },
+    {
+      "id": "c268",
+      "name": "非线性",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c269",
+      "name": "正比",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c270",
+      "name": "反比",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c271",
+      "name": "指数关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c272",
+      "name": "对数关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c273",
+      "name": "周期性关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c274",
+      "name": "平方关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c275",
+      "name": "反比关系",
+      "definitions": [
+        {
+          "chapter": 33,
+          "text": "第33章“常见基本关系类型”列举的关系类型。该提要未单独给出其定义。",
+          "kind": "原文列举",
+          "paragraph": 599
+        }
+      ],
+      "stages": [
+        0,
+        2
+      ],
+      "chapters": [
+        33
+      ],
+      "mentions": [
+        33
+      ]
+    },
+    {
+      "id": "c276",
+      "name": "渐构靶图",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "在渐构中反复使用的学习记录图，把判别模型、联结模型、具体推测及其关系汇集起来，提示下一步学习目标。",
+          "kind": "整理释义",
+          "paragraph": 34003
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c277",
+      "name": "靶图要素",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "输入概念名、输出概念名、输入内涵的表述、输出内涵的表述、映射规律的表述，以及若干具体推测。",
+          "kind": "整理释义",
+          "paragraph": 34005
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c278",
+      "name": "输入概念名",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "指明靶图的输入是什么概念；对应输入概念的判别模型。",
+          "kind": "整理释义",
+          "paragraph": 34005
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c279",
+      "name": "输出概念名",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "指明靶图的输出是什么概念；对应输出概念的判别模型。",
+          "kind": "整理释义",
+          "paragraph": 34005
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c280",
+      "name": "输入内涵的表述",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "由学习者总结，尽可能反映当前对输入概念的理解；随学习不断更新。",
+          "kind": "整理释义",
+          "paragraph": 34022
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c281",
+      "name": "输出内涵的表述",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "由学习者总结，尽可能反映当前对输出概念的理解；随学习不断更新。",
+          "kind": "整理释义",
+          "paragraph": 34022
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c282",
+      "name": "映射规律的表述",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "由学习者总结，反映从输入到输出的关系理解。表述是提示，真实成果是脑中的模型。",
+          "kind": "整理释义",
+          "paragraph": 34022
+        }
+      ],
+      "stages": [
+        0,
+        1,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c283",
+      "name": "具体推测",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "从输入常量到输出常量的推测及其过程；积累在靶图下层，供抽象、归纳与更新模型使用。",
+          "kind": "整理释义",
+          "paragraph": 34028
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c284",
+      "name": "靶图上层",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "概念和概念间关系所在的方框；输入概念经映射规律指向输出概念。",
+          "kind": "整理释义",
+          "paragraph": 34007
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c285",
+      "name": "靶图下层",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "对象和对象间关系所在的方框；保留现象细节，并记录每个输入到输出的具体推测。",
+          "kind": "整理释义",
+          "paragraph": 34007
+        }
+      ],
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c286",
+      "name": "陪域",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "输出概念所容纳的输出范围。图中输出概念下的虚框表示陪域，可以包含输入没有实际对应到的输出。",
+          "kind": "整理释义",
+          "paragraph": 34011
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c287",
+      "name": "值域",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "输入实际对应的所有输出。它与输出概念的整个陪域不同。",
+          "kind": "整理释义",
+          "paragraph": 34011
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c288",
+      "name": "横向扩展",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "在输入到输出的关系中增加变量，如输入→表征（中介变量）→输出。",
+          "kind": "整理释义",
+          "paragraph": 34014
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c289",
+      "name": "纵向扩展",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "在下上双层结构的基础上增加层级，如下层、中层、上层。",
+          "kind": "整理释义",
+          "paragraph": 34015
+        }
+      ],
+      "stages": [
+        0,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c290",
+      "name": "概念靶图",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "专门用于渐构判别模型的靶图：输入为万物，输出为A或非A，映射规律写判别模型固定格式。",
+          "kind": "整理释义",
+          "paragraph": 34044
+        }
+      ],
+      "stages": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c291",
+      "name": "电子靶图",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "把渐构靶图电子化；平时折叠长例子，需要时展开，便于积累同一知识的不同学习材料。",
+          "kind": "整理释义",
+          "paragraph": 34049
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c292",
+      "name": "渐构段落",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "以一个学习材料为一个段落，用字母、颜色和段落名标注材料类型，辅助组织材料与记笔记。",
+          "kind": "整理释义",
+          "paragraph": 34052
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c293",
+      "name": "段落名",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "材料的简短名称，宜不超过四个汉字；用作组织、定位和回忆内容的记忆锚点。",
+          "kind": "整理释义",
+          "paragraph": 34065
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c294",
+      "name": "记忆锚点",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "借助段落名在头脑中组织、定位和回忆不同学习材料的线索。",
+          "kind": "整理释义",
+          "paragraph": 34065
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c295",
+      "name": "迁移材料",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "用于类比或对比的材料，在渐构段落中用黄色和#t表示。",
+          "kind": "整理释义",
+          "paragraph": 34060
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    },
+    {
+      "id": "c296",
+      "name": "自定义段落",
+      "definitions": [
+        {
+          "chapter": 34,
+          "text": "用灰色及“#c 两个汉字”标记其它材料；类型由后接汉字说明，如过渡、历史、作用。",
+          "kind": "整理释义",
+          "paragraph": 34066
+        }
+      ],
+      "stages": [
+        2,
+        3
+      ],
+      "chapters": [
+        34
+      ],
+      "mentions": [
+        34
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "为什么人必须会预测。",
+      "intro": "人活着，时时刻刻都在猜“接下来会发生什么”。以前遇到过的事，可以靠记忆来猜；但现实里大多数情况都没见过，所以光靠记忆不够，后面就得想办法解释：人怎么应付没见过的情况。"
+    },
+    {
+      "id": 2,
+      "title": "人为什么要把东西分成一类一类。",
+      "intro": "现实里的东西每个都不一样，但人不能每次都重新想办法，所以会把相似的东西归成一类，再对这一类统一处理。所谓“学会一个概念”，本质上就是学会判断一个东西算不算这一类。"
+    },
+    {
+      "id": 3,
+      "title": "记住和学会不是一回事。",
+      "intro": "记住，是下次遇到原来那件事还能想起来；学会，是遇到没见过的新情况也会处理。真正有用的知识，不只是让你记住过去，而是能让你处理新问题。"
+    },
+    {
+      "id": 4,
+      "title": "概念还能继续往上套概念。",
+      "intro": "比如“苹果”可以归到“水果”，“水果”又可以归到“食物”。所以人的知识不是平铺的一堆词，而是一层套一层的结构。"
+    },
+    {
+      "id": 5,
+      "title": "要分清你现在到底在处理哪一层。",
+      "intro": "有时你是在看具体东西，有时是在用更高层的规律指导具体东西。搞清楚哪层是“眼前对象”，哪层是“拿来指导它的规律”，很多学习问题才说得清。"
+    },
+    {
+      "id": 6,
+      "title": "人看到的世界，其实已经被大脑加工过了。",
+      "intro": "我们以为自己是在“直接看世界”，其实大脑早就先给东西分了类。分类有好处，但也会遮住一些细节，所以同一件事换一种分类方式看，可能会得到完全不同的理解。"
+    },
+    {
+      "id": 7,
+      "title": "大脑记东西，不是原样存进去。",
+      "intro": "外界信息进来后，会经过感觉、感知、认知等多层处理，大脑会把它编码成自己已有的概念。很多这种处理你自己根本意识不到，所以记忆和学习也有内隐、外显之分。"
+    },
+    {
+      "id": 8,
+      "title": "很多东西练熟后，就会自动做了。",
+      "intro": "刚开始要费脑子想，后来就能下意识完成。但自动化也有副作用，比如你会忘了自己当初是怎么理解的，也可能因为固定套路看不到别的可能。"
+    },
+    {
+      "id": 9,
+      "title": "很多“类别”并不是大自然自带的。",
+      "intro": "我们很容易以为“这个概念本来就存在，只是被科学家发现了”。其实很多概念，是人为了某个目的把世界这样切出来的。目的不同，切法也可能不同。"
+    },
+    {
+      "id": 10,
+      "title": "概念可以是人定的，但关系不能瞎编。",
+      "intro": "比如你怎么给东西分类，可以有不同办法；但你用这套分类建立出来的关系，能不能真的解释现实，就要受现实检验。所以客观性不一定在“分类本身”，而在“关系能不能对上现实”。"
+    },
+    {
+      "id": 11,
+      "title": "同一件事，可以有不同但都好用的理论。",
+      "intro": "只要都能解释现实现象，不同理论不一定非得有一个是假。有些理论里还会专门创造一些现实中看不见的“中间概念”，只是为了让整个解释更方便。"
+    },
+    {
+      "id": 12,
+      "title": "科学也不是一路直线往前走。",
+      "intro": "科学家怎么看问题，会受时代、工具、已有理论和整个科研圈子的习惯影响。等这些东西整体变了，科学看问题的方式也可能整个换一套。"
+    },
+    {
+      "id": 13,
+      "title": "人脑装不下那么多东西，所以发明了外部工具。",
+      "intro": "很多概念平时想不起来，脑子同时能处理的东西也有限。于是人就用文字、图、符号这些东西当“外接硬盘”和“提示器”，帮助自己同时处理更多内容。"
+    },
+    {
+      "id": 14,
+      "title": "词只是标签，标签和意思不是一回事。",
+      "intro": "一个词叫什么，本来没有天然规定；同一个词可以变意思，同一个意思也可以有很多说法。很多争论，其实不是观点真不同，而是双方偷偷换了词的意思。"
+    },
+    {
+      "id": 15,
+      "title": "语言不只是说话，它是一整套“用符号代替概念”的工具。",
+      "intro": "自然语言、数学公式、编程语言、图形，本质上都能用来代理和组织概念。正因为有了这些东西，我们才能不用亲自经历，就从别人那里继承知识。"
+    },
+    {
+      "id": 16,
+      "title": "背下讲解，不等于学会。",
+      "intro": "有的人只记住名词，有的人记住整段解释，但遇到换一种说法或换一道题就不会了。真正的问题可能是：只有上面的说法，没有下面的例子；或者只有例子，没有总结出来的规律。"
+    },
+    {
+      "id": 17,
+      "title": "把所有知识都改写成“根据什么，推出什么”。",
+      "intro": "不管多复杂的思考，都可以先问两个问题：你拿什么信息当依据？你最后想知道什么？也就是输入是什么，输出是什么。这样很多不同学科的知识就能用同一套方式描述。"
+    },
+    {
+      "id": 18,
+      "title": "概念学习，本质上就是判断“它属于哪一类”。",
+      "intro": "比如看到一个东西，要判断它是猫还是狗，是金属还是非金属。判别模型就是专门干这个的，负责把具体东西分进不同类别。"
+    },
+    {
+      "id": 19,
+      "title": "分完类之后，还得知道这些东西之间有什么关系。",
+      "intro": "光知道“这是什么”没用，还要知道“它会导致什么”“它和什么一起变化”。所以除了判别模型，还需要专门表示关系的联结模型。"
+    },
+    {
+      "id": 20,
+      "title": "很多不会做题，其实不是没背住公式。",
+      "intro": "你可能公式背得很熟，但根本判断不出什么时候该用它。也就是说，你只学了“关系”，却没学会“什么情况属于这个关系的适用范围”。"
+    },
+    {
+      "id": 21,
+      "title": "考试能默写出来，不代表真的学会。",
+      "intro": "能把原题、原句还原出来，只说明记住了；真正学会，要看换个没见过的新情况还能不能用。很多所谓“学不会”，其实是一开始就把学习当成了记忆。"
+    },
+    {
+      "id": 22,
+      "title": "学习其实有很多种，不该全混成一个词。",
+      "intro": "有的是自己摸索出来的，有的是学别人现成的；有的是从例子总结规律，有的是从规律往下理解例子；有的是人脑学，有的是机器学；有的会借用以前的知识，有的不会。"
+    },
+    {
+      "id": 23,
+      "title": "自己摸索和学别人，本质上是两条不同路线。",
+      "intro": "自己摸索，需要不断试错；学别人，则是拿别人整理好的材料，在自己脑子里重新建一遍模型。学校学习主要走的是后一条路。"
+    },
+    {
+      "id": 24,
+      "title": "孩子本来就会学，学校只是后来又加了一套学习方式。",
+      "intro": "人天生就会观察、尝试、归纳。后来上学，又学会靠讲解、文字、教材来学。如果学校只剩下背书，反而可能把原本天然的探索能力压掉。"
+    },
+    {
+      "id": 25,
+      "title": "有的知识从例子往上总结，有的知识从规则往下推。",
+      "intro": "科学更常见的是从实验和现象总结规律；数学更常见的是从公理和已有规则一步步推出结论。两种路各有优缺点，不能简单说哪个更高级。"
+    },
+    {
+      "id": 26,
+      "title": "教材、讲解、例子，都只是“材料”，不是知识本身。",
+      "intro": "一本书里写出来的东西，只是帮助你脑中建立知识的工具。就像菜谱不是厨艺，记住菜谱也不代表你会做菜。"
+    },
+    {
+      "id": 27,
+      "title": "只看几个例子，很容易总结错规律。",
+      "intro": "同样几个例子，可能能总结出很多不同规律。例子越少，可能性越多。所以从例子学知识，不只是“多看几个”，还要会抽象、比较、找真正相关的因素。"
+    },
+    {
+      "id": 28,
+      "title": "很多新东西，其实是拿旧东西重新拼出来的。",
+      "intro": "有时候别人直接告诉你怎么组合已有概念，你就能理解新知识；有时候没人明确解释，你也能通过一个词在不同语境里的用法，慢慢猜出它是什么意思。"
+    },
+    {
+      "id": 29,
+      "title": "一句话讲得再清楚，也不保证所有人都能懂。",
+      "intro": "因为你得先懂这句话里用到的旧概念，还得会语法、知道上下文、知道自己到底该学什么。所以“讲不懂”不一定是老师讲得差，也可能是前置知识没接上。"
+    },
+    {
+      "id": 30,
+      "title": "例子和规律怎么排顺序，会直接影响理解。",
+      "intro": "可以先给例子，让人自己感觉到规律；也可以先讲规律，再拿例子去印证。不同顺序适合不同场景，而且排版如果没对齐，也会让人把例子和知识配错。"
+    },
+    {
+      "id": 31,
+      "title": "做题最重要的作用，是检查你到底会不会。",
+      "intro": "真正有效的题，应该是你没见过的新情况。如果只重复原题，只能测记忆，测不出泛化。做错之后得到的反馈，才是下一轮学习该往哪改的依据。"
+    },
+    {
+      "id": 32,
+      "title": "学概念，不能只看定义。",
+      "intro": "还要看它有什么特征、哪些东西算它、哪些东西不算它，最好再拿几个容易混淆的概念放在一起比。这样才能真正练出“看到新东西也能判断”的能力。"
+    },
+    {
+      "id": 33,
+      "title": "学规律，要搞清楚“什么影响什么，以及怎么影响”。",
+      "intro": "比如哪些是因素，哪些是结果，它们之间是正相关、负相关、线性、周期性，还是别的关系。这个思路不只适合理科，文科、生活经验、运动技能也都可以这样拆。"
+    },
+    {
+      "id": 34,
+      "title": "别再凭感觉学，要像看病一样诊断学习。",
+      "intro": "前面33章讲了很多概念，这一章把它们真正串成一个能操作的流程：先弄清楚自己到底要学什么，再判断现在卡在哪，然后找最合适的材料，用这些材料把知识重新建起来，最后拿没见过的新情况去验证；如果还不会，就根据反馈重新来一轮。"
+    }
+  ],
+  "source": "学习观提要",
+  "chapter34Notes": [
+    "牛一靶图原文的“位移与速度的比”疑为笔误；本页示意采用运动速度及其变化来表达。",
+    "“偶数靶图”小节正文写的是“正外部性”；本页保留来源内容，不据此重建缺失的图34-8。"
+  ],
+  "parts": [
+    {
+      "title": "为什么人需要知识。",
+      "intro": "为了预测没见过的世界。"
+    },
+    {
+      "title": "知识是怎么产生的。",
+      "intro": "人把世界分类、抽象、建模，而不是直接复制世界。"
+    },
+    {
+      "title": "知识怎么传递。",
+      "intro": "靠语言和符号，但语言只是载体，不是知识本身。"
+    },
+    {
+      "title": "知识到底长什么样。",
+      "intro": "本质上可以拆成“判别什么”和“根据什么推出什么”。"
+    },
+    {
+      "title": "什么才叫学习。",
+      "intro": "不是记住过去，而是建出能够处理未见情况的模型。"
+    },
+    {
+      "title": "学习到底该怎么做。",
+      "intro": "先诊断哪里没建好，再针对性补材料，最后用新情况验证。"
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "status": "working-build-awaiting-native-acceptance",
+  "vault": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\交付\\学习观_原书与渐构知识库",
+  "units": [
+    {
+      "note": "正文/00 书名版权序言目录.md",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "joined_boundaries": [],
+      "visible_text_identity": true,
+      "sha256": "3ae05b2a3d2c57d78e7f61583b168fd1c227a493c4f954f6421e8c9e4de245b7"
+    },
+    {
+      "note": "正文/第一部分 如何认识世界.md",
+      "pages": [
+        7
+      ],
+      "joined_boundaries": [],
+      "visible_text_identity": true,
+      "sha256": "4a2b744eff70bc8e2dab256142c68f5340ebe082456dc5145d47000bbae782a9"
+    },
+    {
+      "note": "正文/第二部分 如何量化学习.md",
+      "pages": [
+        153
+      ],
+      "joined_boundaries": [],
+      "visible_text_identity": true,
+      "sha256": "8aa6214df88ce502752ae3e05018906b16ce980b97f6a597d0b6717d8144e3da"
+    },
+    {
+      "note": "正文/01 何以避害.md",
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "joined_boundaries": [],
+      "visible_text_identity": true,
+      "sha256": "85d9cea13d907fc4cd96050e34e171eb0783fbe9ec84f8eeae7458dbbc02f5a6"
+    },
+    {
+      "note": "正文/02 类化应对.md",
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "joined_boundaries": [
+        14,
+        18,
+        19,
+        22
+      ],
+      "visible_text_identity": true,
+      "sha256": "61698dd31c290cef0872bcf4365c1a9f455044a2e9cf0f4ef4661ae59292e662"
+    },
+    {
+      "note": "正文/03 模型预测.md",
+      "pages": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "joined_boundaries": [
+        26,
+        29,
+        30
+      ],
+      "visible_text_identity": true,
+      "sha256": "df3a330d16e609d261c75df6a7b38aaaf71d28b7b1ec116d5736b2f0168b3356"
+    },
+    {
+      "note": "正文/04 抽象层级.md",
+      "pages": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "joined_boundaries": [
+        35
+      ],
+      "visible_text_identity": true,
+      "sha256": "4abf772454a33d5f460b70885d3fc4f5dc78e5ab6755535308fa0fb8227d1347"
+    },
+    {
+      "note": "正文/05 下上结构.md",
+      "pages": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "joined_boundaries": [
+        41
+      ],
+      "visible_text_identity": true,
+      "sha256": "50990e5c620fecbc0bddc4ebe0c5b36177b23491a3403e09a3ebd55f0c660511"
+    },
+    {
+      "note": "正文/06 概念世界.md",
+      "pages": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "joined_boundaries": [
+        50
+      ],
+      "visible_text_identity": true,
+      "sha256": "7799c42ca6c615653d103448de26fdd26755a4ed33a2daa1710d329af0063f02"
+    },
+    {
+      "note": "正文/07 记忆编码.md",
+      "pages": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "joined_boundaries": [
+        61,
+        69,
+        70
+      ],
+      "visible_text_identity": true,
+      "sha256": "91a3e4db16a0fb3dc30718c9cff75bfbd7710c84dc1ccd55ea4558aa77831a13"
+    },
+    {
+      "note": "正文/08 自主优劣.md",
+      "pages": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "joined_boundaries": [
+        73
+      ],
+      "visible_text_identity": true,
+      "sha256": "7e51beacf72b756e17af7d993d2267921d364531c6c131a10a275985ad4ba69e"
+    },
+    {
+      "note": "正文/09 类固有观.md",
+      "pages": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "joined_boundaries": [
+        84,
+        85,
+        91
+      ],
+      "visible_text_identity": true,
+      "sha256": "b14824213ac457b58b20ae361b9c9f75d7eb0afd23102421aec7a5d1c89ed76a"
+    },
+    {
+      "note": "正文/10 创类依据.md",
+      "pages": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "joined_boundaries": [
+        95,
+        99
+      ],
+      "visible_text_identity": true,
+      "sha256": "e07ee87ff46960c04889a31e3f198ff218e13ac6fda7ae367c8c513b55de5036"
+    },
+    {
+      "note": "正文/11 理论不一.md",
+      "pages": [
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "joined_boundaries": [
+        105
+      ],
+      "visible_text_identity": true,
+      "sha256": "ccc28927d298083a57095f95837eeac42ec471b96b48f74bbe2fa85bb5811d42"
+    },
+    {
+      "note": "正文/12 知识革新.md",
+      "pages": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "joined_boundaries": [
+        108,
+        112,
+        115
+      ],
+      "visible_text_identity": true,
+      "sha256": "3ad9aefac98f3b251b1f553f30cc1f8e02f08a6fe350e52b9db36bf781d405be"
+    },
+    {
+      "note": "正文/13 概念代理.md",
+      "pages": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "joined_boundaries": [
+        119,
+        121
+      ],
+      "visible_text_identity": true,
+      "sha256": "7be150f9e71a0959b3a5f3ac71d3c7194726f108cd690bc9d98286cab85ffedf"
+    },
+    {
+      "note": "正文/14 能指所指.md",
+      "pages": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "joined_boundaries": [
+        124,
+        126,
+        129
+      ],
+      "visible_text_identity": true,
+      "sha256": "e04f2ddc763190be350b61a79e79619343fc54fc4e175af0adb2de253d85eeef"
+    },
+    {
+      "note": "正文/15 语言世界.md",
+      "pages": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "joined_boundaries": [
+        139
+      ],
+      "visible_text_identity": true,
+      "sha256": "f5b8b19cedcf193fdb1a225c68b26b6bf4ca59d5ee1e43dc08a3d25ee6a957b7"
+    },
+    {
+      "note": "正文/16 脱离现实.md",
+      "pages": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "joined_boundaries": [
+        143,
+        144,
+        145,
+        149,
+        150
+      ],
+      "visible_text_identity": true,
+      "sha256": "c2fdab75cd85b2f69a81380ddf185bc9afaa88ac2ea138e8acfabb310d94f689"
+    },
+    {
+      "note": "正文/17 信息推测.md",
+      "pages": [
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "joined_boundaries": [
+        155,
+        160,
+        161,
+        163,
+        164,
+        165
+      ],
+      "visible_text_identity": true,
+      "sha256": "1b14cd07dd502c60349fe2be90192fc3add1794dc58a03b301060fb98fc50cee"
+    },
+    {
+      "note": "正文/18 判别模型.md",
+      "pages": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "joined_boundaries": [
+        170,
+        171,
+        175
+      ],
+      "visible_text_identity": true,
+      "sha256": "df2956805724a0f0b9b17258a5593f46610ef1567d97f76c51f9d6a2588d523b"
+    },
+    {
+      "note": "正文/19 联结模型.md",
+      "pages": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "joined_boundaries": [
+        179,
+        182
+      ],
+      "visible_text_identity": true,
+      "sha256": "1882618e26c2deea4f5c6b2287f5dcb2a606615bafa1f59156fcd724137037f7"
+    },
+    {
+      "note": "正文/20 坍缩原因.md",
+      "pages": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "joined_boundaries": [
+        192,
+        198,
+        199
+      ],
+      "visible_text_identity": true,
+      "sha256": "36546cbf26d0e0c188f386602dd9ef8321396ba163a222e9585150ae3604ea0c"
+    },
+    {
+      "note": "正文/21 学习记忆.md",
+      "pages": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216
+      ],
+      "joined_boundaries": [
+        202,
+        207,
+        208,
+        210,
+        214
+      ],
+      "visible_text_identity": true,
+      "sha256": "503e16c65776552c1ef7a025aa3c681e87c590052fbb4d035c2c9950c079d9bd"
+    },
+    {
+      "note": "正文/22 四维框架.md",
+      "pages": [
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "joined_boundaries": [
+        219
+      ],
+      "visible_text_identity": true,
+      "sha256": "3c20d5419f8fc831305d8de5e86d2eb0105add46baeed95c6e06ff33836de7b6"
+    },
+    {
+      "note": "正文/23 创继视角.md",
+      "pages": [
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231
+      ],
+      "joined_boundaries": [
+        224
+      ],
+      "visible_text_identity": true,
+      "sha256": "bf7333e1edb7cdc3823c40b8ce2ac1346f1b6c09ae993e7ba55462d321a62a83"
+    },
+    {
+      "note": "正文/24 不适教育.md",
+      "pages": [
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "joined_boundaries": [
+        234,
+        235
+      ],
+      "visible_text_identity": true,
+      "sha256": "6db4238c23b9f3675e103219005caf28716fdd6a95cfd64d8005609416797e42"
+    },
+    {
+      "note": "正文/25 下上视角.md",
+      "pages": [
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249
+      ],
+      "joined_boundaries": [
+        239,
+        243,
+        248
+      ],
+      "visible_text_identity": true,
+      "sha256": "05228c7dcea408b5f1982695b5193b64f04fe14dfb3b85d9f14275542dc985d4"
+    },
+    {
+      "note": "正文/26 下上材料.md",
+      "pages": [
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262
+      ],
+      "joined_boundaries": [
+        252,
+        258,
+        260
+      ],
+      "visible_text_identity": true,
+      "sha256": "a55c9e24f43c04e58fb5161a6e8be1f8b8129ff627e7fbdc2de43a6a35ac4be4"
+    },
+    {
+      "note": "正文/27 下料用法.md",
+      "pages": [
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "joined_boundaries": [
+        267,
+        268
+      ],
+      "visible_text_identity": true,
+      "sha256": "b25403e928c93cd4f4e547822355e037f348af759ffce8364c5bfb16f4846434"
+    },
+    {
+      "note": "正文/28 上料用法.md",
+      "pages": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "joined_boundaries": [
+        272,
+        274,
+        276
+      ],
+      "visible_text_identity": true,
+      "sha256": "f7117f0141d8b2922c7b0b834199a24eb6de10117c957047f807580a1f82003f"
+    },
+    {
+      "note": "正文/29 上料前提.md",
+      "pages": [
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "joined_boundaries": [
+        281,
+        282,
+        284
+      ],
+      "visible_text_identity": true,
+      "sha256": "6c2b62a5fe68489aac558757f7f8cdaf209466945489c9c8687f711dea7809df"
+    },
+    {
+      "note": "正文/30 下上结合.md",
+      "pages": [
+        286,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "joined_boundaries": [],
+      "visible_text_identity": true,
+      "sha256": "af5ceb8bafe577cda261706b0bda519323677375f211ce805f157956d37a4c75"
+    },
+    {
+      "note": "正文/31 验证环节.md",
+      "pages": [
+        292,
+        293,
+        294,
+        295,
+        296,
+        297
+      ],
+      "joined_boundaries": [
+        293,
+        294
+      ],
+      "visible_text_identity": true,
+      "sha256": "e7d5dc1158a890e24ed6484197324b976270e35081ff270eb101efde218fc7d6"
+    },
+    {
+      "note": "正文/32 判别材料.md",
+      "pages": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "joined_boundaries": [
+        299,
+        300,
+        302,
+        303,
+        305,
+        310,
+        311,
+        313,
+        314
+      ],
+      "visible_text_identity": true,
+      "sha256": "d2c51b2406b9da6e85a477b1372fdb59fbd42920fff6094ae466cc6691187bde"
+    },
+    {
+      "note": "正文/33 联结材料.md",
+      "pages": [
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "joined_boundaries": [
+        318,
+        321,
+        328,
+        331,
+        332
+      ],
+      "visible_text_identity": true,
+      "sha256": "133465e1cd99b8d9db8a8dc2392a388e7be6561cc1cbd1c7c94ec6b74c2f0dd8"
+    },
+    {
+      "note": "正文/34 渐构靶图.md",
+      "pages": [
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "joined_boundaries": [
+        342,
+        344,
+        345,
+        349
+      ],
+      "visible_text_identity": true,
+      "sha256": "254f4fff3eee49aa019cad781aedd913caf5df1d6cc0c77983cd702fe57006dc"
+    }
+  ],
+  "pages_covered": 350,
+  "layout_normalization": [
+    "PDF184–185: merge same table; omit physical continuation label and repeated header, preserve all data rows",
+    "PDF180: restore yellow migration styling of two original list items without adding a heading"
+  ],
+  "original_pdf_sha256": "73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2",
+  "excalidraw_runtime": {
+    "version": "2.27.3",
+    "source": "Existing locally installed runtime; uploaded source archive manifest 2.28.1",
+    "sha256": {
+      "main.js": "54523935387146d1d6d7a0bd8c41253885c234f5902e842a06b093f2092a5d23",
+      "styles.css": "4a9b329e24abdc310ccd8a0fb91c7863619ceea2a0d266981a86d6c5ebd1abea",
+      "manifest.json": "30bfc399dae79f7ca1ce050bb2a9497aada72ef576be831375571f5444f428a2"
+    }
+  }
+}

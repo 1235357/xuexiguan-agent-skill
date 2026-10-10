@@ -1,0 +1,19 @@
+{
+  "newFileLocation": "current",
+  "attachmentFolderPath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets",
+  "alwaysUpdateLinks": true,
+  "strictLineBreaks": false,
+  "showUnsupportedFiles": true,
+  "readableLineLength": false,
+  "smartIndentList": false,
+  "showLineNumber": false,
+  "propertiesInDocument": "hidden",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A3",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "defaultViewMode": "preview"
+}

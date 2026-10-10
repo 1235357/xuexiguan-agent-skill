@@ -1,0 +1,9 @@
+Current project dependencies (not bundled in this merge package):
+Modevol 1.2.0: https://github.com/no33jou/obsidian-modevol-plugin
+Package declares MIT; the supplied source archive contains no LICENSE file.
+Excalidraw 2.28.1: https://github.com/zsviczian/obsidian-excalidraw-plugin
+AGPL-3.0; license retained here. Native drawings use the existing project installation.
+Archify 3.0.1: https://github.com/tt-a1i/archify
+MIT; original license retained here. Generated HTML/SVG, workflow and audit are reader assets.
+The new private local reader runtime is included at .obsidian/plugins/xuexiguan-reader.
+This merge package preserves the project vault and does not replace global plugin lists, settings, workspace state or private keys.

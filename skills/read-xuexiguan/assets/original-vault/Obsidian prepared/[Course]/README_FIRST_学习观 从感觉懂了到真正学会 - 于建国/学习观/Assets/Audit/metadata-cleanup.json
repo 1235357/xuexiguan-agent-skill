@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-10-09T04:20:28.384Z",
+  "originalBookSHA256": "57e88a0120d56621e3addb0f49fcf9acfef418191996ba6dde8bac31e0b11e19",
+  "newBookSHA256": "67d60d77c774bd8b977e2ea0183a82b36c1ccf728c1c13aa7849e088ce0b797a",
+  "conceptsBefore": 262,
+  "conceptsAfter": 247,
+  "removedConcepts": [
+    {
+      "term": "相同特征",
+      "definition": "二者都用于增加某行为在以后发生的概率。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "先对齐",
+      "definition": "我们先要找出这些例子对应哪个特征。文中说的是“正强化的方法”，但我们要具体到<u>正概念的某一特征</u>。答案是<u>增加刺激</u>。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "后结合",
+      "definition": "我们接着对这些例子（奖金、认可、表扬等）依据“增加刺激”这个概念进行抽象。抽象后，我们发现，这里的“刺激”确实不是指精神打击或惊险、兴奋感，应该指的是一种外部变化。这样，上面提出的第3点不明确之处便有了答案。抽象结果还表明，正强化的<u>刺激（外部变化）</u>，全都是个体喜欢的，即“有益刺激”；再利用反义推理，与负强化有关的“消极刺激”中的“消极”，确实不是指不积极态度，而是指个体不喜欢。如此一来，第4点不明确之处也有了答案。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "强化",
+      "definition": "B对A的行为表示肯定或否定，导致A发生或不发生该行为的概率增加。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "正强化",
+      "definition": "B对A的行为增加有益刺激，导致A发生该行为的概率增加。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "负强化",
+      "definition": "B对A的行为减少厌恶刺激，导致A发生该行为的概率增加。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A的行为",
+      "definition": "准时提交报告。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "B对此减少对A的厌恶刺激",
+      "definition": "原本每天会有的催促电话被取消。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A此后发生该行为的概率（增加）",
+      "definition": "他以后更频繁地准时提交报告。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A的行为",
+      "definition": "考试成绩好（努力学习）。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "B对此增加对A的有益刺激",
+      "definition": "奖励一台平板电脑。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A此后发生该行为的概率（增加）",
+      "definition": "以后学习更主动。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A的行为",
+      "definition": "加班太多。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "B对此减少对A的厌恶刺激",
+      "definition": "取消了当时执行的惩罚性考勤制度。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    },
+    {
+      "term": "A此后发生该行为的概率（没变）",
+      "definition": "未表现出更多积极行为。",
+      "unitId": "32",
+      "segmentId": "32-s0031",
+      "page": 308
+    }
+  ],
+  "removedUnitCaches": 37,
+  "removedSegmentCaches": 1055,
+  "remainingFieldsPreservedByExactRestoration": true,
+  "chapterMetadataIdsAndPagesUnchanged": true,
+  "all37AuthorBodySHAUnchanged": true,
+  "appendixChanges": [
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\附录\\校对记录.md",
+      "before": "正文插图位置嵌入原扫描页，点击可核对。",
+      "after": "正文插图位置嵌入原PDF裁图；完整扫描页另保留核对。",
+      "beforeSHA256": "437034be4804d397cc4c833d701e81c36b4828d47e2562157afa6a5a42b9a03c",
+      "afterSHA256": "76d0c82ecfd9d3a14ccf3a4ef45be72c3157d61b1bf6c739e77757df61cb5266"
+    },
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\附录\\原图与重绘对照.md",
+      "before": "原书全部图示仍在相应正文位置嵌入原页；此页只说明编者另外制作的图示，不扩张原书内容。",
+      "after": "原书全部图示仍在相应正文位置嵌入原PDF裁图；完整扫描页另保留核对。此页只说明编者另外制作的图示，不扩张原书内容。",
+      "beforeSHA256": "43e30fc3caf579488a528e61a58429c8fe5dfa3b194296cd3d0ece2c1d8c892a",
+      "afterSHA256": "76d18a3b5d46664bfe669b00266efebae456f3a69eb03932dc4d27371ce0d506"
+    },
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\附录\\来源与校对说明.md",
+      "before": "原书未添加 #v 类型。",
+      "after": "未为原书正文额外添加 #v 验证段落；原书有关 #v 的说明与示例照原保留。",
+      "beforeSHA256": "f4b9bc541442f2a8bffec8b8a92a339db13534e9942187c24709339d01e260ab",
+      "afterSHA256": "a0718bae0342703d65e63de6527d85307eb54996772d1bd428c7a806528a6e69"
+    }
+  ],
+  "recoverySnapshot": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\metadata-cleanup-before.json"
+}

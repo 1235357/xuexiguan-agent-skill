@@ -1,0 +1,45 @@
+{
+  "schema": "modevol-sources/1",
+  "sources": [
+    {
+      "url": "https://www.modevol.com/",
+      "path": "assets/web-snapshots/modevol-home.html",
+      "bytes": 702354,
+      "sha256": "3e0f771669e2bf91af90f6b397a983031f81590d22c14cb61987a6c499f52f63",
+      "http_status_at_capture": 200,
+      "captured_date_utc": "2026-10-10"
+    },
+    {
+      "url": "https://www.modevol.com/p/xxg",
+      "path": "assets/web-snapshots/modevol-xxg.html",
+      "bytes": 110802,
+      "sha256": "dede2916baa94f0c98c0bdab9bb80815e160f1204ddecf9af25a5c51a4e6cb10",
+      "http_status_at_capture": 200,
+      "captured_date_utc": "2026-10-10"
+    },
+    {
+      "url": "https://www.modevol.com/p/c1e",
+      "path": "assets/web-snapshots/modevol-c1e.html",
+      "bytes": 143032,
+      "sha256": "1acee63696bb30ac2b4c814e6324af30a9be383fe0e10bd372d6f705cf14295b",
+      "http_status_at_capture": 200,
+      "captured_date_utc": "2026-10-10"
+    },
+    {
+      "url": "https://www.modevol.com/p/c1e",
+      "path": "assets/supplements/学习观-第一章-交互解说版.html",
+      "bytes": 129263,
+      "sha256": "bc4f0a0618466ea6633c0b8338e635989cc803630b65f6aae9df6d89169809ae",
+      "capture_origin": "user_uploaded_html",
+      "captured_date_utc": null
+    }
+  ],
+  "versions": {
+    "current": "references/author-site/c1e-current.json",
+    "user-uploaded": "references/author-site/c1e-user-uploaded.json"
+  },
+  "atlas_path": "references/author-site/atlas.json",
+  "atlas_concepts": 296,
+  "atlas_chapters": 34,
+  "access_boundary": "HTTP HTML and embedded data obtained; no successful browser visual inspection and no claim that all chapter annotation websites were fetched."
+}

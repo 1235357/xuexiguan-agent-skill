@@ -1,0 +1,52 @@
+{
+  "schema": "xuexiguan-agent-evaluations/1",
+  "status": "PASS",
+  "tests": [
+    {
+      "case": "read-book-case",
+      "task": "第一章作者论证、概念与原图解释",
+      "actual_text_pages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actual_scan_pages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "figure": "1-1",
+      "findings": [
+        "完整原文与图像实际读取",
+        "作者、编者、本次解释分开",
+        "保持作者的范围与几乎措辞"
+      ],
+      "record": "references/evaluations/read-book-case.md"
+    },
+    {
+      "case": "learning-diagnosis-case",
+      "task": "数据库索引学习目标、材料与未见验证",
+      "source_chapters": [
+        19,
+        26,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "findings": [
+        "用原段支持目标和材料",
+        "未把自述推成确定学况",
+        "目标均待真实表现验证",
+        "判别与联结分开，先作答后反馈"
+      ],
+      "record": "references/evaluations/learning-diagnosis-case.md"
+    }
+  ],
+  "boundary": "Two independent real tasks, not exhaustive reading or mastery of the whole book."
+}

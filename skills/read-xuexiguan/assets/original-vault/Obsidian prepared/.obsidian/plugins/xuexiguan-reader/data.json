@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "activeBook": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观",
+  "books": {
+    "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观": {
+      "unitId": "front",
+      "fontSize": 19,
+      "sidebarOpen": false,
+      "tab": "正文",
+      "namesOnly": false,
+      "selectedTypes": [],
+      "multiSelect": false,
+      "segmentSelections": {},
+      "focus": true,
+      "positions": {},
+      "sourceUnitIds": {}
+    }
+  }
+}

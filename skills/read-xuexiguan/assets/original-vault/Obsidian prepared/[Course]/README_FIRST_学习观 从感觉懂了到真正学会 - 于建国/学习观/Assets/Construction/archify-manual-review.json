@@ -1,0 +1,18 @@
+{
+  "html_sha256": "d147e1f087b1ed39d77090b717334453bf9e9f1c7db55b4e1a30aa40db2b6ed9",
+  "standalone_svg_sha256": "3d3bfbdb99a452578122a483417ade66ac14df864445a26d5ebe9a27d3ed5f09",
+  "manual_iab_review": {
+    "width": 1280,
+    "height": 720,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "node_order_and_feedback_targets": "visually checked against supplied PDF337",
+    "horizontal_overflow": false
+  },
+  "standalone_svg_export": "Archify native Export / SVG light, through Codex IAB; includes namespace and styles",
+  "native_obsidian_embed": "visually passed after replacing raw SVG fragment",
+  "automated_external_browser_check": "not_run",
+  "geometry_difference": "solid and dashed return paths use separate channels; original scan retained"
+}

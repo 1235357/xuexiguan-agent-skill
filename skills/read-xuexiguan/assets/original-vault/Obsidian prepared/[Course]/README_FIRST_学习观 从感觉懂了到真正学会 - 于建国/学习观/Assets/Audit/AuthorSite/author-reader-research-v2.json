@@ -1,0 +1,20 @@
+{
+  "scope": "Observed in Codex in-app browser; downloaded HTML inspected locally. Source book remains authoritative for its text.",
+  "sources": [
+    {"url":"https://www.modevol.com/p/c1e","observed":["read-before three sections without marking user progress","original chapter and 12 author guide sections","names-only visible layout","chapter seven-stage structure in prior observation","material selection, paragraph names, source-to-guide references"],"download":"D:/Downloads/学习观-第一章-交互解说版.html","bytes":129263},
+    {"url":"https://www.modevol.com/p/xxg","observed":["five-step diagnosis with inputs and outputs","34 chapter index and 296 site concepts/distinctions in prior observation","reading guide: d blue, e red, t yellow, c grey, v verification supplementary marker","precise blue definitions versus chapter-end recall summaries"]},
+    {"url":"https://www.modevol.com/p/xxg2","observed":["model relationships","native interactive target diagram","two discriminative models plus one mapping model","codomain differs from image/range","unseen validation and correction loops"]},
+    {"url":"https://github.com/zsviczian/obsidian-excalidraw-plugin","observed":["drawings stored in Markdown since 1.2.0","YAML plus Text Elements and scene data","internal links, backlinks and block references","Markdown embeds and native editable ExcalidrawAutomate scenes"]}
+  ],
+  "implementation_decisions": [
+    "Open the book in the existing Northwestern University MSCS project.",
+    "Read live chapter Markdown, use JSON only for source page metadata and original order.",
+    "Render each complete chapter once to preserve tables, equations and footnotes.",
+    "Group original d/e/t/c materials by type and short name; never invent a v label in the original book.",
+    "Provide source notes, cropped original figures with zoom, full-page scan lookup, original-order navigation, concepts and paragraph outline.",
+    "Keep derived application exercises outside the default original-book reading route.",
+    "Keep author's website HTML as a source reference, not the editable book body.",
+    "Retain supplied book wording where author website text differs, including 知晓 versus 预知."
+  ],
+  "limitations": ["Observed websites are not a claim that all author courses were read.","Reader features require native acceptance; file syntax checks alone are insufficient.","No user personal mastery or completed exercise is inferred."]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "xgr-public-github-release/1",
+  "createdAt": "2026-10-09T19:51:47.907725+00:00",
+  "status": "pass-public-release-byte-readback",
+  "repository": "https://github.com/1235357/obsidian-xuexiguan-reader",
+  "release": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/tag/v0.3.0",
+  "version": "0.3.0",
+  "commit": "ac9d35a737676f29bf3a31ca65265325c63dd80f",
+  "tag": "v0.3.0",
+  "assets": [
+    {
+      "name": "main.js",
+      "bytes": 95196,
+      "sha256": "0c2022ade1c7302fac5155ea2abae4700afc10deb72276933952e1becfd0c414",
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/download/v0.3.0/main.js",
+      "publicReadback": "identical"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 370,
+      "sha256": "2b79825886eda7ccad9b2e93cb8b2ede20f0a8b67d072b627df46d47db8075ec",
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/download/v0.3.0/manifest.json",
+      "publicReadback": "identical"
+    },
+    {
+      "name": "styles.css",
+      "bytes": 20600,
+      "sha256": "5f6804fcb0f081f0b695e9381a5725c19a47914dc2b39c51676ae1cdc1d699cf",
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/download/v0.3.0/styles.css",
+      "publicReadback": "identical"
+    },
+    {
+      "name": "obsidian-xuexiguan-reader-0.3.0.zip",
+      "bytes": 30411,
+      "sha256": "2d0934cff0e46c6531094abfa6509eb3011d59b28de1b78c9d70b4363bb3fa29",
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/download/v0.3.0/obsidian-xuexiguan-reader-0.3.0.zip",
+      "publicReadback": "identical"
+    }
+  ],
+  "workflowRuns": [
+    {
+      "name": "Reader regression",
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/actions/runs/37983119826",
+      "headSha": "ac9d35a737676f29bf3a31ca65265325c63dd80f"
+    },
+    {
+      "name": "Reader regression",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/1235357/obsidian-xuexiguan-reader/actions/runs/37982849077",
+      "headSha": "ac9d35a737676f29bf3a31ca65265325c63dd80f"
+    }
+  ],
+  "privateBookIncluded": false,
+  "localPluginZip": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\交付\\obsidian-xuexiguan-reader-0.3.0.zip"
+}

@@ -1,0 +1,14 @@
+{
+  "accentColor": "",
+  "cssTheme": "Blue Topaz",
+  "baseFontSizeAction": false,
+  "textFontFamily": "KaiTi",
+  "baseFontSize": 19,
+  "theme": "obsidian",
+  "nativeMenus": false,
+  "interfaceFontFamily": "KaiTi",
+  "monospaceFontFamily": "KaiTi",
+  "enabledCssSnippets": [
+    "xgr-kaiti-local"
+  ]
+}

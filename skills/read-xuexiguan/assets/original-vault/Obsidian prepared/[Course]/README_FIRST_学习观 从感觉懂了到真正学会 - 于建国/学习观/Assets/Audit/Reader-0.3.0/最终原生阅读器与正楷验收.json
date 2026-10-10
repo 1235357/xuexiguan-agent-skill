@@ -1,0 +1,51 @@
+{
+  "schema": "xgr-native-acceptance/1",
+  "createdAt": "2026-10-09T19:54:20.445756+00:00",
+  "status": "pass-observed-desktop-scope",
+  "app": "Obsidian 1.14.4",
+  "vault": "Northwestern University MSCS",
+  "platform": "Windows desktop",
+  "theme": "current user dark theme",
+  "finalRuntime": [
+    {
+      "name": "main.js",
+      "sha256": "0c2022ade1c7302fac5155ea2abae4700afc10deb72276933952e1becfd0c414",
+      "installedMatchesPublishedSource": true
+    },
+    {
+      "name": "manifest.json",
+      "sha256": "2b79825886eda7ccad9b2e93cb8b2ede20f0a8b67d072b627df46d47db8075ec",
+      "installedMatchesPublishedSource": true
+    },
+    {
+      "name": "styles.css",
+      "sha256": "5f6804fcb0f081f0b695e9381a5725c19a47914dc2b39c51676ae1cdc1d699cf",
+      "installedMatchesPublishedSource": true
+    }
+  ],
+  "reloadMethod": "Disabled only xuexiguan-reader, refreshed installed plugin list, then re-enabled it in the native community-plugin settings. No app restart.",
+  "observedFinalReaderUnits": [
+    "01",
+    "18",
+    "34"
+  ],
+  "observations": [
+    "Unit 01 shows preserved original text followed by a clearly labelled editor annotation, including the reviewed hot-kettle antecedent/consequent example and a new service-error test with explanation.",
+    "Optional guide renders only unit 01, then follows actual navigation to 34 and 18 with corresponding source text and guide content. No XGRSEG placeholder or mismatched chapter guide was observed in completed final captures.",
+    "Generated reader headings, source text and annotations visually display KaiTi; existing top app controls and external left/right panes remain in their native frame.",
+    "All four formal editable Excalidraw drawings were opened in the native app after applying local font 4. Directory, relation overview, model diagnosis and RAG diagnosis display KaiTi with clear labels and arrows.",
+    "Reader layout was observed at 1600x1000 and 1024-wide windows during this revision; the narrow layout stacks the optional guide inside the center pane. Directory and relation drawings also fit the narrow native panel.",
+    "Final native chapter-menu check: from unit 18, opened the observed combo box, selected the last entry using End and committed with Return. The immediate accessibility capture contained the new unit 34 selection and the explicit source/guide loading messages, with no old unit 18 document or XGRSEG placeholder. The screenshot and subsequent result displayed unit 34 original and its own unit 34 guide. This directly observes the repaired transition in the native app."
+  ],
+  "drawings": [
+    "Excalidraw/全书目录.excalidraw.md",
+    "知识网络/全书关系总图.excalidraw.md",
+    "知识网络/模型靶图与诊断循环.excalidraw.md",
+    "知识网络/RAG证据诊断靶图.excalidraw.md"
+  ],
+  "limitations": [
+    "Native acceptance is for the observed Windows desktop, current theme and stated widths. It is not an all-theme or mobile guarantee.",
+    "Programmatic delayed-render/error/close regression checks are separate from native visual observations.",
+    "The current turn did not repeat a fresh 350-page visual reading; existing visual-review records and current preservation checks are retained separately."
+  ]
+}

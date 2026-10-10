@@ -1,0 +1,1192 @@
+{
+  "timestamp": "2026-10-09T04:24:15.065Z",
+  "installedExcalidrawSHA256": "9d424e61cc49a33eb01d42548a2751d22ae46f9fd3897105c2a6a60a2f99b380",
+  "installedRegex": "/(!)?(\\[\\[([^|\\]]+)\\|?([^\\]]+)?]]|\\[([^\\]]*)]\\(((?:[^()]|\\([^()]*\\))*)\\))(\\{(\\d+)\\})?/g",
+  "originalWikiFormatRejected": true,
+  "markdownFormatAccepted": true,
+  "scope": "four scene element.link fields and matching Text Elements mapping only",
+  "recoveredBeforePath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\native-excalidraw-bracket-fix-before.json",
+  "drawings": [
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\RAG证据诊断靶图.excalidraw.md",
+      "beforeSHA256": "38f68963597231cade1e17bcf70e01bf8b4725e751a0ee9c51a737ab00cf0a5d",
+      "afterSHA256": "608b0d8c7f3a6ca82d086e61a11226330b71eea5f98525d45ef8b8c57c0d600c",
+      "elements": 44,
+      "elementLinkChanges": [
+        {
+          "id": "O1hc2TfK",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]",
+          "after": "[01 类化与对象层]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "nSL5IFc5",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]",
+          "after": "[源页]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "cPOsQZbG",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "yiPEsete",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[索引片段]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "qEtZtLOM",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]",
+          "after": "[04 推测模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "4BCh2MO4",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]",
+          "after": "[检索候选]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "rMcaDSuB",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "ydNLeUc1",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[生成上下文]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "qOWcWIzv",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw]]",
+          "after": "[模型靶图与诊断循环.excalidraw]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw)"
+        },
+        {
+          "id": "KSJGdaz5",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw]]",
+          "after": "[模型上层：允许未知与失败]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw)"
+        },
+        {
+          "id": "5G3wauML",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "ZELGgWAh",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[下层正负例：检查概念边界]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "EFaDVIxk",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "IFzoZgia",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[验证：先冻结判据，再独立推测]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "lyIZBSU3",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]",
+          "after": "[检验记录模板]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板)"
+        },
+        {
+          "id": "Y0GLT7pa",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]",
+          "after": "[反馈：修哪种模型仍须复测]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板)"
+        },
+        {
+          "id": "qkP0G9by",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]",
+          "after": "[原书依据：对象空间与三模型、下上对齐、先推测后对照、五步反馈。]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验)"
+        },
+        {
+          "id": "qEH1QK2C",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]",
+          "after": "[阶段产物、技术验证、完整回答正确与用户个人掌握，分别留存证据。]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板)"
+        }
+      ],
+      "mappingChanges": [
+        {
+          "id": "O1hc2TfK",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层|01 类化与对象层]]",
+          "after": "[01 类化与对象层]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "cPOsQZbG",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断|RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "qEtZtLOM",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型|04 推测模型]]",
+          "after": "[04 推测模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "rMcaDSuB",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断|RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "qOWcWIzv",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw|模型靶图与诊断循环.excalidraw]]",
+          "after": "[模型靶图与诊断循环.excalidraw]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw)"
+        },
+        {
+          "id": "5G3wauML",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断|RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "EFaDVIxk",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断|RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "lyIZBSU3",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板|检验记录模板]]",
+          "after": "[检验记录模板]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板)"
+        }
+      ],
+      "allOtherSceneFieldsPreserved": true,
+      "allOtherMarkdownPreserved": true,
+      "installedParserAcceptedLinks": 18,
+      "exactTargetsExist": 18,
+      "codecRoundTrip": true
+    },
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\全书关系总图.excalidraw.md",
+      "beforeSHA256": "e98071dae036cc87303064be4de2687f2af6f6725d6be3c302b9f1565256e124",
+      "afterSHA256": "e3376a17bad0b1044d9eb5c8df10d6e3e0be795313f07f7c43b9b0477a5e0296",
+      "elements": 34,
+      "elementLinkChanges": [
+        {
+          "id": "O5NPmBy0",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]",
+          "after": "[01 类化与对象层]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "yDhqrKFZ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]",
+          "after": "[01 类化与对象层 · 第1—6章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "XA91HoR1",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论]]",
+          "after": "[02 编码与可修正理论]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论)"
+        },
+        {
+          "id": "4VTc4Q9n",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论]]",
+          "after": "[02 编码与可修正理论 · 第7—12章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论)"
+        },
+        {
+          "id": "89OTu1u0",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩]]",
+          "after": "[03 语言代理与知识坍缩]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩)"
+        },
+        {
+          "id": "FMvPqHcW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩]]",
+          "after": "[03 语言代理与坍缩 · 第13—16章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩)"
+        },
+        {
+          "id": "o7yIGotz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]",
+          "after": "[04 推测模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "A3cZR6fs",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]",
+          "after": "[04 推测模型 · 第17—20章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "5JA8f8g2",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料]]",
+          "after": "[05 学习目标与材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料)"
+        },
+        {
+          "id": "Jq2cDjJo",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料]]",
+          "after": "[05 学习目标与材料 · 第21—28章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料)"
+        },
+        {
+          "id": "xDGmuDzN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]",
+          "after": "[06 靶图循环与未见检验]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验)"
+        },
+        {
+          "id": "4t3wTaHu",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]",
+          "after": "[06 靶图循环与检验 · 第29—34章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验)"
+        },
+        {
+          "id": "x56YYGLb",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录]]",
+          "after": "[原书完整阅读：书名／版权／序言／目录 → 两部分 → 34章]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录)"
+        },
+        {
+          "id": "X830Dc8f",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]",
+          "after": "[保存、做图、代理测试与用户掌握分开记录；此处应用练习尚未实施。]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板)"
+        }
+      ],
+      "mappingChanges": [
+        {
+          "id": "O5NPmBy0",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层|01 类化与对象层]]",
+          "after": "[01 类化与对象层]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层)"
+        },
+        {
+          "id": "XA91HoR1",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论|02 编码与可修正理论]]",
+          "after": "[02 编码与可修正理论]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论)"
+        },
+        {
+          "id": "89OTu1u0",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩|03 语言代理与知识坍缩]]",
+          "after": "[03 语言代理与知识坍缩]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩)"
+        },
+        {
+          "id": "o7yIGotz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型|04 推测模型]]",
+          "after": "[04 推测模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型)"
+        },
+        {
+          "id": "5JA8f8g2",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料|05 学习目标与材料]]",
+          "after": "[05 学习目标与材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料)"
+        },
+        {
+          "id": "xDGmuDzN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验|06 靶图循环与未见检验]]",
+          "after": "[06 靶图循环与未见检验]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验)"
+        }
+      ],
+      "allOtherSceneFieldsPreserved": true,
+      "allOtherMarkdownPreserved": true,
+      "installedParserAcceptedLinks": 14,
+      "exactTargetsExist": 14,
+      "codecRoundTrip": true
+    },
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\知识网络\\模型靶图与诊断循环.excalidraw.md",
+      "beforeSHA256": "93bd7025cb832a849fc6ca8613da74ff9219c54f008fe2a1103254bd8be8acaf",
+      "afterSHA256": "79e76f84ebdca3eb5fd2e7ecbf3195955960cc1719c3920fe823bcf631f0a7f5",
+      "elements": 45,
+      "elementLinkChanges": [
+        {
+          "id": "6VtmvQcT",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型]]",
+          "after": "[18 判别模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型)"
+        },
+        {
+          "id": "1kEdiAIY",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型]]",
+          "after": "[输入判别模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型)"
+        },
+        {
+          "id": "BnuX480v",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型]]",
+          "after": "[19 联结模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型)"
+        },
+        {
+          "id": "fdggxUpG",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型]]",
+          "after": "[联结模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型)"
+        },
+        {
+          "id": "wdFAUany",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图]]",
+          "after": "[34 渐构靶图]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图)"
+        },
+        {
+          "id": "gFwopiYr",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图]]",
+          "after": "[输出判别模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图)"
+        },
+        {
+          "id": "pU67FVJR",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "QwyEygDU",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]",
+          "after": "[下层：保留真实或新编情境中的细节与过程]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "HRe7mX4V",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337]]",
+          "after": "[原页索引#^pdf-0337]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337)"
+        },
+        {
+          "id": "AGl5sRME",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337]]",
+          "after": "[1 描述知识]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337)"
+        },
+        {
+          "id": "ildawBqN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338]]",
+          "after": "[原页索引#^pdf-0338]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338)"
+        },
+        {
+          "id": "XieSpB1N",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338]]",
+          "after": "[2 评估学况]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338)"
+        },
+        {
+          "id": "VAd6A5AP",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料]]",
+          "after": "[32 判别材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料)"
+        },
+        {
+          "id": "4NauWL3c",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料]]",
+          "after": "[3 制定材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料)"
+        },
+        {
+          "id": "t4qGVzlz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合]]",
+          "after": "[30 下上结合]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合)"
+        },
+        {
+          "id": "5HMsHldu",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合]]",
+          "after": "[4 继承模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合)"
+        },
+        {
+          "id": "FayPYKfB",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节]]",
+          "after": "[31 验证环节]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节)"
+        },
+        {
+          "id": "305BbM6O",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节]]",
+          "after": "[5 验证模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节)"
+        },
+        {
+          "id": "LVKI1WH3",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0348]]",
+          "after": "[材料类型：D规述（蓝）／E例述（红）／T类比对比（黄）／V习题（紫）／C自定义（灰）]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0348)"
+        },
+        {
+          "id": "oeBv2TI8",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0344]]",
+          "after": "[三个流畅表述不证明三个模型已形成；验证后将新情况补入下层。]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0344)"
+        }
+      ],
+      "mappingChanges": [
+        {
+          "id": "6VtmvQcT",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型|18 判别模型]]",
+          "after": "[18 判别模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型)"
+        },
+        {
+          "id": "BnuX480v",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型|19 联结模型]]",
+          "after": "[19 联结模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型)"
+        },
+        {
+          "id": "wdFAUany",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图|34 渐构靶图]]",
+          "after": "[34 渐构靶图]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图)"
+        },
+        {
+          "id": "pU67FVJR",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断|RAG证据诊断]]",
+          "after": "[RAG证据诊断]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断)"
+        },
+        {
+          "id": "HRe7mX4V",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337|原页索引]]",
+          "after": "[原页索引]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337)"
+        },
+        {
+          "id": "ildawBqN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338|原页索引]]",
+          "after": "[原页索引]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338)"
+        },
+        {
+          "id": "VAd6A5AP",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料|32 判别材料]]",
+          "after": "[32 判别材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料)"
+        },
+        {
+          "id": "t4qGVzlz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合|30 下上结合]]",
+          "after": "[30 下上结合]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合)"
+        },
+        {
+          "id": "FayPYKfB",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节|31 验证环节]]",
+          "after": "[31 验证环节]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节)"
+        }
+      ],
+      "allOtherSceneFieldsPreserved": true,
+      "allOtherMarkdownPreserved": true,
+      "installedParserAcceptedLinks": 20,
+      "exactTargetsExist": 20,
+      "codecRoundTrip": true
+    },
+    {
+      "path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Excalidraw\\全书目录.excalidraw.md",
+      "beforeSHA256": "d746a79c708254bc00c17f501e3930bc86f2e4093c887f3bea14ff57cc40b347",
+      "afterSHA256": "0c78c2857275fef6c304f24fb56399e59879e6ce3323b93075db200b6a7b4178",
+      "elements": 114,
+      "elementLinkChanges": [
+        {
+          "id": "d5eq3lTk",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md]]",
+          "after": "[00 书名版权序言目录.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md)"
+        },
+        {
+          "id": "zJf1ITDW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md]]",
+          "after": "[书名 · 版权 · 序言 · 目录]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md)"
+        },
+        {
+          "id": "XTX1uLwX",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md]]",
+          "after": "[PDF 第1—6页]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md)"
+        },
+        {
+          "id": "baBTPTRW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md]]",
+          "after": "[第一部分 如何认识世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md)"
+        },
+        {
+          "id": "38anCYvJ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md]]",
+          "after": "[第一部分 如何认识世界]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md)"
+        },
+        {
+          "id": "n5UvCUop",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md]]",
+          "after": "[PDF 第7页]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md)"
+        },
+        {
+          "id": "53M8mK2q",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md]]",
+          "after": "[第二部分 如何量化学习.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md)"
+        },
+        {
+          "id": "VZfxTTnw",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md]]",
+          "after": "[第二部分 如何量化学习]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md)"
+        },
+        {
+          "id": "G0hhUU2m",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md]]",
+          "after": "[PDF 第153页]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md)"
+        },
+        {
+          "id": "JUVdacQO",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md]]",
+          "after": "[01 何以避害.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md)"
+        },
+        {
+          "id": "LQkafhuI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md]]",
+          "after": "[第01章　何以避害]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md)"
+        },
+        {
+          "id": "8uZ462jP",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md]]",
+          "after": "[PDF 第8—12页　·　书页 2—6]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md)"
+        },
+        {
+          "id": "yRNfEsZa",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md]]",
+          "after": "[02 类化应对.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md)"
+        },
+        {
+          "id": "3sJdafar",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md]]",
+          "after": "[第02章　类化应对]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md)"
+        },
+        {
+          "id": "ySeIEcOe",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md]]",
+          "after": "[PDF 第13—24页　·　书页 7—18]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md)"
+        },
+        {
+          "id": "XR0upw39",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md]]",
+          "after": "[03 模型预测.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md)"
+        },
+        {
+          "id": "0JvKp6ob",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md]]",
+          "after": "[第03章　模型预测]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md)"
+        },
+        {
+          "id": "VzY4PH3r",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md]]",
+          "after": "[PDF 第25—31页　·　书页 19—25]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md)"
+        },
+        {
+          "id": "AqjVMVj4",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md]]",
+          "after": "[04 抽象层级.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md)"
+        },
+        {
+          "id": "54TzKhcQ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md]]",
+          "after": "[第04章　抽象层级]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md)"
+        },
+        {
+          "id": "uPDtvIGi",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md]]",
+          "after": "[PDF 第32—38页　·　书页 26—32]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md)"
+        },
+        {
+          "id": "1TkXISmp",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md]]",
+          "after": "[05 下上结构.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md)"
+        },
+        {
+          "id": "ME29Hu7i",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md]]",
+          "after": "[第05章　下上结构]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md)"
+        },
+        {
+          "id": "Sot3I3Ez",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md]]",
+          "after": "[PDF 第39—46页　·　书页 33—40]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md)"
+        },
+        {
+          "id": "OsBYzVHi",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md]]",
+          "after": "[06 概念世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md)"
+        },
+        {
+          "id": "HMsFDkfs",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md]]",
+          "after": "[第06章　概念世界]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md)"
+        },
+        {
+          "id": "W8x5yhs8",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md]]",
+          "after": "[PDF 第47—58页　·　书页 41—52]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md)"
+        },
+        {
+          "id": "ldh6TEkH",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md]]",
+          "after": "[07 记忆编码.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md)"
+        },
+        {
+          "id": "prI1XnXn",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md]]",
+          "after": "[第07章　记忆编码]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md)"
+        },
+        {
+          "id": "3YuDWWBe",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md]]",
+          "after": "[PDF 第59—70页　·　书页 53—64]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md)"
+        },
+        {
+          "id": "RMYMUsE6",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md]]",
+          "after": "[08 自主优劣.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md)"
+        },
+        {
+          "id": "VKLcHRRd",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md]]",
+          "after": "[第08章　自主优劣]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md)"
+        },
+        {
+          "id": "xD1eAafC",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md]]",
+          "after": "[PDF 第71—80页　·　书页 65—74]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md)"
+        },
+        {
+          "id": "XtTPjxFW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md]]",
+          "after": "[09 类固有观.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md)"
+        },
+        {
+          "id": "xobqyvyK",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md]]",
+          "after": "[第09章　类固有观]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md)"
+        },
+        {
+          "id": "2lZEwVMv",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md]]",
+          "after": "[PDF 第81—92页　·　书页 75—86]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md)"
+        },
+        {
+          "id": "2ABWUC9I",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md]]",
+          "after": "[10 创类依据.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md)"
+        },
+        {
+          "id": "JTUFmXfs",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md]]",
+          "after": "[第10章　创类依据]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md)"
+        },
+        {
+          "id": "0iIZFzi3",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md]]",
+          "after": "[PDF 第93—101页　·　书页 87—95]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md)"
+        },
+        {
+          "id": "zMyAq20e",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md]]",
+          "after": "[11 理论不一.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md)"
+        },
+        {
+          "id": "WDSMxvpo",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md]]",
+          "after": "[第11章　理论不一]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md)"
+        },
+        {
+          "id": "xSYJ7y3U",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md]]",
+          "after": "[PDF 第102—106页　·　书页 96—100]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md)"
+        },
+        {
+          "id": "rRiYGPYp",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md]]",
+          "after": "[12 知识革新.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md)"
+        },
+        {
+          "id": "f1JquaIo",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md]]",
+          "after": "[第12章　知识革新]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md)"
+        },
+        {
+          "id": "ZMhhNjUk",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md]]",
+          "after": "[PDF 第107—116页　·　书页 101—110]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md)"
+        },
+        {
+          "id": "Wzvzau3i",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md]]",
+          "after": "[13 概念代理.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md)"
+        },
+        {
+          "id": "WjrYVhGs",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md]]",
+          "after": "[第13章　概念代理]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md)"
+        },
+        {
+          "id": "QOHku9sj",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md]]",
+          "after": "[PDF 第117—122页　·　书页 111—116]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md)"
+        },
+        {
+          "id": "Ln1MMJ0U",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md]]",
+          "after": "[14 能指所指.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md)"
+        },
+        {
+          "id": "qdiVYXog",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md]]",
+          "after": "[第14章　能指所指]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md)"
+        },
+        {
+          "id": "PywxEiYH",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md]]",
+          "after": "[PDF 第123—132页　·　书页 117—126]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md)"
+        },
+        {
+          "id": "Rk4nB24X",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md]]",
+          "after": "[15 语言世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md)"
+        },
+        {
+          "id": "ggEp4nek",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md]]",
+          "after": "[第15章　语言世界]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md)"
+        },
+        {
+          "id": "efnuqJ29",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md]]",
+          "after": "[PDF 第133—140页　·　书页 127—134]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md)"
+        },
+        {
+          "id": "isz6HXIN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md]]",
+          "after": "[16 脱离现实.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md)"
+        },
+        {
+          "id": "aYyzqTA2",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md]]",
+          "after": "[第16章　脱离现实]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md)"
+        },
+        {
+          "id": "n7rJFipO",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md]]",
+          "after": "[PDF 第141—152页　·　书页 135—146]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md)"
+        },
+        {
+          "id": "wJ6XOOhi",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md]]",
+          "after": "[17 信息推测.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md)"
+        },
+        {
+          "id": "2ZaJ6VKs",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md]]",
+          "after": "[第17章　信息推测]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md)"
+        },
+        {
+          "id": "51xPmFfY",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md]]",
+          "after": "[PDF 第154—167页　·　书页 148—161]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md)"
+        },
+        {
+          "id": "zJLigi48",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md]]",
+          "after": "[18 判别模型.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md)"
+        },
+        {
+          "id": "z5jtBI4C",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md]]",
+          "after": "[第18章　判别模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md)"
+        },
+        {
+          "id": "wWlcGnsW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md]]",
+          "after": "[PDF 第168—176页　·　书页 162—170]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md)"
+        },
+        {
+          "id": "IkQ95Jks",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md]]",
+          "after": "[19 联结模型.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md)"
+        },
+        {
+          "id": "fRiev4RI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md]]",
+          "after": "[第19章　联结模型]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md)"
+        },
+        {
+          "id": "jnMucwMr",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md]]",
+          "after": "[PDF 第177—189页　·　书页 171—183]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md)"
+        },
+        {
+          "id": "E1KchdYe",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md]]",
+          "after": "[20 坍缩原因.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md)"
+        },
+        {
+          "id": "Tokz18UC",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md]]",
+          "after": "[第20章　坍缩原因]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md)"
+        },
+        {
+          "id": "fpnn2Zk9",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md]]",
+          "after": "[PDF 第190—200页　·　书页 184—194]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md)"
+        },
+        {
+          "id": "DSrUXjLI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md]]",
+          "after": "[21 学习记忆.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md)"
+        },
+        {
+          "id": "xezojCtr",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md]]",
+          "after": "[第21章　学习记忆]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md)"
+        },
+        {
+          "id": "pYTNRx20",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md]]",
+          "after": "[PDF 第201—216页　·　书页 195—210]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md)"
+        },
+        {
+          "id": "bT4eqYwF",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md]]",
+          "after": "[22 四维框架.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md)"
+        },
+        {
+          "id": "WSigb6FW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md]]",
+          "after": "[第22章　四维框架]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md)"
+        },
+        {
+          "id": "jtJYf6IY",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md]]",
+          "after": "[PDF 第217—221页　·　书页 211—215]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md)"
+        },
+        {
+          "id": "0D8IzU2k",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md]]",
+          "after": "[23 创继视角.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md)"
+        },
+        {
+          "id": "RhklvODE",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md]]",
+          "after": "[第23章　创继视角]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md)"
+        },
+        {
+          "id": "h8ejjljz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md]]",
+          "after": "[PDF 第222—231页　·　书页 216—225]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md)"
+        },
+        {
+          "id": "Dx5KQUcz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md]]",
+          "after": "[24 不适教育.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md)"
+        },
+        {
+          "id": "M2ISClND",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md]]",
+          "after": "[第24章　不适教育]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md)"
+        },
+        {
+          "id": "gPhZMbTH",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md]]",
+          "after": "[PDF 第232—237页　·　书页 226—231]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md)"
+        },
+        {
+          "id": "I2p9pi80",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md]]",
+          "after": "[25 下上视角.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md)"
+        },
+        {
+          "id": "qld6LhyP",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md]]",
+          "after": "[第25章　下上视角]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md)"
+        },
+        {
+          "id": "psNHkb3T",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md]]",
+          "after": "[PDF 第238—249页　·　书页 232—243]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md)"
+        },
+        {
+          "id": "gwPEC9VQ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md]]",
+          "after": "[26 下上材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md)"
+        },
+        {
+          "id": "AbTP2zXK",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md]]",
+          "after": "[第26章　下上材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md)"
+        },
+        {
+          "id": "GrDK6Dyx",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md]]",
+          "after": "[PDF 第250—262页　·　书页 244—256]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md)"
+        },
+        {
+          "id": "WVGX6mRd",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md]]",
+          "after": "[27 下料用法.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md)"
+        },
+        {
+          "id": "OZwpPlMd",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md]]",
+          "after": "[第27章　下料用法]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md)"
+        },
+        {
+          "id": "VK7slk0I",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md]]",
+          "after": "[PDF 第263—270页　·　书页 257—264]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md)"
+        },
+        {
+          "id": "j6Zc6CFb",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md]]",
+          "after": "[28 上料用法.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md)"
+        },
+        {
+          "id": "vsSmiPjI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md]]",
+          "after": "[第28章　上料用法]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md)"
+        },
+        {
+          "id": "VUvPlxQA",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md]]",
+          "after": "[PDF 第271—276页　·　书页 265—270]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md)"
+        },
+        {
+          "id": "3U9IxsMS",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md]]",
+          "after": "[29 上料前提.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md)"
+        },
+        {
+          "id": "MVZGYJB8",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md]]",
+          "after": "[第29章　上料前提]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md)"
+        },
+        {
+          "id": "6itcfJFN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md]]",
+          "after": "[PDF 第277—285页　·　书页 271—279]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md)"
+        },
+        {
+          "id": "CDIq6TXn",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md]]",
+          "after": "[30 下上结合.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md)"
+        },
+        {
+          "id": "XQAb4YfM",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md]]",
+          "after": "[第30章　下上结合]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md)"
+        },
+        {
+          "id": "GOcEeFxL",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md]]",
+          "after": "[PDF 第286—291页　·　书页 280—285]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md)"
+        },
+        {
+          "id": "mLKcjUBc",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md]]",
+          "after": "[31 验证环节.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md)"
+        },
+        {
+          "id": "veONytkJ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md]]",
+          "after": "[第31章　验证环节]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md)"
+        },
+        {
+          "id": "nD6ll1zH",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md]]",
+          "after": "[PDF 第292—297页　·　书页 286—291]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md)"
+        },
+        {
+          "id": "5DrwWnwz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md]]",
+          "after": "[32 判别材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md)"
+        },
+        {
+          "id": "cEsDuSxy",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md]]",
+          "after": "[第32章　判别材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md)"
+        },
+        {
+          "id": "Q6N6RmI8",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md]]",
+          "after": "[PDF 第298—316页　·　书页 292—310]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md)"
+        },
+        {
+          "id": "BoqXqw06",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md]]",
+          "after": "[33 联结材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md)"
+        },
+        {
+          "id": "27ccOot5",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md]]",
+          "after": "[第33章　联结材料]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md)"
+        },
+        {
+          "id": "5Sb4H8ce",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md]]",
+          "after": "[PDF 第317—335页　·　书页 311—329]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md)"
+        },
+        {
+          "id": "80arjDvI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md]]",
+          "after": "[34 渐构靶图.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md)"
+        },
+        {
+          "id": "WKeOmLJ9",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md]]",
+          "after": "[第34章　渐构靶图]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md)"
+        },
+        {
+          "id": "BN0UW55C",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md]]",
+          "after": "[PDF 第336—350页　·　书页 330—344]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md)"
+        },
+        {
+          "id": "qr15dbkP",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/00 开始阅读.md]]",
+          "after": "[点击章节卡片，打开对应原书正文。]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/00 开始阅读.md)"
+        }
+      ],
+      "mappingChanges": [
+        {
+          "id": "d5eq3lTk",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md]]",
+          "after": "[00 书名版权序言目录.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md)"
+        },
+        {
+          "id": "baBTPTRW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md]]",
+          "after": "[第一部分 如何认识世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md)"
+        },
+        {
+          "id": "53M8mK2q",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md]]",
+          "after": "[第二部分 如何量化学习.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md)"
+        },
+        {
+          "id": "JUVdacQO",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md]]",
+          "after": "[01 何以避害.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md)"
+        },
+        {
+          "id": "yRNfEsZa",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md]]",
+          "after": "[02 类化应对.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md)"
+        },
+        {
+          "id": "XR0upw39",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md]]",
+          "after": "[03 模型预测.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md)"
+        },
+        {
+          "id": "AqjVMVj4",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md]]",
+          "after": "[04 抽象层级.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md)"
+        },
+        {
+          "id": "1TkXISmp",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md]]",
+          "after": "[05 下上结构.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md)"
+        },
+        {
+          "id": "OsBYzVHi",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md]]",
+          "after": "[06 概念世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md)"
+        },
+        {
+          "id": "ldh6TEkH",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md]]",
+          "after": "[07 记忆编码.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md)"
+        },
+        {
+          "id": "RMYMUsE6",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md]]",
+          "after": "[08 自主优劣.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md)"
+        },
+        {
+          "id": "XtTPjxFW",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md]]",
+          "after": "[09 类固有观.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md)"
+        },
+        {
+          "id": "2ABWUC9I",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md]]",
+          "after": "[10 创类依据.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md)"
+        },
+        {
+          "id": "zMyAq20e",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md]]",
+          "after": "[11 理论不一.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md)"
+        },
+        {
+          "id": "rRiYGPYp",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md]]",
+          "after": "[12 知识革新.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md)"
+        },
+        {
+          "id": "Wzvzau3i",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md]]",
+          "after": "[13 概念代理.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md)"
+        },
+        {
+          "id": "Ln1MMJ0U",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md]]",
+          "after": "[14 能指所指.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md)"
+        },
+        {
+          "id": "Rk4nB24X",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md]]",
+          "after": "[15 语言世界.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md)"
+        },
+        {
+          "id": "isz6HXIN",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md]]",
+          "after": "[16 脱离现实.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md)"
+        },
+        {
+          "id": "wJ6XOOhi",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md]]",
+          "after": "[17 信息推测.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md)"
+        },
+        {
+          "id": "zJLigi48",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md]]",
+          "after": "[18 判别模型.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md)"
+        },
+        {
+          "id": "IkQ95Jks",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md]]",
+          "after": "[19 联结模型.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md)"
+        },
+        {
+          "id": "E1KchdYe",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md]]",
+          "after": "[20 坍缩原因.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md)"
+        },
+        {
+          "id": "DSrUXjLI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md]]",
+          "after": "[21 学习记忆.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md)"
+        },
+        {
+          "id": "bT4eqYwF",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md]]",
+          "after": "[22 四维框架.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md)"
+        },
+        {
+          "id": "0D8IzU2k",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md]]",
+          "after": "[23 创继视角.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md)"
+        },
+        {
+          "id": "Dx5KQUcz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md]]",
+          "after": "[24 不适教育.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md)"
+        },
+        {
+          "id": "I2p9pi80",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md]]",
+          "after": "[25 下上视角.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md)"
+        },
+        {
+          "id": "gwPEC9VQ",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md]]",
+          "after": "[26 下上材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md)"
+        },
+        {
+          "id": "WVGX6mRd",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md]]",
+          "after": "[27 下料用法.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md)"
+        },
+        {
+          "id": "j6Zc6CFb",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md]]",
+          "after": "[28 上料用法.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md)"
+        },
+        {
+          "id": "3U9IxsMS",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md]]",
+          "after": "[29 上料前提.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md)"
+        },
+        {
+          "id": "CDIq6TXn",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md]]",
+          "after": "[30 下上结合.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md)"
+        },
+        {
+          "id": "mLKcjUBc",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md]]",
+          "after": "[31 验证环节.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md)"
+        },
+        {
+          "id": "5DrwWnwz",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md]]",
+          "after": "[32 判别材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md)"
+        },
+        {
+          "id": "BoqXqw06",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md]]",
+          "after": "[33 联结材料.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md)"
+        },
+        {
+          "id": "80arjDvI",
+          "before": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md]]",
+          "after": "[34 渐构靶图.md]([Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md)"
+        }
+      ],
+      "allOtherSceneFieldsPreserved": true,
+      "allOtherMarkdownPreserved": true,
+      "installedParserAcceptedLinks": 112,
+      "exactTargetsExist": 112,
+      "codecRoundTrip": true
+    }
+  ],
+  "nativeClickReviewPending": true
+}

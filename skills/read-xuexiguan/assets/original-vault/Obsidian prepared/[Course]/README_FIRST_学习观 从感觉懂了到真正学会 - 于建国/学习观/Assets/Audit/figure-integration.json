@@ -1,0 +1,2433 @@
+{
+  "status": "all-77-pages-integrated; all-author-text-preserved",
+  "timestamp_utc": "2026-10-09T04:10:41.847685+00:00",
+  "source_pdf_sha256": "73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2",
+  "source_audit_sha256": "87b7ddb222a3f5edb5fcd9dc9c78310acd92ddac235c2fd87909b28490a25c3f",
+  "original_page_png_count": 350,
+  "all350_original_page_pngs_unchanged": true,
+  "selected_figure_png_count": 83,
+  "selected_png_hash_matches": 83,
+  "body_document_count": 37,
+  "changed_document_count": 23,
+  "page_embed_replacements": 77,
+  "second_figure_insertions": 6,
+  "removed_editorial_parentheticals": 2,
+  "source_figure_captions_preserved": true,
+  "all_author_text_preserved_by_exact_inverse": true,
+  "body_document_report": [
+    {
+      "note": "正文/00 书名版权序言目录.md",
+      "original_assembly_sha256": "3ae05b2a3d2c57d78e7f61583b168fd1c227a493c4f954f6421e8c9e4de245b7",
+      "pre_integration_sha256": "749382c2a41077b7eeec44962b85603b70e561a5dd953882b4b4eb7460c6fe65",
+      "expected_post_integration_sha256": "749382c2a41077b7eeec44962b85603b70e561a5dd953882b4b4eb7460c6fe65",
+      "current_sha256": "749382c2a41077b7eeec44962b85603b70e561a5dd953882b4b4eb7460c6fe65",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/第一部分 如何认识世界.md",
+      "original_assembly_sha256": "4a2b744eff70bc8e2dab256142c68f5340ebe082456dc5145d47000bbae782a9",
+      "pre_integration_sha256": "a6fb6b0cc138063cc203f530e7e633a687d3de62d7bea868e5183c40159a9e8b",
+      "expected_post_integration_sha256": "a6fb6b0cc138063cc203f530e7e633a687d3de62d7bea868e5183c40159a9e8b",
+      "current_sha256": "a6fb6b0cc138063cc203f530e7e633a687d3de62d7bea868e5183c40159a9e8b",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/01 何以避害.md",
+      "original_assembly_sha256": "85d9cea13d907fc4cd96050e34e171eb0783fbe9ec84f8eeae7458dbbc02f5a6",
+      "pre_integration_sha256": "60346a55ace622e032d785d7334742db79b93af2d107fcc6139e9180eee40554",
+      "expected_post_integration_sha256": "0da276153b4ba850d45213cdd2f1a5f6715c884950be9fb858c8d86c0af98724",
+      "current_sha256": "0da276153b4ba850d45213cdd2f1a5f6715c884950be9fb858c8d86c0af98724",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 9,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0009.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0009.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/02 类化应对.md",
+      "original_assembly_sha256": "61698dd31c290cef0872bcf4365c1a9f455044a2e9cf0f4ef4661ae59292e662",
+      "pre_integration_sha256": "85e174fa7f1b91c36b754934098c0e5bd7bbe2a93f4721d372366be3e5f49fa4",
+      "expected_post_integration_sha256": "712269beb0eccee6f4ec21c40da762b508d0064350ccd03def16931b6e6fe203",
+      "current_sha256": "712269beb0eccee6f4ec21c40da762b508d0064350ccd03def16931b6e6fe203",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 13,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0013.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 15,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0015.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0015.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 16,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 17,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0017.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0017.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 21,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 21,
+          "figure": "2-6",
+          "before": "图2-6（见本页原图）",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png]]\n\n图2-6",
+          "removed_editorial_parenthetical": true
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/03 模型预测.md",
+      "original_assembly_sha256": "df3a330d16e609d261c75df6a7b38aaaf71d28b7b1ec116d5736b2f0168b3356",
+      "pre_integration_sha256": "2cd5b154b3b2029475519319e6dac3376d0fb3b9532215b4b890e56d0be26702",
+      "expected_post_integration_sha256": "fb6f609b0030c0fefb3ca0f49dd567bff51bcf5141315c11f20b7b76e490e2aa",
+      "current_sha256": "fb6f609b0030c0fefb3ca0f49dd567bff51bcf5141315c11f20b7b76e490e2aa",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 26,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0026.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0026.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/04 抽象层级.md",
+      "original_assembly_sha256": "4abf772454a33d5f460b70885d3fc4f5dc78e5ab6755535308fa0fb8227d1347",
+      "pre_integration_sha256": "b3e09131298784546c2b0e38f570153d0d379ade814783e749b68fe1af353d20",
+      "expected_post_integration_sha256": "9ea6e0c8ad171eb5c5965bac7ffc601723dfafb6441a85098737771789e0ade5",
+      "current_sha256": "9ea6e0c8ad171eb5c5965bac7ffc601723dfafb6441a85098737771789e0ade5",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 33,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 34,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 35,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/05 下上结构.md",
+      "original_assembly_sha256": "50990e5c620fecbc0bddc4ebe0c5b36177b23491a3403e09a3ebd55f0c660511",
+      "pre_integration_sha256": "dabe00cb2a869b61ac3e2bf0f99c136cfb7730f859e07891478dfb1e559e74e8",
+      "expected_post_integration_sha256": "7ea58a186a55b0d382acc1f7a0224ce8926422c5a7a43396b29f15aa94d4b215",
+      "current_sha256": "7ea58a186a55b0d382acc1f7a0224ce8926422c5a7a43396b29f15aa94d4b215",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 42,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0042.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0042.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/06 概念世界.md",
+      "original_assembly_sha256": "7799c42ca6c615653d103448de26fdd26755a4ed33a2daa1710d329af0063f02",
+      "pre_integration_sha256": "af9aa86845fc120c6a2b5f8b97a713cb9e8813a280615f2150f5019faf9be4c3",
+      "expected_post_integration_sha256": "67578618d17932f6023c68a72590267c5819333a5334fb0afd4a1a0b570686cd",
+      "current_sha256": "67578618d17932f6023c68a72590267c5819333a5334fb0afd4a1a0b570686cd",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 47,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0047.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0047.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 48,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0048.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0048.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 50,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0050.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 50,
+          "figure": "6-4",
+          "before": "图6-4（见本页原图）",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-2.png]]\n\n图6-4",
+          "removed_editorial_parenthetical": true
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 51,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0051.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0051.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/07 记忆编码.md",
+      "original_assembly_sha256": "91a3e4db16a0fb3dc30718c9cff75bfbd7710c84dc1ccd55ea4558aa77831a13",
+      "pre_integration_sha256": "38306b8de6b75795e8cde82e8342c45169279bfa1f45f012705a22efd51bc9b6",
+      "expected_post_integration_sha256": "5f87af4fe15f4ae165264e8e1d12f171d0f63a97a711afae6c94c7dab6427103",
+      "current_sha256": "5f87af4fe15f4ae165264e8e1d12f171d0f63a97a711afae6c94c7dab6427103",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 59,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 60,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0060.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0060.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 61,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 63,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0063.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 65,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0065.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0065.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 66,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0066.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 69,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0069.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0069.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/08 自主优劣.md",
+      "original_assembly_sha256": "7e51beacf72b756e17af7d993d2267921d364531c6c131a10a275985ad4ba69e",
+      "pre_integration_sha256": "a1fcb19008213a0f34aca65b9f18261ff2638492ce3379c146115aac3a3dbd50",
+      "expected_post_integration_sha256": "80eb6e181d5d9829969580b2c5e0f3a39c33c11bcb8754f0a126d25898b2956a",
+      "current_sha256": "80eb6e181d5d9829969580b2c5e0f3a39c33c11bcb8754f0a126d25898b2956a",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 71,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0071.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0071.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 75,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0075.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0075.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 76,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0076.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0076.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 77,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0077.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0077.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/09 类固有观.md",
+      "original_assembly_sha256": "b14824213ac457b58b20ae361b9c9f75d7eb0afd23102421aec7a5d1c89ed76a",
+      "pre_integration_sha256": "9b1f0ec42e62f29e505d7d02e4970c9b90b9ff38f44a20e23d1c69179314f4d8",
+      "expected_post_integration_sha256": "03f2fc8b8fe20403084a1c9785a410c1710d0c2472c68a6586729abdf9bdf53d",
+      "current_sha256": "03f2fc8b8fe20403084a1c9785a410c1710d0c2472c68a6586729abdf9bdf53d",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 82,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0082.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0082.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/10 创类依据.md",
+      "original_assembly_sha256": "e07ee87ff46960c04889a31e3f198ff218e13ac6fda7ae367c8c513b55de5036",
+      "pre_integration_sha256": "4a415aa7e7550e2b5f9a36c93ec88b600375d37023f797432f153d4f3a4d2ba5",
+      "expected_post_integration_sha256": "aadd72ae8ecbfab3a65221109c5e1852e6ae106f9562b1ad71e0045a72e79712",
+      "current_sha256": "aadd72ae8ecbfab3a65221109c5e1852e6ae106f9562b1ad71e0045a72e79712",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 93,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0093.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0093.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 94,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0094.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0094.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 97,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0097.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0097.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/11 理论不一.md",
+      "original_assembly_sha256": "ccc28927d298083a57095f95837eeac42ec471b96b48f74bbe2fa85bb5811d42",
+      "pre_integration_sha256": "fe1d8773f9960705c6189b4c1dad00981fdb3cf908bfb154dc6385c62a0256b5",
+      "expected_post_integration_sha256": "192ba4a61eb62ff1e9212ce9efa1ccf17a0a3d2e8301d6dc812ce6deab36eedf",
+      "current_sha256": "192ba4a61eb62ff1e9212ce9efa1ccf17a0a3d2e8301d6dc812ce6deab36eedf",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 103,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0103.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0103.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/12 知识革新.md",
+      "original_assembly_sha256": "3ad9aefac98f3b251b1f553f30cc1f8e02f08a6fe350e52b9db36bf781d405be",
+      "pre_integration_sha256": "5ed7bd3e0880ab3488dfec194fe7d1844082d4c66aa7e1b10c6b7e583fe3d6d9",
+      "expected_post_integration_sha256": "5ed7bd3e0880ab3488dfec194fe7d1844082d4c66aa7e1b10c6b7e583fe3d6d9",
+      "current_sha256": "5ed7bd3e0880ab3488dfec194fe7d1844082d4c66aa7e1b10c6b7e583fe3d6d9",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/13 概念代理.md",
+      "original_assembly_sha256": "7be150f9e71a0959b3a5f3ac71d3c7194726f108cd690bc9d98286cab85ffedf",
+      "pre_integration_sha256": "7fb92bdb4dcf2b8f0e6f49fc3aa11fb8a505f35897de27188009edf640b4f542",
+      "expected_post_integration_sha256": "7fb92bdb4dcf2b8f0e6f49fc3aa11fb8a505f35897de27188009edf640b4f542",
+      "current_sha256": "7fb92bdb4dcf2b8f0e6f49fc3aa11fb8a505f35897de27188009edf640b4f542",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/14 能指所指.md",
+      "original_assembly_sha256": "e04f2ddc763190be350b61a79e79619343fc54fc4e175af0adb2de253d85eeef",
+      "pre_integration_sha256": "dfb7eacdc8df3a9758e4fdcf867237299e477c6590a30f4197cdb1d6d6d1c119",
+      "expected_post_integration_sha256": "9aba5cd436d7bf1a0945266ad701aa890fd118cc41f76215833a91cd9685adc2",
+      "current_sha256": "9aba5cd436d7bf1a0945266ad701aa890fd118cc41f76215833a91cd9685adc2",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 124,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 125,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0125.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0125.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 126,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 126,
+          "figure": "14-4",
+          "before": "图14-4",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png]]\n\n图14-4",
+          "removed_editorial_parenthetical": false
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 128,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/15 语言世界.md",
+      "original_assembly_sha256": "f5b8b19cedcf193fdb1a225c68b26b6bf4ca59d5ee1e43dc08a3d25ee6a957b7",
+      "pre_integration_sha256": "87c8f4e95b5f0b7a45d3a478f4f1fe85a036e8e3921701c70347e178bc9c0352",
+      "expected_post_integration_sha256": "217fe12a39b786d13e85cc37f739d3a461992058a094a2b17f829c8a90962eb0",
+      "current_sha256": "217fe12a39b786d13e85cc37f739d3a461992058a094a2b17f829c8a90962eb0",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 137,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0137.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0137.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 138,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0138.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0138.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/16 脱离现实.md",
+      "original_assembly_sha256": "c2fdab75cd85b2f69a81380ddf185bc9afaa88ac2ea138e8acfabb310d94f689",
+      "pre_integration_sha256": "4de6cad5247d9201092a7482350618bf5e84d6bec66f3afda008fe3512bfb7c4",
+      "expected_post_integration_sha256": "ea5ce8264bd5c99ba915e9a78876394bcc92a6fa1309d6e116c9287b0ca93108",
+      "current_sha256": "ea5ce8264bd5c99ba915e9a78876394bcc92a6fa1309d6e116c9287b0ca93108",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 146,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0146.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0146.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 147,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0147.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0147.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/第二部分 如何量化学习.md",
+      "original_assembly_sha256": "8aa6214df88ce502752ae3e05018906b16ce980b97f6a597d0b6717d8144e3da",
+      "pre_integration_sha256": "64fe726f69a39fc2ec8cf70206c61b52cece0e5061e98cc989b6a8b6b03f54ef",
+      "expected_post_integration_sha256": "64fe726f69a39fc2ec8cf70206c61b52cece0e5061e98cc989b6a8b6b03f54ef",
+      "current_sha256": "64fe726f69a39fc2ec8cf70206c61b52cece0e5061e98cc989b6a8b6b03f54ef",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/17 信息推测.md",
+      "original_assembly_sha256": "1b14cd07dd502c60349fe2be90192fc3add1794dc58a03b301060fb98fc50cee",
+      "pre_integration_sha256": "1e9f028477d1eb252bf0ea332a910fa469c7cfe7fcfad1d92be7bd88968360b3",
+      "expected_post_integration_sha256": "b012d43a1a7f2facecadb5a11137948b347293db5567c5d6d0c08574530018d7",
+      "current_sha256": "b012d43a1a7f2facecadb5a11137948b347293db5567c5d6d0c08574530018d7",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 154,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 157,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 159,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 161,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/18 判别模型.md",
+      "original_assembly_sha256": "df2956805724a0f0b9b17258a5593f46610ef1567d97f76c51f9d6a2588d523b",
+      "pre_integration_sha256": "954439a44ea9bf6dfcbe5ae2e5d93d91802b6f619bdd355b1e5fd043c832c237",
+      "expected_post_integration_sha256": "45b248e71669b58f98f93959b0e710b49dc2af352056e54d76d2f2681de601c7",
+      "current_sha256": "45b248e71669b58f98f93959b0e710b49dc2af352056e54d76d2f2681de601c7",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 168,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0168.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0168.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 169,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0169.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0169.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 171,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 171,
+          "figure": "18-4",
+          "before": "图18-4",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-2.png]]\n\n图18-4",
+          "removed_editorial_parenthetical": false
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 173,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0173.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0173.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 174,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0174.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0174.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/19 联结模型.md",
+      "original_assembly_sha256": "1882618e26c2deea4f5c6b2287f5dcb2a606615bafa1f59156fcd724137037f7",
+      "pre_integration_sha256": "f8c859da064a1fe49d21b7bcaf17a8c87c2453761150fb1b21d41fa78118220e",
+      "expected_post_integration_sha256": "bcc6a50099294cc629d12921ecd765911f67131e4929baf56103743311ded63a",
+      "current_sha256": "bcc6a50099294cc629d12921ecd765911f67131e4929baf56103743311ded63a",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 177,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0177.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0177.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 178,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0178.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0178.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 179,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0179.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0179.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 180,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0180.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0180.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 181,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0181.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0181.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 183,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0183.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0183.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 186,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0186.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0186.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 187,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0187.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0187.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/20 坍缩原因.md",
+      "original_assembly_sha256": "36546cbf26d0e0c188f386602dd9ef8321396ba163a222e9585150ae3604ea0c",
+      "pre_integration_sha256": "0f45f913644e9ebd3df21882efe94664f06f0d33818280d3547e3d2774c88c02",
+      "expected_post_integration_sha256": "5c2c575f9b88bdd9e01250a0422be4b84dc517b0ad7012657b5d6dc65a81bde2",
+      "current_sha256": "5c2c575f9b88bdd9e01250a0422be4b84dc517b0ad7012657b5d6dc65a81bde2",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 192,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0192.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0192.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 194,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0194.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0194.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 195,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0195.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0195.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 197,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0197.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0197.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/21 学习记忆.md",
+      "original_assembly_sha256": "503e16c65776552c1ef7a025aa3c681e87c590052fbb4d035c2c9950c079d9bd",
+      "pre_integration_sha256": "75e905a79c83ce56dce2e98c6fe60fefeb908c125b630c0b46c923bfc975a960",
+      "expected_post_integration_sha256": "75e905a79c83ce56dce2e98c6fe60fefeb908c125b630c0b46c923bfc975a960",
+      "current_sha256": "75e905a79c83ce56dce2e98c6fe60fefeb908c125b630c0b46c923bfc975a960",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/22 四维框架.md",
+      "original_assembly_sha256": "3c20d5419f8fc831305d8de5e86d2eb0105add46baeed95c6e06ff33836de7b6",
+      "pre_integration_sha256": "2fedeadb4d45313469315bcc39dc17524622523fde0df07742914e8e2b3fdaab",
+      "expected_post_integration_sha256": "2fedeadb4d45313469315bcc39dc17524622523fde0df07742914e8e2b3fdaab",
+      "current_sha256": "2fedeadb4d45313469315bcc39dc17524622523fde0df07742914e8e2b3fdaab",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/23 创继视角.md",
+      "original_assembly_sha256": "bf7333e1edb7cdc3823c40b8ce2ac1346f1b6c09ae993e7ba55462d321a62a83",
+      "pre_integration_sha256": "cb01e02c231cfd97357dc199ed68e9f6884d88185ea2b37450b2e5fa68e21344",
+      "expected_post_integration_sha256": "cb01e02c231cfd97357dc199ed68e9f6884d88185ea2b37450b2e5fa68e21344",
+      "current_sha256": "cb01e02c231cfd97357dc199ed68e9f6884d88185ea2b37450b2e5fa68e21344",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/24 不适教育.md",
+      "original_assembly_sha256": "6db4238c23b9f3675e103219005caf28716fdd6a95cfd64d8005609416797e42",
+      "pre_integration_sha256": "7089fdb8a41c6a7fea8d66b516a07d9f5ca21bd838ee70b795c735d950875252",
+      "expected_post_integration_sha256": "7089fdb8a41c6a7fea8d66b516a07d9f5ca21bd838ee70b795c735d950875252",
+      "current_sha256": "7089fdb8a41c6a7fea8d66b516a07d9f5ca21bd838ee70b795c735d950875252",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/25 下上视角.md",
+      "original_assembly_sha256": "05228c7dcea408b5f1982695b5193b64f04fe14dfb3b85d9f14275542dc985d4",
+      "pre_integration_sha256": "f19da54dccae3923bd895e73494d30503ae49b6ba2055867d6fd157e9dc906a6",
+      "expected_post_integration_sha256": "7cbac3666763fe2c977ffa3311149c659813236262915aeaac808ee2a1738d5c",
+      "current_sha256": "7cbac3666763fe2c977ffa3311149c659813236262915aeaac808ee2a1738d5c",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 242,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0242.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0242.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/26 下上材料.md",
+      "original_assembly_sha256": "a55c9e24f43c04e58fb5161a6e8be1f8b8129ff627e7fbdc2de43a6a35ac4be4",
+      "pre_integration_sha256": "86c5398c800cd4bbb87592a45f3512ab3d66aadc39ea2d34c923a2b58810ac0b",
+      "expected_post_integration_sha256": "d5385bc144c714c117ab634fd141ab45675b1ab04db88644c0e89fdb2ccfad27",
+      "current_sha256": "d5385bc144c714c117ab634fd141ab45675b1ab04db88644c0e89fdb2ccfad27",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 255,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0255.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0255.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 256,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0256.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0256.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 257,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0257.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0257.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 260,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0260.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0260-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 260,
+          "figure": "26-5",
+          "before": "图26-5",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0260-part-2.png]]\n\n图26-5",
+          "removed_editorial_parenthetical": false
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/27 下料用法.md",
+      "original_assembly_sha256": "b25403e928c93cd4f4e547822355e037f348af759ffce8364c5bfb16f4846434",
+      "pre_integration_sha256": "2a55e59c4e4cd6e74d28642f6bff7692f30a5ca782b16b8fc5f835c5cd175a12",
+      "expected_post_integration_sha256": "bd15c8a9f1d5e93b26802eaf4d073f43caab396c331b211b9e2872bf10cf0c04",
+      "current_sha256": "bd15c8a9f1d5e93b26802eaf4d073f43caab396c331b211b9e2872bf10cf0c04",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 264,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0264.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0264.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 268,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0268.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0268.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/28 上料用法.md",
+      "original_assembly_sha256": "f7117f0141d8b2922c7b0b834199a24eb6de10117c957047f807580a1f82003f",
+      "pre_integration_sha256": "a23e42dad3a25e5bc733a164ebb6ddfe8c44ceb058dacf559e87122cacf48a2a",
+      "expected_post_integration_sha256": "a23e42dad3a25e5bc733a164ebb6ddfe8c44ceb058dacf559e87122cacf48a2a",
+      "current_sha256": "a23e42dad3a25e5bc733a164ebb6ddfe8c44ceb058dacf559e87122cacf48a2a",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/29 上料前提.md",
+      "original_assembly_sha256": "6c2b62a5fe68489aac558757f7f8cdaf209466945489c9c8687f711dea7809df",
+      "pre_integration_sha256": "97dbc04f17df4385b976800f19c24b856bd787c735971c2c4c5b2d93ad90328d",
+      "expected_post_integration_sha256": "97dbc04f17df4385b976800f19c24b856bd787c735971c2c4c5b2d93ad90328d",
+      "current_sha256": "97dbc04f17df4385b976800f19c24b856bd787c735971c2c4c5b2d93ad90328d",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/30 下上结合.md",
+      "original_assembly_sha256": "af5ceb8bafe577cda261706b0bda519323677375f211ce805f157956d37a4c75",
+      "pre_integration_sha256": "b06b35bdd062afb009f2e64d8f0a100bc00ca7e6e1647245d861eab934c27782",
+      "expected_post_integration_sha256": "b06b35bdd062afb009f2e64d8f0a100bc00ca7e6e1647245d861eab934c27782",
+      "current_sha256": "b06b35bdd062afb009f2e64d8f0a100bc00ca7e6e1647245d861eab934c27782",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/31 验证环节.md",
+      "original_assembly_sha256": "e7d5dc1158a890e24ed6484197324b976270e35081ff270eb101efde218fc7d6",
+      "pre_integration_sha256": "4e7470b874ad87824136573bdc5ede59ee58dc8839417237158eab8878d7ca7c",
+      "expected_post_integration_sha256": "4e7470b874ad87824136573bdc5ede59ee58dc8839417237158eab8878d7ca7c",
+      "current_sha256": "4e7470b874ad87824136573bdc5ede59ee58dc8839417237158eab8878d7ca7c",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/32 判别材料.md",
+      "original_assembly_sha256": "d2c51b2406b9da6e85a477b1372fdb59fbd42920fff6094ae466cc6691187bde",
+      "pre_integration_sha256": "2fcacac2c89a7c5e8614a805d644a91445c242ac2c168738bc635319b2157942",
+      "expected_post_integration_sha256": "2fcacac2c89a7c5e8614a805d644a91445c242ac2c168738bc635319b2157942",
+      "current_sha256": "2fcacac2c89a7c5e8614a805d644a91445c242ac2c168738bc635319b2157942",
+      "applied": true,
+      "authorized_changes": [],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/33 联结材料.md",
+      "original_assembly_sha256": "133465e1cd99b8d9db8a8dc2392a388e7be6561cc1cbd1c7c94ec6b74c2f0dd8",
+      "pre_integration_sha256": "d5f3260eb83d84bda8dfb771c05c754634ce1d45343539a4f0e8b0bc521b9c6a",
+      "expected_post_integration_sha256": "99ac1cabf0d1b13ea405599e62cb9f8a4246d33706c97ed755120d6918225b8c",
+      "current_sha256": "99ac1cabf0d1b13ea405599e62cb9f8a4246d33706c97ed755120d6918225b8c",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 327,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0327.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0327.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    },
+    {
+      "note": "正文/34 渐构靶图.md",
+      "original_assembly_sha256": "254f4fff3eee49aa019cad781aedd913caf5df1d6cc0c77983cd702fe57006dc",
+      "pre_integration_sha256": "0a862864a6ec95b98bb75992342f30bc518d67a714a6f8e36cce31118c01043c",
+      "expected_post_integration_sha256": "aa376489dd121354f0ab56930cf757a68367544f1ed21f6abee6055a95a974f9",
+      "current_sha256": "aa376489dd121354f0ab56930cf757a68367544f1ed21f6abee6055a95a974f9",
+      "applied": true,
+      "authorized_changes": [
+        {
+          "kind": "replace-first-embed",
+          "page": 337,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0337.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0337.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 339,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0339.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0339.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 342,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0342.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0342.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 343,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0343.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-1.png]]"
+        },
+        {
+          "kind": "insert-second-embed",
+          "page": 343,
+          "figure": "34-5",
+          "before": "图34-5",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-2.png]]\n\n图34-5",
+          "removed_editorial_parenthetical": false
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 345,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0345.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0345.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 346,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0346.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0346.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 347,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0347.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 348,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0348.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0348.png]]"
+        },
+        {
+          "kind": "replace-first-embed",
+          "page": 349,
+          "before": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0349.png]]",
+          "after": "![[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0349.png]]"
+        }
+      ],
+      "pre_integration_body_matches_reviewed_assembly": true,
+      "exact_inverse_verified": true
+    }
+  ],
+  "figures": [
+    {
+      "page": 9,
+      "filename": "figure-page-0009.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0009.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0009.png",
+      "sha256": "144285c6415c89203c2d7e32052a17e9d3cde7fecf075b693efd70aed525c7ca",
+      "size_px": [
+        750,
+        267
+      ],
+      "figure": null,
+      "figures": [
+        "1-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 13,
+      "filename": "figure-page-0013.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0013.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0013.png",
+      "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1",
+      "size_px": [
+        470,
+        528
+      ],
+      "figure": null,
+      "figures": [
+        "2-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 15,
+      "filename": "figure-page-0015.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0015.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0015.png",
+      "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa",
+      "size_px": [
+        720,
+        441
+      ],
+      "figure": null,
+      "figures": [
+        "2-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 16,
+      "filename": "figure-page-0016.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0016.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0016.png",
+      "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+      "size_px": [
+        650,
+        528
+      ],
+      "figure": null,
+      "figures": [
+        "2-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 17,
+      "filename": "figure-page-0017.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0017.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0017.png",
+      "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380",
+      "size_px": [
+        536,
+        476
+      ],
+      "figure": null,
+      "figures": [
+        "2-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 21,
+      "filename": "figure-page-0021-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0021-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0021-part-1.png",
+      "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+      "size_px": [
+        537,
+        519
+      ],
+      "figure": "2-5",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 21,
+      "filename": "figure-page-0021-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0021-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0021-part-2.png",
+      "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+      "size_px": [
+        841,
+        348
+      ],
+      "figure": "2-6",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 26,
+      "filename": "figure-page-0026.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0026.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0026.png",
+      "sha256": "a6a03e18a2c137aca036c547732ac129343f5f8287ce15016c0ec2fa471ff82e",
+      "size_px": [
+        675,
+        404
+      ],
+      "figure": null,
+      "figures": [
+        "3-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 33,
+      "filename": "figure-page-0033.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0033.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0033.png",
+      "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+      "size_px": [
+        648,
+        450
+      ],
+      "figure": null,
+      "figures": [
+        "4-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 34,
+      "filename": "figure-page-0034.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0034.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0034.png",
+      "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+      "size_px": [
+        880,
+        435
+      ],
+      "figure": null,
+      "figures": [
+        "4-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 35,
+      "filename": "figure-page-0035.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0035.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0035.png",
+      "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+      "size_px": [
+        300,
+        510
+      ],
+      "figure": null,
+      "figures": [
+        "4-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 42,
+      "filename": "figure-page-0042.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0042.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0042.png",
+      "sha256": "a2fa39d18c8b2047b5364528167d6ba40b1bea70cd643bcbec2ae2e5bac8714a",
+      "size_px": [
+        708,
+        602
+      ],
+      "figure": null,
+      "figures": [
+        "5-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 47,
+      "filename": "figure-page-0047.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0047.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0047.png",
+      "sha256": "b9c04fee01c6d7da2d70a4a6d8d9f26482774120db670ca2d294f4b3add9bbd6",
+      "size_px": [
+        797,
+        516
+      ],
+      "figure": null,
+      "figures": [
+        "6-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 48,
+      "filename": "figure-page-0048.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0048.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0048.png",
+      "sha256": "42b8ed6cd97a860ae1fa1b6f860b778ca8837483c03c070f64e192e2655bc392",
+      "size_px": [
+        690,
+        526
+      ],
+      "figure": null,
+      "figures": [
+        "6-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 50,
+      "filename": "figure-page-0050-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0050-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0050-part-1.png",
+      "sha256": "9088073e933119e1505ca6a5e9d5a1743d92c437509636c0e36d347a62ae5b1b",
+      "size_px": [
+        756,
+        446
+      ],
+      "figure": "6-3",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 50,
+      "filename": "figure-page-0050-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0050-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0050-part-2.png",
+      "sha256": "bf7321934ae9798ae3872205a5c08cfcfc1f8a84aff43c2e4d7e150ec95a2ba8",
+      "size_px": [
+        282,
+        328
+      ],
+      "figure": "6-4",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 51,
+      "filename": "figure-page-0051.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0051.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0051.png",
+      "sha256": "a79224f4552bfaeed91259deed01a69325d3f12ce4c233b9d383bbb21564cc23",
+      "size_px": [
+        251,
+        359
+      ],
+      "figure": null,
+      "figures": [
+        "6-5"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 59,
+      "filename": "figure-page-0059.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0059.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0059.png",
+      "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+      "size_px": [
+        547,
+        275
+      ],
+      "figure": null,
+      "figures": [
+        "7-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 60,
+      "filename": "figure-page-0060.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0060.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0060.png",
+      "sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c",
+      "size_px": [
+        670,
+        493
+      ],
+      "figure": null,
+      "figures": [
+        "7-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 61,
+      "filename": "figure-page-0061.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0061.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0061.png",
+      "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+      "size_px": [
+        645,
+        522
+      ],
+      "figure": null,
+      "figures": [
+        "7-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 63,
+      "filename": "figure-page-0063.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0063.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0063.png",
+      "sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d",
+      "size_px": [
+        462,
+        395
+      ],
+      "figure": null,
+      "figures": [
+        "7-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 65,
+      "filename": "figure-page-0065.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0065.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0065.png",
+      "sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4",
+      "size_px": [
+        664,
+        585
+      ],
+      "figure": null,
+      "figures": [
+        "7-5"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 66,
+      "filename": "figure-page-0066.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0066.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0066.png",
+      "sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f",
+      "size_px": [
+        633,
+        579
+      ],
+      "figure": null,
+      "figures": [
+        "7-6"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 69,
+      "filename": "figure-page-0069.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0069.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0069.png",
+      "sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5",
+      "size_px": [
+        698,
+        592
+      ],
+      "figure": null,
+      "figures": [
+        "7-7"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 71,
+      "filename": "figure-page-0071.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0071.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0071.png",
+      "sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8",
+      "size_px": [
+        769,
+        337
+      ],
+      "figure": null,
+      "figures": [
+        "8-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 75,
+      "filename": "figure-page-0075.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0075.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0075.png",
+      "sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06",
+      "size_px": [
+        745,
+        336
+      ],
+      "figure": null,
+      "figures": [
+        "8-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 76,
+      "filename": "figure-page-0076.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0076.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0076.png",
+      "sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb",
+      "size_px": [
+        749,
+        324
+      ],
+      "figure": null,
+      "figures": [
+        "8-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 77,
+      "filename": "figure-page-0077.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0077.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0077.png",
+      "sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545",
+      "size_px": [
+        354,
+        97
+      ],
+      "figure": null,
+      "figures": [
+        "8-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 82,
+      "filename": "figure-page-0082.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0082.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0082.png",
+      "sha256": "7f45991b2631faa31f3d4cabcdef7c375f622d511cd0a222c626771be4ea2d94",
+      "size_px": [
+        745,
+        523
+      ],
+      "figure": null,
+      "figures": [
+        "9-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 93,
+      "filename": "figure-page-0093.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0093.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0093.png",
+      "sha256": "ec49f4cdad8cf50dbbf61b337ea608a533df38b670b85dd893333cc12b66406d",
+      "size_px": [
+        652,
+        348
+      ],
+      "figure": null,
+      "figures": [
+        "10-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 94,
+      "filename": "figure-page-0094.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0094.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0094.png",
+      "sha256": "3f5df2aaa43abe43c2ad1ddfa8937a6f7b22d64f771cc52df6bc1fc9110f421a",
+      "size_px": [
+        870,
+        494
+      ],
+      "figure": null,
+      "figures": [
+        "10-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 97,
+      "filename": "figure-page-0097.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0097.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0097.png",
+      "sha256": "de52f8b6959b246bd4228b38f57ec2e3144d298828323208e6f46ebd27db4a00",
+      "size_px": [
+        653,
+        486
+      ],
+      "figure": null,
+      "figures": [
+        "10-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 103,
+      "filename": "figure-page-0103.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0103.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0103.png",
+      "sha256": "2922e6feda7305e87b9750cfc0faffa2f53f626cca78da65018df7e0828b1413",
+      "size_px": [
+        855,
+        526
+      ],
+      "figure": null,
+      "figures": [
+        "11-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 124,
+      "filename": "figure-page-0124.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0124.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0124.png",
+      "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+      "size_px": [
+        155,
+        174
+      ],
+      "figure": null,
+      "figures": [
+        "14-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 125,
+      "filename": "figure-page-0125.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0125.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0125.png",
+      "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2",
+      "size_px": [
+        865,
+        456
+      ],
+      "figure": null,
+      "figures": [
+        "14-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 126,
+      "filename": "figure-page-0126-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0126-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0126-part-1.png",
+      "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+      "size_px": [
+        841,
+        436
+      ],
+      "figure": "14-3",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 126,
+      "filename": "figure-page-0126-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0126-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0126-part-2.png",
+      "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+      "size_px": [
+        853,
+        457
+      ],
+      "figure": "14-4",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 128,
+      "filename": "figure-page-0128.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0128.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0128.png",
+      "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+      "size_px": [
+        659,
+        242
+      ],
+      "figure": null,
+      "figures": [
+        "14-5"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 137,
+      "filename": "figure-page-0137.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0137.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0137.png",
+      "sha256": "34d22eda679f74ffe75d112ed08eb8f9dc648e130be41f8f5c699d70414aa995",
+      "size_px": [
+        764,
+        376
+      ],
+      "figure": null,
+      "figures": [
+        "15-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 138,
+      "filename": "figure-page-0138.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0138.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0138.png",
+      "sha256": "48b2faddcc5de139d25a73e5bbda67fc5e02aeed6ca0362f4ce9e451e909ff37",
+      "size_px": [
+        559,
+        511
+      ],
+      "figure": null,
+      "figures": [
+        "15-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 146,
+      "filename": "figure-page-0146.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0146.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0146.png",
+      "sha256": "d503ae65f72c95486a3ef8e2787fb3f8000858f9afcf628c43ea40231bc62f21",
+      "size_px": [
+        730,
+        354
+      ],
+      "figure": null,
+      "figures": [
+        "16-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 147,
+      "filename": "figure-page-0147.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0147.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0147.png",
+      "sha256": "bd803e238ebfcae87124f99ae6091ef0a0eabbeb43d1d106ea67cf71537bf1f4",
+      "size_px": [
+        713,
+        353
+      ],
+      "figure": null,
+      "figures": [
+        "16-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 154,
+      "filename": "figure-page-0154.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0154.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0154.png",
+      "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+      "size_px": [
+        475,
+        245
+      ],
+      "figure": null,
+      "figures": [
+        "17-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 157,
+      "filename": "figure-page-0157.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0157.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0157.png",
+      "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+      "size_px": [
+        520,
+        255
+      ],
+      "figure": null,
+      "figures": [
+        "17-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 159,
+      "filename": "figure-page-0159.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0159.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0159.png",
+      "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+      "size_px": [
+        510,
+        250
+      ],
+      "figure": null,
+      "figures": [
+        "17-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 161,
+      "filename": "figure-page-0161.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0161.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0161.png",
+      "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+      "size_px": [
+        550,
+        535
+      ],
+      "figure": null,
+      "figures": [
+        "17-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 168,
+      "filename": "figure-page-0168.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0168.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0168.png",
+      "sha256": "840153f7d591d96ae7bed2cfff87bb161230916ddc2d60246538cd5d7e759140",
+      "size_px": [
+        550,
+        305
+      ],
+      "figure": null,
+      "figures": [
+        "18-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 169,
+      "filename": "figure-page-0169.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0169.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0169.png",
+      "sha256": "46f0191fec400517182f858097b5f9174024efc6f7742af52ecc47f394578c1c",
+      "size_px": [
+        545,
+        335
+      ],
+      "figure": null,
+      "figures": [
+        "18-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 171,
+      "filename": "figure-page-0171-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0171-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0171-part-1.png",
+      "sha256": "fb3bb350bb4446cd6ad9487138c80fba8900a8b6289802ff20ad8aae00bd2b31",
+      "size_px": [
+        627,
+        372
+      ],
+      "figure": "18-3",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 171,
+      "filename": "figure-page-0171-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0171-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0171-part-2.png",
+      "sha256": "e4d63b189cecbeac9c1f6eb4d3a3765ac22d755e551584ed7f284a38bfca80af",
+      "size_px": [
+        160,
+        233
+      ],
+      "figure": "18-4",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 173,
+      "filename": "figure-page-0173.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0173.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0173.png",
+      "sha256": "38f5af3fb1f1cf27b4a60c94036d580e1afb5d2fa73a399c10d237d8dcbb6e72",
+      "size_px": [
+        620,
+        453
+      ],
+      "figure": null,
+      "figures": [
+        "18-5"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 174,
+      "filename": "figure-page-0174.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0174.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0174.png",
+      "sha256": "43cd353842324fe2b33aa7f4ddfbbe5cde157344b7b54798b86d09107a474110",
+      "size_px": [
+        660,
+        405
+      ],
+      "figure": null,
+      "figures": [
+        "18-6"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 177,
+      "filename": "figure-page-0177.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0177.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0177.png",
+      "sha256": "6987a7da396484eca50959f5b2166a925509028bef9457b6d952a5aafd982663",
+      "size_px": [
+        575,
+        430
+      ],
+      "figure": null,
+      "figures": [
+        "19-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 178,
+      "filename": "figure-page-0178.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0178.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0178.png",
+      "sha256": "9c1447d830a36aa5fecbe240143684c8fa15c8ca8f016dc1563a6e038a465825",
+      "size_px": [
+        810,
+        465
+      ],
+      "figure": null,
+      "figures": [
+        "19-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 179,
+      "filename": "figure-page-0179.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0179.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0179.png",
+      "sha256": "b1af51a9fc340ac9af41d08fbcd903f4f10be4fa844b92a730b2c16d72485a8e",
+      "size_px": [
+        787,
+        454
+      ],
+      "figure": null,
+      "figures": [
+        "19-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 180,
+      "filename": "figure-page-0180.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0180.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0180.png",
+      "sha256": "2f7be73d0973a34f3020f9f7fca30f52501a30e9bcfefc75ec1a4a869a44c963",
+      "size_px": [
+        680,
+        470
+      ],
+      "figure": null,
+      "figures": [
+        "19-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 181,
+      "filename": "figure-page-0181.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0181.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0181.png",
+      "sha256": "507846b939985e7ab0f38dadb474877c269528112697ce7bf9f93ad3084cf856",
+      "size_px": [
+        610,
+        240
+      ],
+      "figure": null,
+      "figures": [
+        "19-5"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 183,
+      "filename": "figure-page-0183.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0183.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0183.png",
+      "sha256": "400c5fb33370b6f1c4b53c0ad849cadf3c4c344e4a8d93bf712cb1b800e1c982",
+      "size_px": [
+        618,
+        492
+      ],
+      "figure": null,
+      "figures": [
+        "19-6"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 186,
+      "filename": "figure-page-0186.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0186.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0186.png",
+      "sha256": "35df0acd47e5023e028ead4acce2286dceba4b5dcd53c666d3be0c834f2f8bbb",
+      "size_px": [
+        757,
+        395
+      ],
+      "figure": null,
+      "figures": [
+        "19-7"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 187,
+      "filename": "figure-page-0187.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0187.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0187.png",
+      "sha256": "b0b4e8cc77c81cc6576beeca5790ae2678537f0be9c1804c4560c0f3bea386e0",
+      "size_px": [
+        800,
+        462
+      ],
+      "figure": null,
+      "figures": [
+        "19-8"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 192,
+      "filename": "figure-page-0192.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0192.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0192.png",
+      "sha256": "4dcc84100898e027ef12ebd0df49f879db7bbe151498a24398159c9dd7e19bf9",
+      "size_px": [
+        830,
+        545
+      ],
+      "figure": null,
+      "figures": [
+        "20-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 194,
+      "filename": "figure-page-0194.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0194.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0194.png",
+      "sha256": "d692cf5dde50edbdbe8bb4025cc3c17db4f52bd34073804cb393e3461798e591",
+      "size_px": [
+        824,
+        430
+      ],
+      "figure": null,
+      "figures": [
+        "20-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 195,
+      "filename": "figure-page-0195.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0195.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0195.png",
+      "sha256": "13bb6668f2757dc0853de41d00e2b037f82c6d784b9c21200deae93713590d43",
+      "size_px": [
+        800,
+        420
+      ],
+      "figure": null,
+      "figures": [
+        "20-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 197,
+      "filename": "figure-page-0197.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0197.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0197.png",
+      "sha256": "d4da44e14989d6e547c626dfd74627cf2bb118808b879fb0b6d351c66f027566",
+      "size_px": [
+        740,
+        390
+      ],
+      "figure": null,
+      "figures": [
+        "20-4"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 242,
+      "filename": "figure-page-0242.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0242.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0242.png",
+      "sha256": "a966a77b5a6a70bc2c2c285d2b4755a9066b8e1cd9a618c6b433771ba737c1ad",
+      "size_px": [
+        420,
+        335
+      ],
+      "figure": null,
+      "figures": [
+        "25-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 255,
+      "filename": "figure-page-0255.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0255.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0255.png",
+      "sha256": "7ab64d77794ded491110ffe44b6bcd1418f85852e0a2c7ae67a039ad358f781c",
+      "size_px": [
+        669,
+        522
+      ],
+      "figure": null,
+      "figures": [
+        "26-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 256,
+      "filename": "figure-page-0256.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0256.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0256.png",
+      "sha256": "6a7efcefb8ad4fdfb05fcbf1c49d38f9e043910356e61dc40eca053add869891",
+      "size_px": [
+        693,
+        545
+      ],
+      "figure": null,
+      "figures": [
+        "26-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 257,
+      "filename": "figure-page-0257.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0257.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0257.png",
+      "sha256": "2cfd39521bfc48bd1c9eeb51d302a6178661843cda895069df629ad0b75ab348",
+      "size_px": [
+        675,
+        520
+      ],
+      "figure": null,
+      "figures": [
+        "26-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 260,
+      "filename": "figure-page-0260-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0260-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0260-part-1.png",
+      "sha256": "c8daa4dd1f834a1042ba8a68c5a99a4a86f7baf4b16ca3e5630541f3abe66ebe",
+      "size_px": [
+        666,
+        450
+      ],
+      "figure": "26-4",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 260,
+      "filename": "figure-page-0260-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0260-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0260-part-2.png",
+      "sha256": "91ba83943e9e051536eb455018054e4935c07f77c77ac61b2b322be9956bd770",
+      "size_px": [
+        757,
+        440
+      ],
+      "figure": "26-5",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 264,
+      "filename": "figure-page-0264.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0264.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0264.png",
+      "sha256": "fea63f78d5b4085b3faf5ee8f5cafeb47a3701b8f33485be8886aeef7d01666c",
+      "size_px": [
+        654,
+        534
+      ],
+      "figure": null,
+      "figures": [
+        "27-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 268,
+      "filename": "figure-page-0268.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0268.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0268.png",
+      "sha256": "7e6904623adf69f8ee32c69fa3c77d723618e721e8da745a11d56c2ad553b296",
+      "size_px": [
+        660,
+        522
+      ],
+      "figure": null,
+      "figures": [
+        "27-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 327,
+      "filename": "figure-page-0327.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0327.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0327.png",
+      "sha256": "bf86eb7a27c77b8a65335b85c31d1e57e910c3ae051e9cf5cad3af397be219d1",
+      "size_px": [
+        734,
+        178
+      ],
+      "figure": null,
+      "figures": [
+        "表33-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 337,
+      "filename": "figure-page-0337.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0337.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0337.png",
+      "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358",
+      "size_px": [
+        655,
+        176
+      ],
+      "figure": null,
+      "figures": [
+        "34-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 339,
+      "filename": "figure-page-0339.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0339.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0339.png",
+      "sha256": "30a7b3d10ca36985f737cbc9ea2e151f2dc62c92ae2e248114922b29461cacd0",
+      "size_px": [
+        772,
+        638
+      ],
+      "figure": null,
+      "figures": [
+        "34-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 342,
+      "filename": "figure-page-0342.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0342.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0342.png",
+      "sha256": "a22378fe7e49aad18347f43dfefe57dc21e61d4df110b64bbdbd45a751ba6246",
+      "size_px": [
+        718,
+        564
+      ],
+      "figure": null,
+      "figures": [
+        "34-3"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 343,
+      "filename": "figure-page-0343-part-1.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0343-part-1.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0343-part-1.png",
+      "sha256": "40693195f82d4bc697b851d130b355e69e2922d228811e8e2e820f1c05a7e082",
+      "size_px": [
+        774,
+        484
+      ],
+      "figure": "34-4",
+      "figures": null,
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 343,
+      "filename": "figure-page-0343-part-2.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0343-part-2.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0343-part-2.png",
+      "sha256": "92e9517e05e0317c11a94073ae11004f8718d78262d7bc84c80b16465af66c3e",
+      "size_px": [
+        757,
+        438
+      ],
+      "figure": "34-5",
+      "figures": null,
+      "part_order": 2,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 345,
+      "filename": "figure-page-0345.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0345.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0345.png",
+      "sha256": "e720fed877a2b220e76072d512e015d443b39f5d27599b3d1fdf3d1e710f90b0",
+      "size_px": [
+        807,
+        510
+      ],
+      "figure": null,
+      "figures": [
+        "34-6"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 346,
+      "filename": "figure-page-0346.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0346.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0346.png",
+      "sha256": "5727b80d4edbeb57db5cc7292cc164a644a954e5da94ca985426cc8b15dbca1a",
+      "size_px": [
+        605,
+        585
+      ],
+      "figure": null,
+      "figures": [
+        "34-7"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 347,
+      "filename": "figure-page-0347.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0347.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0347.png",
+      "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5",
+      "size_px": [
+        860,
+        539
+      ],
+      "figure": null,
+      "figures": [
+        "34-8"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 348,
+      "filename": "figure-page-0348.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0348.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0348.png",
+      "sha256": "569208d8515d1fea34ac0c104209a34369bad185620af0c200f804b52352b6ea",
+      "size_px": [
+        842,
+        267
+      ],
+      "figure": null,
+      "figures": [
+        "表34-1"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 349,
+      "filename": "figure-page-0349.png",
+      "source": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\figure-crops-v2\\figure-page-0349.png",
+      "target": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观\\Assets\\Figures\\figure-page-0349.png",
+      "sha256": "994dbcb76ffcce16c2aa53ad512435ebdbf49fe18c96d54696395bcb223afc7a",
+      "size_px": [
+        828,
+        580
+      ],
+      "figure": null,
+      "figures": [
+        "表34-2"
+      ],
+      "part_order": 1,
+      "visual_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "native_reader_visual_review_pending": true,
+  "reader_json_cache_modified": false
+}

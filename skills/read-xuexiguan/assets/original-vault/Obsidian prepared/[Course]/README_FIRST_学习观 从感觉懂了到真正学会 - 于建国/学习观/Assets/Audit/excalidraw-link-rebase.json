@@ -1,0 +1,858 @@
+{
+  "schema": 2,
+  "codec": {
+    "library": "lz-string",
+    "version": "1.5.0",
+    "origin": "npm registry release",
+    "tarballSHA256": "ad640cf79fc54bc8035a66edd33974f1334db9ba079c8b845f13e5d54c5e011b",
+    "librarySHA256": "550034b821027008776cb9bcd1700bb5d31e8b3de224cb130fc966a75dab0e5e"
+  },
+  "project": "D:\\Desktop\\Northwestern University MSCS",
+  "book": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观",
+  "scenes": [
+    {
+      "filename": "RAG证据诊断靶图.excalidraw.md",
+      "inputSHA256": "4150900a41b97ed9bf0d401cbe14fe9a880c9b16f0aad59a5da4863e94a84467",
+      "outputSHA256": "38f68963597231cade1e17bcf70e01bf8b4725e751a0ee9c51a737ab00cf0a5d",
+      "elements": 44,
+      "changes": [
+        {
+          "id": "O1hc2TfK",
+          "property": "link",
+          "before": "[[知识网络/01 类化与对象层]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]"
+        },
+        {
+          "id": "O1hc2TfK",
+          "property": "customData.sourceNote",
+          "before": "知识网络/01 类化与对象层",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层"
+        },
+        {
+          "id": "nSL5IFc5",
+          "property": "link",
+          "before": "[[知识网络/01 类化与对象层]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]"
+        },
+        {
+          "id": "cPOsQZbG",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "cPOsQZbG",
+          "property": "customData.sourceNote",
+          "before": "练习/RAG证据诊断",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断"
+        },
+        {
+          "id": "yiPEsete",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "qEtZtLOM",
+          "property": "link",
+          "before": "[[知识网络/04 推测模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]"
+        },
+        {
+          "id": "qEtZtLOM",
+          "property": "customData.sourceNote",
+          "before": "知识网络/04 推测模型",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型"
+        },
+        {
+          "id": "4BCh2MO4",
+          "property": "link",
+          "before": "[[知识网络/04 推测模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]"
+        },
+        {
+          "id": "rMcaDSuB",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "rMcaDSuB",
+          "property": "customData.sourceNote",
+          "before": "练习/RAG证据诊断",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断"
+        },
+        {
+          "id": "ydNLeUc1",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "qOWcWIzv",
+          "property": "link",
+          "before": "[[知识网络/模型靶图与诊断循环.excalidraw]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw]]"
+        },
+        {
+          "id": "qOWcWIzv",
+          "property": "customData.sourceNote",
+          "before": "知识网络/模型靶图与诊断循环.excalidraw",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw"
+        },
+        {
+          "id": "KSJGdaz5",
+          "property": "link",
+          "before": "[[知识网络/模型靶图与诊断循环.excalidraw]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.excalidraw]]"
+        },
+        {
+          "id": "5G3wauML",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "5G3wauML",
+          "property": "customData.sourceNote",
+          "before": "练习/RAG证据诊断",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断"
+        },
+        {
+          "id": "ZELGgWAh",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "EFaDVIxk",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "EFaDVIxk",
+          "property": "customData.sourceNote",
+          "before": "练习/RAG证据诊断",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断"
+        },
+        {
+          "id": "IFzoZgia",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "lyIZBSU3",
+          "property": "link",
+          "before": "[[练习/检验记录模板]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]"
+        },
+        {
+          "id": "lyIZBSU3",
+          "property": "customData.sourceNote",
+          "before": "练习/检验记录模板",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板"
+        },
+        {
+          "id": "Y0GLT7pa",
+          "property": "link",
+          "before": "[[练习/检验记录模板]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]"
+        },
+        {
+          "id": "qkP0G9by",
+          "property": "link",
+          "before": "[[知识网络/06 靶图循环与未见检验]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]"
+        },
+        {
+          "id": "qEH1QK2C",
+          "property": "link",
+          "before": "[[练习/检验记录模板]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]"
+        }
+      ],
+      "codecRoundTrip": true,
+      "nonLinkFieldsPreserved": true,
+      "textMappingPreserved": true,
+      "geometrySHA256": "cfcc54a6b3f29bacb28350817f56ad2dff5816c7aff06c2e06411622f333431e",
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\RAG证据诊断靶图.excalidraw.md"
+    },
+    {
+      "filename": "全书关系总图.excalidraw.md",
+      "inputSHA256": "fd721913998b5628a3865581e5baa32fd7ee8ce21f3485e866cb39c6638e1a55",
+      "outputSHA256": "e98071dae036cc87303064be4de2687f2af6f6725d6be3c302b9f1565256e124",
+      "elements": 34,
+      "changes": [
+        {
+          "id": "O5NPmBy0",
+          "property": "link",
+          "before": "[[知识网络/01 类化与对象层]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]"
+        },
+        {
+          "id": "O5NPmBy0",
+          "property": "customData.sourceNote",
+          "before": "知识网络/01 类化与对象层",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层"
+        },
+        {
+          "id": "yDhqrKFZ",
+          "property": "link",
+          "before": "[[知识网络/01 类化与对象层]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/01 类化与对象层]]"
+        },
+        {
+          "id": "XA91HoR1",
+          "property": "link",
+          "before": "[[知识网络/02 编码与可修正理论]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论]]"
+        },
+        {
+          "id": "XA91HoR1",
+          "property": "customData.sourceNote",
+          "before": "知识网络/02 编码与可修正理论",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论"
+        },
+        {
+          "id": "4VTc4Q9n",
+          "property": "link",
+          "before": "[[知识网络/02 编码与可修正理论]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/02 编码与可修正理论]]"
+        },
+        {
+          "id": "89OTu1u0",
+          "property": "link",
+          "before": "[[知识网络/03 语言代理与知识坍缩]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩]]"
+        },
+        {
+          "id": "89OTu1u0",
+          "property": "customData.sourceNote",
+          "before": "知识网络/03 语言代理与知识坍缩",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩"
+        },
+        {
+          "id": "FMvPqHcW",
+          "property": "link",
+          "before": "[[知识网络/03 语言代理与知识坍缩]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/03 语言代理与知识坍缩]]"
+        },
+        {
+          "id": "o7yIGotz",
+          "property": "link",
+          "before": "[[知识网络/04 推测模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]"
+        },
+        {
+          "id": "o7yIGotz",
+          "property": "customData.sourceNote",
+          "before": "知识网络/04 推测模型",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型"
+        },
+        {
+          "id": "A3cZR6fs",
+          "property": "link",
+          "before": "[[知识网络/04 推测模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/04 推测模型]]"
+        },
+        {
+          "id": "5JA8f8g2",
+          "property": "link",
+          "before": "[[知识网络/05 学习目标与材料]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料]]"
+        },
+        {
+          "id": "5JA8f8g2",
+          "property": "customData.sourceNote",
+          "before": "知识网络/05 学习目标与材料",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料"
+        },
+        {
+          "id": "Jq2cDjJo",
+          "property": "link",
+          "before": "[[知识网络/05 学习目标与材料]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/05 学习目标与材料]]"
+        },
+        {
+          "id": "xDGmuDzN",
+          "property": "link",
+          "before": "[[知识网络/06 靶图循环与未见检验]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]"
+        },
+        {
+          "id": "xDGmuDzN",
+          "property": "customData.sourceNote",
+          "before": "知识网络/06 靶图循环与未见检验",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验"
+        },
+        {
+          "id": "4t3wTaHu",
+          "property": "link",
+          "before": "[[知识网络/06 靶图循环与未见检验]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/06 靶图循环与未见检验]]"
+        },
+        {
+          "id": "x56YYGLb",
+          "property": "link",
+          "before": "[[正文/00 书名版权序言目录]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录]]"
+        },
+        {
+          "id": "X830Dc8f",
+          "property": "link",
+          "before": "[[练习/检验记录模板]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/检验记录模板]]"
+        }
+      ],
+      "codecRoundTrip": true,
+      "nonLinkFieldsPreserved": true,
+      "textMappingPreserved": true,
+      "geometrySHA256": "aabc73e2a612c59ee00b91ff0ef2bf03451785cc695195785207d52fcd08978c",
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\全书关系总图.excalidraw.md"
+    },
+    {
+      "filename": "模型靶图与诊断循环.excalidraw.md",
+      "inputSHA256": "775224a8b4e4cb81647e491b4de35f5cc5c430162652d50abada8cdbbd86b235",
+      "outputSHA256": "93bd7025cb832a849fc6ca8613da74ff9219c54f008fe2a1103254bd8be8acaf",
+      "elements": 45,
+      "changes": [
+        {
+          "id": "6VtmvQcT",
+          "property": "link",
+          "before": "[[正文/18 判别模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型]]"
+        },
+        {
+          "id": "6VtmvQcT",
+          "property": "customData.sourceNote",
+          "before": "正文/18 判别模型",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型"
+        },
+        {
+          "id": "1kEdiAIY",
+          "property": "link",
+          "before": "[[正文/18 判别模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型]]"
+        },
+        {
+          "id": "BnuX480v",
+          "property": "link",
+          "before": "[[正文/19 联结模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型]]"
+        },
+        {
+          "id": "BnuX480v",
+          "property": "customData.sourceNote",
+          "before": "正文/19 联结模型",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型"
+        },
+        {
+          "id": "fdggxUpG",
+          "property": "link",
+          "before": "[[正文/19 联结模型]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型]]"
+        },
+        {
+          "id": "wdFAUany",
+          "property": "link",
+          "before": "[[正文/34 渐构靶图]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图]]"
+        },
+        {
+          "id": "wdFAUany",
+          "property": "customData.sourceNote",
+          "before": "正文/34 渐构靶图",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图"
+        },
+        {
+          "id": "gFwopiYr",
+          "property": "link",
+          "before": "[[正文/34 渐构靶图]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图]]"
+        },
+        {
+          "id": "pU67FVJR",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "pU67FVJR",
+          "property": "customData.sourceNote",
+          "before": "练习/RAG证据诊断",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断"
+        },
+        {
+          "id": "QwyEygDU",
+          "property": "link",
+          "before": "[[练习/RAG证据诊断]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/练习/RAG证据诊断]]"
+        },
+        {
+          "id": "HRe7mX4V",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0337]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337]]"
+        },
+        {
+          "id": "HRe7mX4V",
+          "property": "customData.sourceNote",
+          "before": "附录/原页索引#^pdf-0337",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337"
+        },
+        {
+          "id": "AGl5sRME",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0337]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0337]]"
+        },
+        {
+          "id": "ildawBqN",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0338]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338]]"
+        },
+        {
+          "id": "ildawBqN",
+          "property": "customData.sourceNote",
+          "before": "附录/原页索引#^pdf-0338",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338"
+        },
+        {
+          "id": "XieSpB1N",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0338]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0338]]"
+        },
+        {
+          "id": "VAd6A5AP",
+          "property": "link",
+          "before": "[[正文/32 判别材料]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料]]"
+        },
+        {
+          "id": "VAd6A5AP",
+          "property": "customData.sourceNote",
+          "before": "正文/32 判别材料",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料"
+        },
+        {
+          "id": "4NauWL3c",
+          "property": "link",
+          "before": "[[正文/32 判别材料]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料]]"
+        },
+        {
+          "id": "t4qGVzlz",
+          "property": "link",
+          "before": "[[正文/30 下上结合]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合]]"
+        },
+        {
+          "id": "t4qGVzlz",
+          "property": "customData.sourceNote",
+          "before": "正文/30 下上结合",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合"
+        },
+        {
+          "id": "5HMsHldu",
+          "property": "link",
+          "before": "[[正文/30 下上结合]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合]]"
+        },
+        {
+          "id": "FayPYKfB",
+          "property": "link",
+          "before": "[[正文/31 验证环节]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节]]"
+        },
+        {
+          "id": "FayPYKfB",
+          "property": "customData.sourceNote",
+          "before": "正文/31 验证环节",
+          "after": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节"
+        },
+        {
+          "id": "305BbM6O",
+          "property": "link",
+          "before": "[[正文/31 验证环节]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节]]"
+        },
+        {
+          "id": "LVKI1WH3",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0348]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0348]]"
+        },
+        {
+          "id": "oeBv2TI8",
+          "property": "link",
+          "before": "[[附录/原页索引#^pdf-0344]]",
+          "after": "[[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0344]]"
+        }
+      ],
+      "codecRoundTrip": true,
+      "nonLinkFieldsPreserved": true,
+      "textMappingPreserved": true,
+      "geometrySHA256": "efaf6346d5594b0765f7b2a43970ee030cbb955c1535dbbe4cb1ab28b293a2aa",
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\模型靶图与诊断循环.excalidraw.md"
+    }
+  ],
+  "sceneLinkAudit": {
+    "links": 52,
+    "resolved": 52,
+    "unresolved": []
+  },
+  "markdownAudit": {
+    "files": 54,
+    "wikilinks": 1174,
+    "resolved": 1174,
+    "external": 0,
+    "unresolved": []
+  },
+  "svgLinks": [
+    {
+      "file": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/RAG证据诊断靶图.svg",
+      "links": [
+        "[[知识网络/01 类化与对象层]]",
+        "[[知识网络/01 类化与对象层]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[知识网络/04 推测模型]]",
+        "[[知识网络/04 推测模型]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[知识网络/模型靶图与诊断循环.excalidraw]]",
+        "[[知识网络/模型靶图与诊断循环.excalidraw]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/检验记录模板]]",
+        "[[练习/检验记录模板]]",
+        "[[知识网络/06 靶图循环与未见检验]]",
+        "[[练习/检验记录模板]]"
+      ],
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\RAG证据诊断靶图.svg",
+      "inputSHA256": "b1525e25d113aad973e610da9ef7067d1f37454f9394d7531bf3ef9e4273423b",
+      "outputSHA256": "8b8d65654aa5022c46d835be74fb60d4621f11bc4d9d7da0d13ed9e9235655a2",
+      "nonLinkBytesPreserved": true
+    },
+    {
+      "file": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/全书关系总图.svg",
+      "links": [
+        "[[知识网络/01 类化与对象层]]",
+        "[[知识网络/01 类化与对象层]]",
+        "[[知识网络/02 编码与可修正理论]]",
+        "[[知识网络/02 编码与可修正理论]]",
+        "[[知识网络/03 语言代理与知识坍缩]]",
+        "[[知识网络/03 语言代理与知识坍缩]]",
+        "[[知识网络/04 推测模型]]",
+        "[[知识网络/04 推测模型]]",
+        "[[知识网络/05 学习目标与材料]]",
+        "[[知识网络/05 学习目标与材料]]",
+        "[[知识网络/06 靶图循环与未见检验]]",
+        "[[知识网络/06 靶图循环与未见检验]]",
+        "[[正文/00 书名版权序言目录]]",
+        "[[练习/检验记录模板]]"
+      ],
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\全书关系总图.svg",
+      "inputSHA256": "1fd29bd33230d3c1b18dfe4ad9a20e1d9c8383197353e4f03281752dbe95d6d5",
+      "outputSHA256": "976b58326025f5aacd5bf53dd2ca658d4af25eb30e72adb4b2e6654c1351758a",
+      "nonLinkBytesPreserved": true
+    },
+    {
+      "file": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/知识网络/模型靶图与诊断循环.svg",
+      "links": [
+        "[[正文/18 判别模型]]",
+        "[[正文/18 判别模型]]",
+        "[[正文/19 联结模型]]",
+        "[[正文/19 联结模型]]",
+        "[[正文/34 渐构靶图]]",
+        "[[正文/34 渐构靶图]]",
+        "[[练习/RAG证据诊断]]",
+        "[[练习/RAG证据诊断]]",
+        "[[附录/原页索引#^pdf-0337]]",
+        "[[附录/原页索引#^pdf-0337]]",
+        "[[附录/原页索引#^pdf-0338]]",
+        "[[附录/原页索引#^pdf-0338]]",
+        "[[正文/32 判别材料]]",
+        "[[正文/32 判别材料]]",
+        "[[正文/30 下上结合]]",
+        "[[正文/30 下上结合]]",
+        "[[正文/31 验证环节]]",
+        "[[正文/31 验证环节]]",
+        "[[附录/原页索引#^pdf-0348]]",
+        "[[附录/原页索引#^pdf-0344]]"
+      ],
+      "outputPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\excalidraw-v2\\repaired\\模型靶图与诊断循环.svg",
+      "inputSHA256": "d937cc61df85335d44f321920cf5cb653dccb84bd77fdcfd66102b7473a23e43",
+      "outputSHA256": "af60fef972f9b04a0fc32da282e846df7a722ef7b3df340c01626a5614666990",
+      "nonLinkBytesPreserved": true
+    }
+  ],
+  "units": [
+    {
+      "id": "front",
+      "title": "00 书名版权序言目录",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md",
+      "pdfStart": 1,
+      "pdfEnd": 6
+    },
+    {
+      "id": "part-1",
+      "title": "第一部分 如何认识世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md",
+      "pdfStart": 7,
+      "pdfEnd": 7
+    },
+    {
+      "id": "01",
+      "title": "01 何以避害",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md",
+      "pdfStart": 8,
+      "pdfEnd": 12
+    },
+    {
+      "id": "02",
+      "title": "02 类化应对",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md",
+      "pdfStart": 13,
+      "pdfEnd": 24
+    },
+    {
+      "id": "03",
+      "title": "03 模型预测",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md",
+      "pdfStart": 25,
+      "pdfEnd": 31
+    },
+    {
+      "id": "04",
+      "title": "04 抽象层级",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md",
+      "pdfStart": 32,
+      "pdfEnd": 38
+    },
+    {
+      "id": "05",
+      "title": "05 下上结构",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md",
+      "pdfStart": 39,
+      "pdfEnd": 46
+    },
+    {
+      "id": "06",
+      "title": "06 概念世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md",
+      "pdfStart": 47,
+      "pdfEnd": 58
+    },
+    {
+      "id": "07",
+      "title": "07 记忆编码",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md",
+      "pdfStart": 59,
+      "pdfEnd": 70
+    },
+    {
+      "id": "08",
+      "title": "08 自主优劣",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md",
+      "pdfStart": 71,
+      "pdfEnd": 80
+    },
+    {
+      "id": "09",
+      "title": "09 类固有观",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md",
+      "pdfStart": 81,
+      "pdfEnd": 92
+    },
+    {
+      "id": "10",
+      "title": "10 创类依据",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md",
+      "pdfStart": 93,
+      "pdfEnd": 101
+    },
+    {
+      "id": "11",
+      "title": "11 理论不一",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md",
+      "pdfStart": 102,
+      "pdfEnd": 106
+    },
+    {
+      "id": "12",
+      "title": "12 知识革新",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md",
+      "pdfStart": 107,
+      "pdfEnd": 116
+    },
+    {
+      "id": "13",
+      "title": "13 概念代理",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md",
+      "pdfStart": 117,
+      "pdfEnd": 122
+    },
+    {
+      "id": "14",
+      "title": "14 能指所指",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md",
+      "pdfStart": 123,
+      "pdfEnd": 132
+    },
+    {
+      "id": "15",
+      "title": "15 语言世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md",
+      "pdfStart": 133,
+      "pdfEnd": 140
+    },
+    {
+      "id": "16",
+      "title": "16 脱离现实",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md",
+      "pdfStart": 141,
+      "pdfEnd": 152
+    },
+    {
+      "id": "part-2",
+      "title": "第二部分 如何量化学习",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md",
+      "pdfStart": 153,
+      "pdfEnd": 153
+    },
+    {
+      "id": "17",
+      "title": "17 信息推测",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md",
+      "pdfStart": 154,
+      "pdfEnd": 167
+    },
+    {
+      "id": "18",
+      "title": "18 判别模型",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md",
+      "pdfStart": 168,
+      "pdfEnd": 176
+    },
+    {
+      "id": "19",
+      "title": "19 联结模型",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md",
+      "pdfStart": 177,
+      "pdfEnd": 189
+    },
+    {
+      "id": "20",
+      "title": "20 坍缩原因",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md",
+      "pdfStart": 190,
+      "pdfEnd": 200
+    },
+    {
+      "id": "21",
+      "title": "21 学习记忆",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md",
+      "pdfStart": 201,
+      "pdfEnd": 216
+    },
+    {
+      "id": "22",
+      "title": "22 四维框架",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md",
+      "pdfStart": 217,
+      "pdfEnd": 221
+    },
+    {
+      "id": "23",
+      "title": "23 创继视角",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md",
+      "pdfStart": 222,
+      "pdfEnd": 231
+    },
+    {
+      "id": "24",
+      "title": "24 不适教育",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md",
+      "pdfStart": 232,
+      "pdfEnd": 237
+    },
+    {
+      "id": "25",
+      "title": "25 下上视角",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md",
+      "pdfStart": 238,
+      "pdfEnd": 249
+    },
+    {
+      "id": "26",
+      "title": "26 下上材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md",
+      "pdfStart": 250,
+      "pdfEnd": 262
+    },
+    {
+      "id": "27",
+      "title": "27 下料用法",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md",
+      "pdfStart": 263,
+      "pdfEnd": 270
+    },
+    {
+      "id": "28",
+      "title": "28 上料用法",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md",
+      "pdfStart": 271,
+      "pdfEnd": 276
+    },
+    {
+      "id": "29",
+      "title": "29 上料前提",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md",
+      "pdfStart": 277,
+      "pdfEnd": 285
+    },
+    {
+      "id": "30",
+      "title": "30 下上结合",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md",
+      "pdfStart": 286,
+      "pdfEnd": 291
+    },
+    {
+      "id": "31",
+      "title": "31 验证环节",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md",
+      "pdfStart": 292,
+      "pdfEnd": 297
+    },
+    {
+      "id": "32",
+      "title": "32 判别材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md",
+      "pdfStart": 298,
+      "pdfEnd": 316
+    },
+    {
+      "id": "33",
+      "title": "33 联结材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md",
+      "pdfStart": 317,
+      "pdfEnd": 335
+    },
+    {
+      "id": "34",
+      "title": "34 渐构靶图",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md",
+      "pdfStart": 336,
+      "pdfEnd": 350
+    }
+  ],
+  "nativeGenerationPending": true
+}

@@ -1,0 +1,163 @@
+{
+  "confirmDeletion": true,
+  "showAddCommand": true,
+  "debug": false,
+  "editorMenu": [
+    {
+      "id": "workspace:split-vertical",
+      "icon": "lucide-separator-vertical",
+      "name": "Split right",
+      "mode": "any"
+    },
+    {
+      "id": "workspace:edit-file-title",
+      "icon": "lucide-edit-3",
+      "name": "编辑文件名",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-auto-link-title:enhance-url-with-title",
+      "icon": "link-2",
+      "name": "Auto Link Title: Enhance existing URL with link and title",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-heading-shifter:decrease-heading",
+      "icon": "headingShifter_decreaseIcon",
+      "name": "Heading Shifter: Decrease Headings",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-heading-shifter:increase-heading",
+      "icon": "headingShifter_increaseIcon",
+      "name": "Heading Shifter: Increase Headings",
+      "mode": "any"
+    }
+  ],
+  "fileMenu": [],
+  "leftRibbon": [
+    {
+      "id": "obsidian-style-settings:show-style-settings-leaf",
+      "icon": "palette",
+      "name": "Style Settings: Show style settings view",
+      "mode": "any"
+    }
+  ],
+  "rightRibbon": [],
+  "titleBar": [],
+  "statusBar": [
+    {
+      "id": "editor:insert-wikilink",
+      "icon": "bracket-glyph",
+      "name": "插入内部链接",
+      "mode": "any"
+    },
+    {
+      "id": "editor:toggle-bullet-list",
+      "icon": "lucide-list",
+      "name": "无序列表",
+      "mode": "any"
+    },
+    {
+      "id": "editor:toggle-numbered-list",
+      "icon": "lucide-list-ordered",
+      "name": "有序列表",
+      "mode": "any"
+    },
+    {
+      "id": "editor:toggle-code",
+      "icon": "lucide-code-2",
+      "name": "代码块",
+      "mode": "any"
+    },
+    {
+      "id": "editor:toggle-code",
+      "icon": "code",
+      "name": "行内代码",
+      "mode": "any"
+    }
+  ],
+  "pageHeader": [
+    {
+      "id": "window:toggle-always-on-top",
+      "icon": "lucide-pin",
+      "name": "将当前窗口置顶",
+      "mode": "any"
+    },
+    {
+      "id": "workspace:split-vertical",
+      "icon": "lucide-separator-vertical",
+      "name": "Split right",
+      "mode": "any"
+    },
+    {
+      "id": "app:delete-file",
+      "icon": "lucide-trash-2",
+      "name": "删除当前文件",
+      "mode": "any"
+    },
+    {
+      "id": "3d-graph-new:open-3d-graph-global",
+      "icon": "aperture",
+      "name": "3D Graph New: Open Global 3D Graph",
+      "mode": "any"
+    },
+    {
+      "id": "graph:open",
+      "icon": "lucide-git-fork",
+      "name": "关系图谱: 查看关系图谱",
+      "mode": "any"
+    },
+    {
+      "id": "workspace:move-to-new-window",
+      "icon": "lucide-maximize",
+      "name": "将当前面板移动至新窗口",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-excalidraw-plugin:excalidraw-autocreate-and-embed-on-current",
+      "icon": "lucide-airplay",
+      "name": "Excalidraw: Create new drawing - IN THE CURRENT ACTIVE WINDOW - and embed into active document",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-excalidraw-plugin:excalidraw-autocreate-and-embed-on-current",
+      "icon": "lucide-airplay",
+      "name": "Excalidraw: Create new drawing - IN THE CURRENT ACTIVE WINDOW - and embed into active document",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-excalidraw-plugin:excalidraw-autocreate-and-embed-on-current",
+      "icon": "lucide-airplay",
+      "name": "Excalidraw: Create new drawing - IN THE CURRENT ACTIVE WINDOW - and embed into active document",
+      "mode": "any"
+    },
+    {
+      "id": "oz-clear-unused-images:clear-images-obsidian",
+      "icon": "lucide-archive-x",
+      "name": "Clear Unused Images: Clear Unused Images",
+      "mode": "any"
+    }
+  ],
+  "macros": [],
+  "explorer": [],
+  "textToolbarCommands": [],
+  "hide": {
+    "statusbar": [],
+    "leftRibbon": [],
+    "editorMenuItems": [],
+    "fileMenuItems": []
+  },
+  "spacing": 0,
+  "advancedToolbar": {
+    "rowHeight": 48,
+    "rowCount": 1,
+    "spacing": 0,
+    "buttonWidth": 48,
+    "columnLayout": false,
+    "mappedIcons": [],
+    "tooltips": false,
+    "heightOffset": 0
+  },
+  "spacingReset": true
+}

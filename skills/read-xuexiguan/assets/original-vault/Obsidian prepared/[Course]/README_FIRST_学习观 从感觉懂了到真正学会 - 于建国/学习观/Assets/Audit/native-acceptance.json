@@ -1,0 +1,106 @@
+{
+  "status": "historical-evidence-only",
+  "observed_at": "2026-10-09T03:11:39.290973+00:00",
+  "app": "Native Microsoft Windows Obsidian 1.14.4",
+  "runtime_plugins": {
+    "Excalidraw": "2.27.3",
+    "Modevol": "1.2.0"
+  },
+  "native_window_pixels": [
+    1600,
+    1000
+  ],
+  "checks": [
+    {
+      "name": "reading-home",
+      "result": "pass",
+      "observed": "原书入口优先；属性和重复文件标题隐藏；首页原生画布可见"
+    },
+    {
+      "name": "original-scan-embed",
+      "result": "pass",
+      "observed": "前置资料与第34章的扫描PNG嵌入显示"
+    },
+    {
+      "name": "modevol",
+      "result": "pass",
+      "observed": "正文与练习的d/e/t/v/c材料提示显示"
+    },
+    {
+      "name": "cross-page-table",
+      "result": "pass",
+      "observed": "第19章表19-1单一表头、全部六项接续显示"
+    },
+    {
+      "name": "source-table",
+      "result": "pass",
+      "observed": "第34章表34-2源字符、换行及原页图显示"
+    },
+    {
+      "name": "math",
+      "result": "pass",
+      "observed": "第20章贝叶斯公式分数与条件概率符号显示"
+    },
+    {
+      "name": "footnote",
+      "result": "pass",
+      "observed": "第2章作者笔名脚注、返回箭头及前后阅读导航显示"
+    },
+    {
+      "name": "native-scenes",
+      "result": "pass",
+      "observed": "三张Excalidraw可编辑原生画布分别打开并缩放适配"
+    },
+    {
+      "name": "node-backlink",
+      "result": "pass",
+      "observed": "全书图第1节点点击进入类化与对象层说明页；反向链接计数可见"
+    },
+    {
+      "name": "folded-excalidraw",
+      "result": "pass",
+      "observed": "第34章读后折叠区展开并加载总图、RAG图"
+    },
+    {
+      "name": "folded-archify-svg",
+      "result": "pass",
+      "observed": "通过Archify原生SVG浅色导出修复独立命名空间/样式，重新打开末章内嵌图正常"
+    },
+    {
+      "name": "practice-fold",
+      "result": "pass",
+      "observed": "RAG练习参考判据默认折叠；点击后全文显示"
+    },
+    {
+      "name": "archify-iab",
+      "result": "pass",
+      "observed": "Codex内置浏览器1280×720浅色/深色实际查看，节点顺序及两个返回目标核对"
+    }
+  ],
+  "screenshot_evidence": [
+    "01-全书关系图原生界面.jpg",
+    "02-模型靶图原生界面.jpg",
+    "03-RAG原生关系图.jpg",
+    "04-Archify原图重绘.png",
+    "05-原书入口与扫描嵌入.jpg",
+    "06-正文内嵌Excalidraw.jpg",
+    "07-正文内嵌Archify重绘.jpg",
+    "08-原书表格与扫描.jpg",
+    "09-原书数学公式.jpg",
+    "10-原书脚注与导航.jpg",
+    "11-跨页表格接续.jpg",
+    "12-练习先作答后展开.jpg",
+    "13-练习折叠判据展开.jpg",
+    "14-原生图节点进入来源页.jpg"
+  ],
+  "resolved_defect": "The initial raw SVG fragment had no standalone namespace/styles; native Archify SVG export replaced it and the embed was rechecked. Debug screenshot retained separately.",
+  "limits": [
+    "Original visual reading/transcription/review covers supplied 350 pages; native rendered view acceptance is representative, not a 350-page per-pixel display review.",
+    "Native node jump is sampled; complete target/anchor existence is covered by structural audit.",
+    "Archify automated external browser check not run; manual IAB scope only.",
+    "Authored practices were not performed by the user and do not establish personal mastery."
+  ],
+  "scope": "historical-independent-vault-delivery; not current project generic-reader acceptance",
+  "current_report": "native-acceptance-project.json",
+  "historical_status": "pass-with-representative-scope"
+}

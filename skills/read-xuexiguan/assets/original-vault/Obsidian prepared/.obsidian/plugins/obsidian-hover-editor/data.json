@@ -1,0 +1,14 @@
+{
+  "defaultMode": "match",
+  "autoPin": "onMove",
+  "triggerDelay": 200,
+  "closeDelay": 400,
+  "autoFocus": true,
+  "rollDown": true,
+  "snapToEdges": true,
+  "initialHeight": "1040px",
+  "initialWidth": "625px",
+  "showViewHeader": true,
+  "imageZoom": false,
+  "hoverEmbeds": true
+}

@@ -1,0 +1,348 @@
+{
+  "schema": "xgr-independent-semantic-audit/1",
+  "status": "pass-current-drafts-after-fixes",
+  "scope": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "front",
+    "part-1",
+    "part-2"
+  ],
+  "completedUnits": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "front",
+    "part-1",
+    "part-2"
+  ],
+  "drafts": [
+    {
+      "path": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\解说25-34.md",
+      "sha256": "09f862c7db39fb6f799f112c393dacda93108550194d710d2e9d6ab8d73c9504"
+    },
+    {
+      "path": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\解说前置与部分.md",
+      "sha256": "6a5535c75327d954b612a118531d50fe9da495b8cdcfffe8c435abb1fa74d764"
+    }
+  ],
+  "findings": [
+    {
+      "kind": "semantic-coverage",
+      "finding": "正文链接齐全但有些实例仅被提名，解说未展开具体映射。《谁是输入》未具体指出表述C/D中不同例规编排→不同听众观感；性质组没有逐一交代钴→磁铁吸引、负外部性类别→无代价损害第三方等。",
+      "id": "AUD33-EXAMPLES",
+      "unit": "33",
+      "segments": [
+        "33-s0022",
+        "33-s0054",
+        "33-s0056",
+        "33-s0058"
+      ],
+      "recommendation": "补足每例的输入/输出或类别/结论及其作用，尤其演讲C/D是同一关系的不同表述，不宜只写要求找变量。",
+      "draftGroup": [
+        "不会描述·谁是输入·常量映射·所有人都·其他都·回到关系",
+        "性质·毒性·性质材料·磁性材料·转换运用·负外部性·特征／性质·可被整除"
+      ],
+      "priority": "P2",
+      "resolution": "fixed-and-independently-read",
+      "resolutionDetail": "已读取修订段落，具体输入/输出、性质类别→结论和原图三例均补实。"
+    },
+    {
+      "segments": [
+        "34-s0018"
+      ],
+      "draftGroup": "牛一靶图·概念靶图·正外靶图",
+      "recommendation": "补两三个短句将第三方、受益及免费三个位置对齐，同时说明按图中给定的情境判断，材料未交代的成本等不能自行猜测。",
+      "observedExamples": [
+        "某公司研发流感疫苗→免费使流感传染率下降",
+        "在自家院子种植花卉→免费使周围邻居享受清新空气",
+        "买大闸蟹享用→没让第三方免费受益"
+      ],
+      "finding": "只说图中有两个正例和一个负例，没有实际解说三个例子如何满足或缺少共有属性。",
+      "priority": "P2",
+      "kind": "semantic-coverage",
+      "unit": "34",
+      "visualSource": "Assets/Figures/figure-page-0347.png",
+      "id": "AUD34-FIG34-8",
+      "resolution": "fixed-and-independently-read",
+      "resolutionDetail": "已读取修订段落，具体输入/输出、性质类别→结论和原图三例均补实。"
+    },
+    {
+      "segments": [
+        "26-s0012",
+        "26-s0013",
+        "26-s0014"
+      ],
+      "recommendation": "补明嬴政/孔子→死与“人皆有一死”是同一关系的下料/上料；整数正除数d时最大余数d-1并用11÷4余3等定位；偶数需整数且能被2整除，前两句是部分条件，第三句组合成完整描述。改“会死或不会死”以避免误指。",
+      "finding": "本组主要说表述与材料的作用，未具体展示三个知识例子的输入/输出或完整判别条件；其中“几种人会死或不会死的表达”容易让人误以为原文给了相反的规律表述。",
+      "kind": "semantic-coverage",
+      "draftGroup": "人到永生·最大余数·偶数·材料无限·评判标准",
+      "id": "AUD26-EXAMPLES",
+      "priority": "P2",
+      "unit": "26",
+      "resolution": "fixed-and-independently-read",
+      "resolutionDetail": "已读修订组：嬴政/孔子→死、两个同一非永生规律、正整数除数d及0≤余数<d、11÷4余3与15÷8余7、4/3正负例和完整偶数条件均具体展开。"
+    },
+    {
+      "id": "AUD30-ALIGNMENT",
+      "kind": "semantic-coverage",
+      "unit": "30",
+      "draftGroup": "下上对齐·非对齐·对齐·完整概例·疫苗全例",
+      "segments": [
+        "30-s0015",
+        "30-s0016",
+        "30-s0018"
+      ],
+      "finding": "点明三特征与要对齐，但没有实际说明原文疫苗例子中的三处现象，解说仍停留在“展开对应现象后”的指令层面。",
+      "recommendation": "补明个人付费接种对应经济活动，周围人传染风险降低对应他人有益影响，周围人未付费用对应无偿性；随后连接该现象因此是正外部性。",
+      "priority": "P2",
+      "resolution": "fixed-and-independently-read",
+      "resolutionDetail": "已读修订组：付费接种、周围传染风险降低及第三方未支付逐项对应经济活动、正向影响和无偿性。"
+    },
+    {
+      "id": "AUD30-FORMAT-BOUNDARY",
+      "kind": "source-demonstration-boundary",
+      "unit": "30",
+      "draftGroup": "排版对齐·排版不齐·普遍缺下·缺下怎办",
+      "segments": [
+        "30-s0020"
+      ],
+      "finding": "原书“排版不齐”改写句仅显现保护自己/他人风险与未付费，没有独立显明经济活动或接种者付款。解说虽正确区分内容与位置，但没有提示这个示范的上下文依赖。",
+      "recommendation": "可注明该句的经济活动条件须借前文接种者付款情境还原；脱离上下文使用时需要补足。原文保存，不自行改写成它已经逐项交代。",
+      "priority": "P3",
+      "resolution": "fixed-and-independently-read",
+      "resolutionDetail": "已读修订组：明确付款需借上文情境，脱离上下文须补该条件，原书示范保留而编者边界标清。"
+    }
+  ],
+  "checks": [
+    {
+      "details": "逐组核对，保留内涵与特征的充分必要性、负概念与对立概念、包含关系导致对比例组不可对称的边界；负强化案例明确目标行为、刺激变化和频率条件。",
+      "unit": "32",
+      "semanticStatus": "pass"
+    },
+    {
+      "details": "方向正确，主动指出英语线索仅辅助、线性与正比的差别、打车总费、贝叶斯分母以及特征/性质按用途区分；部分具体实例仍只提示方法，见发现。",
+      "unit": "33",
+      "semanticStatus": "pass-after-fix"
+    },
+    {
+      "details": "五步循环、陪域/值域、三个模型、原稿与编者归属都清楚；已视觉读取图34-8，其三个真实实例未展开。",
+      "unit": "34",
+      "semanticStatus": "pass-after-fix"
+    },
+    {
+      "unit": "front",
+      "details": "逐节对照完整前置原文；出版元信息、序言函数自测、目标与手段类比、34章及印刷页/PDF序对应均准确，新增检验有编者标识。",
+      "semanticStatus": "pass"
+    },
+    {
+      "unit": "part-1",
+      "details": "完整引言及颜色说明对应，未把材料颜色当可靠性或背诵等级。",
+      "semanticStatus": "pass"
+    },
+    {
+      "unit": "part-2",
+      "details": "完整引言对应数学描述与诊断循环，增补量化并非页数或时间分数属于清楚的编者解释。",
+      "semanticStatus": "pass"
+    },
+    {
+      "details": "已对照所有非h材料组；自下不等于直接经验或只归纳，自上创验按新知识定义，竖式抽象是缺可加工对象反例，丢上/丢下及丧失验证均准确。",
+      "unit": "25",
+      "semanticStatus": "pass"
+    },
+    {
+      "details": "Vlog任务变化、上料/下料相对层级、材料使用目的及非完整上料都正确；最大余数与人非永生组仍较概括，见发现。",
+      "unit": "26",
+      "semanticStatus": "pass-after-fix"
+    },
+    {
+      "semanticStatus": "pass",
+      "details": "所有非h组实际解释抽象、编码、寻因、归纳与重新接合，故事A/B和农夫与蛇、甜与父母反应各有对应作用，明确候选关系尚需检验。",
+      "unit": "27"
+    },
+    {
+      "semanticStatus": "pass",
+      "details": "旧义重组、词络约束和语境的候选性正确，龙/吸血鬼判别及联结、杯/喝/暖和的线索、语料社会视角和生物例子范围都有解释。",
+      "unit": "28"
+    },
+    {
+      "semanticStatus": "pass",
+      "details": "前置、语法、目标三个条件均有实质解释；竖式10边界、偶数论域、爱情必要/充分以及内隐音乐等原文边界得到注意。",
+      "unit": "29"
+    },
+    {
+      "semanticStatus": "pass-after-fix",
+      "details": "材料顺序、循环与对齐的方向正确；疫苗实例的三特征未在解说中具体展开，排版不齐示例上下文需注意，见发现。",
+      "unit": "30"
+    },
+    {
+      "semanticStatus": "pass",
+      "details": "逐组完成，学习/记忆证据区别、先预测后核对、未读及遗忘例子转习题边界、非文字反馈均准确；保存机制明确为书中解释，未当作掌握保证。",
+      "unit": "31"
+    }
+  ],
+  "note": "只读独立内容审查，未修改稿件或正式书库。覆盖、准确性和归属分别判断。",
+  "coverage": [
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md",
+      "missing": [],
+      "unit": "front",
+      "referencedNonH": 0,
+      "sourceSha256": "9a46f0a25e57e32b04532e5f08c95a7f09f56c68f9b36af958c5aff574909b64",
+      "requiredNonH": 0
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md",
+      "missing": [],
+      "unit": "part-1",
+      "referencedNonH": 0,
+      "sourceSha256": "2f545a29ceed50abd6b47169d7044f5ac57bb44aea696907b04ba8ed1a9e2333",
+      "requiredNonH": 0
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md",
+      "missing": [],
+      "unit": "part-2",
+      "referencedNonH": 0,
+      "sourceSha256": "fd23f3e5c1c17ecf3d8e2846c8899d7cd721880ba76e92567784366c4cf7b17b",
+      "requiredNonH": 0
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md",
+      "missing": [],
+      "unit": "25",
+      "referencedNonH": 30,
+      "sourceSha256": "88b4edcfba9ed93fff229eb8d0e1f4f4578a24c4b037aa9603f7e5e89640a3fd",
+      "requiredNonH": 30
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md",
+      "missing": [],
+      "unit": "26",
+      "referencedNonH": 34,
+      "sourceSha256": "6e2833792099c4a59f0b8efd4103b1fdefb566a762052fd6862c525cd5717f19",
+      "requiredNonH": 34
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md",
+      "missing": [],
+      "unit": "27",
+      "referencedNonH": 16,
+      "sourceSha256": "ae7f88285b8330dfed0d2c46ff0bd3953b10f00d8e8aca4f92015e4f4a1b09e2",
+      "requiredNonH": 16
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md",
+      "missing": [],
+      "unit": "28",
+      "referencedNonH": 22,
+      "sourceSha256": "7c78426169f9000c515a5824568e66f887de27699a6fc2f8e19d35f9874452ba",
+      "requiredNonH": 22
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md",
+      "missing": [],
+      "unit": "29",
+      "referencedNonH": 24,
+      "sourceSha256": "2871fb9557f70d53e02828da5ebc263c022eab5e2e5110aec0976fe68be298c0",
+      "requiredNonH": 24
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md",
+      "missing": [],
+      "unit": "30",
+      "referencedNonH": 21,
+      "sourceSha256": "fc68f78c9504b8930fe2a2d4d7128552788f4feddd146a599b2cab035a27e076",
+      "requiredNonH": 21
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md",
+      "missing": [],
+      "unit": "31",
+      "referencedNonH": 20,
+      "sourceSha256": "7a163fcb4fea9744e40c63b5edb1ab5653a0b27ed6c9518e3274a921c925f71f",
+      "requiredNonH": 20
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md",
+      "missing": [],
+      "unit": "32",
+      "referencedNonH": 39,
+      "sourceSha256": "3c9a776aa2775be6334f7d3114f5de65f6c4765494ed561d7243853fad24cd96",
+      "requiredNonH": 39
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md",
+      "missing": [],
+      "unit": "33",
+      "referencedNonH": 59,
+      "sourceSha256": "bf12975b1e9cd9f1f4e342d044d80c477ccb66db6ae0e6a7e7eed5425dc8ba6e",
+      "requiredNonH": 59
+    },
+    {
+      "sourcePath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md",
+      "missing": [],
+      "unit": "34",
+      "referencedNonH": 23,
+      "sourceSha256": "8917e3f47bfec4663fe02f184c5943c6867e724f34e255347e948281cec61982",
+      "requiredNonH": 23
+    }
+  ],
+  "unknownPlaceholders": [],
+  "bookMetadataSha256": "02e42b1332094d44b8339890660395177b022973a472e88284342f40e8a91b37",
+  "unreviewedUnitsWithinRequestedScope": [],
+  "auditedAtUtc": "2026-10-09T18:53:51.2880775Z",
+  "finalDrafts": [
+    {
+      "sha256": "dd937bab993b38a46edad5c6d23f2f9e7499e2ac0cca474d7e7008a9440715b2",
+      "path": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\解说25-34.md"
+    },
+    {
+      "sha256": "6a5535c75327d954b612a118531d50fe9da495b8cdcfffe8c435abb1fa74d764",
+      "path": "D:\\Desktop\\学习观_转换过程归档_2026-10-09\\全书解说修订\\解说前置与部分.md"
+    }
+  ],
+  "unresolvedFindings": [],
+  "nonHCitationCoverage": {
+    "required": 288,
+    "referenced": 288,
+    "missing": 0,
+    "unknown": 0,
+    "semanticInspection": "人工逐组对照，不以引用数量代替内容解释。"
+  },
+  "frontAndPartsInspection": {
+    "status": "manual-whole-content-pass",
+    "note": "因前置/引言段落类型是h，不计入288非h统计，但完整原文与稿件均已逐节人工对照。",
+    "allAreHSegments": true,
+    "metadataSegments": 10,
+    "units": 3
+  },
+  "visualSources": [
+    {
+      "path": "Assets/Figures/figure-page-0347.png",
+      "method": "实际view_image视觉读取",
+      "observed": "疫苗、院子花卉、大闸蟹三个实例及正/负输出",
+      "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5"
+    }
+  ],
+  "limits": [
+    "此报告为25—34及前置/两引言的稿件内容审查，不证明01—24稿件、插件UI、运行时字体或ZIP完成。",
+    "原文对照对象是当前正式转写Markdown；只对图34-8另作视觉读取，不声称再次视觉阅读350页。",
+    "本次最新26/30补实已在草稿读取核验，集中稿仍须主代理重装配及核对。"
+  ]
+}

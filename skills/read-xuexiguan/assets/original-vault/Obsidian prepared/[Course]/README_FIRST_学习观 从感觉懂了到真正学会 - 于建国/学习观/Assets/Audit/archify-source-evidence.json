@@ -1,0 +1,138 @@
+{
+  "kind": "editor-redraw-source-evidence",
+  "source_book": "学习观：从感觉懂了到真正学会",
+  "author": "于建国",
+  "source_pdf_page": 337,
+  "printed_page": 331,
+  "figure": "34-1",
+  "source_image_path": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\pdf-audit\\page-0337.png",
+  "source_image_sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661",
+  "transcribed_work_page": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\transcribed\\page-0337.md",
+  "transcribed_sha256_at_authoring": "e9b2142f59fb15c04cbc8fa375fc74ad3d41e3f1656d62dcc07e54a79a7a31a0",
+  "source_image_visual_inspection": true,
+  "original_image_replaced": false,
+  "original_text_modified": false,
+  "nodes": [
+    "描述知识",
+    "评估学况",
+    "制定材料",
+    "继承模型",
+    "验证模型"
+  ],
+  "edges": [
+    {
+      "id": "describe-to-assess",
+      "from": "describe",
+      "to": "assess",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "assess-to-prepare",
+      "from": "assess",
+      "to": "prepare",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "prepare-to-inherit",
+      "from": "prepare",
+      "to": "inherit",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "inherit-to-verify",
+      "from": "inherit",
+      "to": "verify",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "verification-feedback",
+      "from": "verify",
+      "to": "assess",
+      "label": "验证反馈",
+      "role": "return",
+      "variant": "emphasis",
+      "fromSide": "top",
+      "toSide": "top",
+      "route": "up-channel"
+    },
+    {
+      "id": "resplit-feedback",
+      "from": "verify",
+      "to": "describe",
+      "label": "若需重新拆分",
+      "role": "return",
+      "variant": "dashed",
+      "fromSide": "top",
+      "toSide": "top",
+      "route": "up-channel"
+    }
+  ],
+  "routing_disclosure": "原图顶部实线反馈及虚线条件分支共用干线；候选保留验证反馈顶部回评估，以默认自动路由单独安排虚线条件返回描述知识。端口及位置属于编者排版。",
+  "browser_status": "not_run",
+  "reason": "不调用finalize/browser-check/visual-check，避免Archify自动外部Chrome；由root在Codex IAB独立视觉验收。",
+  "candidate_edges": [
+    {
+      "id": "describe-to-assess",
+      "from": "describe",
+      "to": "assess",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "assess-to-prepare",
+      "from": "assess",
+      "to": "prepare",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "prepare-to-inherit",
+      "from": "prepare",
+      "to": "inherit",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "inherit-to-verify",
+      "from": "inherit",
+      "to": "verify",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "verification-feedback",
+      "from": "verify",
+      "to": "assess",
+      "label": "验证反馈",
+      "role": "return",
+      "variant": "emphasis",
+      "fromSide": "top",
+      "toSide": "top",
+      "route": "up-channel"
+    },
+    {
+      "id": "resplit-feedback",
+      "from": "verify",
+      "to": "describe",
+      "label": "若需重新拆分",
+      "role": "return",
+      "variant": "dashed"
+    }
+  ],
+  "original_figure_topology": {
+    "nodes": [
+      "描述知识",
+      "评估学况",
+      "制定材料",
+      "继承模型",
+      "验证模型"
+    ],
+    "main_sequence": "描述知识→评估学况→制定材料→继承模型→验证模型",
+    "feedback": "验证模型→评估学况，标签验证反馈",
+    "conditional_feedback": "顶部反馈干线分出虚线返回描述知识，标签若需重新拆分"
+  }
+}

@@ -1,0 +1,1334 @@
+{
+  "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Excalidraw/全书目录.excalidraw.md",
+  "createdThrough": "native ExcalidrawAutomate",
+  "units": 37,
+  "chapters": 34,
+  "elements": 114,
+  "inputPath": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Reader/book.json",
+  "originalOrder": [
+    "front",
+    "part-1",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "part-2",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+  ],
+  "cards": [
+    {
+      "unitId": "front",
+      "title": "00 书名版权序言目录",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/00 书名版权序言目录.md",
+      "elementIds": [
+        "d5eq3lTk",
+        "zJf1ITDW",
+        "XTX1uLwX"
+      ]
+    },
+    {
+      "unitId": "part-1",
+      "title": "第一部分 如何认识世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第一部分 如何认识世界.md",
+      "elementIds": [
+        "baBTPTRW",
+        "38anCYvJ",
+        "n5UvCUop"
+      ]
+    },
+    {
+      "unitId": "01",
+      "title": "01 何以避害",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/01 何以避害.md",
+      "elementIds": [
+        "JUVdacQO",
+        "LQkafhuI",
+        "8uZ462jP"
+      ]
+    },
+    {
+      "unitId": "02",
+      "title": "02 类化应对",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/02 类化应对.md",
+      "elementIds": [
+        "yRNfEsZa",
+        "3sJdafar",
+        "ySeIEcOe"
+      ]
+    },
+    {
+      "unitId": "03",
+      "title": "03 模型预测",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/03 模型预测.md",
+      "elementIds": [
+        "XR0upw39",
+        "0JvKp6ob",
+        "VzY4PH3r"
+      ]
+    },
+    {
+      "unitId": "04",
+      "title": "04 抽象层级",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/04 抽象层级.md",
+      "elementIds": [
+        "AqjVMVj4",
+        "54TzKhcQ",
+        "uPDtvIGi"
+      ]
+    },
+    {
+      "unitId": "05",
+      "title": "05 下上结构",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/05 下上结构.md",
+      "elementIds": [
+        "1TkXISmp",
+        "ME29Hu7i",
+        "Sot3I3Ez"
+      ]
+    },
+    {
+      "unitId": "06",
+      "title": "06 概念世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/06 概念世界.md",
+      "elementIds": [
+        "OsBYzVHi",
+        "HMsFDkfs",
+        "W8x5yhs8"
+      ]
+    },
+    {
+      "unitId": "07",
+      "title": "07 记忆编码",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/07 记忆编码.md",
+      "elementIds": [
+        "ldh6TEkH",
+        "prI1XnXn",
+        "3YuDWWBe"
+      ]
+    },
+    {
+      "unitId": "08",
+      "title": "08 自主优劣",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/08 自主优劣.md",
+      "elementIds": [
+        "RMYMUsE6",
+        "VKLcHRRd",
+        "xD1eAafC"
+      ]
+    },
+    {
+      "unitId": "09",
+      "title": "09 类固有观",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/09 类固有观.md",
+      "elementIds": [
+        "XtTPjxFW",
+        "xobqyvyK",
+        "2lZEwVMv"
+      ]
+    },
+    {
+      "unitId": "10",
+      "title": "10 创类依据",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/10 创类依据.md",
+      "elementIds": [
+        "2ABWUC9I",
+        "JTUFmXfs",
+        "0iIZFzi3"
+      ]
+    },
+    {
+      "unitId": "11",
+      "title": "11 理论不一",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/11 理论不一.md",
+      "elementIds": [
+        "zMyAq20e",
+        "WDSMxvpo",
+        "xSYJ7y3U"
+      ]
+    },
+    {
+      "unitId": "12",
+      "title": "12 知识革新",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/12 知识革新.md",
+      "elementIds": [
+        "rRiYGPYp",
+        "f1JquaIo",
+        "ZMhhNjUk"
+      ]
+    },
+    {
+      "unitId": "13",
+      "title": "13 概念代理",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/13 概念代理.md",
+      "elementIds": [
+        "Wzvzau3i",
+        "WjrYVhGs",
+        "QOHku9sj"
+      ]
+    },
+    {
+      "unitId": "14",
+      "title": "14 能指所指",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/14 能指所指.md",
+      "elementIds": [
+        "Ln1MMJ0U",
+        "qdiVYXog",
+        "PywxEiYH"
+      ]
+    },
+    {
+      "unitId": "15",
+      "title": "15 语言世界",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/15 语言世界.md",
+      "elementIds": [
+        "Rk4nB24X",
+        "ggEp4nek",
+        "efnuqJ29"
+      ]
+    },
+    {
+      "unitId": "16",
+      "title": "16 脱离现实",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/16 脱离现实.md",
+      "elementIds": [
+        "isz6HXIN",
+        "aYyzqTA2",
+        "n7rJFipO"
+      ]
+    },
+    {
+      "unitId": "part-2",
+      "title": "第二部分 如何量化学习",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/第二部分 如何量化学习.md",
+      "elementIds": [
+        "53M8mK2q",
+        "VZfxTTnw",
+        "G0hhUU2m"
+      ]
+    },
+    {
+      "unitId": "17",
+      "title": "17 信息推测",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/17 信息推测.md",
+      "elementIds": [
+        "wJ6XOOhi",
+        "2ZaJ6VKs",
+        "51xPmFfY"
+      ]
+    },
+    {
+      "unitId": "18",
+      "title": "18 判别模型",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/18 判别模型.md",
+      "elementIds": [
+        "zJLigi48",
+        "z5jtBI4C",
+        "wWlcGnsW"
+      ]
+    },
+    {
+      "unitId": "19",
+      "title": "19 联结模型",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/19 联结模型.md",
+      "elementIds": [
+        "IkQ95Jks",
+        "fRiev4RI",
+        "jnMucwMr"
+      ]
+    },
+    {
+      "unitId": "20",
+      "title": "20 坍缩原因",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/20 坍缩原因.md",
+      "elementIds": [
+        "E1KchdYe",
+        "Tokz18UC",
+        "fpnn2Zk9"
+      ]
+    },
+    {
+      "unitId": "21",
+      "title": "21 学习记忆",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/21 学习记忆.md",
+      "elementIds": [
+        "DSrUXjLI",
+        "xezojCtr",
+        "pYTNRx20"
+      ]
+    },
+    {
+      "unitId": "22",
+      "title": "22 四维框架",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/22 四维框架.md",
+      "elementIds": [
+        "bT4eqYwF",
+        "WSigb6FW",
+        "jtJYf6IY"
+      ]
+    },
+    {
+      "unitId": "23",
+      "title": "23 创继视角",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/23 创继视角.md",
+      "elementIds": [
+        "0D8IzU2k",
+        "RhklvODE",
+        "h8ejjljz"
+      ]
+    },
+    {
+      "unitId": "24",
+      "title": "24 不适教育",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/24 不适教育.md",
+      "elementIds": [
+        "Dx5KQUcz",
+        "M2ISClND",
+        "gPhZMbTH"
+      ]
+    },
+    {
+      "unitId": "25",
+      "title": "25 下上视角",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/25 下上视角.md",
+      "elementIds": [
+        "I2p9pi80",
+        "qld6LhyP",
+        "psNHkb3T"
+      ]
+    },
+    {
+      "unitId": "26",
+      "title": "26 下上材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/26 下上材料.md",
+      "elementIds": [
+        "gwPEC9VQ",
+        "AbTP2zXK",
+        "GrDK6Dyx"
+      ]
+    },
+    {
+      "unitId": "27",
+      "title": "27 下料用法",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/27 下料用法.md",
+      "elementIds": [
+        "WVGX6mRd",
+        "OZwpPlMd",
+        "VK7slk0I"
+      ]
+    },
+    {
+      "unitId": "28",
+      "title": "28 上料用法",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/28 上料用法.md",
+      "elementIds": [
+        "j6Zc6CFb",
+        "vsSmiPjI",
+        "VUvPlxQA"
+      ]
+    },
+    {
+      "unitId": "29",
+      "title": "29 上料前提",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/29 上料前提.md",
+      "elementIds": [
+        "3U9IxsMS",
+        "MVZGYJB8",
+        "6itcfJFN"
+      ]
+    },
+    {
+      "unitId": "30",
+      "title": "30 下上结合",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/30 下上结合.md",
+      "elementIds": [
+        "CDIq6TXn",
+        "XQAb4YfM",
+        "GOcEeFxL"
+      ]
+    },
+    {
+      "unitId": "31",
+      "title": "31 验证环节",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/31 验证环节.md",
+      "elementIds": [
+        "mLKcjUBc",
+        "veONytkJ",
+        "nD6ll1zH"
+      ]
+    },
+    {
+      "unitId": "32",
+      "title": "32 判别材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/32 判别材料.md",
+      "elementIds": [
+        "5DrwWnwz",
+        "cEsDuSxy",
+        "Q6N6RmI8"
+      ]
+    },
+    {
+      "unitId": "33",
+      "title": "33 联结材料",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/33 联结材料.md",
+      "elementIds": [
+        "BoqXqw06",
+        "27ccOot5",
+        "5Sb4H8ce"
+      ]
+    },
+    {
+      "unitId": "34",
+      "title": "34 渐构靶图",
+      "path": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/正文/34 渐构靶图.md",
+      "elementIds": [
+        "80arjDvI",
+        "WKeOmLJ9",
+        "BN0UW55C"
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "id": "Md2WFng0",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 560,
+      "height": 46
+    },
+    {
+      "id": "SiOEualx",
+      "type": "text",
+      "x": 0,
+      "y": 60,
+      "width": 98.39013671875,
+      "height": 26.45
+    },
+    {
+      "id": "d5eq3lTk",
+      "type": "rectangle",
+      "x": 0,
+      "y": 112,
+      "width": 1760,
+      "height": 84
+    },
+    {
+      "id": "zJf1ITDW",
+      "type": "text",
+      "x": 18,
+      "y": 126,
+      "width": 266.650390625,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "XTX1uLwX",
+      "type": "text",
+      "x": 18,
+      "y": 168,
+      "width": 108.63232421875,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "baBTPTRW",
+      "type": "rectangle",
+      "x": 0,
+      "y": 230,
+      "width": 830,
+      "height": 84
+    },
+    {
+      "id": "38anCYvJ",
+      "type": "text",
+      "x": 18,
+      "y": 244,
+      "width": 256.94580078125,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "n5UvCUop",
+      "type": "text",
+      "x": 18,
+      "y": 286,
+      "width": 82.177734375,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "53M8mK2q",
+      "type": "rectangle",
+      "x": 930,
+      "y": 230,
+      "width": 830,
+      "height": 84
+    },
+    {
+      "id": "VZfxTTnw",
+      "type": "text",
+      "x": 948,
+      "y": 244,
+      "width": 256.94580078125,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "G0hhUU2m",
+      "type": "text",
+      "x": 948,
+      "y": 286,
+      "width": 101.0869140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "JUVdacQO",
+      "type": "rectangle",
+      "x": 0,
+      "y": 346,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "LQkafhuI",
+      "type": "text",
+      "x": 18,
+      "y": 360,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "8uZ462jP",
+      "type": "text",
+      "x": 18,
+      "y": 408,
+      "width": 232.38037109375,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "yRNfEsZa",
+      "type": "rectangle",
+      "x": 430,
+      "y": 346,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "3sJdafar",
+      "type": "text",
+      "x": 448,
+      "y": 360,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "ySeIEcOe",
+      "type": "text",
+      "x": 448,
+      "y": 408,
+      "width": 251.28955078125,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "XR0upw39",
+      "type": "rectangle",
+      "x": 0,
+      "y": 456,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "0JvKp6ob",
+      "type": "text",
+      "x": 18,
+      "y": 470,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "VzY4PH3r",
+      "type": "text",
+      "x": 18,
+      "y": 518,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "AqjVMVj4",
+      "type": "rectangle",
+      "x": 430,
+      "y": 456,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "54TzKhcQ",
+      "type": "text",
+      "x": 448,
+      "y": 470,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "uPDtvIGi",
+      "type": "text",
+      "x": 448,
+      "y": 518,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "1TkXISmp",
+      "type": "rectangle",
+      "x": 0,
+      "y": 566,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "ME29Hu7i",
+      "type": "text",
+      "x": 18,
+      "y": 580,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "Sot3I3Ez",
+      "type": "text",
+      "x": 18,
+      "y": 628,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "OsBYzVHi",
+      "type": "rectangle",
+      "x": 430,
+      "y": 566,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "HMsFDkfs",
+      "type": "text",
+      "x": 448,
+      "y": 580,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "W8x5yhs8",
+      "type": "text",
+      "x": 448,
+      "y": 628,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "ldh6TEkH",
+      "type": "rectangle",
+      "x": 0,
+      "y": 676,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "prI1XnXn",
+      "type": "text",
+      "x": 18,
+      "y": 690,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "3YuDWWBe",
+      "type": "text",
+      "x": 18,
+      "y": 738,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "RMYMUsE6",
+      "type": "rectangle",
+      "x": 430,
+      "y": 676,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "VKLcHRRd",
+      "type": "text",
+      "x": 448,
+      "y": 690,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "xD1eAafC",
+      "type": "text",
+      "x": 448,
+      "y": 738,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "XtTPjxFW",
+      "type": "rectangle",
+      "x": 0,
+      "y": 786,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "xobqyvyK",
+      "type": "text",
+      "x": 18,
+      "y": 800,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "2lZEwVMv",
+      "type": "text",
+      "x": 18,
+      "y": 848,
+      "width": 260.744140625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "2ABWUC9I",
+      "type": "rectangle",
+      "x": 430,
+      "y": 786,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "JTUFmXfs",
+      "type": "text",
+      "x": 448,
+      "y": 800,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "0iIZFzi3",
+      "type": "text",
+      "x": 448,
+      "y": 848,
+      "width": 270.19873046875,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "zMyAq20e",
+      "type": "rectangle",
+      "x": 0,
+      "y": 896,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "WDSMxvpo",
+      "type": "text",
+      "x": 18,
+      "y": 910,
+      "width": 200.9521484375,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "xSYJ7y3U",
+      "type": "text",
+      "x": 18,
+      "y": 958,
+      "width": 289.10791015625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "rRiYGPYp",
+      "type": "rectangle",
+      "x": 430,
+      "y": 896,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "f1JquaIo",
+      "type": "text",
+      "x": 448,
+      "y": 910,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "ZMhhNjUk",
+      "type": "text",
+      "x": 448,
+      "y": 958,
+      "width": 296.0390625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "Wzvzau3i",
+      "type": "rectangle",
+      "x": 0,
+      "y": 1006,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "WjrYVhGs",
+      "type": "text",
+      "x": 18,
+      "y": 1020,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "QOHku9sj",
+      "type": "text",
+      "x": 18,
+      "y": 1068,
+      "width": 293.515625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "Ln1MMJ0U",
+      "type": "rectangle",
+      "x": 430,
+      "y": 1006,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "qdiVYXog",
+      "type": "text",
+      "x": 448,
+      "y": 1020,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "PywxEiYH",
+      "type": "text",
+      "x": 448,
+      "y": 1068,
+      "width": 297.30078125,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "Rk4nB24X",
+      "type": "rectangle",
+      "x": 0,
+      "y": 1116,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "ggEp4nek",
+      "type": "text",
+      "x": 18,
+      "y": 1130,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "efnuqJ29",
+      "type": "text",
+      "x": 18,
+      "y": 1178,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "isz6HXIN",
+      "type": "rectangle",
+      "x": 430,
+      "y": 1116,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "aYyzqTA2",
+      "type": "text",
+      "x": 448,
+      "y": 1130,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "n7rJFipO",
+      "type": "text",
+      "x": 448,
+      "y": 1178,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "wJ6XOOhi",
+      "type": "rectangle",
+      "x": 930,
+      "y": 346,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "2ZaJ6VKs",
+      "type": "text",
+      "x": 948,
+      "y": 360,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "51xPmFfY",
+      "type": "text",
+      "x": 948,
+      "y": 408,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "zJLigi48",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 346,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "z5jtBI4C",
+      "type": "text",
+      "x": 1378,
+      "y": 360,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "wWlcGnsW",
+      "type": "text",
+      "x": 1378,
+      "y": 408,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "IkQ95Jks",
+      "type": "rectangle",
+      "x": 930,
+      "y": 456,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "fRiev4RI",
+      "type": "text",
+      "x": 948,
+      "y": 470,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "jnMucwMr",
+      "type": "text",
+      "x": 948,
+      "y": 518,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "E1KchdYe",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 456,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "Tokz18UC",
+      "type": "text",
+      "x": 1378,
+      "y": 470,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "fpnn2Zk9",
+      "type": "text",
+      "x": 1378,
+      "y": 518,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "DSrUXjLI",
+      "type": "rectangle",
+      "x": 930,
+      "y": 566,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "xezojCtr",
+      "type": "text",
+      "x": 948,
+      "y": 580,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "pYTNRx20",
+      "type": "text",
+      "x": 948,
+      "y": 628,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "bT4eqYwF",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 566,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "WSigb6FW",
+      "type": "text",
+      "x": 1378,
+      "y": 580,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "jtJYf6IY",
+      "type": "text",
+      "x": 1378,
+      "y": 628,
+      "width": 297.30078125,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "0D8IzU2k",
+      "type": "rectangle",
+      "x": 930,
+      "y": 676,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "RhklvODE",
+      "type": "text",
+      "x": 948,
+      "y": 690,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "h8ejjljz",
+      "type": "text",
+      "x": 948,
+      "y": 738,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "Dx5KQUcz",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 676,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "M2ISClND",
+      "type": "text",
+      "x": 1378,
+      "y": 690,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "gPhZMbTH",
+      "type": "text",
+      "x": 1378,
+      "y": 738,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "I2p9pi80",
+      "type": "rectangle",
+      "x": 930,
+      "y": 786,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "qld6LhyP",
+      "type": "text",
+      "x": 948,
+      "y": 800,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "psNHkb3T",
+      "type": "text",
+      "x": 948,
+      "y": 848,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "gwPEC9VQ",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 786,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "AbTP2zXK",
+      "type": "text",
+      "x": 1378,
+      "y": 800,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "GrDK6Dyx",
+      "type": "text",
+      "x": 1378,
+      "y": 848,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "WVGX6mRd",
+      "type": "rectangle",
+      "x": 930,
+      "y": 896,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "OZwpPlMd",
+      "type": "text",
+      "x": 948,
+      "y": 910,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "VK7slk0I",
+      "type": "text",
+      "x": 948,
+      "y": 958,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "j6Zc6CFb",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 896,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "vsSmiPjI",
+      "type": "text",
+      "x": 1378,
+      "y": 910,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "VUvPlxQA",
+      "type": "text",
+      "x": 1378,
+      "y": 958,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "3U9IxsMS",
+      "type": "rectangle",
+      "x": 930,
+      "y": 1006,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "MVZGYJB8",
+      "type": "text",
+      "x": 948,
+      "y": 1020,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "6itcfJFN",
+      "type": "text",
+      "x": 948,
+      "y": 1068,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "CDIq6TXn",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 1006,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "XQAb4YfM",
+      "type": "text",
+      "x": 1378,
+      "y": 1020,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "GOcEeFxL",
+      "type": "text",
+      "x": 1378,
+      "y": 1068,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "mLKcjUBc",
+      "type": "rectangle",
+      "x": 930,
+      "y": 1116,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "veONytkJ",
+      "type": "text",
+      "x": 948,
+      "y": 1130,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "nD6ll1zH",
+      "type": "text",
+      "x": 948,
+      "y": 1178,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "5DrwWnwz",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 1116,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "cEsDuSxy",
+      "type": "text",
+      "x": 1378,
+      "y": 1130,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "Q6N6RmI8",
+      "type": "text",
+      "x": 1378,
+      "y": 1178,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "BoqXqw06",
+      "type": "rectangle",
+      "x": 930,
+      "y": 1226,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "27ccOot5",
+      "type": "text",
+      "x": 948,
+      "y": 1240,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "5Sb4H8ce",
+      "type": "text",
+      "x": 948,
+      "y": 1288,
+      "width": 297.30078125,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "80arjDvI",
+      "type": "rectangle",
+      "x": 1360,
+      "y": 1226,
+      "width": 400,
+      "height": 90
+    },
+    {
+      "id": "WKeOmLJ9",
+      "type": "text",
+      "x": 1378,
+      "y": 1240,
+      "width": 202.8076171875,
+      "height": 28.749999999999996
+    },
+    {
+      "id": "BN0UW55C",
+      "type": "text",
+      "x": 1378,
+      "y": 1288,
+      "width": 298.5625,
+      "height": 19.549999999999997
+    },
+    {
+      "id": "qr15dbkP",
+      "type": "text",
+      "x": 0,
+      "y": 1382,
+      "width": 368,
+      "height": 26.45
+    }
+  ],
+  "nativeVisualReviewPending": true
+}

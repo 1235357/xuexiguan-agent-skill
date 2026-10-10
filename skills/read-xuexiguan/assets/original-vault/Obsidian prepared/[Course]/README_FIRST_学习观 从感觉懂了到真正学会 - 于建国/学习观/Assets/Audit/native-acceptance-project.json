@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "status": "pass-with-representative-scope",
+  "observed_at_utc": "2026-10-09T06:31:00.551635+00:00",
+  "scope": "Root-observed native Obsidian project UI; explicit latest checks plus identified retained prior representative observations. This does not claim all pages were rendered pixel by pixel.",
+  "project": "D:\\Desktop\\Northwestern University MSCS",
+  "formal_book": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观",
+  "runtime": {
+    "Obsidian": "1.14.4",
+    "Modevol": "1.2.0",
+    "Excalidraw": "2.28.1",
+    "reader": "0.2.0"
+  },
+  "plugin_sha256": {
+    "main.js": "e902fa48d2b06913eddbdeab21dc85b069ff90c02633ed18091d45fc2d95f38c",
+    "styles.css": "e2a0cafc0c05c82e30bd48081eb4efdccbe083406a1e54f2c1d2e22953fef709",
+    "manifest.json": "07ad4bb8cfd284621630011220d32bebe40c2e60a8160528ed723854f4ad748e"
+  },
+  "window_pixels_observed": [
+    [
+      1024,
+      800
+    ],
+    [
+      1600,
+      1000
+    ]
+  ],
+  "latest_native_checks": [
+    {
+      "name": "correct-project",
+      "result": "pass",
+      "observation": "Current native window and vault are Northwestern University MSCS; formal book uses the existing project folder."
+    },
+    {
+      "name": "native-frame",
+      "result": "pass",
+      "observation": "Global native command toolbar, left sidebar and right outline/backlinks sidebar remain visible. Native Markdown editing toolbar remains in editing mode; native Reading View uses its normal toolbar behavior."
+    },
+    {
+      "name": "responsive-home",
+      "result": "pass",
+      "observation": "Reorganized native Markdown home inspected at 1024x800 and 1600x1000 windows, with sidebars open. Read actions wrap; chapter list and large graph preview fold; six relationship groups and three practices have functional links. No observed overlap."
+    },
+    {
+      "name": "home-and-guide-type",
+      "result": "pass",
+      "observation": "Home and compiler companion notes use scoped sans-serif text and neutral headings; all styles are restricted to reader content or explicitly marked book notes."
+    },
+    {
+      "name": "hidden-reader-deep-link",
+      "result": "pass",
+      "observation": "From native first-chapter guide while reader was hidden, click Prediction ability (01-s0003): reader activates directly and positions that segment, rather than remaining on the guide or restoring older 01-s0002."
+    },
+    {
+      "name": "chapter-and-book-position",
+      "result": "pass",
+      "observation": "Generic chapter 1 image position -> chapter 2 -> chapter 1 restores image segment. Return to Learning view book restores its separate 01-s0003 position and 21px font; generic font remains 20px."
+    },
+    {
+      "name": "native-source-and-rename",
+      "result": "pass",
+      "observation": "Reader opens editable native Markdown. F2 renames only generic fixture from 01 阅读器验收夹具 改名 to 01 阅读器验收夹具 最终改名. File bytes remain SHA d2c50ad67938dc974230282e77f253f037b9e534019c619567482e48da49d7bc; registry retains note-c0nhaj and image bookmark."
+    },
+    {
+      "name": "close-reopen",
+      "result": "pass",
+      "observation": "Generic reader native tab closed; saved workspace no longer contained reader leaf. Open electronic book reader command creates reader again and returns to image segment at top 2278.5, offset -22.1484375."
+    },
+    {
+      "name": "generic-no-pdf",
+      "result": "pass",
+      "observation": "Two-chapter generic book renders from saved Markdown without PDF; image width 240 and existing native Excalidraw embed display."
+    },
+    {
+      "name": "generic-native-map",
+      "result": "pass",
+      "observation": "Generic 图谱 action creates its own .excalidraw.md through installed ExcalidrawAutomate; both chapter cards visibly render. Clicking second chapter link opens the corresponding editable native Markdown."
+    },
+    {
+      "name": "original-page",
+      "result": "pass",
+      "observation": "Current original-page action at first-chapter prediction segment opens original scan PDF 8 in native modal; text and source section visible; Escape returns to unchanged reader position."
+    },
+    {
+      "name": "family-and-multiselect",
+      "result": "pass",
+      "observation": "时刻预测 family button highlights rule plus 翻页/让路. Multi-select removes 翻页 while rule and 让路 remain selected, matching persisted ids 01-s0004/01-s0006. Clear spotlight restores complete text; multi-select is then disabled."
+    },
+    {
+      "name": "post-archive-native-index-and-home",
+      "result": "pass",
+      "observation": "After project reload following archive, native file tree contains only formal Learning view book (56 Markdown) under its course folder; conversion work and old delivery no longer appear there. Shelf visibly contains only the formal book, 37 units; generic fixture is gone. Final native home was viewed in Reading View at 1024x800 and 1600x1000 with original top toolbar and both global sidebars visible, organized read actions, folded 34-chapter order and six relationship groups; no observed overlap."
+    }
+  ],
+  "retained_observations": [
+    {
+      "name": "author-design-IAB",
+      "observation": "Author /p/xxg, /p/c1e and /p/xxg2 were actually read in the Codex in-app browser; Download HTML was clicked and files retained. Book wording remains based on supplied PDF."
+    },
+    {
+      "name": "generic-import-and-live-save",
+      "observation": "Earlier same implementation native acceptance imported the generic folder with two previewed chapters, checked live saved fixture edits and exact restoration; later final runtime rechecked rename, position, cross-book and generated map behavior."
+    },
+    {
+      "name": "long-form-reading",
+      "observation": "Earlier native checks in this project inspected chapter-1 exponent formula, chapter-2 footnote/return, chapter-34 tables and figures, image zoom, four original native scenes, and graph node jump. Final lifecycle fix changes reveal ordering, not content rendering."
+    },
+    {
+      "name": "reader-controls",
+      "observation": "Earlier same implementation native checks inspected material type filters including actual generic #v, names-only reversal, independent guide scroll and narrow guide stacking. Deterministic final regression repeats parsing, guide path, image/code and state tests."
+    }
+  ],
+  "deterministic_regression": {
+    "result": "pass",
+    "script_sha256": "eab142f1688736651f91e98b947fa67036f41abe2fcf676f4ffd04fe429ad574",
+    "scope": "In-memory Obsidian mocks; not native display evidence"
+  },
+  "resolved_defects": [
+    "Hidden or detached reader scroll must not overwrite bookmark with zero geometry.",
+    "Hidden explicit segment requests outrank older restore positions.",
+    "Existing reader leaf is revealed before chapter or book Markdown render.",
+    "Interface scroll listeners and timer are released on each rebuild.",
+    "Vault names in book links use percent-encoded spaces.",
+    "Responsive layout uses actual reader content container width."
+  ],
+  "limits": [
+    "Native display inspection is representative, not all 350 page layouts.",
+    "Source fidelity is supported separately by 350-page recorded visual passes and current SHA audits.",
+    "External website paid-course contents were not fully accessed.",
+    "Compiler guide, diagrams and practices remain distinguishable from published text.",
+    "Assistant conversion or test results do not establish user mastery."
+  ],
+  "post_archive_observed_at_utc": "2026-10-09T13:12:10.134640+00:00"
+}

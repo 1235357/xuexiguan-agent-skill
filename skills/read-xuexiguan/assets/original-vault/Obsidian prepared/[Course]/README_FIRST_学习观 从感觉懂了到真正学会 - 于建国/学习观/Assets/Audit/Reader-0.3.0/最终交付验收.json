@@ -1,0 +1,132 @@
+{
+  "schema": "xgr-final-delivery-readiness/1",
+  "createdAt": "2026-10-09T19:54:20.473597+00:00",
+  "status": "pass-ready-for-packaging",
+  "version": "0.3.0",
+  "bookPath": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\学习观",
+  "originalUnits": 37,
+  "markdownFiles": 57,
+  "annotationMaterialGroups": 310,
+  "annotationAnchors": {
+    "covered": 956,
+    "required": 956
+  },
+  "originalPages": 350,
+  "originalFigureCrops": 83,
+  "editableDrawings": 4,
+  "centralAnnotationSha256": "676c19e671648d60a7c7f75874b5c7009b6cdf327a2ee6714f9c3c78838501c0",
+  "publicRepository": "https://github.com/1235357/obsidian-xuexiguan-reader",
+  "publicRelease": "https://github.com/1235357/obsidian-xuexiguan-reader/releases/tag/v0.3.0",
+  "publicSourceCommit": "ac9d35a737676f29bf3a31ca65265325c63dd80f",
+  "gates": [
+    {
+      "id": "reviewed-original-preservation-and-assembly",
+      "status": "pass"
+    },
+    {
+      "id": "complete-37-unit-editor-annotations-and-956-anchor-coverage",
+      "status": "pass"
+    },
+    {
+      "id": "preserved-350-pages-and-83-figures",
+      "status": "pass"
+    },
+    {
+      "id": "all-4-editable-drawings-kaiti-and-geometry",
+      "status": "pass"
+    },
+    {
+      "id": "native-reader-font-layout-and-chapter-guide-observation",
+      "status": "pass"
+    },
+    {
+      "id": "generic-reader-regressions-and-private-live-index",
+      "status": "pass"
+    },
+    {
+      "id": "author-site-design-study-and-application",
+      "status": "pass"
+    },
+    {
+      "id": "public-plugin-source-and-release-byte-readback",
+      "status": "pass"
+    },
+    {
+      "id": "source-commit-github-ci-success",
+      "status": "pass"
+    },
+    {
+      "id": "current-project-restore-scope",
+      "status": "pass"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "name": "正式全书内容装配独立验收.json",
+      "bytes": 442421,
+      "sha256": "6bebbb1012932ceb293dee4b7a84a41f399ded5cc51a33875396af0102197e03"
+    },
+    {
+      "name": "全书解说装配.json",
+      "bytes": 2852,
+      "sha256": "8e86411ad37ead5131c92b38eae507d89df0297207a4a93ceabcf42ecdfceee6"
+    },
+    {
+      "name": "全书解说覆盖.json",
+      "bytes": 329397,
+      "sha256": "692b0b7e72e59cdd12d5258628053ebfe538fea87171657d4a7660c767a9e25f"
+    },
+    {
+      "name": "原文与全书解说接入验收.json",
+      "bytes": 17203,
+      "sha256": "eb48b0403e225d4fa1021b01a4c55bcc9a132c784e33c338eb766471d2a5b463"
+    },
+    {
+      "name": "解说01-12逐组独立审阅.json",
+      "bytes": 192498,
+      "sha256": "be779f9e9960f812482e3093e6fa48f436211c495c92cc9721707f5dd3235514"
+    },
+    {
+      "name": "解说独立内容复核13-24.json",
+      "bytes": 65345,
+      "sha256": "fd321760d9ea14f50d64e351d9aa76292f32e50091637ccd18acf36bd35ca1ce"
+    },
+    {
+      "name": "解说独立内容复核25-34.json",
+      "bytes": 15870,
+      "sha256": "15b07f60a4e76381afaafb60fd67d5912362048b60cc57036939aaf0484e2b44"
+    },
+    {
+      "name": "正楷原生图应用验收.json",
+      "bytes": 127688,
+      "sha256": "b786446869ef327a1dbb14fa4290ba60c6bac31239390309347ca2ab8822c908"
+    },
+    {
+      "name": "正楷字体几何应用记录.json",
+      "bytes": 79491,
+      "sha256": "990dd26fe933ddb41fe5e3169172783a1028314935684f80531a79a6070bd67e"
+    },
+    {
+      "name": "GitHub公开源码上传验收.json",
+      "bytes": 4253,
+      "sha256": "7f47dbe9b0ea4355c155e9f76771ea9db3b1753c03eba6bad3842fd3d0e7d97d"
+    },
+    {
+      "name": "GitHub公开发行验收.json",
+      "bytes": 2439,
+      "sha256": "9b109f356afd7660974212be57c590be7d308370e360a2c0f42aaadfb94829a9"
+    },
+    {
+      "name": "最终原生阅读器与正楷验收.json",
+      "bytes": 3314,
+      "sha256": "490f7f633a83b984f8dce54fabfc00157f4f528cb3ce8c0aa7ca8d340a3aaf1d"
+    }
+  ],
+  "nativeScope": [
+    "Native acceptance is for the observed Windows desktop, current theme and stated widths. It is not an all-theme or mobile guarantee.",
+    "Programmatic delayed-render/error/close regression checks are separate from native visual observations.",
+    "The current turn did not repeat a fresh 350-page visual reading; existing visual-review records and current preservation checks are retained separately."
+  ],
+  "privateZipVerification": "Will be recorded externally after freezing and independently extracting the ZIP. This readiness record does not claim a ZIP has already passed.",
+  "authorship": "Purchased book retained as author original; added material is explicitly labelled editor-original explanation and application. Assistant reading, artifacts and tests are not evidence of user mastery."
+}

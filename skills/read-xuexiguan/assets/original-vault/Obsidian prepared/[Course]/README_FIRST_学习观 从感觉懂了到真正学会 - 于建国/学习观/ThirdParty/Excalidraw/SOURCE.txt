@@ -1,0 +1,6 @@
+Official project: https://github.com/zsviczian/obsidian-excalidraw-plugin
+Current verified project manifest: 2.28.1.
+The four native .excalidraw.md drawings are editable by this existing project plugin.
+The book merge package does not bundle or overwrite that plugin runtime.
+Corresponding source: https://github.com/zsviczian/obsidian-excalidraw-plugin/tree/2.28.1
+Historical acceptance used 2.27.3 in the older independent vault; that evidence is scoped as historical.

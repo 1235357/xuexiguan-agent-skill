@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c6d6d87a-d94f-4d56-9a73-46e7899acb3b",
+  "ok": true,
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\archify-redraw\\figure-34-1-20261008-211310\\candidate.workflow.json",
+  "output": "D:\\Desktop\\Northwestern University MSCS\\[Course]\\README_FIRST_学习观 从感觉懂了到真正学会 - 于建国\\_work\\archify-redraw\\figure-34-1-20261008-211310\\figure-34-1.html",
+  "specification": {
+    "sha256": "9a07561a69d951c10225ca013f952b8c1c97f363497133135464fc19776d76d0",
+    "bytes": 4067
+  },
+  "artifact": {
+    "sha256": "d147e1f087b1ed39d77090b717334453bf9e9f1c7db55b4e1a30aa40db2b6ed9",
+    "bytes": 746136
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.0.1",
+    "availableVersion": "3.0.1",
+    "releaseNotes": null,
+    "checkedAt": "2026-10-09T02:16:35.040Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "xgr-public-github-upload/1",
+  "createdAt": "2026-10-09T19:49:20.328535+00:00",
+  "status": "pass-public-tree-readback",
+  "repositoryCreated": false,
+  "repository": "https://github.com/1235357/obsidian-xuexiguan-reader",
+  "visibility": "public",
+  "branch": "main",
+  "commit": "ac9d35a737676f29bf3a31ca65265325c63dd80f",
+  "tree": "3e8e72eacb00cf265dfaa458d53ac599efb4c1a8",
+  "files": [
+    {
+      "path": ".github/workflows/test.yml",
+      "bytes": 369,
+      "sha256": "749e72bf94cce9ace138e3fb5f4d36e82f8c8a005d49233b52843c6c5509d4e7",
+      "gitBlob": "3ed92cbcc4e17ca8596bcca1081f1e29b50c5139"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 73,
+      "sha256": "6154b853e26d84725654feb8a028d20acef5476a043c16a478af74155fddbc0e",
+      "gitBlob": "6d6577d011b9a01c20cf19500d08a6207c8a2dcb"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "e363633cc38bb8f1bfc569296341d81c47f8755758175ffa6d73fa3c2063b68e",
+      "gitBlob": "5e89a888289e057e496742195dfd67e027166a59"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8857,
+      "sha256": "f7bff1865ccf86d6a45a1edc0b557658cbbd248d60b68ada64c65e0bbd901405",
+      "gitBlob": "db04d21af609da86ee8848ba06e57cf91301f053"
+    },
+    {
+      "path": "docs/book-format.md",
+      "bytes": 4773,
+      "sha256": "6c426b3b23f8faad42fc2231d596b6c1c955c89bd02b41a022e1b42162555220",
+      "gitBlob": "2b7b8ceeb6cb76d78443786b88b6016cb54d3a08"
+    },
+    {
+      "path": "examples/Demo/Temperature/Assets/Reader/book.json",
+      "bytes": 810,
+      "sha256": "e37f3dc46a07ec4a080959dc8df0ef0aaddbb5ada8aa928718beffaee6ec7c64",
+      "gitBlob": "0b275326285f87a93d6d96acbbb3c5aa3860c92a"
+    },
+    {
+      "path": "examples/Demo/Temperature/正文/01 温度比较.md",
+      "bytes": 739,
+      "sha256": "04df4f87bc9bbd7d628c2e897e67348170146ef696aa866ed0d8249212067bf3",
+      "gitBlob": "fa7804ed4dbc70e9c2bd7effc66946bd7488b080"
+    },
+    {
+      "path": "examples/Demo/Temperature/正文/02 测量条件.md",
+      "bytes": 958,
+      "sha256": "9f4a2b83769389594fea9cf00886cab2dbe53287259ee8e2a4bcfe5c18fc90fd",
+      "gitBlob": "60081dae72a2f2e511d1d514ac9df8d0c424b304"
+    },
+    {
+      "path": "examples/Demo/Temperature/附录/全书解说.md",
+      "bytes": 1543,
+      "sha256": "26b63c65fc23d98c03097c6521f4783adbb4a4266b8310cbd2e630cf77098ee3",
+      "gitBlob": "064dbd77b51970913fc641c1a948c71f7271e68b"
+    },
+    {
+      "path": "main.js",
+      "bytes": 95196,
+      "sha256": "0c2022ade1c7302fac5155ea2abae4700afc10deb72276933952e1becfd0c414",
+      "gitBlob": "4a1ce3c3d754e4e08fcdcaf25683caf00998ea68"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 370,
+      "sha256": "2b79825886eda7ccad9b2e93cb8b2ede20f0a8b67d072b627df46d47db8075ec",
+      "gitBlob": "aaa41e9aa2bb14e0495864fcb6dab4bebaf0d27f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 559,
+      "sha256": "c43cdfb1de1a80187411b0deafdcfdd4a3e168d268a30061096ef4c965da740f",
+      "gitBlob": "e9e0c3f75c07e19074bf34936415426ca2b2e298"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 20600,
+      "sha256": "5f6804fcb0f081f0b695e9381a5725c19a47914dc2b39c51676ae1cdc1d699cf",
+      "gitBlob": "307a115b14db659635a8851688a1afd11966ce34"
+    },
+    {
+      "path": "verify-demo.cjs",
+      "bytes": 3273,
+      "sha256": "e0116b14e913e6892ff25a7827566504e8b4773f9bf0fcbe4b784b4eb7e6d7c5",
+      "gitBlob": "d35f80a4ecbc32a7dcf60b63b8b454380c933ad4"
+    },
+    {
+      "path": "verify-reader.cjs",
+      "bytes": 60357,
+      "sha256": "16d5ef6010fe0c8044592682ce3dcb679aab75e0159aaafb023f88ee7389cb95",
+      "gitBlob": "3f6fd7e34dc97a545f5316305fe04b2aa027e733"
+    },
+    {
+      "path": "versions.json",
+      "bytes": 23,
+      "sha256": "ec5a086ed8b887e0fbfbd62d207cd65bc58d4a925bdad7073dc41a66bf4d63f4",
+      "gitBlob": "f7cf1651830401b1b2e5c143f09b51979175b5c4"
+    }
+  ],
+  "fileCount": 16,
+  "scope": "Plugin source, tests, documentation, MIT license, and independently authored demonstration. No private book or credentials.",
+  "nativeAcceptance": "separate pending validation",
+  "release": "not-created-yet"
+}

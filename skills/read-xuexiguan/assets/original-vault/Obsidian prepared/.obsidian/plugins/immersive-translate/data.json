@@ -1,0 +1,11 @@
+{
+  "selectors": [
+    ".markdown-reading-view *",
+    ".markdown-editing-view *",
+    ".markdown-Editing-view *"
+  ],
+  "excludeSelectors": [
+    ".markdown-reading-view .cm-inline-code",
+    ".markdown-editing-view .cm-inline-code"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "showPlaceholder": false,
+  "cmdsSorting": [
+    "insert-note-callout",
+    "insert-embed",
+    "insert-abstract-callout",
+    "insert-info-callout",
+    "insert-todo-callout",
+    "insert-tip-callout",
+    "insert-success-callout",
+    "insert-question-callout",
+    "insert-warning-callout",
+    "insert-failure-callout",
+    "insert-danger-callout",
+    "insert-bug-callout",
+    "insert-example-callout"
+  ]
+}

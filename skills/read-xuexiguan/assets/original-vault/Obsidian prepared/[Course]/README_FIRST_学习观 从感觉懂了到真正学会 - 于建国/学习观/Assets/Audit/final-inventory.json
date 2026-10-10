@@ -1,0 +1,2657 @@
+{
+  "scope": "current formal book; this inventory excludes itself",
+  "created_utc": "2026-10-09T13:12:10.848336+00:00",
+  "counts": {
+    "files_before_inventory": 529,
+    "markdown": 56,
+    "pages": 350,
+    "figures": 83
+  },
+  "files": [
+    {
+      "path": "00 开始阅读.md",
+      "bytes": 9155,
+      "sha256": "6316defa74d86e609fd91e459a5f035ef23b1d073425b51582433bd22eed4ee3"
+    },
+    {
+      "path": "Assets/Audit/archify-check.strict.receipt.json",
+      "bytes": 3135,
+      "sha256": "7557c34ac5ef05d722b8cd34d20c06c2b187f3256735f2b90467a4c9210d6485"
+    },
+    {
+      "path": "Assets/Audit/archify-deliver.receipt.json",
+      "bytes": 1269,
+      "sha256": "13cd96cce8f6fb4c201895c9103c90dea370ef131c31e553c8c3f469aa87d42a"
+    },
+    {
+      "path": "Assets/Audit/archify-handoff.receipt.json",
+      "bytes": 3704,
+      "sha256": "d03e161fef6bd325bdb26c6aafca21dfbd8d1d43e86a46b631bb376a82239c5b"
+    },
+    {
+      "path": "Assets/Audit/archify-source-evidence.json",
+      "bytes": 4106,
+      "sha256": "8a6046fc42179e9ae82b240f88595c45407967af3881abb054412f76095f1a7b"
+    },
+    {
+      "path": "Assets/Audit/archify-validate.receipt.json",
+      "bytes": 3850,
+      "sha256": "95e112829d7f0974b2b7fda63ae53cd2dea6df75df9df4529a52a48857828aee"
+    },
+    {
+      "path": "Assets/Audit/assembly.json",
+      "bytes": 16266,
+      "sha256": "5b8f4be448648b4622245800d3f21bab385ce3fd53bdf24556ede3a6745be97f"
+    },
+    {
+      "path": "Assets/Audit/AuthorSite/author-reader-research-v2.json",
+      "bytes": 2467,
+      "sha256": "8f201ed862e1be3e356fc9b40283acba1c0a91d48737ad961af34cc75f279296"
+    },
+    {
+      "path": "Assets/Audit/AuthorSite/学习观-第一章-交互解说版.html",
+      "bytes": 129263,
+      "sha256": "bc4f0a0618466ea6633c0b8338e635989cc803630b65f6aae9df6d89169809ae"
+    },
+    {
+      "path": "Assets/Audit/current-book-independent-audit-20261009.json",
+      "bytes": 831764,
+      "sha256": "23506f99297be0417441154e68cff1b3ea4da4c4fd237b39f3c3d8dfb32b044b"
+    },
+    {
+      "path": "Assets/Audit/excalidraw-link-rebase.json",
+      "bytes": 36766,
+      "sha256": "43215d2d666cf4fb6502fb8d6d9a998d84b738547faca170c27d45100226f17f"
+    },
+    {
+      "path": "Assets/Audit/figure-integration.json",
+      "bytes": 117371,
+      "sha256": "df0bfb9965a2680b36b6d77de555ec22b66662bf1cef26281b2f8f3b43240809"
+    },
+    {
+      "path": "Assets/Audit/final-links-20261009.json",
+      "bytes": 1252029,
+      "sha256": "1965c5a6aa8c01ffbe735b4101a46f772c42add0ce619fa62eb42efd89c8a538"
+    },
+    {
+      "path": "Assets/Audit/independent-coverage.json",
+      "bytes": 128,
+      "sha256": "747cc369e5ca7de86d3bc9f15ed7084e35df679788299c846de8fca225cbe57a"
+    },
+    {
+      "path": "Assets/Audit/independent-reviews.json",
+      "bytes": 144202,
+      "sha256": "559c51cb56f9b40ce45b2eaa5eff6686e7ae3526c7dd214e6577759d4de2c199"
+    },
+    {
+      "path": "Assets/Audit/metadata-cleanup.json",
+      "bytes": 6089,
+      "sha256": "12cc35a101446b52bc063f1209f949e255e12be8c469b441b16c537cd231e1a7"
+    },
+    {
+      "path": "Assets/Audit/native-acceptance-project.json",
+      "bytes": 7820,
+      "sha256": "006ff6730454f93e886dcb76897bba44b4382970d2f52be1973ea488d0538c5b"
+    },
+    {
+      "path": "Assets/Audit/native-acceptance.json",
+      "bytes": 3841,
+      "sha256": "281c462b3921d75a57e8b2c3631aef9e3117624de3ec45b8183f60f852437849"
+    },
+    {
+      "path": "Assets/Audit/native-excalidraw-bracket-fix.json",
+      "bytes": 82958,
+      "sha256": "12babfacb3ae5460a708bb61d3ec6b8933bdf9820e172acd02b6f01e8663d89a"
+    },
+    {
+      "path": "Assets/Audit/page-transcriptions.json",
+      "bytes": 656435,
+      "sha256": "06d7be658fe49eafe432bdb41f963a4d0f29039bc90725c7bf16b926b6075782"
+    },
+    {
+      "path": "Assets/Audit/reader-configuration.json",
+      "bytes": 527,
+      "sha256": "9acbccf6f17d4df30a57d3058d706f4d06f3452e2a4a56d5ca3ac43e547971b0"
+    },
+    {
+      "path": "Assets/Audit/structure-review.json",
+      "bytes": 11542,
+      "sha256": "1483af664b9b59b27366e03a110c03f9d114bec5ed4e0b1ee9e7bcbea6b866eb"
+    },
+    {
+      "path": "Assets/Audit/transcription-coverage.json",
+      "bytes": 43622,
+      "sha256": "bc9fdf700ab3c6895445242fd2aba4b097dd073489283fce371352bed953c9e6"
+    },
+    {
+      "path": "Assets/Construction/archify-manual-review.json",
+      "bytes": 782,
+      "sha256": "874ba4390881433a092a56a3149d93e05c82c55f330fc47b1358248d0bb7fb58"
+    },
+    {
+      "path": "Assets/Construction/knowledge-scenes.json",
+      "bytes": 16663,
+      "sha256": "abe9a72a2b4740c813a69b7be9c8597326cc5068d6be315f9ed2631e5bd7a5ee"
+    },
+    {
+      "path": "Assets/Construction/native-book-index-report.json",
+      "bytes": 28433,
+      "sha256": "95e4d27f64a38c2e220b84c01ce1f5f96ea5585355ea1128d3fde7163cff7933"
+    },
+    {
+      "path": "Assets/Construction/native-ea-report.json",
+      "bytes": 1266,
+      "sha256": "3dca59bef14cd2a7e807cc06512b16fea9a98c0745a19c547685275e16c5c8d4"
+    },
+    {
+      "path": "Assets/Construction/native-ea-script.js",
+      "bytes": 5290,
+      "sha256": "1e0adfdc3ea6754f39732b18b627a7986acd7f2dd1b7f3d491158c5172be023d"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0009.png",
+      "bytes": 62473,
+      "sha256": "144285c6415c89203c2d7e32052a17e9d3cde7fecf075b693efd70aed525c7ca"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0013.png",
+      "bytes": 88845,
+      "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0015.png",
+      "bytes": 104710,
+      "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0016.png",
+      "bytes": 142950,
+      "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0017.png",
+      "bytes": 122500,
+      "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0021-part-1.png",
+      "bytes": 144229,
+      "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0021-part-2.png",
+      "bytes": 122904,
+      "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0026.png",
+      "bytes": 79257,
+      "sha256": "a6a03e18a2c137aca036c547732ac129343f5f8287ce15016c0ec2fa471ff82e"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0033.png",
+      "bytes": 96712,
+      "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0034.png",
+      "bytes": 188053,
+      "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0035.png",
+      "bytes": 60394,
+      "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0042.png",
+      "bytes": 195873,
+      "sha256": "a2fa39d18c8b2047b5364528167d6ba40b1bea70cd643bcbec2ae2e5bac8714a"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0047.png",
+      "bytes": 213469,
+      "sha256": "b9c04fee01c6d7da2d70a4a6d8d9f26482774120db670ca2d294f4b3add9bbd6"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0048.png",
+      "bytes": 114027,
+      "sha256": "42b8ed6cd97a860ae1fa1b6f860b778ca8837483c03c070f64e192e2655bc392"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0050-part-1.png",
+      "bytes": 124155,
+      "sha256": "9088073e933119e1505ca6a5e9d5a1743d92c437509636c0e36d347a62ae5b1b"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0050-part-2.png",
+      "bytes": 64477,
+      "sha256": "bf7321934ae9798ae3872205a5c08cfcfc1f8a84aff43c2e4d7e150ec95a2ba8"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0051.png",
+      "bytes": 95367,
+      "sha256": "a79224f4552bfaeed91259deed01a69325d3f12ce4c233b9d383bbb21564cc23"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0059.png",
+      "bytes": 69244,
+      "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0060.png",
+      "bytes": 501580,
+      "sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0061.png",
+      "bytes": 163145,
+      "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0063.png",
+      "bytes": 105648,
+      "sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0065.png",
+      "bytes": 191375,
+      "sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0066.png",
+      "bytes": 156745,
+      "sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0069.png",
+      "bytes": 204472,
+      "sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0071.png",
+      "bytes": 101112,
+      "sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0075.png",
+      "bytes": 120201,
+      "sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0076.png",
+      "bytes": 93624,
+      "sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0077.png",
+      "bytes": 26821,
+      "sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0082.png",
+      "bytes": 187725,
+      "sha256": "7f45991b2631faa31f3d4cabcdef7c375f622d511cd0a222c626771be4ea2d94"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0093.png",
+      "bytes": 100949,
+      "sha256": "ec49f4cdad8cf50dbbf61b337ea608a533df38b670b85dd893333cc12b66406d"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0094.png",
+      "bytes": 171728,
+      "sha256": "3f5df2aaa43abe43c2ad1ddfa8937a6f7b22d64f771cc52df6bc1fc9110f421a"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0097.png",
+      "bytes": 129386,
+      "sha256": "de52f8b6959b246bd4228b38f57ec2e3144d298828323208e6f46ebd27db4a00"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0103.png",
+      "bytes": 279083,
+      "sha256": "2922e6feda7305e87b9750cfc0faffa2f53f626cca78da65018df7e0828b1413"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0124.png",
+      "bytes": 16931,
+      "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0125.png",
+      "bytes": 192399,
+      "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0126-part-1.png",
+      "bytes": 133997,
+      "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0126-part-2.png",
+      "bytes": 209644,
+      "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0128.png",
+      "bytes": 64371,
+      "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0137.png",
+      "bytes": 142362,
+      "sha256": "34d22eda679f74ffe75d112ed08eb8f9dc648e130be41f8f5c699d70414aa995"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0138.png",
+      "bytes": 102032,
+      "sha256": "48b2faddcc5de139d25a73e5bbda67fc5e02aeed6ca0362f4ce9e451e909ff37"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0146.png",
+      "bytes": 96432,
+      "sha256": "d503ae65f72c95486a3ef8e2787fb3f8000858f9afcf628c43ea40231bc62f21"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0147.png",
+      "bytes": 106656,
+      "sha256": "bd803e238ebfcae87124f99ae6091ef0a0eabbeb43d1d106ea67cf71537bf1f4"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0154.png",
+      "bytes": 43664,
+      "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0157.png",
+      "bytes": 62729,
+      "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0159.png",
+      "bytes": 51435,
+      "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0161.png",
+      "bytes": 213194,
+      "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0168.png",
+      "bytes": 79965,
+      "sha256": "840153f7d591d96ae7bed2cfff87bb161230916ddc2d60246538cd5d7e759140"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0169.png",
+      "bytes": 191263,
+      "sha256": "46f0191fec400517182f858097b5f9174024efc6f7742af52ecc47f394578c1c"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0171-part-1.png",
+      "bytes": 219005,
+      "sha256": "fb3bb350bb4446cd6ad9487138c80fba8900a8b6289802ff20ad8aae00bd2b31"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0171-part-2.png",
+      "bytes": 25509,
+      "sha256": "e4d63b189cecbeac9c1f6eb4d3a3765ac22d755e551584ed7f284a38bfca80af"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0173.png",
+      "bytes": 126157,
+      "sha256": "38f5af3fb1f1cf27b4a60c94036d580e1afb5d2fa73a399c10d237d8dcbb6e72"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0174.png",
+      "bytes": 150457,
+      "sha256": "43cd353842324fe2b33aa7f4ddfbbe5cde157344b7b54798b86d09107a474110"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0177.png",
+      "bytes": 129968,
+      "sha256": "6987a7da396484eca50959f5b2166a925509028bef9457b6d952a5aafd982663"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0178.png",
+      "bytes": 164188,
+      "sha256": "9c1447d830a36aa5fecbe240143684c8fa15c8ca8f016dc1563a6e038a465825"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0179.png",
+      "bytes": 217229,
+      "sha256": "b1af51a9fc340ac9af41d08fbcd903f4f10be4fa844b92a730b2c16d72485a8e"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0180.png",
+      "bytes": 123940,
+      "sha256": "2f7be73d0973a34f3020f9f7fca30f52501a30e9bcfefc75ec1a4a869a44c963"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0181.png",
+      "bytes": 77079,
+      "sha256": "507846b939985e7ab0f38dadb474877c269528112697ce7bf9f93ad3084cf856"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0183.png",
+      "bytes": 174996,
+      "sha256": "400c5fb33370b6f1c4b53c0ad849cadf3c4c344e4a8d93bf712cb1b800e1c982"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0186.png",
+      "bytes": 151257,
+      "sha256": "35df0acd47e5023e028ead4acce2286dceba4b5dcd53c666d3be0c834f2f8bbb"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0187.png",
+      "bytes": 204907,
+      "sha256": "b0b4e8cc77c81cc6576beeca5790ae2678537f0be9c1804c4560c0f3bea386e0"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0192.png",
+      "bytes": 145982,
+      "sha256": "4dcc84100898e027ef12ebd0df49f879db7bbe151498a24398159c9dd7e19bf9"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0194.png",
+      "bytes": 168602,
+      "sha256": "d692cf5dde50edbdbe8bb4025cc3c17db4f52bd34073804cb393e3461798e591"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0195.png",
+      "bytes": 203069,
+      "sha256": "13bb6668f2757dc0853de41d00e2b037f82c6d784b9c21200deae93713590d43"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0197.png",
+      "bytes": 196970,
+      "sha256": "d4da44e14989d6e547c626dfd74627cf2bb118808b879fb0b6d351c66f027566"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0242.png",
+      "bytes": 199934,
+      "sha256": "a966a77b5a6a70bc2c2c285d2b4755a9066b8e1cd9a618c6b433771ba737c1ad"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0255.png",
+      "bytes": 190257,
+      "sha256": "7ab64d77794ded491110ffe44b6bcd1418f85852e0a2c7ae67a039ad358f781c"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0256.png",
+      "bytes": 156288,
+      "sha256": "6a7efcefb8ad4fdfb05fcbf1c49d38f9e043910356e61dc40eca053add869891"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0257.png",
+      "bytes": 203357,
+      "sha256": "2cfd39521bfc48bd1c9eeb51d302a6178661843cda895069df629ad0b75ab348"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0260-part-1.png",
+      "bytes": 90066,
+      "sha256": "c8daa4dd1f834a1042ba8a68c5a99a4a86f7baf4b16ca3e5630541f3abe66ebe"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0260-part-2.png",
+      "bytes": 105931,
+      "sha256": "91ba83943e9e051536eb455018054e4935c07f77c77ac61b2b322be9956bd770"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0264.png",
+      "bytes": 158602,
+      "sha256": "fea63f78d5b4085b3faf5ee8f5cafeb47a3701b8f33485be8886aeef7d01666c"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0268.png",
+      "bytes": 168467,
+      "sha256": "7e6904623adf69f8ee32c69fa3c77d723618e721e8da745a11d56c2ad553b296"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0327.png",
+      "bytes": 122836,
+      "sha256": "bf86eb7a27c77b8a65335b85c31d1e57e910c3ae051e9cf5cad3af397be219d1"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0337.png",
+      "bytes": 64659,
+      "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0339.png",
+      "bytes": 176896,
+      "sha256": "30a7b3d10ca36985f737cbc9ea2e151f2dc62c92ae2e248114922b29461cacd0"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0342.png",
+      "bytes": 169678,
+      "sha256": "a22378fe7e49aad18347f43dfefe57dc21e61d4df110b64bbdbd45a751ba6246"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0343-part-1.png",
+      "bytes": 238830,
+      "sha256": "40693195f82d4bc697b851d130b355e69e2922d228811e8e2e820f1c05a7e082"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0343-part-2.png",
+      "bytes": 207949,
+      "sha256": "92e9517e05e0317c11a94073ae11004f8718d78262d7bc84c80b16465af66c3e"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0345.png",
+      "bytes": 237642,
+      "sha256": "e720fed877a2b220e76072d512e015d443b39f5d27599b3d1fdf3d1e710f90b0"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0346.png",
+      "bytes": 153114,
+      "sha256": "5727b80d4edbeb57db5cc7292cc164a644a954e5da94ca985426cc8b15dbca1a"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0347.png",
+      "bytes": 258123,
+      "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0348.png",
+      "bytes": 143645,
+      "sha256": "569208d8515d1fea34ac0c104209a34369bad185620af0c200f804b52352b6ea"
+    },
+    {
+      "path": "Assets/Figures/figure-page-0349.png",
+      "bytes": 329573,
+      "sha256": "994dbcb76ffcce16c2aa53ad512435ebdbf49fe18c96d54696395bcb223afc7a"
+    },
+    {
+      "path": "Assets/Original/学习观_用户提供的原扫描.pdf",
+      "bytes": 224858829,
+      "sha256": "73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2"
+    },
+    {
+      "path": "Assets/Pages/page-0001.png",
+      "bytes": 870346,
+      "sha256": "7a9c8f65a98738d4d8513f46edc48ddd61b5f07bd6afadee80d5f840e11120f9"
+    },
+    {
+      "path": "Assets/Pages/page-0002.png",
+      "bytes": 538626,
+      "sha256": "1fd6050570f0265031a2c972a02915b23b270a33415e29d64b8d0666d7a57270"
+    },
+    {
+      "path": "Assets/Pages/page-0003.png",
+      "bytes": 717312,
+      "sha256": "76473c43db1fd3d3a0fab6664f2ad1be0490bce7ba498b1d22fbdd3530341d90"
+    },
+    {
+      "path": "Assets/Pages/page-0004.png",
+      "bytes": 521882,
+      "sha256": "343e9d04821ecd962a2b37daa25b3e1b7629fcdadd5995093a771b9f1b1666c0"
+    },
+    {
+      "path": "Assets/Pages/page-0005.png",
+      "bytes": 389903,
+      "sha256": "7c68fadc73f925825ccc4310e7103f4e07bf8ecd51a55bc3f70a76d66ff2f89c"
+    },
+    {
+      "path": "Assets/Pages/page-0006.png",
+      "bytes": 215128,
+      "sha256": "afd14437ed16eea041429c47a248b581fd88ea7a01dae97cb0485a6f89960a65"
+    },
+    {
+      "path": "Assets/Pages/page-0007.png",
+      "bytes": 1248348,
+      "sha256": "188330b3710150b85a01ac1dfabaa2dd7523b29f5d2e17553a24c2a9e3d6000d"
+    },
+    {
+      "path": "Assets/Pages/page-0008.png",
+      "bytes": 517362,
+      "sha256": "512f60c63005dfadf6d010b45dbb044ee407bae09087388f3570947a04e8b73a"
+    },
+    {
+      "path": "Assets/Pages/page-0009.png",
+      "bytes": 732671,
+      "sha256": "71db372d13af50ebf621f6368993d279d36d6818873161eca44e3e76f70aa4ae"
+    },
+    {
+      "path": "Assets/Pages/page-0010.png",
+      "bytes": 531957,
+      "sha256": "6c53bd84b940fbbb4670da4aed8e1c00787d4c1b51668f868a867f2ff7149854"
+    },
+    {
+      "path": "Assets/Pages/page-0011.png",
+      "bytes": 776001,
+      "sha256": "efb603fa17dd5d302a59f08f303351cf1ee868d8bf46bf0b2d3e6f1c10a9d039"
+    },
+    {
+      "path": "Assets/Pages/page-0012.png",
+      "bytes": 425418,
+      "sha256": "4be9729ae75b7c2a13a3ce6e9dbfd6472936a13ace1b8d967de21343dc87bbb7"
+    },
+    {
+      "path": "Assets/Pages/page-0013.png",
+      "bytes": 513059,
+      "sha256": "983c2316681dd97af388c9fd5259834691bd3a860d033d85e5b4b041d3eaacb9"
+    },
+    {
+      "path": "Assets/Pages/page-0014.png",
+      "bytes": 502129,
+      "sha256": "5f04018a84251771cab96313e8b17ca1f9b55b579260c1ec0c621e1704a9c52c"
+    },
+    {
+      "path": "Assets/Pages/page-0015.png",
+      "bytes": 700986,
+      "sha256": "3f8105bf7d3ad6c6fe7bbcbdd96cca53338e2700288496d6e115c998f906b5e6"
+    },
+    {
+      "path": "Assets/Pages/page-0016.png",
+      "bytes": 455494,
+      "sha256": "54941bbf2fdf202c7f3f1d1f66355f98358a9c97d820cad2594184f2302e3528"
+    },
+    {
+      "path": "Assets/Pages/page-0017.png",
+      "bytes": 758010,
+      "sha256": "439a54504b12ea900231da542c44993a202de1401f20d1b0a57e6956f5bf7959"
+    },
+    {
+      "path": "Assets/Pages/page-0018.png",
+      "bytes": 616029,
+      "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+    },
+    {
+      "path": "Assets/Pages/page-0019.png",
+      "bytes": 762173,
+      "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+    },
+    {
+      "path": "Assets/Pages/page-0020.png",
+      "bytes": 524384,
+      "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+    },
+    {
+      "path": "Assets/Pages/page-0021.png",
+      "bytes": 642426,
+      "sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2"
+    },
+    {
+      "path": "Assets/Pages/page-0022.png",
+      "bytes": 521316,
+      "sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb"
+    },
+    {
+      "path": "Assets/Pages/page-0023.png",
+      "bytes": 862214,
+      "sha256": "8b039cf98133b2612d2bb5b4d9498e789d704d8b7834f0a5a5187109a638b61b"
+    },
+    {
+      "path": "Assets/Pages/page-0024.png",
+      "bytes": 572931,
+      "sha256": "3d2d2978003d80b9738ddbdd320410ce3b5f70c51123428666349ce158acccfe"
+    },
+    {
+      "path": "Assets/Pages/page-0025.png",
+      "bytes": 740026,
+      "sha256": "c49f91dcdbdad69a20990c431789b1b2198e4cf9d93fec2d6f0d587fe64aeb3b"
+    },
+    {
+      "path": "Assets/Pages/page-0026.png",
+      "bytes": 527081,
+      "sha256": "cb49029dceda1022172e86086f85522663125d454638f2df97e993b1a2c3ffd9"
+    },
+    {
+      "path": "Assets/Pages/page-0027.png",
+      "bytes": 739042,
+      "sha256": "7df8cff69f45eb92a73fc1c38502d51cf98abf5af1d6b25a9a5de9f1fde2dab6"
+    },
+    {
+      "path": "Assets/Pages/page-0028.png",
+      "bytes": 515917,
+      "sha256": "ba744a9fd76ee18bf88bd1b0e6a5460a157001a8548857bd271e8d1bd9ee553f"
+    },
+    {
+      "path": "Assets/Pages/page-0029.png",
+      "bytes": 1048717,
+      "sha256": "7f1230ba24a9b761454842a5f958e3a910ea0caca81069d22f318038bec5f074"
+    },
+    {
+      "path": "Assets/Pages/page-0030.png",
+      "bytes": 567187,
+      "sha256": "f5e5f7b027f0ac2f2f86dab32269f9908f7dd9271f1198a60f06c5030c1e2df6"
+    },
+    {
+      "path": "Assets/Pages/page-0031.png",
+      "bytes": 273354,
+      "sha256": "042b31232c47054d20a5e27a74768f887e242190fd34f81298939fa8d4b4aeb5"
+    },
+    {
+      "path": "Assets/Pages/page-0032.png",
+      "bytes": 477996,
+      "sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82"
+    },
+    {
+      "path": "Assets/Pages/page-0033.png",
+      "bytes": 674981,
+      "sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31"
+    },
+    {
+      "path": "Assets/Pages/page-0034.png",
+      "bytes": 598778,
+      "sha256": "f5a56d3de982026e4c11093fa9b8be5df63fccf18c7c80b68e1ba5283882034e"
+    },
+    {
+      "path": "Assets/Pages/page-0035.png",
+      "bytes": 611040,
+      "sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a"
+    },
+    {
+      "path": "Assets/Pages/page-0036.png",
+      "bytes": 582751,
+      "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+    },
+    {
+      "path": "Assets/Pages/page-0037.png",
+      "bytes": 903834,
+      "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+    },
+    {
+      "path": "Assets/Pages/page-0038.png",
+      "bytes": 494822,
+      "sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d"
+    },
+    {
+      "path": "Assets/Pages/page-0039.png",
+      "bytes": 701684,
+      "sha256": "4fcf9d8f06bf69e1050e1997bdbdd37dc0184864e070415ddfbb0dd8ce9397d9"
+    },
+    {
+      "path": "Assets/Pages/page-0040.png",
+      "bytes": 582093,
+      "sha256": "d31860de0eb9ab069cc9ffce7ed08bf55a593d259d5ec6a021eca70e7e061272"
+    },
+    {
+      "path": "Assets/Pages/page-0041.png",
+      "bytes": 702565,
+      "sha256": "934ebedd522100981d1ff0176408ad4252bcedd266d7b5f568065a6fbba82f91"
+    },
+    {
+      "path": "Assets/Pages/page-0042.png",
+      "bytes": 584723,
+      "sha256": "a1420e731d76761b5c9e06c5867bbf9bb2a7435e61bfca9b21774f196fc56496"
+    },
+    {
+      "path": "Assets/Pages/page-0043.png",
+      "bytes": 734607,
+      "sha256": "90ae148c5310393bd7e867863905348e33c36ff5c0915deb3543de11eb48a1e2"
+    },
+    {
+      "path": "Assets/Pages/page-0044.png",
+      "bytes": 588222,
+      "sha256": "c7dec78922ae0ef758b5a084709e79398507e44b9987c104c5e766ee7ade750f"
+    },
+    {
+      "path": "Assets/Pages/page-0045.png",
+      "bytes": 824066,
+      "sha256": "d849c9ade70278596f8e218560ebb9c0f22b79e74c8f048414b70c07572b8fb2"
+    },
+    {
+      "path": "Assets/Pages/page-0046.png",
+      "bytes": 475935,
+      "sha256": "6e2d80cbab9e896c116a4e36d682fc342aff1576db4b85124de53068471ced63"
+    },
+    {
+      "path": "Assets/Pages/page-0047.png",
+      "bytes": 678957,
+      "sha256": "3d993212566dda5d52a3e21a07f5d67c0fb52f904f4d43235ea69b1caf58ece0"
+    },
+    {
+      "path": "Assets/Pages/page-0048.png",
+      "bytes": 542316,
+      "sha256": "a3f1860272c9cf98eaddc1320d83f96bf8aa90d487b9e9042139701447bdc06b"
+    },
+    {
+      "path": "Assets/Pages/page-0049.png",
+      "bytes": 848999,
+      "sha256": "40e12b97bd928dec48723371851490cb75fd9c32631bf4e40172afba916bd718"
+    },
+    {
+      "path": "Assets/Pages/page-0050.png",
+      "bytes": 477855,
+      "sha256": "eba9b10de020fa6fbf5d9fee8e8c15f17f0c4a0f12ff5fd6d0092e644ef3c015"
+    },
+    {
+      "path": "Assets/Pages/page-0051.png",
+      "bytes": 824597,
+      "sha256": "86098a6132257bfb326a19b7975f31d35f3aa0be6f4628e67d735656ce3a1bf0"
+    },
+    {
+      "path": "Assets/Pages/page-0052.png",
+      "bytes": 844564,
+      "sha256": "eea45ffd3c70a8ffa5daec67f42c017daf6daee41aeb1f19fe1cda669f470e49"
+    },
+    {
+      "path": "Assets/Pages/page-0053.png",
+      "bytes": 989386,
+      "sha256": "c9e104f961a8110f8ed40960ad60e801016abf0f13116b1e5d527e9eb22d2fe9"
+    },
+    {
+      "path": "Assets/Pages/page-0054.png",
+      "bytes": 637884,
+      "sha256": "f9a071a38207fb397b833488b9e444943cdbeb3dfd755df659085a3cf0312884"
+    },
+    {
+      "path": "Assets/Pages/page-0055.png",
+      "bytes": 892185,
+      "sha256": "770ae303ebaae6caa43b467ba67a1f5407db51c0a7b746d3ce21fbf3b0a4f465"
+    },
+    {
+      "path": "Assets/Pages/page-0056.png",
+      "bytes": 548743,
+      "sha256": "3decf10f5055ab757eab092edb5fb72b5d947667d94a811ffcb53b05db77b973"
+    },
+    {
+      "path": "Assets/Pages/page-0057.png",
+      "bytes": 787535,
+      "sha256": "6b2beb4bcf90a2e3b9ee271ee9ec1fdda1326ee4a0261c1c3cec7f851bf720c4"
+    },
+    {
+      "path": "Assets/Pages/page-0058.png",
+      "bytes": 391943,
+      "sha256": "ea47dc75af81aa34f91ea45cdf52e17b90a8d33f378cbf670c54d89711f6d031"
+    },
+    {
+      "path": "Assets/Pages/page-0059.png",
+      "bytes": 669650,
+      "sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf"
+    },
+    {
+      "path": "Assets/Pages/page-0060.png",
+      "bytes": 1032207,
+      "sha256": "4a2d59b8fe960007c9d7947c29929420ecdcd8cd27859f10fbc0f5f2c867da30"
+    },
+    {
+      "path": "Assets/Pages/page-0061.png",
+      "bytes": 666793,
+      "sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8"
+    },
+    {
+      "path": "Assets/Pages/page-0062.png",
+      "bytes": 547215,
+      "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+    },
+    {
+      "path": "Assets/Pages/page-0063.png",
+      "bytes": 810861,
+      "sha256": "8d445e5b241dc7eedccf933403905307eba6f688451b1dd3b198e05c0e4e400a"
+    },
+    {
+      "path": "Assets/Pages/page-0064.png",
+      "bytes": 500584,
+      "sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540"
+    },
+    {
+      "path": "Assets/Pages/page-0065.png",
+      "bytes": 801986,
+      "sha256": "467c09f49608ac93e90863a32ca6579398f167e616ee11cd42b14afbf13a99c8"
+    },
+    {
+      "path": "Assets/Pages/page-0066.png",
+      "bytes": 606297,
+      "sha256": "fa0b1d62e4db4f2fdc4db73de0562a6d3d188048fd89aea8fca18625a8db7d9f"
+    },
+    {
+      "path": "Assets/Pages/page-0067.png",
+      "bytes": 799722,
+      "sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721"
+    },
+    {
+      "path": "Assets/Pages/page-0068.png",
+      "bytes": 621637,
+      "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+    },
+    {
+      "path": "Assets/Pages/page-0069.png",
+      "bytes": 854400,
+      "sha256": "f78a498798579849e2148512727bd03cf010f5a9c9569cc2e3ec1e509ee668c3"
+    },
+    {
+      "path": "Assets/Pages/page-0070.png",
+      "bytes": 515914,
+      "sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf"
+    },
+    {
+      "path": "Assets/Pages/page-0071.png",
+      "bytes": 665597,
+      "sha256": "f5849fffe90c6884570d0bbae48867f8e66753e5aa249ebf6450b6e1e05e8f8c"
+    },
+    {
+      "path": "Assets/Pages/page-0072.png",
+      "bytes": 579785,
+      "sha256": "14338f05259e62d6e464106871eed4e72c0f9c13c9cb93b59b1d48fb16738b00"
+    },
+    {
+      "path": "Assets/Pages/page-0073.png",
+      "bytes": 889958,
+      "sha256": "bba03bf1e6650aa362b3c896167166aae51bae8a4b66bf8502cd577cea953664"
+    },
+    {
+      "path": "Assets/Pages/page-0074.png",
+      "bytes": 591134,
+      "sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604"
+    },
+    {
+      "path": "Assets/Pages/page-0075.png",
+      "bytes": 804140,
+      "sha256": "07bb769b036f81408dfc54ffc74446d770d815d70af29b43ba6be5eb3bb17861"
+    },
+    {
+      "path": "Assets/Pages/page-0076.png",
+      "bytes": 632849,
+      "sha256": "17a6319b88957eeef7475bfb8485315069fd81b21f01a7e6b81dbb1fa0e7956a"
+    },
+    {
+      "path": "Assets/Pages/page-0077.png",
+      "bytes": 872099,
+      "sha256": "d7a4ef79f31ca248e8d3b2103c2c08e541f743f20eb3ecced7ea03798b9be2b3"
+    },
+    {
+      "path": "Assets/Pages/page-0078.png",
+      "bytes": 677711,
+      "sha256": "18428dadecead7cb510b4891658bce023f46920a3e41992c5d58b565e204b282"
+    },
+    {
+      "path": "Assets/Pages/page-0079.png",
+      "bytes": 895100,
+      "sha256": "5ecf070ef1e4c5be2531d7ff796e4ca829141a66c09a96c9186e76bf6d026a0e"
+    },
+    {
+      "path": "Assets/Pages/page-0080.png",
+      "bytes": 530390,
+      "sha256": "6c5cf55d83d86d5c87222230bcbb562689ae1a4057b0dc6c02b6907849974ece"
+    },
+    {
+      "path": "Assets/Pages/page-0081.png",
+      "bytes": 660763,
+      "sha256": "79dba5471d0ecb5eb6c2b41ee290a2893a8a7a0d8bdc05f57971b2d98a108965"
+    },
+    {
+      "path": "Assets/Pages/page-0082.png",
+      "bytes": 535614,
+      "sha256": "5a0b2d2d5a9b23c3933329102c30e6c3d893cbc13fd053a75e7179da0051ba9a"
+    },
+    {
+      "path": "Assets/Pages/page-0083.png",
+      "bytes": 893607,
+      "sha256": "23ce219e3f9681475444b0397131925978ad3310083b6c06acfc7dcd20123299"
+    },
+    {
+      "path": "Assets/Pages/page-0084.png",
+      "bytes": 638674,
+      "sha256": "ff7a6aa8e51d1b2e200e9ab49a266d2f0d93009a46d17de821954ceb1b4d6f9b"
+    },
+    {
+      "path": "Assets/Pages/page-0085.png",
+      "bytes": 964084,
+      "sha256": "b4dbc531dfc19b746be842a9ad7710db1ceab107d198ae03ee69773238bc6ed5"
+    },
+    {
+      "path": "Assets/Pages/page-0086.png",
+      "bytes": 765752,
+      "sha256": "d03ed1f2bc31eb27f1bf384c7b8ef8d7aa377bdc7c3462e2a310184e057d4f34"
+    },
+    {
+      "path": "Assets/Pages/page-0087.png",
+      "bytes": 1003990,
+      "sha256": "ffd885fbf478f96c8a766eef735d47b20655af73f2a74ec0c9f4c81082a1a24f"
+    },
+    {
+      "path": "Assets/Pages/page-0088.png",
+      "bytes": 767921,
+      "sha256": "fd2e3fef51ea74b9109baefa78bd6a5154b2a0447aad848183dcb450b7a421f1"
+    },
+    {
+      "path": "Assets/Pages/page-0089.png",
+      "bytes": 960972,
+      "sha256": "671e32dd360e8b33e8f5c36f868a1110b90fbe8057c011b7aac4ed7b60cc7b97"
+    },
+    {
+      "path": "Assets/Pages/page-0090.png",
+      "bytes": 632790,
+      "sha256": "d469ce51b0ab4dc978f069df93defbb6835fe556aec46ceacdb4f30ce7df790c"
+    },
+    {
+      "path": "Assets/Pages/page-0091.png",
+      "bytes": 1019338,
+      "sha256": "3ff1c9ad126bc7e0d1641fc6e9dfd16605e35b1357fe6261e3f4e8863b0aac93"
+    },
+    {
+      "path": "Assets/Pages/page-0092.png",
+      "bytes": 336415,
+      "sha256": "28ace8cda1db9af5c53c9cd22f3544eeb660a94409932bc91056d4d785f294c9"
+    },
+    {
+      "path": "Assets/Pages/page-0093.png",
+      "bytes": 618117,
+      "sha256": "720f2cef79302158ece92392c89b6c6f292fde43f00d838c4fceceee68804f9d"
+    },
+    {
+      "path": "Assets/Pages/page-0094.png",
+      "bytes": 619857,
+      "sha256": "1a04fc126c4b344c4fb2c7eb6ec1dbefb1daf79b2097dfcf846f0bc6ec7ea1ff"
+    },
+    {
+      "path": "Assets/Pages/page-0095.png",
+      "bytes": 939745,
+      "sha256": "eda70a96a949b977c83a30f4c1ea29dab2570b7c2b57356a35e127a938306760"
+    },
+    {
+      "path": "Assets/Pages/page-0096.png",
+      "bytes": 615266,
+      "sha256": "055e43f828a01b0de75c2bebe469eb6687707f8af7783da9f131ca22c6ee666e"
+    },
+    {
+      "path": "Assets/Pages/page-0097.png",
+      "bytes": 700055,
+      "sha256": "cf4d3acc4644d3478c7564f78d76b0a46abc1aef5b38b0f3d4250ca94424e74f"
+    },
+    {
+      "path": "Assets/Pages/page-0098.png",
+      "bytes": 658168,
+      "sha256": "d87271191ad081453196fcd3c98660c0a8172ebb2682f38ee3cf538d8682cb3c"
+    },
+    {
+      "path": "Assets/Pages/page-0099.png",
+      "bytes": 885896,
+      "sha256": "6fc60b21afaa433f5a691e4a0222f57ccbcb6ced4d5a3e68312ed87a30222951"
+    },
+    {
+      "path": "Assets/Pages/page-0100.png",
+      "bytes": 547921,
+      "sha256": "1dbbc104449e3738866592381a87f17670fe541f00b3ae3524b55c9e5dbc3863"
+    },
+    {
+      "path": "Assets/Pages/page-0101.png",
+      "bytes": 706625,
+      "sha256": "53dc8a2d62f973300d35c21020be14a4d3a18d6d8579945f3326a16ac0830a3e"
+    },
+    {
+      "path": "Assets/Pages/page-0102.png",
+      "bytes": 482504,
+      "sha256": "a32cc67624e4b013a978dd34fb0b26d12e1e072d253d62749c31c6919779aa12"
+    },
+    {
+      "path": "Assets/Pages/page-0103.png",
+      "bytes": 783778,
+      "sha256": "5df42af5f1682ea519c4eba9e1391bf96c1bde05a149471450d3b81ac796e8c6"
+    },
+    {
+      "path": "Assets/Pages/page-0104.png",
+      "bytes": 569197,
+      "sha256": "4de8a9b0d3d516b051c0c253af16c230f03b0cd76c382ed11c69f56852e1ebe9"
+    },
+    {
+      "path": "Assets/Pages/page-0105.png",
+      "bytes": 766949,
+      "sha256": "57dc38d38747a5266d8b5cf5372424be11533e8ed40c9f7adfb9ebb2217ba95e"
+    },
+    {
+      "path": "Assets/Pages/page-0106.png",
+      "bytes": 118992,
+      "sha256": "6c76137907aa4b8a679a69328d798b60dea27285f5ac8eb64cace59eedbd1be2"
+    },
+    {
+      "path": "Assets/Pages/page-0107.png",
+      "bytes": 709249,
+      "sha256": "439d1b63fcc7fbccde2dec086c01169eec9aa1b767b3dfc03fb69ca5f35e8f45"
+    },
+    {
+      "path": "Assets/Pages/page-0108.png",
+      "bytes": 631489,
+      "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5"
+    },
+    {
+      "path": "Assets/Pages/page-0109.png",
+      "bytes": 1054608,
+      "sha256": "5d3b40fb9742eda747ebb4198b777fdbc154cb7c5f63dbaf18af673939ef2f93"
+    },
+    {
+      "path": "Assets/Pages/page-0110.png",
+      "bytes": 636309,
+      "sha256": "14c50f8bd1f40d86933c25773f56b85aa91970099b902d6db40a93268de3ccef"
+    },
+    {
+      "path": "Assets/Pages/page-0111.png",
+      "bytes": 1012779,
+      "sha256": "34e815050fc9ebcbb8b96a36eefbc2628fbdf9f184e6bd1cc429f37f33f6f16c"
+    },
+    {
+      "path": "Assets/Pages/page-0112.png",
+      "bytes": 575396,
+      "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+    },
+    {
+      "path": "Assets/Pages/page-0113.png",
+      "bytes": 1221183,
+      "sha256": "52df3e4d47e6c05b38028eb4a465f3229e78586efd8be1b330dfdfacb87821eb"
+    },
+    {
+      "path": "Assets/Pages/page-0114.png",
+      "bytes": 817368,
+      "sha256": "ff06aa4be8f197ec847a1320e0d34648d83e22ba76bea5e66b7c7fffa9360bf7"
+    },
+    {
+      "path": "Assets/Pages/page-0115.png",
+      "bytes": 983430,
+      "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd"
+    },
+    {
+      "path": "Assets/Pages/page-0116.png",
+      "bytes": 583353,
+      "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+    },
+    {
+      "path": "Assets/Pages/page-0117.png",
+      "bytes": 645619,
+      "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+    },
+    {
+      "path": "Assets/Pages/page-0118.png",
+      "bytes": 502370,
+      "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+    },
+    {
+      "path": "Assets/Pages/page-0119.png",
+      "bytes": 624829,
+      "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+    },
+    {
+      "path": "Assets/Pages/page-0120.png",
+      "bytes": 513960,
+      "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+    },
+    {
+      "path": "Assets/Pages/page-0121.png",
+      "bytes": 924454,
+      "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+    },
+    {
+      "path": "Assets/Pages/page-0122.png",
+      "bytes": 517299,
+      "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+    },
+    {
+      "path": "Assets/Pages/page-0123.png",
+      "bytes": 613020,
+      "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+    },
+    {
+      "path": "Assets/Pages/page-0124.png",
+      "bytes": 563774,
+      "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+    },
+    {
+      "path": "Assets/Pages/page-0125.png",
+      "bytes": 815929,
+      "sha256": "4e43ad753b8ebc9782d4541d6ac962047116afa12147648f09160053af20e0a0"
+    },
+    {
+      "path": "Assets/Pages/page-0126.png",
+      "bytes": 543781,
+      "sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+    },
+    {
+      "path": "Assets/Pages/page-0127.png",
+      "bytes": 830871,
+      "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+    },
+    {
+      "path": "Assets/Pages/page-0128.png",
+      "bytes": 530851,
+      "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+    },
+    {
+      "path": "Assets/Pages/page-0129.png",
+      "bytes": 861990,
+      "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+    },
+    {
+      "path": "Assets/Pages/page-0130.png",
+      "bytes": 499543,
+      "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+    },
+    {
+      "path": "Assets/Pages/page-0131.png",
+      "bytes": 690838,
+      "sha256": "8df383e993019cb0509525b33c1a3df3696d0f98c1e1ef9ff98582b7cdaad1d3"
+    },
+    {
+      "path": "Assets/Pages/page-0132.png",
+      "bytes": 143106,
+      "sha256": "d8d953f321b211da3d3274934c400cd2e9e43ba68922f9ed973bc47fabe6d8e2"
+    },
+    {
+      "path": "Assets/Pages/page-0133.png",
+      "bytes": 793627,
+      "sha256": "b8d5b8f66d9f11136d984e9f980f12f6653b633999bcf547be84ff6f56cb95a9"
+    },
+    {
+      "path": "Assets/Pages/page-0134.png",
+      "bytes": 672523,
+      "sha256": "7c9ac61c266d309e7c756b420e92c3ed45b95675878c23c673bf094fdcc8ffb6"
+    },
+    {
+      "path": "Assets/Pages/page-0135.png",
+      "bytes": 863779,
+      "sha256": "7541833d76a11dc993c1822cc7d2ce838c0ddbfbc1a59d32d6a65a9e8c35dbae"
+    },
+    {
+      "path": "Assets/Pages/page-0136.png",
+      "bytes": 619601,
+      "sha256": "8598c522d682f507891bddf384cd08713db952719bbd8f4c37c1c61b2543a4bf"
+    },
+    {
+      "path": "Assets/Pages/page-0137.png",
+      "bytes": 707263,
+      "sha256": "c1d26accc026f7e0b459a2264a924e6ec4802a317e07eb66362ac0b02efd9648"
+    },
+    {
+      "path": "Assets/Pages/page-0138.png",
+      "bytes": 468208,
+      "sha256": "c492d914bcc034bb2860f7cb82f4baa92ec93cbe44ba21a81eb28769c448f445"
+    },
+    {
+      "path": "Assets/Pages/page-0139.png",
+      "bytes": 899484,
+      "sha256": "6d1445276c44d0d74f25d257f852d2e2a31ada157f6db4ab49501cc1cee16e61"
+    },
+    {
+      "path": "Assets/Pages/page-0140.png",
+      "bytes": 299192,
+      "sha256": "ae43a31932f63a2f8ecdfcc0ad90fc365cb28e2c08a94e0704f3cfd13e363774"
+    },
+    {
+      "path": "Assets/Pages/page-0141.png",
+      "bytes": 842758,
+      "sha256": "c2890b925728404e3287f3e4afcd5da01ff362fe8e143c3358d4b71833b975bf"
+    },
+    {
+      "path": "Assets/Pages/page-0142.png",
+      "bytes": 738004,
+      "sha256": "8d307769e8cdf086d7166ad90589825e0ae58d85b763c8168e70d58e5a7707c9"
+    },
+    {
+      "path": "Assets/Pages/page-0143.png",
+      "bytes": 815234,
+      "sha256": "7abc2469b510b54b40da4b35d833941b52ff2f4b41b7a527ffdb022741ffa199"
+    },
+    {
+      "path": "Assets/Pages/page-0144.png",
+      "bytes": 602090,
+      "sha256": "a2b56b25c45c781aa36bab49111a536919b2b3e5c325c93e18ae6585e65546a4"
+    },
+    {
+      "path": "Assets/Pages/page-0145.png",
+      "bytes": 850740,
+      "sha256": "0ca90ea22b62230fd681f3c8dc7fadd78ab891ccd268fd70286e0a710e75c0f9"
+    },
+    {
+      "path": "Assets/Pages/page-0146.png",
+      "bytes": 566077,
+      "sha256": "c9e02bc59c55753cc85d0318cc9a242a3b882fbb8fdb2103df075bb0e7f74d87"
+    },
+    {
+      "path": "Assets/Pages/page-0147.png",
+      "bytes": 802103,
+      "sha256": "c4e1efdb67f96053e0b154e4e0b841328966d48dcf9bfa6b9fdd9167bf938b59"
+    },
+    {
+      "path": "Assets/Pages/page-0148.png",
+      "bytes": 656962,
+      "sha256": "c3533a1fe1ea97aaa686ba89d1f524c9615b99a26404df85f054c2774baa0e02"
+    },
+    {
+      "path": "Assets/Pages/page-0149.png",
+      "bytes": 938763,
+      "sha256": "35802baa45b39a1ec4811646d553c0c15a23401d129274f9e666176311774a65"
+    },
+    {
+      "path": "Assets/Pages/page-0150.png",
+      "bytes": 665152,
+      "sha256": "950987b27f0c2ce9655a9138b813cbf5d8d8330e8e049da3b608d72c756e1aac"
+    },
+    {
+      "path": "Assets/Pages/page-0151.png",
+      "bytes": 852641,
+      "sha256": "7e2fcffbce31fa2901767adf587573aa7d9207ba3de1a65e7fd52b3dd970578e"
+    },
+    {
+      "path": "Assets/Pages/page-0152.png",
+      "bytes": 490506,
+      "sha256": "894dad448ce5fecaca5583bdc803ca4ffffaa6ed81cd0a382d7426a9b2c3ec60"
+    },
+    {
+      "path": "Assets/Pages/page-0153.png",
+      "bytes": 1096493,
+      "sha256": "743e333e8630e736fd9ff38185879fff475180c5ef2737738db3558544c1a0f2"
+    },
+    {
+      "path": "Assets/Pages/page-0154.png",
+      "bytes": 425499,
+      "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+    },
+    {
+      "path": "Assets/Pages/page-0155.png",
+      "bytes": 704947,
+      "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+    },
+    {
+      "path": "Assets/Pages/page-0156.png",
+      "bytes": 647619,
+      "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+    },
+    {
+      "path": "Assets/Pages/page-0157.png",
+      "bytes": 748490,
+      "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6"
+    },
+    {
+      "path": "Assets/Pages/page-0158.png",
+      "bytes": 585150,
+      "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+    },
+    {
+      "path": "Assets/Pages/page-0159.png",
+      "bytes": 802814,
+      "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+    },
+    {
+      "path": "Assets/Pages/page-0160.png",
+      "bytes": 649709,
+      "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+    },
+    {
+      "path": "Assets/Pages/page-0161.png",
+      "bytes": 819973,
+      "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39"
+    },
+    {
+      "path": "Assets/Pages/page-0162.png",
+      "bytes": 762649,
+      "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5"
+    },
+    {
+      "path": "Assets/Pages/page-0163.png",
+      "bytes": 845122,
+      "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+    },
+    {
+      "path": "Assets/Pages/page-0164.png",
+      "bytes": 618111,
+      "sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f"
+    },
+    {
+      "path": "Assets/Pages/page-0165.png",
+      "bytes": 927184,
+      "sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400"
+    },
+    {
+      "path": "Assets/Pages/page-0166.png",
+      "bytes": 537010,
+      "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6"
+    },
+    {
+      "path": "Assets/Pages/page-0167.png",
+      "bytes": 384513,
+      "sha256": "5223cfaf07db58bdc4e69327a28f7ef981ed1f82741fccc4359a6af50ae4c554"
+    },
+    {
+      "path": "Assets/Pages/page-0168.png",
+      "bytes": 476990,
+      "sha256": "fe0ff3725e396c7f522b058b135e252f568b562686ac5b91ca9343d00e4800ba"
+    },
+    {
+      "path": "Assets/Pages/page-0169.png",
+      "bytes": 868769,
+      "sha256": "26d16defc6514779fe5b219967cfe5d0a39b38e273cdedfb6b5cf06a121754c3"
+    },
+    {
+      "path": "Assets/Pages/page-0170.png",
+      "bytes": 724225,
+      "sha256": "cd65b5de91fc6296957bcea7c868f928378b1b02b1bdb8b1fe04e207e90a218b"
+    },
+    {
+      "path": "Assets/Pages/page-0171.png",
+      "bytes": 794654,
+      "sha256": "7a9f5e834d0b8a1a9d04e64c7383a1dde338ce2424d16e74ea5703aa13baeb17"
+    },
+    {
+      "path": "Assets/Pages/page-0172.png",
+      "bytes": 479545,
+      "sha256": "321687fc71e7003045d095d0682f72e4ca8075c9c0a76072424f8000f069ccb3"
+    },
+    {
+      "path": "Assets/Pages/page-0173.png",
+      "bytes": 752699,
+      "sha256": "f494a1e9c094182c2d24e8259d983e58b4021603581459f3c5b30813ce0ae77b"
+    },
+    {
+      "path": "Assets/Pages/page-0174.png",
+      "bytes": 571209,
+      "sha256": "66df009eb636f3f009841878cf5292e8210d8b7b4c46b84c150c4d4c3fd91a1e"
+    },
+    {
+      "path": "Assets/Pages/page-0175.png",
+      "bytes": 900938,
+      "sha256": "e626df7f5dadd198dc46bb455be0e79257ba9617b1e8510fdfe24772ca6a0787"
+    },
+    {
+      "path": "Assets/Pages/page-0176.png",
+      "bytes": 230632,
+      "sha256": "112239800ce09d9217fae6cb215386eb112caf3059bb039fa55dfdd62e3be379"
+    },
+    {
+      "path": "Assets/Pages/page-0177.png",
+      "bytes": 702810,
+      "sha256": "7bb30c6bb0da641ca2890aa667a213a3ec57cae49814512705bc89773d4e4c77"
+    },
+    {
+      "path": "Assets/Pages/page-0178.png",
+      "bytes": 679750,
+      "sha256": "1fb731338b533e77cbeefb711c5e1373bf930366fe94fd0bdc2f8c2eb05b25e4"
+    },
+    {
+      "path": "Assets/Pages/page-0179.png",
+      "bytes": 980967,
+      "sha256": "83eac9d2a1d35e0c9132ebdc22afcb374b3a6feb13dcafb84371d583964d2bfa"
+    },
+    {
+      "path": "Assets/Pages/page-0180.png",
+      "bytes": 593546,
+      "sha256": "b3fdbbcfc3a4b7687c9b591dd50d3787befc7da3c7a9e740c1d15f4783bcb000"
+    },
+    {
+      "path": "Assets/Pages/page-0181.png",
+      "bytes": 885700,
+      "sha256": "90b17783cf2dda97884ed223bbf6386e8f2956fa28330da3ec97409ad766fb6f"
+    },
+    {
+      "path": "Assets/Pages/page-0182.png",
+      "bytes": 596041,
+      "sha256": "7a7112ec57195b6622350087a8a6744fa3a36a7702af57d8c5dc31e73571e1a6"
+    },
+    {
+      "path": "Assets/Pages/page-0183.png",
+      "bytes": 784050,
+      "sha256": "f3cc8d44a410ba1854ec0c67a2e8608b8a52674c2e99ce1a75593485392f12a8"
+    },
+    {
+      "path": "Assets/Pages/page-0184.png",
+      "bytes": 726298,
+      "sha256": "f63dde573b450355b3e081c1d8f52fc83910e060a38a3872070175fca3b08c73"
+    },
+    {
+      "path": "Assets/Pages/page-0185.png",
+      "bytes": 905365,
+      "sha256": "d3a82b5464f500448f39c8512800b0bf6615b3518dbd8f3f375dfdcfbe8563fe"
+    },
+    {
+      "path": "Assets/Pages/page-0186.png",
+      "bytes": 509681,
+      "sha256": "cb57d575808ddc21d255914724aeafce38d634499754c67dc7456cfaf9e79b97"
+    },
+    {
+      "path": "Assets/Pages/page-0187.png",
+      "bytes": 846093,
+      "sha256": "eb94a3c0c1cb1a7dcdcda1c252e9d9b5910f72effe6e85ff45b2af2524991bbd"
+    },
+    {
+      "path": "Assets/Pages/page-0188.png",
+      "bytes": 723360,
+      "sha256": "78f73c9efe4de320ef7faaf0490c14f737eb9771be85daf6f8319a907a75d8d7"
+    },
+    {
+      "path": "Assets/Pages/page-0189.png",
+      "bytes": 448405,
+      "sha256": "b532dd759b8a3f9fa0023a21817663a569fcbf9887f231d69f0c8ce2397b7cdf"
+    },
+    {
+      "path": "Assets/Pages/page-0190.png",
+      "bytes": 460204,
+      "sha256": "b55688d4d590b7830cb1fe65e01b373d35402869b0a72ef5c0c277c782763369"
+    },
+    {
+      "path": "Assets/Pages/page-0191.png",
+      "bytes": 929576,
+      "sha256": "3c3c7e9163eaef2f27af9f739d28c951a1a8209366146424266d9cf5d409e43b"
+    },
+    {
+      "path": "Assets/Pages/page-0192.png",
+      "bytes": 572648,
+      "sha256": "5c598d61c6e76b2b185d60f0fda170c8012a0b777ae4112073b45630a38792bc"
+    },
+    {
+      "path": "Assets/Pages/page-0193.png",
+      "bytes": 905424,
+      "sha256": "816a006149045f924703422c5d3b9c494e3b618fd04e0f277f580ec14e8705ad"
+    },
+    {
+      "path": "Assets/Pages/page-0194.png",
+      "bytes": 658360,
+      "sha256": "744072777008ce18ba050d30d36909fb0efd47156565513575159ea29568e50c"
+    },
+    {
+      "path": "Assets/Pages/page-0195.png",
+      "bytes": 817125,
+      "sha256": "53de9518d1e808112feccbd69d41323cbe1a5333465b600fb261dbf72575a51a"
+    },
+    {
+      "path": "Assets/Pages/page-0196.png",
+      "bytes": 726946,
+      "sha256": "75e7998da2bd91e086a1830cb2f92f6e1e4051200d1dc781f8c1d14ddc8cabc2"
+    },
+    {
+      "path": "Assets/Pages/page-0197.png",
+      "bytes": 1104242,
+      "sha256": "d025866da255d6f6606cbf23b652fb2d86d67c78ac698343cd362ef01d949333"
+    },
+    {
+      "path": "Assets/Pages/page-0198.png",
+      "bytes": 731639,
+      "sha256": "c56f76ff2c6a85c9f076d1ef9e07e5393c63e75c76bc70525bc17ad3dc1dc537"
+    },
+    {
+      "path": "Assets/Pages/page-0199.png",
+      "bytes": 1130876,
+      "sha256": "425ec09c9e94e7e7ec40cb1f1353817a3f94089f322eab63f6c242c8b11f7d7e"
+    },
+    {
+      "path": "Assets/Pages/page-0200.png",
+      "bytes": 623596,
+      "sha256": "b05f773e674df322832ac38c907ae6bb3569a1969dcbac3e793f3c8da8abc2c6"
+    },
+    {
+      "path": "Assets/Pages/page-0201.png",
+      "bytes": 647396,
+      "sha256": "b9581fa03d37356ec4667c84756a604cfd4c00165f724ef758dd64c2e0fe232b"
+    },
+    {
+      "path": "Assets/Pages/page-0202.png",
+      "bytes": 680015,
+      "sha256": "2725b79ddcf4bb4759c3f051b997c85e3f295e7a4055e9b4c3cdb08ae2f7fd88"
+    },
+    {
+      "path": "Assets/Pages/page-0203.png",
+      "bytes": 891392,
+      "sha256": "caa31384ed49a02a82ad8d9d5f1cbe69a4f29bc4c49c148de973b7cec7ed2f76"
+    },
+    {
+      "path": "Assets/Pages/page-0204.png",
+      "bytes": 594874,
+      "sha256": "5588a9fc9f92bc4a959cbea06cd81b9e9eae9f77b541a1f085790434af343ea2"
+    },
+    {
+      "path": "Assets/Pages/page-0205.png",
+      "bytes": 894609,
+      "sha256": "053346dbdd8b1d993231d1cd55191066016ea0b01372f740175b22d9c2a638e1"
+    },
+    {
+      "path": "Assets/Pages/page-0206.png",
+      "bytes": 650559,
+      "sha256": "92655ed19a3c4e3de8e21b1d341fb9f6f56738886aaf2745d3b9eb7c1d99b986"
+    },
+    {
+      "path": "Assets/Pages/page-0207.png",
+      "bytes": 813255,
+      "sha256": "b496f01752a86ffab1f50fbd2ffe71dc71f0edb158e09d3623dad50aa3789203"
+    },
+    {
+      "path": "Assets/Pages/page-0208.png",
+      "bytes": 586947,
+      "sha256": "539ce8c4aeced3c1ec500a1e49f8a3a950853dba3ea9612c25d468a8a1727914"
+    },
+    {
+      "path": "Assets/Pages/page-0209.png",
+      "bytes": 795363,
+      "sha256": "6f8b3155a123a90f62ad2d6c2f72aad3d22c992a77194226508d49309788079a"
+    },
+    {
+      "path": "Assets/Pages/page-0210.png",
+      "bytes": 653811,
+      "sha256": "6a3e0f529f9ca7ec012b00130a2b0bed4ef1718fa896ded5e15f2b0c859d1a2f"
+    },
+    {
+      "path": "Assets/Pages/page-0211.png",
+      "bytes": 784930,
+      "sha256": "6588f6826320548b5465f37c63c94f08d7149d662a975f4dec5ad5cad7595382"
+    },
+    {
+      "path": "Assets/Pages/page-0212.png",
+      "bytes": 572375,
+      "sha256": "bafb4fac969cb7abd2a8395a2ef1e56c5a1a0d1302c9c02d8011ff27b3587e9f"
+    },
+    {
+      "path": "Assets/Pages/page-0213.png",
+      "bytes": 880425,
+      "sha256": "0ea37bf77c41069276b7e436efc88ac516390259e8b35ec40de146a02f734ac5"
+    },
+    {
+      "path": "Assets/Pages/page-0214.png",
+      "bytes": 560558,
+      "sha256": "a1db90a8aa8a377abe3099a27a55dd0ac0c0991a3b1872a08787ba0afb9ef2f0"
+    },
+    {
+      "path": "Assets/Pages/page-0215.png",
+      "bytes": 826792,
+      "sha256": "49f83999129465c171a6b690b99f5d756954882c4e64f6cfbae88d8377166be8"
+    },
+    {
+      "path": "Assets/Pages/page-0216.png",
+      "bytes": 314610,
+      "sha256": "c2acf537f9ecd8dbe2b635b6e9ea1990442e03e70c3f4901ade2a0f4dd4a1866"
+    },
+    {
+      "path": "Assets/Pages/page-0217.png",
+      "bytes": 673565,
+      "sha256": "ae8228844e54a771c985f3cacf7c319bf30c21e6f38de9615806824f0582db82"
+    },
+    {
+      "path": "Assets/Pages/page-0218.png",
+      "bytes": 653090,
+      "sha256": "5bc80c6cdbdaec77a4e4ad74c7280b3c60f531ff00ad01d1e4a40e23ac981352"
+    },
+    {
+      "path": "Assets/Pages/page-0219.png",
+      "bytes": 943356,
+      "sha256": "f931faaf61239eaad240c34dbb0a25912728a64281d91d4291eec10636665b0a"
+    },
+    {
+      "path": "Assets/Pages/page-0220.png",
+      "bytes": 596736,
+      "sha256": "a1ef5f0adc4af20a471d12a51a236b891fcd942cdc90d621bd693ee4e5adbcaf"
+    },
+    {
+      "path": "Assets/Pages/page-0221.png",
+      "bytes": 747320,
+      "sha256": "c26a6bcb2fc70cf12e4c8c95f93d4816545a5b6c5bbe3d7d5eae2e79b180a374"
+    },
+    {
+      "path": "Assets/Pages/page-0222.png",
+      "bytes": 428839,
+      "sha256": "cbf98b3dfb8cc63e37a42f8ea6e318d03351995b9c44369f211d5c720e402822"
+    },
+    {
+      "path": "Assets/Pages/page-0223.png",
+      "bytes": 919777,
+      "sha256": "ccc580eb879c2294bf6a1dfdd590ad34a98e8ecc771b672c773de15422074555"
+    },
+    {
+      "path": "Assets/Pages/page-0224.png",
+      "bytes": 619622,
+      "sha256": "1e53ae0a008d761a07c0220742135ec37fdaceee5df18007203250e68513e238"
+    },
+    {
+      "path": "Assets/Pages/page-0225.png",
+      "bytes": 865855,
+      "sha256": "00752d3beb65a83b31a7592c3444d22c9d81473a1072032f97307329b0d1785c"
+    },
+    {
+      "path": "Assets/Pages/page-0226.png",
+      "bytes": 668300,
+      "sha256": "7ef17e308928cfdce6afdfcd8ed8acfc50f6eea9f146f9402d5d395371337367"
+    },
+    {
+      "path": "Assets/Pages/page-0227.png",
+      "bytes": 990509,
+      "sha256": "6ea24fd4c78576130d76fedd677c6b606d24ff6896ae6be68981e22db5e4b18c"
+    },
+    {
+      "path": "Assets/Pages/page-0228.png",
+      "bytes": 586407,
+      "sha256": "6eb7103176ba1843a9a51bab4160b22eb0794c65dee29404e726eeeb2646ee81"
+    },
+    {
+      "path": "Assets/Pages/page-0229.png",
+      "bytes": 797591,
+      "sha256": "6a1d02805d3258a5a65ad6e15d584523822f3e99508427ecb3c43e27514acebc"
+    },
+    {
+      "path": "Assets/Pages/page-0230.png",
+      "bytes": 616291,
+      "sha256": "3c42928aa0fd537a554a2e2d11282f9064cf79a640d0c0492737c9105528d164"
+    },
+    {
+      "path": "Assets/Pages/page-0231.png",
+      "bytes": 620620,
+      "sha256": "41d31433c1b1568a53ef70cf5280bb3a6dfddcbef4a57692fff1316366a2a26e"
+    },
+    {
+      "path": "Assets/Pages/page-0232.png",
+      "bytes": 520221,
+      "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+    },
+    {
+      "path": "Assets/Pages/page-0233.png",
+      "bytes": 931358,
+      "sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+    },
+    {
+      "path": "Assets/Pages/page-0234.png",
+      "bytes": 556160,
+      "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+    },
+    {
+      "path": "Assets/Pages/page-0235.png",
+      "bytes": 993031,
+      "sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f"
+    },
+    {
+      "path": "Assets/Pages/page-0236.png",
+      "bytes": 671702,
+      "sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c"
+    },
+    {
+      "path": "Assets/Pages/page-0237.png",
+      "bytes": 491696,
+      "sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2"
+    },
+    {
+      "path": "Assets/Pages/page-0238.png",
+      "bytes": 438735,
+      "sha256": "f388308b938c2a9d82321d196b8166ec128af0d608349094e64e0ccc19fa34e9"
+    },
+    {
+      "path": "Assets/Pages/page-0239.png",
+      "bytes": 908831,
+      "sha256": "951f6f5aaed876561b434fe42a5cb4448a7a3f6161d0f6d6130f7a129debf5fd"
+    },
+    {
+      "path": "Assets/Pages/page-0240.png",
+      "bytes": 512335,
+      "sha256": "e6225fafa214f8ed43dff01a40eed1668dfa832048558bc74eac3b1bfbeb3332"
+    },
+    {
+      "path": "Assets/Pages/page-0241.png",
+      "bytes": 936513,
+      "sha256": "a14d8e8d6999facacfe32cd7bf2d6db1d1637c24d3e71112173d295c7f133aaa"
+    },
+    {
+      "path": "Assets/Pages/page-0242.png",
+      "bytes": 669457,
+      "sha256": "f3bf7325ed2796ed4f1c163e43896d5ecf91f31fba9b19ac3ac49f2c3a67361f"
+    },
+    {
+      "path": "Assets/Pages/page-0243.png",
+      "bytes": 893499,
+      "sha256": "95b73e0eb861a2aec56f483581200dbd6701d5735381db2f6c7f5394f56f9435"
+    },
+    {
+      "path": "Assets/Pages/page-0244.png",
+      "bytes": 574724,
+      "sha256": "3e36075b129c5b800725c9a7f176da62db439979391a2cb14862101034979a77"
+    },
+    {
+      "path": "Assets/Pages/page-0245.png",
+      "bytes": 884235,
+      "sha256": "3173af65a815cde76c3d353bb8f8a23ebb6f58235e9218ec6ac289c642caffc1"
+    },
+    {
+      "path": "Assets/Pages/page-0246.png",
+      "bytes": 610289,
+      "sha256": "e5eca1a0e7af83acabd42f4d74550452549a47dc9ffcbe5f692ea53afc0eb755"
+    },
+    {
+      "path": "Assets/Pages/page-0247.png",
+      "bytes": 817952,
+      "sha256": "21f1f12f7eca16c032c4b2b4f5bdb583c8844c32d0442c2cd646292f0330a1e7"
+    },
+    {
+      "path": "Assets/Pages/page-0248.png",
+      "bytes": 578038,
+      "sha256": "b249dcf227930a07cb4519f99a67892b8b6b87e979523ee85e7559be3291080b"
+    },
+    {
+      "path": "Assets/Pages/page-0249.png",
+      "bytes": 343616,
+      "sha256": "829a1b7e1c13759a34d6aa2822ebcf51ae6c2f0f9b12153fd993da3c91496bdf"
+    },
+    {
+      "path": "Assets/Pages/page-0250.png",
+      "bytes": 437302,
+      "sha256": "69fd2afef543a6435d9a2b931841156a659d9aee5b3b1cb371725a86c3e06a47"
+    },
+    {
+      "path": "Assets/Pages/page-0251.png",
+      "bytes": 958959,
+      "sha256": "95c149818eb527ca674ff20fd1702711d8c571044c995b3825f17d23e48a2b3e"
+    },
+    {
+      "path": "Assets/Pages/page-0252.png",
+      "bytes": 685004,
+      "sha256": "eb7afc3eb3f76d68c3f7e726aa699ab45258f55909bf64e4fb016d39f9a04410"
+    },
+    {
+      "path": "Assets/Pages/page-0253.png",
+      "bytes": 979827,
+      "sha256": "84a4ee82685b12fd6f7f42feb98d5679c5c86568ea0f4a8b90eb9a9fe1eaae68"
+    },
+    {
+      "path": "Assets/Pages/page-0254.png",
+      "bytes": 582002,
+      "sha256": "6b3cfa4173c38b3c99465f632f402f9cfdd55de2f5a7a73bc1842818642acfd8"
+    },
+    {
+      "path": "Assets/Pages/page-0255.png",
+      "bytes": 571402,
+      "sha256": "ccd0041d12f9516eba4b6f4f30e36c3457f8945e82d14f2e4ea6801c0983505c"
+    },
+    {
+      "path": "Assets/Pages/page-0256.png",
+      "bytes": 338434,
+      "sha256": "17b24dfd9758c0401db0e39a8d1c9d2556e325f615c4294f3b5fc3f5ebbee55e"
+    },
+    {
+      "path": "Assets/Pages/page-0257.png",
+      "bytes": 662524,
+      "sha256": "ea1bbf8c55083095d1603c05ffcd49dc2699f37d88213025dcde39f0c055272e"
+    },
+    {
+      "path": "Assets/Pages/page-0258.png",
+      "bytes": 618940,
+      "sha256": "34595cd4a391b0ec3412f850b59e88f308335952666dd7fd6da8487e48bc416c"
+    },
+    {
+      "path": "Assets/Pages/page-0259.png",
+      "bytes": 837452,
+      "sha256": "6f75be24d20607ed8f262fbc3dea69e1b312e030c2b8d2b48b7b5cffa2c78478"
+    },
+    {
+      "path": "Assets/Pages/page-0260.png",
+      "bytes": 398662,
+      "sha256": "75bc22628483e1c23fc88e41addaafd400ab18c633ec1888def75efbae200d9f"
+    },
+    {
+      "path": "Assets/Pages/page-0261.png",
+      "bytes": 870047,
+      "sha256": "6d5a4ccb5b12e45578573ac1059304785dbf7e12ef8b2e7b9a3f6f3159d6a448"
+    },
+    {
+      "path": "Assets/Pages/page-0262.png",
+      "bytes": 531932,
+      "sha256": "018b4716514c8fad640bf38750d9d6a9bb97ebef36e5d34431cb4371e687da67"
+    },
+    {
+      "path": "Assets/Pages/page-0263.png",
+      "bytes": 898911,
+      "sha256": "e7e090627fbe8d61108b9cb3b4ae610a54a8309a23d6d087b63ec96697d6ac66"
+    },
+    {
+      "path": "Assets/Pages/page-0264.png",
+      "bytes": 501810,
+      "sha256": "8e7e96f73a32e9e957dd3f985e77651f88c7b6d1d4cee19ba25254529f7fef5c"
+    },
+    {
+      "path": "Assets/Pages/page-0265.png",
+      "bytes": 799151,
+      "sha256": "e7482cbecf65b57b8247e617285382a45e51799412c0b04ddb0076b9028c8129"
+    },
+    {
+      "path": "Assets/Pages/page-0266.png",
+      "bytes": 673467,
+      "sha256": "88d02607d5d2cc93bc347025fecb3c47a868fb509b187916b97c4a6e8eec6811"
+    },
+    {
+      "path": "Assets/Pages/page-0267.png",
+      "bytes": 877477,
+      "sha256": "5f731acc37a0fa5899b6cf0597ef080f5ee5d9c653310dab16c359e4ad01596e"
+    },
+    {
+      "path": "Assets/Pages/page-0268.png",
+      "bytes": 537680,
+      "sha256": "b687735f0e61f63455c630023e4fccac9ed9c2d314c094ff2d76f3e68ed12a84"
+    },
+    {
+      "path": "Assets/Pages/page-0269.png",
+      "bytes": 796207,
+      "sha256": "677c35ff60f2da92711b2146591878d2c3236c735c3dab3fee702b335617ad25"
+    },
+    {
+      "path": "Assets/Pages/page-0270.png",
+      "bytes": 247088,
+      "sha256": "3a79a9be1dfa92fad9c3c045e3301a16193fb01e9e6a4ab3e4b6fc0413e01efe"
+    },
+    {
+      "path": "Assets/Pages/page-0271.png",
+      "bytes": 691917,
+      "sha256": "267fdf95f1ecebdc9d02e1c60613c17fe30692f9ecae4d8cfa83023f29d43e86"
+    },
+    {
+      "path": "Assets/Pages/page-0272.png",
+      "bytes": 607578,
+      "sha256": "3fc24a4495b7f7d18a191f4d889b8f1ad5e99b36b196517a51217ed6061c3eab"
+    },
+    {
+      "path": "Assets/Pages/page-0273.png",
+      "bytes": 905445,
+      "sha256": "6c66814ead0d4ed5fb1266def4a919495bb786c485ab1b1992545cf8656da79e"
+    },
+    {
+      "path": "Assets/Pages/page-0274.png",
+      "bytes": 610643,
+      "sha256": "7307ef4fc55183bafcb6a7ff0a65a70515c193d898b973dcde45fa87d74e5479"
+    },
+    {
+      "path": "Assets/Pages/page-0275.png",
+      "bytes": 939566,
+      "sha256": "410f25d6fae0c7221fb19408a77078482023959c80fdef2cc05d9e0373b9f9fe"
+    },
+    {
+      "path": "Assets/Pages/page-0276.png",
+      "bytes": 593625,
+      "sha256": "34cc9a16a2e653eacd1249aaffe53a2bef73c6b7551b70a8889138c6195000d7"
+    },
+    {
+      "path": "Assets/Pages/page-0277.png",
+      "bytes": 691923,
+      "sha256": "025dbaa7366b9f0a63f34ded6cb9173548073991a06ba410888530cb39293be2"
+    },
+    {
+      "path": "Assets/Pages/page-0278.png",
+      "bytes": 656413,
+      "sha256": "6ecaa603e28fda289777f115a6210950afa99112244ddfba546366a8f0a5149b"
+    },
+    {
+      "path": "Assets/Pages/page-0279.png",
+      "bytes": 870523,
+      "sha256": "ca56cb6806b723634ceced96ba1d501f1be441236352333f3783659400613c18"
+    },
+    {
+      "path": "Assets/Pages/page-0280.png",
+      "bytes": 575176,
+      "sha256": "0a603f99be71164851cc0d1cbcfacb95710f6add35353012cef0163d8ff1fbff"
+    },
+    {
+      "path": "Assets/Pages/page-0281.png",
+      "bytes": 1047333,
+      "sha256": "f1a73b014da66cdae6009f60621b826ef9599beb7c08bbeab4d3b6cd77fedba7"
+    },
+    {
+      "path": "Assets/Pages/page-0282.png",
+      "bytes": 735942,
+      "sha256": "1d9bdf61f42eaa05d3220c2b93f3112f16a053bdaad7752091a551f21293d29f"
+    },
+    {
+      "path": "Assets/Pages/page-0283.png",
+      "bytes": 976865,
+      "sha256": "db112ec6a79c5e70ac7ed79f14a804c3993d67478d806eaac45efaf8846174a9"
+    },
+    {
+      "path": "Assets/Pages/page-0284.png",
+      "bytes": 648439,
+      "sha256": "855235c2d70977c6f99131b5bd53d5bf7490c72d2c32e00d017275dd8325e790"
+    },
+    {
+      "path": "Assets/Pages/page-0285.png",
+      "bytes": 525356,
+      "sha256": "95eb9f257cde6f13b559d5508c8244d8dc85f95b0dd631884a8fd7dcc66c1fd6"
+    },
+    {
+      "path": "Assets/Pages/page-0286.png",
+      "bytes": 497050,
+      "sha256": "f59150d4eb781b1b6e653476dfdc7d9542faab06af79e98c8b62d4fe74ca832c"
+    },
+    {
+      "path": "Assets/Pages/page-0287.png",
+      "bytes": 906114,
+      "sha256": "17f8d44dc4490adb127df3670b3da22d8192bdfeb74011257c65f5d0538cc6b7"
+    },
+    {
+      "path": "Assets/Pages/page-0288.png",
+      "bytes": 766785,
+      "sha256": "700deecb78c1106926ff7dcf59de80fe50f1bf5b1971762901ce7fad72046cba"
+    },
+    {
+      "path": "Assets/Pages/page-0289.png",
+      "bytes": 817531,
+      "sha256": "8704f66d7f7b106fb02297a72351ee9cea6cd5ba19dc24ad4c6ea34f6066e674"
+    },
+    {
+      "path": "Assets/Pages/page-0290.png",
+      "bytes": 604807,
+      "sha256": "54fc687a02fe3769ca848b1f69de1e8e1dd45e10ad34aefc672552d58fc8016e"
+    },
+    {
+      "path": "Assets/Pages/page-0291.png",
+      "bytes": 807393,
+      "sha256": "5885162e50b76360ef0acaa6d262a5d2423ebbc0d4b597e191e5a99b9e3f2e4c"
+    },
+    {
+      "path": "Assets/Pages/page-0292.png",
+      "bytes": 519559,
+      "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+    },
+    {
+      "path": "Assets/Pages/page-0293.png",
+      "bytes": 962030,
+      "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+    },
+    {
+      "path": "Assets/Pages/page-0294.png",
+      "bytes": 610319,
+      "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+    },
+    {
+      "path": "Assets/Pages/page-0295.png",
+      "bytes": 866290,
+      "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+    },
+    {
+      "path": "Assets/Pages/page-0296.png",
+      "bytes": 576772,
+      "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+    },
+    {
+      "path": "Assets/Pages/page-0297.png",
+      "bytes": 490902,
+      "sha256": "f82b26e9771f75955d6802174056b330a50a35c2e1d1c0ec0aec640cb8c6b98d"
+    },
+    {
+      "path": "Assets/Pages/page-0298.png",
+      "bytes": 489799,
+      "sha256": "012815ee74168919f30b52bea4a6c65ed340082a63c920a4d446553a72d90182"
+    },
+    {
+      "path": "Assets/Pages/page-0299.png",
+      "bytes": 895251,
+      "sha256": "f76bb68402e49e005192e48568f65dfddcc9bc8dbe93b6c56ba2ded46a7641ff"
+    },
+    {
+      "path": "Assets/Pages/page-0300.png",
+      "bytes": 581938,
+      "sha256": "0b311c8dafdf191a60d2131f3d04c45f90f9d0a2355489de71362a29c2c2ecf9"
+    },
+    {
+      "path": "Assets/Pages/page-0301.png",
+      "bytes": 794964,
+      "sha256": "0a79dce8697d60511f0aa37d61b99e5fb19fc9b2b2c9d53ecd71e843a3733af7"
+    },
+    {
+      "path": "Assets/Pages/page-0302.png",
+      "bytes": 643066,
+      "sha256": "f50dfe4473f147e593b74f91137d0d783a6623fb711b6b78d001dfa7c6e2e8b1"
+    },
+    {
+      "path": "Assets/Pages/page-0303.png",
+      "bytes": 733785,
+      "sha256": "af8c601c642a444afa902bafa765c1191c327a4b378c10d88366b1b99b367da2"
+    },
+    {
+      "path": "Assets/Pages/page-0304.png",
+      "bytes": 618681,
+      "sha256": "1200dc8f4d882014b6ae8bb0fd22b9f5f29a0a1231677ff693acbe4a8af1f19c"
+    },
+    {
+      "path": "Assets/Pages/page-0305.png",
+      "bytes": 808022,
+      "sha256": "4615ea4d1678a54d0a551d5f8397b382f7a884b0cf196d61abc45559a4d5884f"
+    },
+    {
+      "path": "Assets/Pages/page-0306.png",
+      "bytes": 588233,
+      "sha256": "927c70ccf2bf3660c052b57e3e646dcb4b7b066c3e2e5f0ce0b66a8c82364e35"
+    },
+    {
+      "path": "Assets/Pages/page-0307.png",
+      "bytes": 537271,
+      "sha256": "5c729c031773650701108030295988df440e337e356e8e45c4e4f12a00d28662"
+    },
+    {
+      "path": "Assets/Pages/page-0308.png",
+      "bytes": 614177,
+      "sha256": "d2cd0fb74e7f7ab5400fb7227130ef4130c11ecbbc08dee75d985ba1c58ba434"
+    },
+    {
+      "path": "Assets/Pages/page-0309.png",
+      "bytes": 985582,
+      "sha256": "5c3cf4a0d283c85db61578126e2d6e28afbf2813c04b384da461cdf95d6ce3a5"
+    },
+    {
+      "path": "Assets/Pages/page-0310.png",
+      "bytes": 853687,
+      "sha256": "d0d3d844640fca7fcd497db7be5f49a8f2900143e0d3344a503315d6c62a9686"
+    },
+    {
+      "path": "Assets/Pages/page-0311.png",
+      "bytes": 908205,
+      "sha256": "4b2301cb835671b51b95a6f70dad4055d08ec176dd87de2b2b05493eec9fca5e"
+    },
+    {
+      "path": "Assets/Pages/page-0312.png",
+      "bytes": 724436,
+      "sha256": "37fe00ad083031bbfca1d2beab269025485ac2ac6eaf5e64a3206420a67b7855"
+    },
+    {
+      "path": "Assets/Pages/page-0313.png",
+      "bytes": 902265,
+      "sha256": "4245cf7e18d544de8c1d6ba0f2c9862f10ce352a2fcf55e1fa5de69007ba5c38"
+    },
+    {
+      "path": "Assets/Pages/page-0314.png",
+      "bytes": 733344,
+      "sha256": "f40e445593943f4456e9a792c087bc3aab06d6beee3e05d8526db133795a8941"
+    },
+    {
+      "path": "Assets/Pages/page-0315.png",
+      "bytes": 772324,
+      "sha256": "320de699c3a1f6f41090a5bb3278c02e6800386acbcaac52622ea2c39d749b78"
+    },
+    {
+      "path": "Assets/Pages/page-0316.png",
+      "bytes": 346386,
+      "sha256": "ed7cc0910ba93f3b2a2b26a09a790e541e47fd466839b42d325b0f68358059c8"
+    },
+    {
+      "path": "Assets/Pages/page-0317.png",
+      "bytes": 695620,
+      "sha256": "2377a4d2db6689ce676b3915f36e0bc251090461bd49bdd8958f48c2575d71e5"
+    },
+    {
+      "path": "Assets/Pages/page-0318.png",
+      "bytes": 579761,
+      "sha256": "ddb6cef21a37332e9f5c5538860392babea56d3438609fb7aeb3c17f4f85d467"
+    },
+    {
+      "path": "Assets/Pages/page-0319.png",
+      "bytes": 767203,
+      "sha256": "f69c2614e2b2b32efc90058facf8d1630675b00a2744b12ac3b62e2b212698eb"
+    },
+    {
+      "path": "Assets/Pages/page-0320.png",
+      "bytes": 619251,
+      "sha256": "0fac1221d31ac84318e27986ec4bb2866a85ca0bee63d83ec4bac9373d2c86ee"
+    },
+    {
+      "path": "Assets/Pages/page-0321.png",
+      "bytes": 858623,
+      "sha256": "cbb43ebc4613c7310619a1bf2bbb902c66a3bcc71289d213096417ef23940455"
+    },
+    {
+      "path": "Assets/Pages/page-0322.png",
+      "bytes": 612266,
+      "sha256": "e74908c42ebd230239bece63b0695b790386d5bb54faa7e5c456b2eec8566138"
+    },
+    {
+      "path": "Assets/Pages/page-0323.png",
+      "bytes": 1085149,
+      "sha256": "bb771f141770ec0edded7c64d6d0ec56c9ac1383cb3850f6b9076ed44db8402a"
+    },
+    {
+      "path": "Assets/Pages/page-0324.png",
+      "bytes": 656779,
+      "sha256": "1b19e5ee9c4ab76703ad2eff06fafbc0804558dc6f2667b7e2ecdb6664173c50"
+    },
+    {
+      "path": "Assets/Pages/page-0325.png",
+      "bytes": 855355,
+      "sha256": "af98a026e38b5710faef9dd3f57087c30b0e319ad158df1d34851ab4280c3199"
+    },
+    {
+      "path": "Assets/Pages/page-0326.png",
+      "bytes": 521015,
+      "sha256": "012ee62b835dfc6c7180d3c4fec4c33bbc722f17e3749df3abd2148379ee66a0"
+    },
+    {
+      "path": "Assets/Pages/page-0327.png",
+      "bytes": 899001,
+      "sha256": "049941a0c4055ed334e28098ab683950121cf9d3a765d7b2ee0a541efb9ebd8d"
+    },
+    {
+      "path": "Assets/Pages/page-0328.png",
+      "bytes": 544933,
+      "sha256": "e00c4d114f6b9b079ba7a292cf0bfa707cc76af19650da85c8c48ba50af1c226"
+    },
+    {
+      "path": "Assets/Pages/page-0329.png",
+      "bytes": 796602,
+      "sha256": "d168c14f3dcf5c6c3e3f73eee08ec1525a97ccd5e75719ff07673da3e14de4f4"
+    },
+    {
+      "path": "Assets/Pages/page-0330.png",
+      "bytes": 547538,
+      "sha256": "2f3a227891b3b32b1496cb940e58de27963f8e67db94a905497f6cc9b01524ab"
+    },
+    {
+      "path": "Assets/Pages/page-0331.png",
+      "bytes": 846397,
+      "sha256": "d0f23be0c658be25d46b1c9837d5bf8df24bb8a23d89df890ac0415a253ebafc"
+    },
+    {
+      "path": "Assets/Pages/page-0332.png",
+      "bytes": 570530,
+      "sha256": "1cc0ad25df3093dc2352d09fac3b8ebebd2f7e80e2cad39b01e8410217630b5f"
+    },
+    {
+      "path": "Assets/Pages/page-0333.png",
+      "bytes": 845817,
+      "sha256": "8c9646c144b08db0e94272fa54b6f73a7bfe06ff5af5700a95cd83a78726136d"
+    },
+    {
+      "path": "Assets/Pages/page-0334.png",
+      "bytes": 569458,
+      "sha256": "86d03400a83f021b1a7d75310a500f4f84bc0335f56827ce92e712223b623873"
+    },
+    {
+      "path": "Assets/Pages/page-0335.png",
+      "bytes": 925172,
+      "sha256": "8e1a963ba698d2029b9af9319921fc9cc4f783cf9a3a6468eef797a1ebc35862"
+    },
+    {
+      "path": "Assets/Pages/page-0336.png",
+      "bytes": 506077,
+      "sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d"
+    },
+    {
+      "path": "Assets/Pages/page-0337.png",
+      "bytes": 934388,
+      "sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661"
+    },
+    {
+      "path": "Assets/Pages/page-0338.png",
+      "bytes": 628275,
+      "sha256": "093a75c1e2a49cb3b336810dfc851e8dbf8813b53c1e0e3d5ad7937a2b34618a"
+    },
+    {
+      "path": "Assets/Pages/page-0339.png",
+      "bytes": 694233,
+      "sha256": "5364df49c0f777639ba3ab7c313a72820fa096e81debb3374246903484ba5faf"
+    },
+    {
+      "path": "Assets/Pages/page-0340.png",
+      "bytes": 695721,
+      "sha256": "c1b85573e06c940d21a3ef359fb3808184167ba3830fbc8b962bd9b7bb530ba0"
+    },
+    {
+      "path": "Assets/Pages/page-0341.png",
+      "bytes": 874680,
+      "sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae"
+    },
+    {
+      "path": "Assets/Pages/page-0342.png",
+      "bytes": 600276,
+      "sha256": "00d16e5ada267b4cec44dedfc386c870081ca5053304d25bb19a9e0b893dca50"
+    },
+    {
+      "path": "Assets/Pages/page-0343.png",
+      "bytes": 747006,
+      "sha256": "4902cc58fb098ff160706c6d1c65a274d13bb9db78f7093cfaf7759079416c4f"
+    },
+    {
+      "path": "Assets/Pages/page-0344.png",
+      "bytes": 758262,
+      "sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86"
+    },
+    {
+      "path": "Assets/Pages/page-0345.png",
+      "bytes": 859985,
+      "sha256": "ccb7000cc9ca349a29da44e69b8bc66b6f97cf39788636d26f46d79b86b2a315"
+    },
+    {
+      "path": "Assets/Pages/page-0346.png",
+      "bytes": 551060,
+      "sha256": "def15d5b83e07a66491f3215651a7b8cb8c4ba7dd92c55a98a4f228058d38e96"
+    },
+    {
+      "path": "Assets/Pages/page-0347.png",
+      "bytes": 763863,
+      "sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444"
+    },
+    {
+      "path": "Assets/Pages/page-0348.png",
+      "bytes": 691618,
+      "sha256": "528a0f2004dd6a2489fc2644fbca2b7e65b35a7bc97b07af75b4aa4c331008cd"
+    },
+    {
+      "path": "Assets/Pages/page-0349.png",
+      "bytes": 836448,
+      "sha256": "9cb449c541c8c9d52febee12e6f0dc87c37064a76fd54fbf067dfa5a2a63f82f"
+    },
+    {
+      "path": "Assets/Pages/page-0350.png",
+      "bytes": 379361,
+      "sha256": "586059d8db2e0e07ddaf4932762742d915de554bc00b2f960670cb278c8ab0bc"
+    },
+    {
+      "path": "Assets/Reader/book.json",
+      "bytes": 322406,
+      "sha256": "94cf7019d27548e7dac61702b7e30030da80ab4f3acc04da20ee999f3cfced6b"
+    },
+    {
+      "path": "Assets/Redraw/图34-1_继承学习流程.delivery.json",
+      "bytes": 812,
+      "sha256": "c83d1b705aebb540fd3c05f75244b0ec6b6ef4bcda4545db20bef7c904219c39"
+    },
+    {
+      "path": "Assets/Redraw/图34-1_继承学习流程.html",
+      "bytes": 746136,
+      "sha256": "d147e1f087b1ed39d77090b717334453bf9e9f1c7db55b4e1a30aa40db2b6ed9"
+    },
+    {
+      "path": "Assets/Redraw/图34-1_继承学习流程.svg",
+      "bytes": 139716,
+      "sha256": "3d3bfbdb99a452578122a483417ade66ac14df864445a26d5ebe9a27d3ed5f09"
+    },
+    {
+      "path": "Assets/Redraw/图34-1_继承学习流程.workflow.json",
+      "bytes": 4067,
+      "sha256": "9a07561a69d951c10225ca013f952b8c1c97f363497133135464fc19776d76d0"
+    },
+    {
+      "path": "Excalidraw/全书目录.excalidraw.md",
+      "bytes": 44698,
+      "sha256": "0c78c2857275fef6c304f24fb56399e59879e6ce3323b93075db200b6a7b4178"
+    },
+    {
+      "path": "ThirdParty/Archify-LICENSE-MIT.txt",
+      "bytes": 1102,
+      "sha256": "b799ab081703e7821ae5096d2c1abdf14bbdc75e8ea1c4045998c36ed6db9706"
+    },
+    {
+      "path": "ThirdParty/Excalidraw/LICENSE-AGPL-3.0.txt",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "ThirdParty/Excalidraw/SOURCE.txt",
+      "bytes": 477,
+      "sha256": "d438b5a13621d92b648ab86375ed7c46e12c208f3f1f32f959f8d32795632c85"
+    },
+    {
+      "path": "ThirdParty/SOURCE.txt",
+      "bytes": 744,
+      "sha256": "a5f1a3751228dfb385c0e17bcaf09ee0d9ce4af465b7e7b342910073bd6fb03a"
+    },
+    {
+      "path": "正文/00 书名版权序言目录.md",
+      "bytes": 10784,
+      "sha256": "b19c66bfaf7477ef34ee0ed08e2daf2c4ecac1a614c6d8ef2d32849d6116ed8f"
+    },
+    {
+      "path": "正文/01 何以避害.md",
+      "bytes": 8265,
+      "sha256": "0da276153b4ba850d45213cdd2f1a5f6715c884950be9fb858c8d86c0af98724"
+    },
+    {
+      "path": "正文/02 类化应对.md",
+      "bytes": 18592,
+      "sha256": "712269beb0eccee6f4ec21c40da762b508d0064350ccd03def16931b6e6fe203"
+    },
+    {
+      "path": "正文/03 模型预测.md",
+      "bytes": 11351,
+      "sha256": "fb6f609b0030c0fefb3ca0f49dd567bff51bcf5141315c11f20b7b76e490e2aa"
+    },
+    {
+      "path": "正文/04 抽象层级.md",
+      "bytes": 11646,
+      "sha256": "9ea6e0c8ad171eb5c5965bac7ffc601723dfafb6441a85098737771789e0ade5"
+    },
+    {
+      "path": "正文/05 下上结构.md",
+      "bytes": 13666,
+      "sha256": "7ea58a186a55b0d382acc1f7a0224ce8926422c5a7a43396b29f15aa94d4b215"
+    },
+    {
+      "path": "正文/06 概念世界.md",
+      "bytes": 21265,
+      "sha256": "67578618d17932f6023c68a72590267c5819333a5334fb0afd4a1a0b570686cd"
+    },
+    {
+      "path": "正文/07 记忆编码.md",
+      "bytes": 19253,
+      "sha256": "5f87af4fe15f4ae165264e8e1d12f171d0f63a97a711afae6c94c7dab6427103"
+    },
+    {
+      "path": "正文/08 自主优劣.md",
+      "bytes": 18947,
+      "sha256": "80eb6e181d5d9829969580b2c5e0f3a39c33c11bcb8754f0a126d25898b2956a"
+    },
+    {
+      "path": "正文/09 类固有观.md",
+      "bytes": 24147,
+      "sha256": "03f2fc8b8fe20403084a1c9785a410c1710d0c2472c68a6586729abdf9bdf53d"
+    },
+    {
+      "path": "正文/10 创类依据.md",
+      "bytes": 15952,
+      "sha256": "aadd72ae8ecbfab3a65221109c5e1852e6ae106f9562b1ad71e0045a72e79712"
+    },
+    {
+      "path": "正文/11 理论不一.md",
+      "bytes": 7132,
+      "sha256": "192ba4a61eb62ff1e9212ce9efa1ccf17a0a3d2e8301d6dc812ce6deab36eedf"
+    },
+    {
+      "path": "正文/12 知识革新.md",
+      "bytes": 22987,
+      "sha256": "ab15ecb9e7b2b39f4c7dbfbd962ed68e1466ed631db4316128afce2c26cbdf32"
+    },
+    {
+      "path": "正文/13 概念代理.md",
+      "bytes": 10382,
+      "sha256": "864cfcb0222f945813f86dc0c659efec9495a5993390444c4e5bd000abfa9b79"
+    },
+    {
+      "path": "正文/14 能指所指.md",
+      "bytes": 14870,
+      "sha256": "9aba5cd436d7bf1a0945266ad701aa890fd118cc41f76215833a91cd9685adc2"
+    },
+    {
+      "path": "正文/15 语言世界.md",
+      "bytes": 14045,
+      "sha256": "217fe12a39b786d13e85cc37f739d3a461992058a094a2b17f829c8a90962eb0"
+    },
+    {
+      "path": "正文/16 脱离现实.md",
+      "bytes": 23617,
+      "sha256": "ea5ce8264bd5c99ba915e9a78876394bcc92a6fa1309d6e116c9287b0ca93108"
+    },
+    {
+      "path": "正文/17 信息推测.md",
+      "bytes": 24441,
+      "sha256": "b012d43a1a7f2facecadb5a11137948b347293db5567c5d6d0c08574530018d7"
+    },
+    {
+      "path": "正文/18 判别模型.md",
+      "bytes": 14108,
+      "sha256": "45b248e71669b58f98f93959b0e710b49dc2af352056e54d76d2f2681de601c7"
+    },
+    {
+      "path": "正文/19 联结模型.md",
+      "bytes": 22068,
+      "sha256": "bcc6a50099294cc629d12921ecd765911f67131e4929baf56103743311ded63a"
+    },
+    {
+      "path": "正文/20 坍缩原因.md",
+      "bytes": 22198,
+      "sha256": "5c2c575f9b88bdd9e01250a0422be4b84dc517b0ad7012657b5d6dc65a81bde2"
+    },
+    {
+      "path": "正文/21 学习记忆.md",
+      "bytes": 30188,
+      "sha256": "0187d36ae3fbf31f62ed968caacdab25621334961c53c68c4285298d3d1c8b58"
+    },
+    {
+      "path": "正文/22 四维框架.md",
+      "bytes": 9540,
+      "sha256": "f0993c4bcd5e5c16271ef14b40275b6713552a6e4ad81945cc90d56de6d258b7"
+    },
+    {
+      "path": "正文/23 创继视角.md",
+      "bytes": 19003,
+      "sha256": "4b22fe0945837a5ce5edb07c32266a3fc1373c1662d0a8f03c773570c3bf3926"
+    },
+    {
+      "path": "正文/24 不适教育.md",
+      "bytes": 11613,
+      "sha256": "961c9c3320f9500499c459a16ad45cd45496bec5152bf94bcc53ab1c66d50ab3"
+    },
+    {
+      "path": "正文/25 下上视角.md",
+      "bytes": 21496,
+      "sha256": "7cbac3666763fe2c977ffa3311149c659813236262915aeaac808ee2a1738d5c"
+    },
+    {
+      "path": "正文/26 下上材料.md",
+      "bytes": 20814,
+      "sha256": "d5385bc144c714c117ab634fd141ab45675b1ab04db88644c0e89fdb2ccfad27"
+    },
+    {
+      "path": "正文/27 下料用法.md",
+      "bytes": 12752,
+      "sha256": "bd15c8a9f1d5e93b26802eaf4d073f43caab396c331b211b9e2872bf10cf0c04"
+    },
+    {
+      "path": "正文/28 上料用法.md",
+      "bytes": 12140,
+      "sha256": "ed18f8d75cd462ffd3554a0540a2b212c1ec6eae16f4b6f45f8af7f81565f197"
+    },
+    {
+      "path": "正文/29 上料前提.md",
+      "bytes": 17755,
+      "sha256": "480b8b18704ca4ebfad0d42428092b7274fd2fbe2f6557d580e59a5f0acbcede"
+    },
+    {
+      "path": "正文/30 下上结合.md",
+      "bytes": 12120,
+      "sha256": "9c4086f804514cb0627cf85409a145cfcf9684ac788896dc11b23417c06ee7d8"
+    },
+    {
+      "path": "正文/31 验证环节.md",
+      "bytes": 11194,
+      "sha256": "97479c099e04c707b1a18d5d1671fea4fd43f14c3f17d119aad0c3cb694cbd65"
+    },
+    {
+      "path": "正文/32 判别材料.md",
+      "bytes": 35567,
+      "sha256": "5a62ddec9d169c5f6e52bbf4a6e19960cde2e81a3158332fce201bb704559306"
+    },
+    {
+      "path": "正文/33 联结材料.md",
+      "bytes": 36109,
+      "sha256": "99ac1cabf0d1b13ea405599e62cb9f8a4246d33706c97ed755120d6918225b8c"
+    },
+    {
+      "path": "正文/34 渐构靶图.md",
+      "bytes": 25320,
+      "sha256": "aa376489dd121354f0ab56930cf757a68367544f1ed21f6abee6055a95a974f9"
+    },
+    {
+      "path": "正文/第一部分 如何认识世界.md",
+      "bytes": 1859,
+      "sha256": "f3e69e57ab136b09dc099714d4adae7f37d5f49e90b70f950a098fb6069a7770"
+    },
+    {
+      "path": "正文/第二部分 如何量化学习.md",
+      "bytes": 1355,
+      "sha256": "4531bca94827845850530ad20486addc9f0b6ee07b0b40975846294a95ede3fb"
+    },
+    {
+      "path": "知识网络/01 类化与对象层.md",
+      "bytes": 4398,
+      "sha256": "8161b7b5a5535aa9258c8c6c4d3fca66a2c9706d2245411dcc6aad640c7666f8"
+    },
+    {
+      "path": "知识网络/02 编码与可修正理论.md",
+      "bytes": 4641,
+      "sha256": "becd165e82f5b874fcc157181582c2f309c245ef507a722e130483d808e797d4"
+    },
+    {
+      "path": "知识网络/03 语言代理与知识坍缩.md",
+      "bytes": 4143,
+      "sha256": "29cf762286e44fe694614120c37867d7e1d77dbd88253bbc2f39fd56e2b3f71f"
+    },
+    {
+      "path": "知识网络/04 推测模型.md",
+      "bytes": 4699,
+      "sha256": "7ea323b7a967fbf82fe4a9e46c2b19f3a7446e5e6733e8cf72effcb71e543c8d"
+    },
+    {
+      "path": "知识网络/05 学习目标与材料.md",
+      "bytes": 5042,
+      "sha256": "bf7fbf2486e497e99f9c6492ca7d683cb888741e37b38778172033e5d0d143ca"
+    },
+    {
+      "path": "知识网络/06 靶图循环与未见检验.md",
+      "bytes": 5886,
+      "sha256": "1b2c81f80166f75c460621644908fb6f4c209064e7ec4fab3fcd540e04476953"
+    },
+    {
+      "path": "知识网络/RAG证据诊断靶图.excalidraw.md",
+      "bytes": 23852,
+      "sha256": "608b0d8c7f3a6ca82d086e61a11226330b71eea5f98525d45ef8b8c57c0d600c"
+    },
+    {
+      "path": "知识网络/RAG证据诊断靶图.svg",
+      "bytes": 28775,
+      "sha256": "8b8d65654aa5022c46d835be74fb60d4621f11bc4d9d7da0d13ed9e9235655a2"
+    },
+    {
+      "path": "知识网络/全书关系总图.excalidraw.md",
+      "bytes": 19953,
+      "sha256": "e3376a17bad0b1044d9eb5c8df10d6e3e0be795313f07f7c43b9b0477a5e0296"
+    },
+    {
+      "path": "知识网络/全书关系总图.svg",
+      "bytes": 22973,
+      "sha256": "976b58326025f5aacd5bf53dd2ca658d4af25eb30e72adb4b2e6654c1351758a"
+    },
+    {
+      "path": "知识网络/模型靶图与诊断循环.excalidraw.md",
+      "bytes": 23452,
+      "sha256": "79e76f84ebdca3eb5fd2e7ecbf3195955960cc1719c3920fe823bcf631f0a7f5"
+    },
+    {
+      "path": "知识网络/模型靶图与诊断循环.svg",
+      "bytes": 28211,
+      "sha256": "af60fef972f9b04a0fc32da282e846df7a722ef7b3df340c01626a5614666990"
+    },
+    {
+      "path": "练习/CS设计与代理诊断.md",
+      "bytes": 5036,
+      "sha256": "0b0c10fca5e2c408a15280c04f5565175cb6b5c140b138609d90ec57be7d72a4"
+    },
+    {
+      "path": "练习/RAG证据诊断.md",
+      "bytes": 4886,
+      "sha256": "b4e03783e877cd6978ddeef153feed343cf741b18ff66cf7925f261ba5789e41"
+    },
+    {
+      "path": "练习/检验记录模板.md",
+      "bytes": 5648,
+      "sha256": "6395bc94f91d7e2c6d49014e4529232ee2d9edee9f37c9bd7190ba3fbe5a2011"
+    },
+    {
+      "path": "附录/原图与重绘对照.md",
+      "bytes": 2627,
+      "sha256": "76d18a3b5d46664bfe669b00266efebae456f3a69eb03932dc4d27371ce0d506"
+    },
+    {
+      "path": "附录/原页索引.md",
+      "bytes": 104399,
+      "sha256": "33afe842741cd5a10669b29b61b1a57dd2ef1d1134cad9ab0306438429084383"
+    },
+    {
+      "path": "附录/来源与校对说明.md",
+      "bytes": 5845,
+      "sha256": "16e86f9590789de1d5a954f201eb82fb7209c52a3208537042b6eb76a4ec7b31"
+    },
+    {
+      "path": "附录/校对记录.md",
+      "bytes": 12454,
+      "sha256": "76d0c82ecfd9d3a14ccf3a4ef45be72c3157d61b1bf6c739e77757df61cb5266"
+    },
+    {
+      "path": "附录/第一章带读.md",
+      "bytes": 15726,
+      "sha256": "2a7c7f40fcfa67bd96c7653b3dc0303e8436b17e8534dd92f1a44ccdcbee6893"
+    }
+  ]
+}
