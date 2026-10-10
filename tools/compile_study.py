@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Compose complete exact originals with traceable new paragraph interpretations."""
+from pathlib import Path
+import argparse,hashlib,json
+ROOT=Path(__file__).resolve().parents[1]
+SKILL=ROOT/'skills/read-xuexiguan'
+AUDIT=ROOT/'docs/acceptance/2026-10-10'
+FIELDS=['chapter_question','definitions_and_distinctions','argument_in_source_order','examples_and_analogies','figures_and_tables','conditions_and_limits','links_to_previous_and_next','author_editor_new_separation','unresolved_questions']
+def load(p):return json.loads(p.read_bytes().decode('utf8'))
+def save(p,s):
+ p.parent.mkdir(parents=True,exist_ok=True);temp=p.with_suffix(p.suffix+'.tmp');temp.write_bytes(s.encode('utf8'));temp.replace(p)
+def actual(e,u,segments,figures,sha):
+ scans={r['pdf_page'] for r in e.get('scan_checks',[]) if r.get('actually_viewed') is True}
+ return e['source_sha256']==sha and [r['segment_id'] for r in e['segment_checks']]==[s['id'] for s in segments] and all(r.get('explanation','').strip() and r.get('source_citations') for r in e['segment_checks']) and all(e['source_reconstruction'].get(k,'').strip() for k in FIELDS) and scans==set(range(u['pdf_start'],u['pdf_end']+1)) and len(e['visual_checks'])==len(figures) and all(r.get('actually_viewed') and r.get('observation','').strip() for r in e['visual_checks'])
+def compile(require_complete=False):
+ c=load(SKILL/'references/catalog.json');entries=[];pending=[];pages={};paragraphs=0;figures_count=0
+ for u in c['units']:
+  uid=u['id'];segments=[s for s in c['segments'] if s['unit_id']==uid];figures=[f for f in c['figures'] if f['unit_id']==uid];original=(SKILL/u['text_path']).read_bytes().decode('utf8');sha=hashlib.sha256(original.encode()).hexdigest();candidates=[]
+  for p in AUDIT.glob(f'shard-*/chapter-{uid}-evidence.json'):
+   e=load(p)
+   if actual(e,u,segments,figures,sha):candidates.append((p,e))
+  if not candidates:pending.append(uid);continue
+  if len(candidates)!=1:raise ValueError(f'Duplicate complete evidence for {uid}')
+  p,e=candidates[0];source_evidence_sha=hashlib.sha256(p.read_bytes()).hexdigest()
+  review=AUDIT/'reviews'/f'{uid}.json'
+  if review.exists():e['independent_review']=load(review)
+  graded=AUDIT/'graded-answers'/f'{uid}.json'
+  if graded.exists():e['held_out_validation']=load(graded)['cases']
+  corrections=AUDIT/'corrections'/f'{uid}.json'
+  if corrections.exists():
+   fixes=load(corrections)
+   for r in e['segment_checks']:
+    if r['segment_id'] in fixes.get('segments',{}):r.update(fixes['segments'][r['segment_id']])
+   e['source_reconstruction'].update(fixes.get('source_reconstruction',{}));e['correction_layer']=str(corrections.relative_to(ROOT))
+  chunks=[original[s['start_char']:s['end_char']] for s in segments]
+  if ''.join(chunks)!=original:raise ValueError('Source span gap: '+uid)
+  note=f'# {u["title"]}：完整原文与逐段带读\n\n来源：《学习观》，PDF {u["pdf_start"]}–{u["pdf_end"]}。以下原段文字及顺序完整保留；本轮解释明确标识，扫描优先，疑点不改原件。\n\n';data=[]
+  for s,r,chunk in zip(segments,e['segment_checks'],chunks):
+   loc=f'PDF {s["pdf_page"]}–{s["pdf_end"]}';note+=f'## {s["id"]} · {loc}\n\n【书籍原文 · 完整原段】\n\n'+chunk+'\n\n【本轮带读 · 新增解释】\n\n'+r['explanation']+'\n\n来源：'+', '.join(r['source_citations'])+'。\n\n'
+   data.append({'segment_id':s['id'],'original_text':chunk,'source_sha256':hashlib.sha256(chunk.encode()).hexdigest(),'explanation':r['explanation'],'source_citations':r['source_citations']})
+  note+='## 整章脉络、前后联系与限定\n\n'
+  for k in FIELDS:note+=f'### {k}\n\n【本轮重构】{e["source_reconstruction"][k]}\n\n'
+  note+='## 前阶段编者批注（完整保留）\n\n【前阶段编者原创 · 非作者原注】\n\n'+(SKILL/u['annotation_path']).read_bytes().decode('utf8')+'\n'
+  save(SKILL/f'references/study/{uid}.md',note);save(SKILL/f'references/study-data/{uid}.json',json.dumps({'schema':'exact-source-study/1','unit_id':uid,'original_unit_sha256':sha,'segments':data},ensure_ascii=False,indent=2)+'\n')
+  e['semantic_truth_certified']=False;e['source_reading_evidence_sha256']=source_evidence_sha;save(SKILL/f'references/study-evidence/{uid}.json',json.dumps(e,ensure_ascii=False,indent=2)+'\n')
+  entries.append({'unit_id':uid,'path':f'references/study/{uid}.md','data_path':f'references/study-data/{uid}.json','evidence_path':f'references/study-evidence/{uid}.json','segments':len(data),'scans':u['pdf_end']-u['pdf_start']+1,'figures':len(figures),'independent_review':e['independent_review']['result'],'held_out_cases':len(e['held_out_validation']),'semantic_truth_certified':False});paragraphs+=len(data);figures_count+=len(figures)
+  for page in c['pages']:
+   if page['unit_id']==uid:pages[str(page['pdf_page'])]={'text_read_sha256':page['text_sha256'],'scan_viewed_sha256':page['scan_sha256']}
+ report={'schema':'book-study-index/1','units':entries,'completed_units':len(entries),'pending_units':pending,'paragraphs_explained':paragraphs,'scan_pages_actually_viewed':len(pages),'original_figures_actually_viewed':figures_count,'semantic_truth_certified':False,'boundary':'Actual activity and source-based interpretation. Peer reviews and held-out tests are separate finite evidence, not certification of all possible author intent.'}
+ save(SKILL/'references/study-index.json',json.dumps(report,ensure_ascii=False,indent=2)+'\n');save(SKILL/'references/actual-reading-ledger.json',json.dumps({'schema':'xuexiguan-reading-ledger/1','pages':pages,'notes':['Merged only completed actual per-unit source reading and scan viewing evidence; not a mastery certificate.']},ensure_ascii=False,indent=2)+'\n')
+ if require_complete and (pending or paragraphs!=1055 or len(pages)!=350 or figures_count!=83):raise ValueError('Actual reading incomplete: '+str(pending))
+ return report
+if __name__=='__main__':
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--require-complete',action='store_true');a=p.parse_args();r=compile(a.require_complete);print(json.dumps({k:v for k,v in r.items() if k!='units'},ensure_ascii=False,indent=2))
