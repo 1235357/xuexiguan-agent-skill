@@ -32,6 +32,7 @@ def append_rows(filename, rows, schema):
 def finish(unit, explanations, reconstruction, scans, visuals, questions, keys, notes, extra_citations=None):
     fd, tmp = tempfile.mkstemp(prefix=f'chapter-{unit}-template.', suffix='.tmp', dir=OUT)
     os.close(fd)
+    Path(tmp).unlink()
     subprocess.run(['python', 'scripts/understanding.py', 'template', unit, '--output', tmp], cwd=SKILL, check=True, capture_output=True)
     evidence = json.loads(Path(tmp).read_text())
     Path(tmp).unlink()
@@ -105,6 +106,7 @@ def finish(unit, explanations, reconstruction, scans, visuals, questions, keys, 
     if ledger.exists():
         Path(tmp).write_bytes(ledger.read_bytes())
     else:
+        Path(tmp).unlink()
         subprocess.run(['python', 'scripts/reading_ledger.py', 'init', '--file', tmp], cwd=SKILL, check=True, capture_output=True)
     subprocess.run(['python', 'scripts/reading_ledger.py', 'mark', '--file', tmp, '--pages', f'{unit_meta["pdf_start"]}-{unit_meta["pdf_end"]}',
                     '--text-read', '--scan-viewed', '--note', f'本轮read_remaining_c已全文阅读单元{unit}全部作者原段及完整旧编者批注；每页已用view_image实际打开；具体观察见chapter-{unit}-evidence.json。'], cwd=SKILL, check=True, capture_output=True)
