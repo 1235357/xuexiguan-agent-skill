@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xuexiguan-agent-skill",
+  "version": "2.0.0",
+  "description": "完整保存《学习观》350页原文与扫描、83原图、原交付包、作者官网来源及独立标识的逐段带读；按来源证据阅读、应用和复核。",
+  "author": {
+    "name": "1235357",
+    "url": "https://github.com/1235357"
+  },
+  "homepage": "https://github.com/1235357/xuexiguan-agent-skill",
+  "repository": "https://github.com/1235357/xuexiguan-agent-skill",
+  "keywords": [
+    "agent-skills",
+    "education",
+    "source-preservation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "学习观完整原书与 Agent 带读",
+        "shortDescription": "完整原书、来源定位与逐段带读",
+        "longDescription": "完整保存《学习观》350页原文与扫描、83原图、原交付包、作者官网来源及独立标识的逐段带读；按来源证据阅读、应用和复核。",
+        "developerName": "1235357",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/1235357/xuexiguan-agent-skill",
+        "defaultPrompt": [
+          "Use $read-xuexiguan to read the complete source before applying its reasoning."
+        ]
+      }
+    }
+  }
+}

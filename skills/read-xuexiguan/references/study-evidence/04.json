@@ -1,0 +1,416 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "04",
+  "source_sha256": "a70243e8ac99b8e80b84cc2b2899f619b61f4e38cc347fdf8c34d6de15aae8b4",
+  "attempt_identity": "2026-10-10 / read_remaining_a / shard-7",
+  "source_reconstruction": {
+    "chapter_question": "03-s0025留下物质世界经验预测失效与它仍有用的矛盾。04-s0002—0007以“对象不同但同类可重复”及类对象化解释经验预测重新生效；0009—0020再解决概念可叠层以及抽象／具象参照不明；0024提出经验／模型预测换层混淆，交给05。",
+    "definitions_and_distinctions": "正文类对象化将概念视为对象记忆／回忆，抽象层变新具象层（0004、0006），概念群再抽象类化可加更高层（0011—0014）。对象强调目标，现象强调归类前状态（0008）。绝对层级以物质第一层，相对层级以当前最具象第一层（0016—0020）。提要0026的类对象化含继续类化措辞，与正文宽窄差保留待审。",
+    "argument_in_source_order": "0002—0008由同类重复引类对象化并加判模前提；0009—0014从概念群形成高层及金字塔；0015—0018指出绝对参照让具象失用、任意抽象幅度使楼层不可唯一；0019—0020改为当前相对排序；0021—0023讲语言高层入口及只背式子缺具体映射；0024问预测类型如何判，0025—0026回收。",
+    "examples_and_analogies": "正整数偶数／非偶数显示同类重复（0003、0007）；旅游商家先判国籍再回忆（0005）。水果例示先六类再水果／非水果，嵌文件夹示概念群再作对象（0010—0013）。嬴政不同状态与插女人、170cm女人层示绝对楼层困难（0015、0018）。人—动物—生物相对排序（0020）；嘉宾与背1+1示语言切入的映射缺口（0022—0023）。",
+    "figures_and_tables": "三原图实际逐张打开。4-1下粉正整数集经判模到上蓝偶数／非偶数，并将抽象层标新具象层；4-2三圆从粉原对象群到绿六类到蓝水果／非水果，负低层概念省略；4-3第一次箭头为类化，随后箭头为类对象化＋类化。无数据表，杏仁在4-2绿色内圆外、随核桃归非水果侧需与0012列举一起保留（0007、0010、0014）。",
+    "conditions_and_limits": "要从对象形成概念先须建判模（0006），抽象须针对不同对象群（0011）。同类数未交代抽取机制，不推广为任意抽数不可重复（0003）。高层切入中“没有外延”属于未学者视角（0021）；相对层级服务当前目标并不创造固定全局编号（0019）。水果类别内涵未提供，不悄悄用外部分类替原图。",
+    "links_to_previous_and_next": "实际已读01经验／物质定义，02共性、内涵外延和具象抽象层，03已见／未见两预测与渐构。04解释01与03范围区别，并把0024混淆交给05固定对象层与下上结构。下一章联系在本轮继续实际读后以05来源复核，当前只标章节转问。",
+    "author_editor_new_separation": "26原段为作者书内材料；全部7扫描3原图实际查看。完整annotations/04.md为前阶段编者，其幂等接口应用不是作者原例。抽取机制的边界、杏仁图文对照、提要宽窄问题及本轮盲题为新增带读；第四章作者右栏未取得，未假称官网已逐段复核。",
+    "unresolved_questions": "PDF32／0003“抽不到相同整数”未说明不放回，保留原例条件缺口。PDF34图4-2杏仁归非水果侧，PDF35／0012比较群中含杏仁，需区分“参与被分群”与“正类成员”，不可擅自认定为果内涵。PDF38／0026类对象化窄表述与正文0004宽表述待独立复核。独立复核、盲答pending。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "04-s0001",
+      "explanation": "【本轮带读】章名承接03末问：物质世界经验预测失效，为何仍列为来源？本章把比较范围从原始状态转向概念层，并解释层级的使用。",
+      "source_citations": [
+        "04-s0001"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "segment_id": "04-s0002",
+      "explanation": "【本轮带读】现象A与B即使原始状态不同，所属类别仍可相同，因此在概念所处的抽象层可重复遇到同一个代表。相同的是类化结果，不是宣称两件物质现象恢复完全同态。",
+      "source_citations": [
+        "04-s0002"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "segment_id": "04-s0003",
+      "explanation": "【本轮带读】以不同正整数为对象时，归偶数／非偶数的结果可反复出现，示范对象变而类别重复。原文“不断取数字，抽不到相同正整数”未交代是否不放回，不能扩成所有抽取过程都不重复；原集合记号含∞，本轮保留。",
+      "source_citations": [
+        "04-s0003"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "segment_id": "04-s0004",
+      "explanation": "【本轮带读】把概念本身当对象记忆、回忆，即可在抽象层经验预测；它带内涵及应对法。这里的对象化是改变当前处理位置，不是在物质世界新造一个实物，也不要求此刻一定继续类化。",
+      "source_citations": [
+        "04-s0004"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "segment_id": "04-s0005",
+      "explanation": "【本轮带读】旅游城市商家很难再遇同一个人，可先以判模把具体人分中国人／非中国人，再对象化中国人类，记其应对。例子仅示先归类再回忆；作者未给国籍判别条件或统一接待法，不可编造民族属性。",
+      "source_citations": [
+        "04-s0005"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        33
+      ]
+    },
+    {
+      "segment_id": "04-s0006",
+      "explanation": "【本轮带读】必要顺序是先渐构判模、把对象映射到概念形成抽象层，再将这层设新具象层。只记“偶数”或“中国人”名称并未完成通向各个对象的映射，不能把名称熟悉等同类对象化前提满足。",
+      "source_citations": [
+        "04-s0006"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        33
+      ]
+    },
+    {
+      "segment_id": "04-s0007",
+      "explanation": "【本轮带读】图4-1从无限正整数集，经判模到偶数／非偶数；类对象化使上层改作新具象层。换层不撤销此前判模，也不让陌生整数自动可判，只说明类对象可再被处理。",
+      "source_citations": [
+        "04-s0007"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        33
+      ]
+    },
+    {
+      "segment_id": "04-s0008",
+      "explanation": "【本轮带读】对象与现象都为当前对象层元素，前者强调认识目标，后者强调归类前原始状态。同一概念在另一次处理可成对象，不应把二词硬分物质／精神两种永恒实体。",
+      "source_citations": [
+        "04-s0008"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        33,
+        34
+      ]
+    },
+    {
+      "segment_id": "04-s0009",
+      "explanation": "【本轮带读】设问把可记忆概念推进到可再次类化概念群，准备构造更高层。需针对新具象层多个对象的属性操作，不能只沿熟悉名称向上跳。",
+      "source_citations": [
+        "04-s0009"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        34
+      ]
+    },
+    {
+      "segment_id": "04-s0010",
+      "explanation": "【本轮带读】图4-2先把不同原现象划为六种类别（负概念省略），再比较这些有内涵的概念形成水果／非水果，得到高层。中间绿圈实际将橘子、香蕉、杏子、柠檬与外侧核桃、杏仁区分；不以日常习惯替换图的类别安排。",
+      "source_citations": [
+        "04-s0010"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        34
+      ]
+    },
+    {
+      "segment_id": "04-s0011",
+      "explanation": "【本轮带读】概念群能继续类化，但抽象／类化在本书面向具象层的一群不同对象，非单个对象或单个概念；只有群体才谈共性与差异。已经对象化一个概念不等于凭它独自完成更高类化。",
+      "source_citations": [
+        "04-s0011"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        34,
+        35
+      ]
+    },
+    {
+      "segment_id": "04-s0012",
+      "explanation": "【本轮带读】反例是不能从单个香蕉概念连续“抽象”成水果、食物；须把多个概念比较后分水果／非水果，再把水果蔬菜肉类汽车等分食物／非食物。此段列香蕉苹果杏仁，而图4-2将杏仁在水果组外，材料身份保留、具体内涵未明，记待审而不暗改。",
+      "source_citations": [
+        "04-s0012"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        35
+      ]
+    },
+    {
+      "segment_id": "04-s0013",
+      "explanation": "【本轮带读】嵌套文件夹类比表示多个一级夹可以成为二级夹划分的对象，再上三级四级。它帮助看多次操作的层数，但不代替每层共有属性与判别规则，也不宣称目录物理存储就是脑内机制。",
+      "source_citations": [
+        "04-s0013"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        35
+      ]
+    },
+    {
+      "segment_id": "04-s0014",
+      "explanation": "【本轮带读】每次类化可在已有认知结构上再加层，形成概念金字塔；图4-3区分第一次类化与之后“类对象化＋类化”。若仅对象化但不再类化，不应凭空说新增更高分类层。",
+      "source_citations": [
+        "04-s0014"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        35
+      ]
+    },
+    {
+      "segment_id": "04-s0015",
+      "explanation": "【本轮带读】若以物质底层为绝对参照，动物、人、嬴政都抽象，嬴政可代表不同年龄状态；具象描述便几乎失去区别力。此段诊断参照选择困扰，不是否认具体人可作当前研究对象。",
+      "source_citations": [
+        "04-s0015"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        36
+      ]
+    },
+    {
+      "segment_id": "04-s0016",
+      "explanation": "【本轮带读】绝对层级固定物质世界第一层往上累计，导致几乎一切都叫抽象。作者提出这是隐含设定及缺陷，尚有下一段更关键的无法编号问题。",
+      "source_citations": [
+        "04-s0016"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        36
+      ]
+    },
+    {
+      "segment_id": "04-s0017",
+      "explanation": "【本轮带读】抽象一次忽略多少差异无固定步长，可多次小幅或一次大幅，因此不存在可在所有任务固定的绝对下一层与层数。困扰不仅是难调查，而是划分过程本身容许不同中间层。",
+      "source_citations": [
+        "04-s0017"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        36
+      ]
+    },
+    {
+      "segment_id": "04-s0018",
+      "explanation": "【本轮带读】在人与嬴政、孔子等之间，可插女人／非女人、170cm女人／非此类等划分，显示下一层不唯一。170cm单位与两面分法须保留；不以这些例子证明所有概念必为一条全序链。",
+      "source_citations": [
+        "04-s0018"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        36
+      ]
+    },
+    {
+      "segment_id": "04-s0019",
+      "explanation": "【本轮带读】相对层级仅排序当前涉及的概念关系，以相对最具象层为第一层，服务当前思考而非全局金字塔。改参照后一个概念可作具象对象，不能把相对第一层误称物质世界。",
+      "source_citations": [
+        "04-s0019"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        36,
+        37
+      ]
+    },
+    {
+      "segment_id": "04-s0020",
+      "explanation": "【本轮带读】当前只谈人、动物、生物，则为第一、二、三层；加入哺乳动物、有机体后重排。不是随意换数字，必须先梳理涉及概念的层级关系；是否真正有不同层也由当前定义而定。",
+      "source_citations": [
+        "04-s0020"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "segment_id": "04-s0021",
+      "explanation": "【本轮带读】另一入口是听别人高层概念名：未学A的人，对他来说A只是单一对象、没有已建外延，只能回忆应对。这个“没有外延”是学习者尚未建立概念映射的视角，不是声称成熟概念在原书定义中没有外延。",
+      "source_citations": [
+        "04-s0021"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "segment_id": "04-s0022",
+      "explanation": "【本轮带读】员工接到10嘉宾通知是直接从语言获分类，回忆嘉宾办法；在本例不需自己从10个体判为嘉宾。条件改变若员工要现场判断誰算嘉宾，就缺不能用回忆词名代替的判别任务。",
+      "source_citations": [
+        "04-s0022"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "segment_id": "04-s0023",
+      "explanation": "【本轮带读】孩子未渐构1的判模时只背1+1=2，能回忆符号答案却不能从一滴水、一头牛等现象上升到数量结构。高层符号背熟与建立具体映射分别检查，不把所有会答2的人都断为仅记忆。",
+      "source_citations": [
+        "04-s0023"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "segment_id": "04-s0024",
+      "explanation": "【本轮带读】章末不是宣布经验与模型同一，而提出换层会令二者混淆：预测浆果能否永生先归人，是模型；若把人当对象又像经验。下一章需固定目标层来判，避免为了改名而任意切换。",
+      "source_citations": [
+        "04-s0024"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        38
+      ]
+    },
+    {
+      "segment_id": "04-s0025",
+      "explanation": "【本轮带读】八步提要回收同类重复、对象化与判模前提、概念群再类化、绝对层级缺陷、相对层级和高层切入。第4条前提仍需与第8条未学概念从符号切入的特殊入口区分。",
+      "source_citations": [
+        "04-s0025"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        38
+      ]
+    },
+    {
+      "segment_id": "04-s0026",
+      "explanation": "【本轮带读】四项提要中类对象化写为把概念视为对象进行类化，较正文0004视为对象记忆／回忆更窄；不能只据提要否认正文对象化后的经验预测作用。概念金字塔须结合0014图中再类化动作，绝对／相对层级保留各自起点。",
+      "source_citations": [
+        "04-s0026"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        38
+      ]
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0033",
+      "actually_viewed": true,
+      "observation": "图4-1下粉框正整数群含1、2、3、9及点，向上判别模型指蓝框偶数非偶数两点；顶类对象化虚线指类，左循环箭头将抽象层改标新具象层，未再画更高类别。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0034",
+      "actually_viewed": true,
+      "observation": "图4-2左粉不同原对象分六群，中绿概念点为橘子香蕉核桃杏子杏仁柠檬，绿内圆含橘子香蕉杏子柠檬、外为核桃杏仁；虚线将两组汇到右蓝水果／非水果。顶两个条的重叠标中层既抽象层又新具象层；低层负类省略不能据图认为只六概念。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0035",
+      "actually_viewed": true,
+      "observation": "图4-3自下粉具象层，类化箭头到绿抽象层，再用“类对象化＋类化”上升蓝高抽象层与紫更高抽象层，顶省略点。强调再次类化需要对象化，单纯换处理视角不自己产生新层。",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "04-Q1",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "04-Q2",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "04-Q3",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "尚待另一复核者实际对照原文、图与逐段解释；未虚填复核活动。",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 32,
+      "book_page": 26,
+      "actually_viewed": true,
+      "observation": "章题与同类可能蓝栏；粉栏正整数集合原印带∞，下方类对象化正文明确是把概念作为对象记忆回忆，而非此时必须再分类。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 33,
+      "book_page": 27,
+      "actually_viewed": true,
+      "observation": "商家国籍例后蓝栏先判后化；图4-1下粉整数群、上蓝偶数非偶数，中间向上判模，左环箭头抽象层改新具象层；对象现象定义续页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 34,
+      "book_page": 28,
+      "actually_viewed": true,
+      "observation": "页首两项对象／现象侧重点；图4-2粉→绿→蓝三群，杏仁核桃在绿内圆外，橘子香蕉杏子柠檬在内；正文明确负概念省略，高层类化跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 35,
+      "book_page": 29,
+      "actually_viewed": true,
+      "observation": "页首先续单个对象不可抽象；水果来源列香蕉苹果杏仁作比较群；棕栏嵌文件夹；图4-3具象→抽象第一次类化，其后是类对象化＋类化。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 36,
+      "book_page": 30,
+      "actually_viewed": true,
+      "observation": "灰栏两可困扰中嬴政代表不同年龄；蓝栏绝对层级与无法贯彻，粉栏溯人保留170cm；相对层级定义在页末仅首句、续37页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 37,
+      "book_page": 31,
+      "actually_viewed": true,
+      "observation": "页首完整相对层级范围；人动物依1／2／3排序，高层切入“没有外延”是没学者视角，嘉宾10位与背式子两个粉栏说明从符号入口。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 38,
+      "book_page": 32,
+      "actually_viewed": true,
+      "observation": "混淆经模设问预测浆果永生；八条主干与四概念提要齐全；类对象化提要确为“视为对象进行类化”，较32页正文记忆回忆表述更窄，须保留差异。",
+      "uncertainties": []
+    }
+  ],
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "annotation_read": {
+    "source": "references/annotations/04.md",
+    "actually_read_complete": true,
+    "identity": "前阶段编者原创解说，非作者右栏"
+  },
+  "source_reading_evidence_sha256": "195d739fb8e99ef11ceef89feca8ded1449a6a426883cd0bfc5290fa35ae4a12"
+}

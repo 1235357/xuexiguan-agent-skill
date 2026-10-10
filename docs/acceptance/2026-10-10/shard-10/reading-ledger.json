@@ -64,12 +64,36 @@
     "216": {
       "text_read_sha256": "a27cf4e9cc9856b970fd317b27f7e07dd14e598953b5b256ec759ff4d8f0424a",
       "scan_viewed_sha256": "c2acf537f9ecd8dbe2b635b6e9ea1990442e03e70c3f4901ade2a0f4dd4a1866"
+    },
+    "217": {
+      "text_read_sha256": "a19892fe20425e9f8572281c0888fce6b82dd1c40854cc21ac5ad17db18712aa",
+      "scan_viewed_sha256": "ae8228844e54a771c985f3cacf7c319bf30c21e6f38de9615806824f0582db82"
+    },
+    "218": {
+      "text_read_sha256": "cc7c1c40c54a37c15a3f04475b143e15623a110a877f7e308b5db8218b282b37",
+      "scan_viewed_sha256": "5bc80c6cdbdaec77a4e4ad74c7280b3c60f531ff00ad01d1e4a40e23ac981352"
+    },
+    "219": {
+      "text_read_sha256": "9b87e82b1cc8e8a624fa5a24a2d324826c6c212509080e6ab7219eba6c0741a9",
+      "scan_viewed_sha256": "f931faaf61239eaad240c34dbb0a25912728a64281d91d4291eec10636665b0a"
+    },
+    "220": {
+      "text_read_sha256": "df60fee220b3ed566e6c1cea37525bc77c08863001aa2edf4283be88bc5776e6",
+      "scan_viewed_sha256": "a1ef5f0adc4af20a471d12a51a236b891fcd942cdc90d621bd693ee4e5adbcaf"
+    },
+    "221": {
+      "text_read_sha256": "7ff4667502d58750185f2b5e86a3203030affe23ac895b297cb74db799582bd7",
+      "scan_viewed_sha256": "c26a6bcb2fc70cf12e4c8c95f93d4816545a5b6c5bbe3d7d5eae2e79b180a374"
     }
   },
   "notes": [
     {
       "pages": "201-216",
       "note": "21：本轮全部原段全文读取；每页使用 view_image original 实际打开。完整旧编者批注已读；图像观察与疑点见本章 evidence。"
+    },
+    {
+      "pages": "217-221",
+      "note": "22：本轮全部原段全文读取；每页使用 view_image original 实际打开。完整旧编者批注已读；图像观察与疑点见本章 evidence。"
     }
   ]
 }

@@ -67,3 +67,8 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 理解验收要实际逐段解释、整章重构、核对图表、独立复核与未见验证。证据模板的字段齐全只表示结构齐全；不自动证明解释正确或掌握。详见 [understanding-protocol.md](skills/read-xuexiguan/references/understanding-protocol.md)。
 
 此仓库包含用户提供的整部书籍和原交付资料，设为私有。原书和第三方代码的作者与许可身份保留；新增组织不改变其权属。凭证不在仓库中。
+
+
+## 2.0.0：Skill／插件发布与完整安装
+
+原有内容完整保留。本次新增[安装和平台兼容说明](docs/INSTALLATION.md)、[正式发布附件](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0)、标准Skill ZIP、Agent Plugins／Claude插件清单、社区npx与离线字节校验安装器。发布层版本与旧正文里的历史版本号分别记录。

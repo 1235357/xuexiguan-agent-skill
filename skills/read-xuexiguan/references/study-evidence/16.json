@@ -1,0 +1,552 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "16",
+  "source_sha256": "131711e4e0bd7154d08b37e6121589b649b941d5a28a170b7abf4bfd609f4bf5",
+  "attempt_identity": "read_remaining_c / shard-9 / 2026-10-10",
+  "source_reconstruction": {
+    "chapter_question": "第15章把符号视为代理后，本章问：语言怎样成为可处理现实的模型材料，哪些环节会断开？16-s0002–0003先给正常流程，0004与0032分两轮查错，0041转向系统描述。",
+    "definitions_and_distinctions": "记言代学分只记名称与只记描述（0005、0006、0013）；言存义空与义存言空分别缺所指、缺指代物（0020、0025）；知识坍缩分下层丢失、上层丢失、下上错配（0033–0038）。语义理解、建模、命名不同；语言本身为目标时背诵合法（0018）。",
+    "argument_in_source_order": "正常四步及熵增演示（0002–0003）→名称误区、鸟名与人名类比、空名策略及不作评判（0005–0012）→描述误区、换定律表述与地理问法、背诵例外（0013–0019）→言存义空与LLM接续（0020–0023）→记住消歧、义存言空、交流及内隐限制（0024–0029）→期望与逃避（0030–0031）→三种结构坍缩（0032–0039）→总结与量化过渡（0040–0043）。",
+    "examples_and_analogies": "食材到菜肴（0002）只是材料到模型类比；墨滴与铁球（0003）演示流程且不足充分泛化；鸟名、人名（0008–0009）拆名与所指；定律换表述、地理换问法（0016–0017）检验句形依赖，作者保留地理细节瑕疵；费曼后记（0027）说明交流障碍；技能与红色类比（0029）限制语言表达；红蓝段（0035、0037）分两层缺失；系统混乱（0039）揭示所指错配。",
+    "figures_and_tables": "12张扫描及2张原图均已实际打开。图16-1（PDF146、16-s0020）左物质群水平归类到右下符号，右上意义端为空；图16-2（PDF147、0025）归类到右上含义，右下语言端为空。右圆水平分意义、语言，竖虚线示对应；不是脑区图。本章无表格。",
+    "conditions_and_limits": "命名可选、泛化不足补料（0002–0003）；不作价值判断（0012）；语言本身为目标可背诵（0018）；临时处理和长时保留不同（0024）；忘言不必忘知以建模成功为前提（0025）；内隐表达限制（0028–0029）；上层丢失可经验预测（0036、0040）。LLM、物理例均以作者论述身份保存，本轮没有独立科学核验。",
+    "links_to_previous_and_next": "已实际补读15-s0023的语言及三个世界、05-s0013和05-s0031的下上结构、对象层共象层，分别支持16-s0002及0033。16-s0041将诊断需求交给第二部分和第17章输入输出描述；下一步继续全文读17，不以字面索引认证联系。",
+    "author_editor_new_separation": "作者层为PDF141–152全文、扫描、图16-1/16-2。完整references/annotations/16.md属于前阶段编者，其时间复杂度新例独立归编者。逐段释义、检验建议和盲题为本轮派生内容。本轮未取得本章作者官网右栏，未把旧编者批注称作者解说。",
+    "unresolved_questions": "16-s0021的LLM概括、0003及0026熵趋势表述未作独立技术或物理核验；0017作者自承地理故事瑕疵；0033列错配为坍缩需按连接错误解释。扫描未见明确需改转写的字形差异，但不构成无漏字保证。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "16-s0001",
+      "explanation": "【本轮带读】章题把前章语言代理框架转为实际学习诊断：通过语言获得材料后，为何仍可能与现实断开？它是本章问题入口，不是在断言一切读书都会脱离现实。",
+      "source_citations": [
+        "16-s0001"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0002",
+      "explanation": "【本轮带读】正常流程分理解语义、组织材料、渐构模型、可选的建立指代。前者只是拿到食材，整理要分概念与概念关系、实例与归纳，建模要同时联起对象到概念的判别及概念间映射的联结。泛化不够要补料重做；命名只在交流或外存需要时追加。",
+      "source_citations": [
+        "16-s0002",
+        "15-s0023",
+        "05-s0013"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0003",
+      "explanation": "【本轮带读】墨滴扩散和铁球散热供两个下层事件，孤立系统的熵趋势供上层归纳。孤立系统、熵、混乱等新词不能用日常词义填入，要先建所指再命名；例子分别演示是否孤立系统的判别与系统到熵趋势的联结。作者明确这些材料还不足以充分泛化。",
+      "source_citations": [
+        "16-s0003"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0004",
+      "explanation": "【本轮带读】过渡问句从正常四步转向可能的差错；下一段先查学习对象是否被语言材料取代。这里没有独立定义。",
+      "source_citations": [
+        "16-s0004"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0005",
+      "explanation": "【本轮带读】语言是渐构可泛化模型的中介；误把语言材料记忆当知识学习即记言代学。名称和描述可分别或一起被记；不能因有记忆动作就判断有误区，要查目标及模型是否形成。",
+      "source_citations": [
+        "16-s0005"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0006",
+      "explanation": "【本轮带读】只记名称包括概念名、概念间通用关系的知识名，关键条件是没有渐构所对应概念与关系。既有模型又能记名不在此列。",
+      "source_citations": [
+        "16-s0006"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0007",
+      "explanation": "【本轮带读】熵与熵增定律分别是概念名称与知识名称；仅会认这些符号、所指未建，才是只记熵名。本例不是证明不能学习热力学术语。",
+      "source_citations": [
+        "16-s0007"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0008",
+      "explanation": "【本轮带读】邻家小孩以报鸟名评价知识，费曼父亲把多国语名与鸟的特点分开，支持名称不足以代替认识。故事没有提供完整鸟类判别特征，也不能由不会报名倒推完全不认识鸟。",
+      "source_citations": [
+        "16-s0008"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0009",
+      "explanation": "【本轮带读】人名对照概念或知识的名称，认识这个人对照有对应所指。类比强调命名与认识的可分离性，不能把任何知识都视为一个具体人；末句跨PDF143–144。",
+      "source_citations": [
+        "16-s0009"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0010",
+      "explanation": "【本轮带读】只记名称跳过前三步而省力，在时间或能力不足却希望别人相信自己掌握时，可应付某种检验。面试谈判是应用场景，并非所有这些活动或专业术语都代表造假。",
+      "source_citations": [
+        "16-s0010"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0011",
+      "explanation": "【本轮带读】谈合作堆专业名称以显得权威，是前段机制的具体例。听见术语只能提供表达证据；本轮建议另用具体新任务检验模型能力，不能把建议写成作者原话。",
+      "source_citations": [
+        "16-s0011"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0012",
+      "explanation": "【本轮带读】作者明确只描述现象而不作价值评判；名称描述记忆既可误区也有应用场景，要区分有意行为与无意误判。全章不能简化成反背诵或道德批评。",
+      "source_citations": [
+        "16-s0012"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0013",
+      "explanation": "【本轮带读】只记描述的保存对象是定义、定律表述、公式等语言，功夫更多却仍未建相应模型。死记硬背与机械记忆在此指这类行为，不能泛指所有重复练习。",
+      "source_citations": [
+        "16-s0013"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0014",
+      "explanation": "【本轮带读】能复现孤立系统熵自发增大原句，仍可能只记表述；从短名到长句增加信息，不会自动把保存语言转成建模。",
+      "source_citations": [
+        "16-s0014"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0015",
+      "explanation": "【本轮带读】同一知识可有不同描述，同一概念可有不同定义；只记句形者换表达往往不认，可能误判其他定义。往往与可能是原有限定，不能反推每个不能改写者必定没学会。",
+      "source_citations": [
+        "16-s0015"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0016",
+      "explanation": "【本轮带读】书中熵增表述与克劳修斯表述词句不同、指向同一定律；只记其中一句者可能判另一句为错。必须保留不产生其他影响这一条件，不能省成低温到高温传热绝不可能。",
+      "source_citations": [
+        "16-s0016"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0017",
+      "explanation": "【本轮带读】100米洞底问法无人应答，课本地球内部状态问法超过半数答出，展示换情境可能暴露只记句形。作者已承认案例细节瑕疵；不能据故事建立精确地下温度规律。",
+      "source_citations": [
+        "16-s0017"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0018",
+      "explanation": "【本轮带读】若任务对象是语言材料本身，如逐字背诵考试，记忆材料符合目标。复现原文与理解所指须分别评价；背诵不是自动误区，背出原文也不是意义模型的充分证据。",
+      "source_citations": [
+        "16-s0018"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0019",
+      "explanation": "【本轮带读】孩童背经典例中成人明确只要求原文复现，知道儿童不理解很多。它支持有意的材料记忆场景，不是全部儿童教学的一般规定。",
+      "source_citations": [
+        "16-s0019"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0020",
+      "explanation": "【本轮带读】言存义空指新符号已建、所对应的概念知识未在意义世界建成。图16-1保留下半符号而将上半意义端标空缺；空缺针对该所指，不是整个大脑完全没有含义。",
+      "source_citations": [
+        "16-s0020"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0021",
+      "explanation": "【本轮带读】作者把LLM描述为仅有语言世界、用前文推测概率最大的下一字来回答，并区分符号搭配与概念关系。本轮忠实记录作者框架，不以诗句例子独立认证所有当前模型无意义世界或全部能力只是背诵。",
+      "source_citations": [
+        "16-s0021"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0022",
+      "explanation": "【本轮带读】白日依山尽续句不断追加黄、河等，输出成为下一步前文，最终得到黄河入海流。例子示范接续过程；所附视频是资料入口，本轮没有访问视频，不能记作已核验技术证据。",
+      "source_citations": [
+        "16-s0022"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0023",
+      "explanation": "【本轮带读】作者承认人脑某种程度上也可单字接龙，但视为辅助手段，并称其无法掌握整个人类互联网搭配。保留某种程度，且不把这段概括当独立的神经机制证实。",
+      "source_citations": [
+        "16-s0023"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0024",
+      "explanation": "【本轮带读】记住既可能指学后长时保留，也可能指临时加载几秒，原问题因此歧义。改问忘材料是否忘知识，把永久背住原句的要求与短暂处理材料的过程分开。",
+      "source_citations": [
+        "16-s0024"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0025",
+      "explanation": "【本轮带读】按本书语言定义，已成功建模者可忘名称或原描述而保留知识；名称遗忘有交流不便。可在意义世界改用其他概念关系表达，但用词不同仍须含义一致。图16-2在下半语言标空缺，保留上半含义。",
+      "source_citations": [
+        "16-s0025"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0026",
+      "explanation": "【本轮带读】忘熵增原句仍能预测事件，与未背开水句的孩子能避烫对应；空间粒子分散改写演示用其他表达传递知识。没名称不能直接用第二定律名号。改写的物理完整性仍待独立核验，不能当完整教材。",
+      "source_citations": [
+        "16-s0026"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0027",
+      "explanation": "【本轮带读】费曼不识Fitch-Cronin名号，听内容后认出，显示名称缺失可造成交流困难而不必知识缺失。一次认出对话不是完整掌握实验的证据。",
+      "source_citations": [
+        "16-s0027"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0028",
+      "explanation": "【本轮带读】对内隐知识学习，作者限制语言为好坏的反馈信号，不能精准描述知识本身。不能扩成任何知识都不能从语言学，反馈给出也不等于动作模型已经形成。",
+      "source_citations": [
+        "16-s0028"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0029",
+      "explanation": "【本轮带读】游泳、骑车等主要依靠现实交互，语言提示改进；向从未见红色者描述红色类比仅描述不足。各领域仍有可言述部分，本段没有展开分解，不能否定一切语言帮助。",
+      "source_citations": [
+        "16-s0029"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0030",
+      "explanation": "【本轮带读】混淆描述与知识会把忘文字误判成没学到，造成焦虑与错误决策。本段材料要用而非要记的语境是渐构知识任务，不适用于明确要求保存原文的目标。",
+      "source_citations": [
+        "16-s0030"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0031",
+      "explanation": "【本轮带读】学生尝试背书法仍遗忘，怀疑天赋而逃避看书，是错误期望导致决策的过程例。它没有证明所有遗忘都无损知识；本轮建议分别测材料复现与模型运用。",
+      "source_citations": [
+        "16-s0031"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0032",
+      "explanation": "【本轮带读】即使不把语言记忆当学习，实际使用材料也未必成功建模；转折把问题从只记符号移向意义层的结构缺损。",
+      "source_citations": [
+        "16-s0032"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0033",
+      "explanation": "【本轮带读】知识下层为具体现象，上层为抽象规律；应用先判别对象到概念，再联结概念间关系。作者把下层丢失、上层丢失与下上错配都称坍缩，第三种是连接错误，不能硬解释为字面少一层。",
+      "source_citations": [
+        "16-s0033",
+        "05-s0031"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0034",
+      "explanation": "【本轮带读】下层丢失被作者限定在语言材料学习：符号能直接跳上层，而现实交互先给下层。上层概念被当作具体经验成为谈话考试中的悬空经验。不能据现实交互不发生此类丢失推出实际交互必然正确建模。",
+      "source_citations": [
+        "16-s0034"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0035",
+      "explanation": "【本轮带读】本书红段供下层叙述、蓝段供上层描述，忽略实例单独理解定义会把抽象概念当悬空对象，无法接上现实。颜色是材料角色提示；关键仍是实例与概念的正确连接。",
+      "source_citations": [
+        "16-s0035"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0036",
+      "explanation": "【本轮带读】上层丢失指只理解下层叙述未搭共象层，模型降为经验。相同已见情况仍可处理，因而不同于下层丢失；新情况没有通用关系可泛化。",
+      "source_citations": [
+        "16-s0036"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0037",
+      "explanation": "【本轮带读】只读红故事不结合蓝关系，可解决一模一样情况但换情境无从处理。不是红材料无用，而是未从实例渐构共有结构，可用改变情况检验此缺环。",
+      "source_citations": [
+        "16-s0037"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0038",
+      "explanation": "【本轮带读】下上错配是把下层对象判入错误上层概念，应用时因而推理谬误。两层都有仍可能错；问题在判别连接，不能以多背名词修复。",
+      "source_citations": [
+        "16-s0038"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0039",
+      "explanation": "【本轮带读】混乱在例中是微观粒子分散程度，不是日常无条理；心情糟、生活不顺、职场受挫若被判为熵增，就让错误对象进入规律。作者建议分散词更合适，本轮保留原词与其物理范围。",
+      "source_citations": [
+        "16-s0039"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0040",
+      "explanation": "【本轮带读】汇总五种误区，但保留上层丢失仍能经验预测旧现实情况的差别。其他几种完全脱离的概括须对本次应学知识的任务理解，不能扩大为一个人没有任何现实能力。",
+      "source_citations": [
+        "16-s0040"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0041",
+      "explanation": "【本轮带读】三大世界让学习问题能描述，才可据此设计方法；医生须知生理的类比解释第一部分篇幅，并送入更系统的第二部分。类比不证明教育与医疗全部同构。",
+      "source_citations": [
+        "16-s0041"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0042",
+      "explanation": "【本轮带读】11项提要按四步、语言误区、背诵目标例外、忘言不必忘知、内隐限制、双层坍缩回想论证。第5、6项防止反背诵和反遗忘误读，提要不能代替前文所有条件例子。",
+      "source_citations": [
+        "16-s0042"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "16-s0043",
+      "explanation": "【本轮带读】9个术语将语言层缺义与双层结构问题分别列出；言存义空与义存言空不互换，坍缩包括错配。提要供定位，实际诊断仍需各定义与过程证据。",
+      "source_citations": [
+        "16-s0043"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0146",
+      "actually_viewed": true,
+      "observation": "图16-1与PDF146均实际打开：左紫圆物质世界有蓝小圈包数点，小圈水平蓝虚线归类到右圆下半的指代物符号点；右圆上半意义世界写空缺，竖虚线仍向上示意对应。空缺指未渐构相应含义，不是符号消失或物质群消失。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0147",
+      "actually_viewed": true,
+      "observation": "图16-2与PDF147均实际打开：左紫圆小群用斜向紫虚线归类到右圆上半含义点，水平线划分意义、语言，下半写空缺，竖虚线向已有含义。与图16-1相反，知识含义已有而名称缺失；图无时间轴或定量脑区。",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "16-Q1",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "16-Q2",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "16-Q3",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待另一分片独立对照作者原段、扫描和原图；未执行",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 141,
+      "print_page": 135,
+      "actually_viewed": true,
+      "observation": "章题下蓝色用言来学完整列四步，建立指代括注可选，末段限定交流或外存才加第四步；无图脚注。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 142,
+      "print_page": 136,
+      "actually_viewed": true,
+      "observation": "红色熵增材料含紫底长引文的墨滴、铁球两事件；四步后保留材料还不够。灰色哪些误区接蓝色记言代学，后者跨到143。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 143,
+      "print_page": 137,
+      "actually_viewed": true,
+      "observation": "续记言代学后蓝色只记名称、红色只记熵名及那鸟叫啥，英文brown-throated thrush保留；棕色不认识人末句跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 144,
+      "print_page": 138,
+      "actually_viewed": true,
+      "observation": "首行完成不认识人；空名掩实、只记描述、照本宣科为蓝，堆砌术语、记表述、别人错了为红；灰色不做评判独立。别人错了在不字处跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 145,
+      "print_page": 139,
+      "actually_viewed": true,
+      "observation": "页首续不可能把热量从低温物体传递到高温物体而不产生其他影响。威廉地理框写100米并在框后保留细节瑕疵；背经位于语料背诵与言存义空之间。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 146,
+      "print_page": 140,
+      "actually_viewed": true,
+      "observation": "图16-1右上意义写空缺，右下指代物保留；其下LLM蓝段、接龙红段、单字接龙灰段。必记言吗问句在页底，后文跨到147。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 147,
+      "print_page": 141,
+      "actually_viewed": true,
+      "observation": "首部区分长时、瞬时记住。图16-2右下语言写空缺，左群归类连右上含义；转换热二红例页底继续到148。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 148,
+      "print_page": 142,
+      "actually_viewed": true,
+      "observation": "页首完成转换热二改写和忘名称限制；费曼后记框保留Fitch-Cronin名号。语言失效、游泳绘画相邻，期望偏颇最后意识到一词跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 149,
+      "print_page": 143,
+      "actually_viewed": true,
+      "observation": "续期望偏颇后红色不如不看、灰色还有吗、蓝色知识坍缩及三类列举；下层丢失明确只在语言学习发生，干货二字跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 150,
+      "print_page": 144,
+      "actually_viewed": true,
+      "observation": "续干货；本书丢下与丢上红例分别夹两种蓝定义；下上错配为蓝，系统混乱引文在底部，词义解释跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 151,
+      "print_page": 145,
+      "actually_viewed": true,
+      "observation": "续混乱的微观粒子分散定义；现实脱离三列点保留上层丢失仍能经验预测的差别。量化描述以医生类比结束，并预告系统描述。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 152,
+      "print_page": 146,
+      "actually_viewed": true,
+      "observation": "主干提要11项、概念提要9项均完整；第5项保留记忆原文目标例外，第6项不会必然忘知识；无图表脚注。",
+      "uncertainties": []
+    }
+  ],
+  "annotation_read": {
+    "content_layer": "前阶段编者批注",
+    "path": "references/annotations/16.md",
+    "complete_text_actually_read": true,
+    "status": "read_not_author_right_column"
+  },
+  "semantic_truth_certified": false,
+  "unread_original_segments": [],
+  "unviewed_scan_pages": [],
+  "unviewed_original_figures": [],
+  "source_reading_evidence_sha256": "8e4773886be3a57e486cade23d221b527590f0a8f4d06cb3ef35b55434994f92"
+}
