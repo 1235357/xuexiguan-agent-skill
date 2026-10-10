@@ -39,6 +39,10 @@ def fetch(endpoint,token):
         try:
             with urlopen(request,timeout=45) as response:
                 return json.load(response)
+        except HTTPError as exc:
+            if exc.code not in (429,500,502,503,504):
+                raise
+            last = exc
         except (IncompleteRead, URLError, TimeoutError) as exc:
             last = exc
     raise ValueError("GitHub response incomplete after three read attempts") from last
