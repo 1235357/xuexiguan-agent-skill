@@ -47,7 +47,7 @@ def acceptance_gate(skill: Path) -> dict:
     rows = {row["unit_id"]: row for row in index["units"]}
     if set(rows) != {unit["id"] for unit in catalog["units"]}:
         errors.append("Study units do not match the complete original catalogue")
-    cases = 0
+    recorded_attempts = nonaccepted_attempts = 0
     for unit in catalog["units"]:
         uid = unit["id"]
         row = rows.get(uid)
@@ -62,21 +62,35 @@ def acceptance_gate(skill: Path) -> dict:
                 review.get("missing_or_distorted_content")):
             errors.append(uid + ": actual independent source review is incomplete")
         validations = evidence.get("held_out_validation", [])
-        if uid.isdigit() and len(validations) < 2:
-            errors.append(uid + ": fewer than two held-out applications")
+        # The comprehensive checker verifies and deduplicates exact frozen answer
+        # provenance. A failed first attempt remains in the audit trail; it must
+        # not block later, genuinely fresh accepted applications or be deleted.
+        accepted_identities = set()
         for case in validations:
+            recorded_attempts += 1
             if (case.get("unseen_before_answer") is not True or
                     not case.get("answer_before_feedback") or
                     not case.get("source_citations") or
                     case.get("review_result") != "supported"):
-                errors.append(uid + ": unsupported or incomplete held-out case")
-        cases += len(validations)
+                nonaccepted_attempts += 1
+                continue
+            response = case.get("answer_response", {})
+            identity = (response.get("source_question_id") or
+                        case.get("source_question_id") or response.get("id") or
+                        case.get("id"))
+            if identity:
+                accepted_identities.add(identity)
+        if len(accepted_identities) < 2:
+            errors.append(uid + ": fewer than two distinct accepted held-out applications")
         if evidence.get("semantic_truth_certified") is not False:
             errors.append(uid + ": finite review must not claim universal semantic certification")
     if errors:
         raise ValueError("Cloud publication gate is not satisfied:\n" + "\n".join(errors))
     return {**expected, "independently_reviewed_units": 37,
-            "held_out_cases": cases, "semantic_truth_certified": False,
+            "held_out_cases": complete_report["accepted_unseen_cases"],
+            "recorded_case_attempts": recorded_attempts,
+            "retained_nonaccepted_attempts": nonaccepted_attempts,
+            "semantic_truth_certified": False,
             "full_source_and_saved_answer_acceptance": complete_report,
             "boundary": "Recorded actual reading, independent review and finite applications; no guarantee of every possible interpretation of author intent."}
 

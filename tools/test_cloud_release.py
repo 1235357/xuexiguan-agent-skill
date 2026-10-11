@@ -79,6 +79,51 @@ class CloudReleaseTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "saved-answer provenance gate failed"):
                 acceptance_gate(Path('/fixture/skills/read-fixture'))
 
+    def test_failed_attempt_is_preserved_and_duplicate_question_is_not_new_evidence(self):
+        with tempfile.TemporaryDirectory() as temp:
+            skill = Path(temp) / "skills/read-fixture"
+            (skill / "references/study-evidence").mkdir(parents=True)
+            units = ["front", "part-1", "part-2"] + [f"{i:02}" for i in range(1, 35)]
+            rows = []
+            for uid in units:
+                path = f"references/study-evidence/{uid}.json"
+                accepted = [{"id": uid + "-q1", "source_question_id": uid + "-q1",
+                             "unseen_before_answer": True, "answer_before_feedback": "fixture answer 1",
+                             "source_citations": [uid + "-s0001"], "review_result": "supported"},
+                            {"id": uid + "-q2", "source_question_id": uid + "-q2",
+                             "unseen_before_answer": True, "answer_before_feedback": "fixture answer 2",
+                             "source_citations": [uid + "-s0001"], "review_result": "supported"}]
+                duplicate = {**accepted[0], "id": uid + "-q1-again"}
+                failed = {**accepted[0], "id": uid + "-failed", "review_result": "changes_required"}
+                evidence = {"independent_review": {"result": "supported",
+                            "reviewer_is_independent": True, "reviewer_identity": "fixture-reviewer",
+                            "source_support_findings": ["fixture"], "missing_or_distorted_content": []},
+                            "held_out_validation": [failed, *accepted, duplicate],
+                            "semantic_truth_certified": False}
+                (skill / path).write_text(json.dumps(evidence))
+                rows.append({"unit_id": uid, "evidence_path": path})
+            index = {"completed_units": 37, "paragraphs_explained": 1055,
+                     "scan_pages_actually_viewed": 350, "original_figures_actually_viewed": 83,
+                     "pending_units": [], "units": rows}
+            (skill / "references/study-index.json").write_text(json.dumps(index))
+            (skill / "references/catalog.json").write_text(json.dumps({"units": [{"id": uid} for uid in units]}))
+            strict = subprocess.CompletedProcess([], 0, json.dumps({"passed": True,
+                "independently_reviewed_paragraphs": 1055, "accepted_unseen_cases": 74}), '')
+            with patch("build_cloud_skills.subprocess.run", return_value=strict):
+                report = acceptance_gate(skill)
+            self.assertEqual(report["held_out_cases"], 74)
+            self.assertEqual(report["recorded_case_attempts"], 148)
+            self.assertEqual(report["retained_nonaccepted_attempts"], 37)
+            # Failed originals remain source records, rather than being pruned.
+            for row in rows:
+                self.assertEqual(json.loads((skill / row["evidence_path"]).read_bytes())["held_out_validation"][0]["review_result"], "changes_required")
+            evidence = json.loads((skill / rows[0]["evidence_path"]).read_bytes())
+            evidence["held_out_validation"] = [evidence["held_out_validation"][1], evidence["held_out_validation"][3]]
+            (skill / rows[0]["evidence_path"]).write_text(json.dumps(evidence))
+            with patch("build_cloud_skills.subprocess.run", return_value=strict):
+                with self.assertRaisesRegex(ValueError, "fewer than two distinct"):
+                    acceptance_gate(skill)
+
     def test_cloud_skill_keeps_scope_visible_in_actual_entry(self):
         text = cloud_skill("read-xuexiguan-33", {"id": "33", "title": "33 联结材料", "pdf_start": 317, "pdf_end": 335})
         self.assertIn("name: read-xuexiguan-33", text)

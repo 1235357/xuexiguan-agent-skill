@@ -1,0 +1,448 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "26",
+  "reviewer_identity": "/root/accept_final_d",
+  "independent": true,
+  "method": "先完整Skill及协议、题目与原书独立盲答落盘；随后按原段顺序对照完整逐页转写、实际前置定义、独立编者批注、指定shard本轮带读和九项重构。实际查看五原图及252、253、261、262扫描，检查限定、例子用途、图箭头和源内冲突；不以摘要、结构或作者科学说法证明真实性。不自评盲答。",
+  "reviewed_files": [
+    "docs/acceptance/2026-10-10/shard-5/chapter-26-evidence.json",
+    "docs/acceptance/2026-10-10/shard-5/chapter-26-study.md"
+  ],
+  "reviewed_file_sha256": "616669ee78f0927ccd44f3e791416d23f21769150159c813ea2352addbeb757b",
+  "source_support_findings": [
+    {
+      "segment_id": "26-s0001",
+      "source_citations": [
+        "26-s0001"
+      ],
+      "finding": "标题的作用被置于25方向到26材料再到27/28用法的次序，未把章名本身当定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0002",
+      "source_citations": [
+        "26-s0002"
+      ],
+      "finding": "树叶三种用途和保存/泛化的目的分类均被保留；强调使用目的而非已掌握结果，与原文一致。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0003",
+      "source_citations": [
+        "26-s0003"
+      ],
+      "finding": "保留战争原信息与国家实力到外交话语权的选择性抽象；明确单例不能无条件确证政治规律，未改故事或外推。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0004",
+      "source_citations": [
+        "26-s0004"
+      ],
+      "finding": "比较记忆效率与将学习材料用于记忆的失败，重心和比较措辞的范围均准确，没有否定记忆技巧的用途。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0005",
+      "source_citations": [
+        "26-s0005"
+      ],
+      "finding": "以常量对应和空间映射区分两类材料，前置17章常量非必数字亦相符；未按公式或媒介误分。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0006",
+      "source_citations": [
+        "26-s0006"
+      ],
+      "finding": "表26-1三类及经验未必展示规律被完整解释，原页252实看三行与双语言列；“上料限继承”与下料两类用途同时保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0007",
+      "source_citations": [
+        "26-s0007"
+      ],
+      "finding": "5/8/12分钟及1200/3000米正确，原页252–253说明经验经过主观编码，朋友改为压强到沸点的任务没有被漏掉。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0008",
+      "source_citations": [
+        "26-s0008"
+      ],
+      "finding": "原页253表26-2四列两行与若无特别说明的继承默认范围一致；多个规述可属同一规律，数量未偷换。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0009",
+      "source_citations": [
+        "26-s0009"
+      ],
+      "finding": "食材到菜肴类比被限定于编排加工和材料不等知识，没有增加类比外的同构断言。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0010",
+      "source_citations": [
+        "26-s0010"
+      ],
+      "finding": "付费对象含材料设计和教学服务，专利/著作权作为作者说法单列且不作法律核验，忠实保留论证用途。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0011",
+      "source_citations": [
+        "26-s0011"
+      ],
+      "finding": "同一知识可有多个上下材料的结论准确，后续三图作为展示而不是各算新知识。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0012",
+      "source_citations": [
+        "26-s0012"
+      ],
+      "finding": "图26-1实看三人实线及未见人虚线均到不能永生；输出空间仍含能永生，短例与严格过程要求的张力已说明。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0013",
+      "source_citations": [
+        "26-s0013"
+      ],
+      "finding": "图26-2的2→1、3→2、9→8与正文4→3、8→7区别正确；r为最大可能余数，正整数约定标为编者补充。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0014",
+      "source_citations": [
+        "26-s0014"
+      ],
+      "finding": "图26-3实看压岁钱、3到非偶数而4到偶数，解释保留正文整数限定及图未写该限定的差异。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0015",
+      "source_citations": [
+        "26-s0015"
+      ],
+      "finding": "顺序、类型、数量、措辞的材料变体被列出，未把无穷设计空间当材料越多效果越好。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0016",
+      "source_citations": [
+        "26-s0016"
+      ],
+      "finding": "由付费对象转到以材料质量评判的理由准确；没有虚造本段未有的价格或质量量化标准。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0017",
+      "source_citations": [
+        "26-s0017"
+      ],
+      "finding": "过渡段正确导向例述/规述外延的细化，无定义栏被跳过或改当零散事实。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0018",
+      "source_citations": [
+        "26-s0018"
+      ],
+      "finding": "局部普遍描述仍可算上料的范围被保留，合格材料身份与已拥有完整知识分开。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0019",
+      "source_citations": [
+        "26-s0019"
+      ],
+      "finding": "完整与侧面两种浮力描述被同归上料，不把有关这一关系误作具体下料；物理事实未额外认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0020",
+      "source_citations": [
+        "26-s0020"
+      ],
+      "finding": "两端输入输出要求及起因/结果非等价限定均保留，判别输出不被误说成必然因果。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0021",
+      "source_citations": [
+        "26-s0021"
+      ],
+      "finding": "头孢配酒缺输出到补上送医的比较服务材料结构；未变成医疗建议，严格例子要求指向后段。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0022",
+      "source_citations": [
+        "26-s0022"
+      ],
+      "finding": "下料不能局部与上料可局部的疑问被准确保留，没有用上料随意代替使用方式的回答。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0023",
+      "source_citations": [
+        "26-s0023"
+      ],
+      "finding": "比较完整对应与逐词重建规律这两种用法支持不同要求，接续27/28正确，未额外增添理由。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0024",
+      "source_citations": [
+        "26-s0024"
+      ],
+      "finding": "经验两端与合格例子展示目标知识作用的更严格要求没有合并；早先短例和旗杆过程缺失保留为源内张力。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0025",
+      "source_citations": [
+        "26-s0025"
+      ],
+      "finding": "直角条件、3米4米平方和25再开方5米的过程完整，修改直角条件后的不适用说明有来源支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0026",
+      "source_citations": [
+        "26-s0026"
+      ],
+      "finding": "共象层以上也有更高层的问题相对于目标，动物到人的演绎例没有被当绝对上上类新分类。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0027",
+      "source_citations": [
+        "26-s0027"
+      ],
+      "finding": "图26-4实看层3共象层及层4以上被括入上料；目标知识的演绎证明也归入上料，符合规定。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0028",
+      "source_citations": [
+        "26-s0028"
+      ],
+      "finding": "奇偶之和与加法结合、整数封闭性证明都作为上料，前置知识提醒属于本轮解释而非作者增文。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0029",
+      "source_citations": [
+        "26-s0029"
+      ],
+      "finding": "图26-5实看层2女人/男人与层1嬴政被括入下料，中间层亦下的相对范围准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0030",
+      "source_citations": [
+        "26-s0030"
+      ],
+      "finding": "人规律为目标时男人规律仍是下层材料，换目标后的角色变化有26-s0029相对范围支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0031",
+      "source_citations": [
+        "26-s0031"
+      ],
+      "finding": "原页261的大致、对象层或熟悉层级均保留；评例未变成一切越具体越好。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0032",
+      "source_citations": [
+        "26-s0032"
+      ],
+      "finding": "好/坏/男人只缩外延与嬴政/孔子具体例的对照准确；72原页确如此，史实没有偷偷改写。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0033",
+      "source_citations": [
+        "26-s0033"
+      ],
+      "finding": "旗杆12/影5/绳13原页一致，作为贴近生活层级的作用正确；未冒称原文已给垂直条件与计算过程。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0034",
+      "source_citations": [
+        "26-s0034"
+      ],
+      "finding": "故事说明日常层级便于自下，原文任何人无压力的强措辞明确记为边界疑点，没有强化成科学结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0035",
+      "source_citations": [
+        "26-s0035"
+      ],
+      "finding": "结尾从分类转到用法，准备与能力形成的不同工作被保留，未把会名称写成已经会用。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0036",
+      "source_citations": [
+        "26-s0036"
+      ],
+      "finding": "原页262七项主干均覆盖，并指明第7项省去熟悉层级的限定应返回正文核对。",
+      "supported": true
+    },
+    {
+      "segment_id": "26-s0037",
+      "source_citations": [
+        "26-s0037"
+      ],
+      "finding": "原页262十二概念项均覆盖，数据未选任务与严格下料形式、短例与过程要求的矛盾没有在提要中被消除。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "从学习方向进入材料分类及材料与知识关系，为27/28用法准备，来源开头和引出用法确实支持。",
+      "source_citations": [
+        "26-s0002",
+        "26-s0004",
+        "26-s0035"
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "目的、常量/空间、数经例、默认继承语境、相对目标层级均准确，过程要求与短例的张力未删去。",
+      "source_citations": [
+        "26-s0002",
+        "26-s0005",
+        "26-s0006",
+        "26-s0008",
+        "26-s0024",
+        "26-s0027",
+        "26-s0029"
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "目的与抽象、分类、材料不等知识、付费、非一对一、局部性、完整过程、层级、用法的次序完整，未由提要替代主文。",
+      "source_citations": [
+        "26-s0002",
+        "26-s0009",
+        "26-s0018",
+        "26-s0024",
+        "26-s0031",
+        "26-s0035"
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "各原例的角色按定义对应，Vlog更换两端、勾股完整过程、生活层级和食材类比的范围均保留。",
+      "source_citations": [
+        "26-s0003",
+        "26-s0007",
+        "26-s0009",
+        "26-s0012",
+        "26-s0013",
+        "26-s0014",
+        "26-s0025",
+        "26-s0033"
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "五原图实际独立查看均与所述结构/箭头相符；252/253表及261/262限定实看一致。13扫描为原记录的活动声明，本评审未把该声明或哈希当作独立视觉完成证明。",
+      "source_citations": [
+        "26-s0006",
+        "26-s0008",
+        "26-s0012",
+        "26-s0013",
+        "26-s0014",
+        "26-s0027",
+        "26-s0029",
+        "figure-page-0255",
+        "figure-page-0256",
+        "figure-page-0257",
+        "figure-page-0260-part-1",
+        "figure-page-0260-part-2"
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "不严谨因果说法、局部上料、相对层级、大致/熟悉条件、严格过程与源内张力均留下；历史医疗法律没有独立真实性认证。",
+      "source_citations": [
+        "26-s0018",
+        "26-s0020",
+        "26-s0024",
+        "26-s0031",
+        "26-s0034"
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "实际补读03知识/信息/记忆/学习、05相对对象和双层、17常量空间映射、22创继下上、25方向，链接符合原定义；27/28/29后续问题不冒作本章原话。",
+      "source_citations": [
+        "03-s0012",
+        "03-s0014",
+        "03-s0016",
+        "03-s0018",
+        "05-s0003",
+        "05-s0013",
+        "17-s0027",
+        "17-s0035",
+        "17-s0037",
+        "22-s0003",
+        "22-s0004",
+        "25-s0003",
+        "25-s0033",
+        "26-s0035"
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "正文、独立编者批注、本轮带读与网站框架的身份明确；正整数条件及日志新例没有冒充原作者原段。",
+      "source_citations": [
+        "26-s0013",
+        "references/annotations/26.md",
+        "skills/read-xuexiguan/references/source-policy.md"
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "图整数省略、严格例子口径、数据尚未选任务的下料宽窄、故事全称均在原文或图中存在，作为待澄清而不是擅改原件处理恰当。",
+      "source_citations": [
+        "26-s0006",
+        "26-s0014",
+        "26-s0024",
+        "26-s0030",
+        "26-s0033",
+        "26-s0034"
+      ],
+      "supported": true
+    }
+  ],
+  "missing_or_distorted_content": [],
+  "source_uncertainties_preserved": [
+    "26-s0014图与正文的整数限定差异",
+    "26-s0024严格推测过程与短例/旗杆口径张力",
+    "26-s0006数据未选任务却列下料的宽窄口径",
+    "26-s0034故事对任何人无压力的强断言"
+  ],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

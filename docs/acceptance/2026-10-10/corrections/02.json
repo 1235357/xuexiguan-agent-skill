@@ -1,0 +1,21 @@
+{
+  "schema": "independent-interpretation-corrections/1",
+  "unit_id": "02",
+  "corrector_identity": "/root",
+  "reason": "Independent reviewer found ambiguous source figure order; root actually opened figure-page-0015 and confirmed positions and scores.",
+  "source_citations": [
+    "02-s0006",
+    "figure-page-0015"
+  ],
+  "previous_reconstruction_fields": {
+    "figures_and_tables": "六张原图已逐张打开。2-1把已见a,b,c与未见m,n括入同一应对法；2-2前三个圆圈果对应正分、波纹果对应−2，蓝色未见波纹果上为问号；2-3示抽象与判别流程；2-4示两群上指A／非A；2-5增加两层、内涵与外延标签；2-6用粉色已见和蓝色未见圆圈果共同括成外延（0002、0006、0008、0011、0027—0028）。本章无另列数据表。"
+  },
+  "source_reconstruction": {
+    "figures_and_tables": "六张原图已逐张打开。2-1把已见a,b,c与未见m,n括入同一应对法；2-2上排从左到右第1、2、4个是圆圈果，分别对应+3、+5、+1；第3个是波纹果，对应−2；下排蓝色未见波纹果上方为问号；2-3示抽象与判别流程；2-4示两群上指A／非A；2-5增加两层、内涵与外延标签；2-6用粉色已见和蓝色未见圆圈果共同括成外延（0002、0006、0008、0011、0027—0028）。本章无另列数据表。"
+  },
+  "segments": {},
+  "original_bytes_unchanged": true,
+  "initial_review_path": "docs/acceptance/2026-10-10/review-history/02-first-changes-required.json",
+  "initial_review_sha256": "c38434b16bde624cafc70a45438b3bd67f6a88cb36040cd75dde06fee3ee5732",
+  "semantic_truth_certified": false
+}

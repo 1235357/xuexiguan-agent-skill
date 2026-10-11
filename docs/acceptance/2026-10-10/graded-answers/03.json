@@ -1,0 +1,366 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "03",
+  "grader_identity": "/root/finish_distribution",
+  "cases": [
+    {
+      "id": "03-Q1",
+      "unit_id": "03",
+      "source_question_id": "03-Q1",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲的目的只是将20次问答保存下来并原样复述，所以按本书属于记忆；即使用短表或共同规则压缩，也仍是为已见服务的压缩能力，不因此成为学习。乙的目的是构造能处理陌生咨询的可泛化模型，属于学习/渐构的尝试。第一次未见咨询失败说明当前模型在该情况下泛化失败，不能据整理过20例就宣布能力足够；也不应把这一失败等同于没有进行学习。应先保留预测与实际结果的差异，将失败情况纳入已见，检查原抽象遗漏了什么条件并更新模型，再用另一个未见咨询作反馈前预测。知识的认定还要看泛化成功率是否达到任务能接受的要求。",
+      "answer_response": {
+        "id": "03-Q1",
+        "unit_id": "03",
+        "source_question_id": "03-Q1",
+        "fullanswer": "甲的目的只是将20次问答保存下来并原样复述，所以按本书属于记忆；即使用短表或共同规则压缩，也仍是为已见服务的压缩能力，不因此成为学习。乙的目的是构造能处理陌生咨询的可泛化模型，属于学习/渐构的尝试。第一次未见咨询失败说明当前模型在该情况下泛化失败，不能据整理过20例就宣布能力足够；也不应把这一失败等同于没有进行学习。应先保留预测与实际结果的差异，将失败情况纳入已见，检查原抽象遗漏了什么条件并更新模型，再用另一个未见咨询作反馈前预测。知识的认定还要看泛化成功率是否达到任务能接受的要求。",
+        "source_citations": [
+          {
+            "segment_id": "03-s0007",
+            "pdf_pages": [
+              26
+            ],
+            "print_pages": [
+              20
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0009",
+            "pdf_pages": [
+              26,
+              27
+            ],
+            "print_pages": [
+              20,
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0011",
+            "pdf_pages": [
+              27
+            ],
+            "print_pages": [
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0012",
+            "pdf_pages": [
+              27
+            ],
+            "print_pages": [
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0016",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0018",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0021",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0023",
+            "pdf_pages": [
+              29,
+              30
+            ],
+            "print_pages": [
+              23,
+              24
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "甲的目的只是将20次问答保存下来并原样复述，所以按本书属于记忆；即使用短表或共同规则压缩，也仍是为已见服务的压缩能力，不因此成为学习。乙的目的是构造能处理陌生咨询的可泛化模型，属于学习/渐构的尝试。第一次未见咨询失败说明当前模型在该情况下泛化失败，不能据整理过20例就宣布能力足够；也不应把这一失败等同于没有进行学习。应先保留预测与实际结果的差异，将失败情况纳入已见，检查原抽象遗漏了什么条件并更新模型，再用另一个未见咨询作反馈前预测。知识的认定还要看泛化成功率是否达到任务能接受的要求。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/3",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/03-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "03-s0007",
+        "03-s0008",
+        "03-s0009",
+        "03-s0011",
+        "03-s0012",
+        "03-s0016",
+        "03-s0018",
+        "03-s0021",
+        "03-s0023"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0026"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/finish_distribution",
+      "graded_at_utc": "2026-10-11T05:46:15.698412+00:00",
+      "feedback": "按目标而非表格长短分类：甲只重现已见，压缩仍属记忆；乙构造未见预测规则属学习／渐构尝试，失败说明当前泛化不足，不抹除学习行为。给出失败纳入已见→检查遗漏→更新→换新情况验证的完整链，并保留知识取决于可接受成功率的条件。",
+      "method": "实际阅读完整章原文、相关原图及已冻结未见回答，再独立对照出题者标准；核对原回答快照 SHA-256 和 JSON pointer。有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "03-Q2",
+      "unit_id": "03",
+      "source_question_id": "03-Q2",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "12份参与制定的样本全部正确，足以说明模型与这12个已见情况相符，具有对这些经验的压缩能力；不足以说明适用于今后所有申请者。不同抽象可以同时满足已有样本，但对未见的预测不同，本书明确不保证100%泛化。移除结果不符者会隐藏真实泛化失败，失去更新模型所需的经验，也使报表不能支持原声明。下一轮应在不知道结果前，对未参与制定的申请者逐一保存预测、判别条件和实际结果，完整保留成功及失败；按事先明确的任务要求评估能否接受其成功率。将失败纳入已见后修订模型，再换新样本检验，而不是在同一批修订后的样本上复查就称为新泛化证据。",
+      "answer_response": {
+        "id": "03-Q2",
+        "unit_id": "03",
+        "source_question_id": "03-Q2",
+        "fullanswer": "12份参与制定的样本全部正确，足以说明模型与这12个已见情况相符，具有对这些经验的压缩能力；不足以说明适用于今后所有申请者。不同抽象可以同时满足已有样本，但对未见的预测不同，本书明确不保证100%泛化。移除结果不符者会隐藏真实泛化失败，失去更新模型所需的经验，也使报表不能支持原声明。下一轮应在不知道结果前，对未参与制定的申请者逐一保存预测、判别条件和实际结果，完整保留成功及失败；按事先明确的任务要求评估能否接受其成功率。将失败纳入已见后修订模型，再换新样本检验，而不是在同一批修订后的样本上复查就称为新泛化证据。",
+        "source_citations": [
+          {
+            "segment_id": "03-s0006",
+            "pdf_pages": [
+              25,
+              26
+            ],
+            "print_pages": [
+              19,
+              20
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0007",
+            "pdf_pages": [
+              26
+            ],
+            "print_pages": [
+              20
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0008",
+            "pdf_pages": [
+              26
+            ],
+            "print_pages": [
+              20
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0009",
+            "pdf_pages": [
+              26,
+              27
+            ],
+            "print_pages": [
+              20,
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0011",
+            "pdf_pages": [
+              27
+            ],
+            "print_pages": [
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0012",
+            "pdf_pages": [
+              27
+            ],
+            "print_pages": [
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "12份参与制定的样本全部正确，足以说明模型与这12个已见情况相符，具有对这些经验的压缩能力；不足以说明适用于今后所有申请者。不同抽象可以同时满足已有样本，但对未见的预测不同，本书明确不保证100%泛化。移除结果不符者会隐藏真实泛化失败，失去更新模型所需的经验，也使报表不能支持原声明。下一轮应在不知道结果前，对未参与制定的申请者逐一保存预测、判别条件和实际结果，完整保留成功及失败；按事先明确的任务要求评估能否接受其成功率。将失败纳入已见后修订模型，再换新样本检验，而不是在同一批修订后的样本上复查就称为新泛化证据。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/4",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/03-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "03-s0005",
+        "03-s0006",
+        "03-s0007",
+        "03-s0008",
+        "03-s0009",
+        "03-s0011",
+        "03-s0012"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0026"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/finish_distribution",
+      "graded_at_utc": "2026-10-11T05:46:15.699044+00:00",
+      "feedback": "正确把12个训练样本全对限定为已见拟合／压缩；明确不同抽象能满足同一批已见却对未见预测不同，不能保证未来全适用。保留而非删去失败，反馈前记录新样本预测与实际，修订后须换新的未见验证，没有把重新检查原训练数据冒称泛化。",
+      "method": "实际阅读完整章原文、相关原图及已冻结未见回答，再独立对照出题者标准；核对原回答快照 SHA-256 和 JSON pointer。有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "03-Q3",
+      "unit_id": "03",
+      "source_question_id": "03-Q3",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。",
+      "answer_response": {
+        "id": "03-Q3",
+        "unit_id": "03",
+        "source_question_id": "03-Q3",
+        "fullanswer": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。",
+        "source_citations": [
+          {
+            "segment_id": "03-s0014",
+            "pdf_pages": [
+              27
+            ],
+            "print_pages": [
+              21
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0016",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0018",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0020",
+            "pdf_pages": [
+              28
+            ],
+            "print_pages": [
+              22
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0022",
+            "pdf_pages": [
+              28,
+              29
+            ],
+            "print_pages": [
+              22,
+              23
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          },
+          {
+            "segment_id": "03-s0024",
+            "pdf_pages": [
+              30
+            ],
+            "print_pages": [
+              24
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/03.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/5",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/03-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "03-s0014",
+        "03-s0016",
+        "03-s0018",
+        "03-s0020",
+        "03-s0022",
+        "03-s0024"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/finish_distribution",
+      "graded_at_utc": "2026-10-11T05:46:15.699682+00:00",
+      "feedback": "游戏中为陌生地图构造可泛化通行规则归学习，原样保存出生日期归记忆，社会价值、是否考试和家长称呼不改变内部认知过程。额外限定游戏若只背已见步骤则为记忆，避免将所有游戏活动一概判作学习。",
+      "method": "实际阅读完整章原文、相关原图及已冻结未见回答，再独立对照出题者标准；核对原回答快照 SHA-256 和 JSON pointer。有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}

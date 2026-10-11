@@ -1,0 +1,20 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "part1-q1",
+  "unit_id": "part-1",
+  "answer": {
+    "id": "part1-q1",
+    "unit_id": "part-1",
+    "fullanswer": "不能保证。扉页明说没有万能仪式，关键按学习者当前状况选合适讲解材料与方式。前置知识不同意味着同一材料可能不能同样被理解/连接，流行性和感觉懂不等于对症或完成目标。后续先核定两人现有知识及目标差距，理解目标知识特性和人脑如何用概念语言认识世界，再分别补足需要的材料并以可验证表现判断进度。扉页是方法分析的任务设置，不提供一张适用于所有人的固定步骤表，也不能仅依此页声称已测出全部前置差异。",
+    "source_citations": [
+      "part-1-s0002",
+      "front-s0004"
+    ],
+    "unseen_before_answer": true,
+    "answer": "不能保证。扉页明说没有万能仪式，关键按学习者当前状况选合适讲解材料与方式。前置知识不同意味着同一材料可能不能同样被理解/连接，流行性和感觉懂不等于对症或完成目标。后续先核定两人现有知识及目标差距，理解目标知识特性和人脑如何用概念语言认识世界，再分别补足需要的材料并以可验证表现判断进度。扉页是方法分析的任务设置，不提供一张适用于所有人的固定步骤表，也不能仅依此页声称已测出全部前置差异。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+  "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+  "answer_pointer": "/answers/19",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json"
+}
