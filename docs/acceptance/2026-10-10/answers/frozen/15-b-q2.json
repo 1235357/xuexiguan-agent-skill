@@ -1,0 +1,25 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "15-b-q2",
+  "unit_id": "15",
+  "answer": {
+    "id": "15-b-q2",
+    "unit_id": "15",
+    "question_source": "shard-13/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "准确复述名称、定义并理解句意，只支持语言材料的信息传递/语义理解完成；老师还欠缺学生在意义世界中利用材料渐构可泛化模型的证据。第15章说传知须先满足传信的符号判别、含义判别与指代条件，随后学习者还要知道如何运用语言材料，不能把知识的语言描述当知识本身记住。能懂课本句子而遇新题不能判别对象、不能用关系，说明相应模型继承尚不能据此宣布完成，应进一步定位是输入/输出类的判别、条件识别还是联结运用出问题。可以提供同类具体情境和反例，使定义中的关键共性与条件对齐实际对象，再用此前未呈现答案且换表述的新情况要求学生独立归类、预测并说明条件，保存作答后依实际结果核验。只有实际表现支持应对未见情况，才有该范围内传知效果的证据；换措辞不自动证明全部知识没学会，须判定它是否仍属于原模型适用范围。",
+    "source_citations": [
+      "15-s0019",
+      "15-s0020",
+      "15-s0021",
+      "15-s0011",
+      "13-s0005",
+      "10-s0004",
+      "12-s0002"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/13",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

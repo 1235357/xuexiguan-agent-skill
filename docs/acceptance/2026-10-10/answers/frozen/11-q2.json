@@ -1,0 +1,25 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "11-q2",
+  "unit_id": "11",
+  "answer": {
+    "id": "11-q2",
+    "unit_id": "11",
+    "question_source": "shard-8/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "共用结算、售后、仓储后趋同，可以由相同的既有关系给订单分类施加更多约束来解释，不能回推为订单原来有一种脱离人的天然分类。第11章说关系增多‘有可能’使某个概念在既有关系基础上只剩唯一划分；它既不是任意增加十条链接必然唯一，也不是整个理论体系必然只有一种。链接须是实际要反映的关系，有明确条件并能囊括对应对象关系；共同目标、共同生理基础等也可能参与趋同，不能把观察到趋同当充分因果证明。撤掉流程会改变现有约束集合，因此应重新评价原分类是否仍适用、是否可有其他有效划分；它可能仍被余下关系约束，也可能恢复更多自由度，不必然立即分化。判断唯一性应限定具体任务、固定关系与范围，并考察是否确有其他满足这些关系的分类，而非用类别固有性解释。",
+    "source_citations": [
+      "11-s0012",
+      "11-s0013",
+      "11-s0014",
+      "11-s0015",
+      "11-s0017",
+      "09-s0012",
+      "10-s0004"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/5",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

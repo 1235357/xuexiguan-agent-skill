@@ -1,0 +1,27 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "13-Q1",
+  "unit_id": "13",
+  "answer": {
+    "id": "13-Q1",
+    "unit_id": "13",
+    "question_source": "shard-3/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "主要困难是记忆容量挑战：团队虽理解每个方案，但有限工作记忆保存不住此前条件和中间判断。把能被理解的条件、结果以符号存放在可随时查看的同一表上，能随用随取，变相扩展工作记忆；还让不同时间得到的结果汇集到同一认知空间，支持跨时空整合。作用类似竖式计算保留前步结果及写作辅助思考，不只是思考完的记录。若只剩不理解的代号，外部痕迹仍存在，却不能可靠唤起对应概念；缺少符号/含义判别及指代关系或语境，便无法借代理把方案条件和判断带回当前思考。需恢复可解读对应、保留关键条件和更新规则，才能发挥效果。表格能帮助保存与比较，不能自动保证判断正确或解决所有方案的经验不足；还要实际用它整合、检验方案。",
+    "source_citations": [
+      "13-s0008",
+      "13-s0011",
+      "13-s0012",
+      "13-s0019",
+      "13-s0020",
+      "13-s0023",
+      "13-s0024",
+      "14-s0011",
+      "15-s0019"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/8",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

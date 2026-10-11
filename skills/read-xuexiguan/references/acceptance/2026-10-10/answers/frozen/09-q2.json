@@ -1,0 +1,24 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "09-q2",
+  "unit_id": "09",
+  "answer": {
+    "id": "09-q2",
+    "unit_id": "09",
+    "question_source": "shard-8/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "更换标签提供者没有消除类天然化。学生仍把一种临时、有条件、简化的分析工具当作永恒本质，只把渐构权移交给导师，并以导师的权威替代检验。拒绝沟通训练会回避与标签不符的经验、限制成长，可能继续强化刻板印象；不能据此断言该学生一定适合或一定不适合岗位。应先说明岗位沟通任务和判定适合的具体目标、范围、条件，明确导师类别的稳定判别规则及其预测何种行为，收集在不同情境、训练前后和新任务中的真实表现，让标签到结果的关系接受反例检验。若条件、能力变化，须评估分类和预测是否仍成立，必要时修订，而非为了保住标签挑细节或改规则。一般信任导师不自动等于借真袒权；这里的问题是无条件把导师构造的判断天然化并停止自行验证。",
+    "source_citations": [
+      "09-s0017",
+      "09-s0019",
+      "09-s0021",
+      "09-s0022",
+      "09-s0030",
+      "10-s0007"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/1",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

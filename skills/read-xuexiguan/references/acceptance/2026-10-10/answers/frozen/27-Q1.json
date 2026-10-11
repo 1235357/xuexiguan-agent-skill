@@ -1,0 +1,68 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "27-Q1",
+  "unit_id": "27",
+  "answer": {
+    "id": "27-Q1",
+    "unit_id": "27",
+    "answer": "他把不同句子归为询问需求和解释功能，是用判别模型编码具体现象；若这些类别是通过比较句子、剔除差异、提取共有属性才建立的，还进行了抽象，若本来已有判别模型则无需重新抽象。再把具体对话按先后安排编码，体现抽象和编码可以重复、提高层级。以安排为推测依据、投诉情况为目标，是寻因，即明确输入和输出；比较各记录的具体安排与投诉对应，得到某安排投诉较少，是归纳的一项候选上层关系。它们不是机械做完四项便证明规则普遍有效。还要把候选关系与询问需求、解释功能、安排和投诉的判别模型连接，使它能识别新的具体对话，并在未见情境检验推测，依据失败和边界继续调整。五份记录不能推出唯一的规则；选取其他输入输出、编码方式或兼容这些少量对应的映射，均可能得到不同规律，所得也未必是普遍规律或传授者想表达的规律。",
+    "source_citations": [
+      {
+        "segment_id": "27-s0003",
+        "pdf_pages": [
+          264
+        ]
+      },
+      {
+        "segment_id": "27-s0005",
+        "pdf_pages": [
+          265
+        ]
+      },
+      {
+        "segment_id": "27-s0007",
+        "pdf_pages": [
+          266,
+          267
+        ]
+      },
+      {
+        "segment_id": "27-s0008",
+        "pdf_pages": [
+          267
+        ]
+      },
+      {
+        "segment_id": "27-s0009",
+        "pdf_pages": [
+          267
+        ]
+      },
+      {
+        "segment_id": "27-s0010",
+        "pdf_pages": [
+          267,
+          268
+        ]
+      },
+      {
+        "segment_id": "27-s0012",
+        "pdf_pages": [
+          268,
+          269
+        ]
+      },
+      {
+        "segment_id": "21-s0022",
+        "pdf_pages": [
+          208
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+  "answer_file_sha256": "59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a",
+  "answer_pointer": "/answers/2",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "26-Q1",
+  "unit_id": "26",
+  "answer": {
+    "id": "26-Q1",
+    "unit_id": "26",
+    "answer": "甲的任务是原样保存和重现旁白，应把录像作为记忆材料处理，保留所要求重现的信息，不能以归纳出道理替代逐字重现。乙已经选定磨损部位为输入、异响位置为输出，应围绕这项推测任务提炼相关具体对应，剔除与这项关系无关的信息；此时材料是经验，可以继续比较并挖掘规律，但尚不能仅凭记录称它为展示某个既定诊断规律的例子。丙已给定规律，并演示由这次磨损怎样推到对应异响，提供的是继承学习中的下层材料、某规律的具体推测例子；规律本身的普遍描述属于上层材料。若乙还没有明确从什么信息推测什么信息，就不能先称这些记录为这项任务的经验，而按本章约定叫数据；录像的素材身份仍取决于目的，并不由录像形式固定。",
+    "source_citations": [
+      {
+        "segment_id": "26-s0002",
+        "pdf_pages": [
+          250
+        ]
+      },
+      {
+        "segment_id": "26-s0003",
+        "pdf_pages": [
+          250,
+          251
+        ]
+      },
+      {
+        "segment_id": "26-s0006",
+        "pdf_pages": [
+          251,
+          252
+        ]
+      },
+      {
+        "segment_id": "26-s0007",
+        "pdf_pages": [
+          252,
+          253
+        ]
+      },
+      {
+        "segment_id": "26-s0024",
+        "pdf_pages": [
+          259
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+  "answer_file_sha256": "59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a",
+  "answer_pointer": "/answers/0",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

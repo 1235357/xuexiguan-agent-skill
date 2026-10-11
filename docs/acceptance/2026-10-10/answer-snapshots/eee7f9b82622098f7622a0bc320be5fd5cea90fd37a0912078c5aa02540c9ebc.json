@@ -1,0 +1,1719 @@
+{
+  "answers": [
+    {
+      "id": "02-Q1-r2",
+      "unit_id": "02",
+      "source_question_id": "02-Q1",
+      "fullanswer": "先明确所判对象须是书，再检查蓝标签和条码可扫描这两个条件。绿标且条码正常的书不满足蓝标条件，蓝标但条码受损的书不满足可扫描条件，二者均归为非快归书，不能按自动归还法处理。蓝标海报并非书，不能仅凭颜色归为快归书；若原规则仅写蓝标且可扫描、未保留书这一对象条件，就应补查这项遗漏，而不能臆定海报条码状态。这里的条件分支是快归书/非快归书的判别模型，决定任意眼前对象属于哪边；快归书这个名称只是构造类别的指代，该类别代表满足条件的那群对象，不是模型本身，也不会自行赋予自动归还能力。外延包含未见的合条件书，负概念包含余下对象。模型与统一应对法配合才能应对新对象。",
+      "source_citations": [
+        {
+          "segment_id": "02-s0003",
+          "pdf_pages": [
+            13,
+            14
+          ],
+          "print_pages": [
+            7,
+            8
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0011",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "print_pages": [
+            10,
+            11
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0022",
+          "pdf_pages": [
+            19
+          ],
+          "print_pages": [
+            13
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0023",
+          "pdf_pages": [
+            19,
+            20
+          ],
+          "print_pages": [
+            13,
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0027",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "print_pages": [
+            14,
+            15
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0029",
+          "pdf_pages": [
+            21
+          ],
+          "print_pages": [
+            15
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback",
+      "counts_as_new_unseen_case": false,
+      "repeat_scope_note": "本轮独立实例未看答案或键；依父任务要求视为历史题ID重复，只作-r2作答记录，不计新增未见case。"
+    },
+    {
+      "id": "02-Q2-r2",
+      "unit_id": "02",
+      "source_question_id": "02-Q2",
+      "fullanswer": "不能直接沿用原来的归类与拾取办法来完成新任务。原先把加1、4、8分的不同后继抽象成积分增加，忽略分值差异；有星形也只是已见适合拾取道具的候选共有属性。目标变成恰好加4分后，原来被忽略的1、4、8差异直接决定成败，星形这项属性目前不能区分恰好4分与不恰好4分。应保留各道具外观与具体分值的对应，重新检查星形内部有哪些关键差异，以及无星形对象中有无能加4分者，再建构加4分/非加4分的判别模型和相应应对法。可把旧分类作为原目标的工具保留，但不能把它的名称或所有星形已见例子加分，误当成对新目标的保证。",
+      "source_citations": [
+        {
+          "segment_id": "02-s0005",
+          "pdf_pages": [
+            14
+          ],
+          "print_pages": [
+            8
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0008",
+          "pdf_pages": [
+            15,
+            16
+          ],
+          "print_pages": [
+            9,
+            10
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0009",
+          "pdf_pages": [
+            16
+          ],
+          "print_pages": [
+            10
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0010",
+          "pdf_pages": [
+            16
+          ],
+          "print_pages": [
+            10
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0016",
+          "pdf_pages": [
+            18
+          ],
+          "print_pages": [
+            12
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0023",
+          "pdf_pages": [
+            19,
+            20
+          ],
+          "print_pages": [
+            13,
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback",
+      "counts_as_new_unseen_case": false,
+      "repeat_scope_note": "本轮独立实例未看答案或键；依父任务要求视为历史题ID重复，只作-r2作答记录，不计新增未见case。"
+    },
+    {
+      "id": "02-Q3-r2",
+      "unit_id": "02",
+      "source_question_id": "02-Q3",
+      "fullanswer": "这项声明没有充分证据。背下五个成功设备的特征只是保存已见例子，学习可维修设备概念所需的是能把新对象判到可维修或非可维修的判别模型。一个模型同时控制正负概念；无法识别哪些不应维修，说明还不能声称真正学会这个概念。先固定可维修的工作条件和目标，再给出未见型号：有保留正面共有属性但因关键损坏而不能维修的对象、与旧例外观不同但仍满足维修条件的对象，以及明显不属设备的边界对象。要求其先独立判别并说出判据，再与实际适用条件核对，检查是否把型号、外观等偶然共性误当成必要条件。不能只让其复述五例，也不能在题面先告诉他正负分类。",
+      "source_citations": [
+        {
+          "segment_id": "02-s0003",
+          "pdf_pages": [
+            13,
+            14
+          ],
+          "print_pages": [
+            7,
+            8
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0005",
+          "pdf_pages": [
+            14
+          ],
+          "print_pages": [
+            8
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0018",
+          "pdf_pages": [
+            18,
+            19
+          ],
+          "print_pages": [
+            12,
+            13
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0025",
+          "pdf_pages": [
+            20
+          ],
+          "print_pages": [
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0026",
+          "pdf_pages": [
+            20
+          ],
+          "print_pages": [
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback",
+      "counts_as_new_unseen_case": false,
+      "repeat_scope_note": "本轮独立实例未看答案或键；依父任务要求视为历史题ID重复，只作-r2作答记录，不计新增未见case。"
+    },
+    {
+      "id": "03-Q1",
+      "unit_id": "03",
+      "source_question_id": "03-Q1",
+      "fullanswer": "甲的目的只是将20次问答保存下来并原样复述，所以按本书属于记忆；即使用短表或共同规则压缩，也仍是为已见服务的压缩能力，不因此成为学习。乙的目的是构造能处理陌生咨询的可泛化模型，属于学习/渐构的尝试。第一次未见咨询失败说明当前模型在该情况下泛化失败，不能据整理过20例就宣布能力足够；也不应把这一失败等同于没有进行学习。应先保留预测与实际结果的差异，将失败情况纳入已见，检查原抽象遗漏了什么条件并更新模型，再用另一个未见咨询作反馈前预测。知识的认定还要看泛化成功率是否达到任务能接受的要求。",
+      "source_citations": [
+        {
+          "segment_id": "03-s0007",
+          "pdf_pages": [
+            26
+          ],
+          "print_pages": [
+            20
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0009",
+          "pdf_pages": [
+            26,
+            27
+          ],
+          "print_pages": [
+            20,
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0011",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0012",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0016",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0021",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0023",
+          "pdf_pages": [
+            29,
+            30
+          ],
+          "print_pages": [
+            23,
+            24
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "03-Q2",
+      "unit_id": "03",
+      "source_question_id": "03-Q2",
+      "fullanswer": "12份参与制定的样本全部正确，足以说明模型与这12个已见情况相符，具有对这些经验的压缩能力；不足以说明适用于今后所有申请者。不同抽象可以同时满足已有样本，但对未见的预测不同，本书明确不保证100%泛化。移除结果不符者会隐藏真实泛化失败，失去更新模型所需的经验，也使报表不能支持原声明。下一轮应在不知道结果前，对未参与制定的申请者逐一保存预测、判别条件和实际结果，完整保留成功及失败；按事先明确的任务要求评估能否接受其成功率。将失败纳入已见后修订模型，再换新样本检验，而不是在同一批修订后的样本上复查就称为新泛化证据。",
+      "source_citations": [
+        {
+          "segment_id": "03-s0006",
+          "pdf_pages": [
+            25,
+            26
+          ],
+          "print_pages": [
+            19,
+            20
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0007",
+          "pdf_pages": [
+            26
+          ],
+          "print_pages": [
+            20
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0008",
+          "pdf_pages": [
+            26
+          ],
+          "print_pages": [
+            20
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0009",
+          "pdf_pages": [
+            26,
+            27
+          ],
+          "print_pages": [
+            20,
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0011",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0012",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "03-Q3",
+      "unit_id": "03",
+      "source_question_id": "03-Q3",
+      "fullanswer": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。",
+      "source_citations": [
+        {
+          "segment_id": "03-s0014",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0016",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0020",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0022",
+          "pdf_pages": [
+            28,
+            29
+          ],
+          "print_pages": [
+            22,
+            23
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0024",
+          "pdf_pages": [
+            30
+          ],
+          "print_pages": [
+            24
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "04-Q1",
+      "unit_id": "04",
+      "source_question_id": "04-Q1",
+      "fullanswer": "会复述紧急工单的处理关系，只说明能在听到这一词名时回忆应对方式，不能据此认定已建好从具体工单到紧急/非紧急的判别模型。对尚未学过该概念者，从他人语言直接听到词名时，它只是一个没有可操作外延的单一对象，只能从该层回忆已有关系，属于高层切入下的经验预测。从具体工单开始，则先要有判别模型，把各份不同工单映射到概念，再调用类对象化后保存的应对法。应让实习生对未见工单先判别并给出依据，检查哪些关键条件界定紧急以及非紧急；不能把记住名称和流程代替这一步。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0021",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0022",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0023",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "02-s0025",
+          "pdf_pages": [
+            20
+          ],
+          "print_pages": [
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "04-Q2",
+      "unit_id": "04",
+      "source_question_id": "04-Q2",
+      "fullanswer": "层数并非事物固有而不可更改的属性。本书否定可贯彻的绝对层级：一次抽象忽略多少差异可以不同，概念之间还能插入其他层，无法确定全局的绝对下一层。应针对当前讨论重新梳理公交车、道路机动车、车辆、交通工具、人工物之间实际形成的层级关系，把相对最具象的当前层编号1，再按关系向上编号；原有1、2、3只服务先前的讨论。更高概念的抽象必须面对一群不同对象/类对象，忽略差异并提取共有属性，不能只对公交车这一个名称作抽象就称为得到交通工具。还要核查加入概念的真实内涵、外延关系，不能只凭名称机械插号。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0011",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "print_pages": [
+            28,
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0012",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0016",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0017",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0018",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0019",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "print_pages": [
+            30,
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0020",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "04-Q3",
+      "unit_id": "04",
+      "source_question_id": "04-Q3",
+      "fullanswer": "观察20片不同叶子并按齿缘区分，是渐构从叶子对象到有齿缘/无齿缘概念的判别模型。第二天面对新叶，第一步需运用该模型识别其边缘是否满足所定条件；这一步把未见对象映射到类，不能用记住两个类名代替。分类完成后，可以把有齿缘或无齿缘视为一个类对象，在这个抽象层回忆已记住的测量步骤，经验预测便能在此层发挥。类对象化前提是先有判别模型，两类名称本身只标识分类结果，并没有给出如何判边缘或处理边界例的能力。应检查新叶的齿缘条件和步骤适用性，而不是只复述旧叶的标签。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0002",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0007",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "02-s0022",
+          "pdf_pages": [
+            19
+          ],
+          "print_pages": [
+            13
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0024",
+          "pdf_pages": [
+            20
+          ],
+          "print_pages": [
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0025",
+          "pdf_pages": [
+            20
+          ],
+          "print_pages": [
+            14
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "05-A-Q1",
+      "unit_id": "05",
+      "source_question_id": "05-A-Q1",
+      "fullanswer": "应先固定这次预测对象所属的对象层：当前庭院里的这株植物及其浇水后继，而不是把对象层临时换到灌木类别。园丁第一次见到它，先归入怕涝灌木类，再用该类的通用关系指导具体浇水，这个整体涉及上层指导下层，属于模型预测。其过程可以有回忆类关系的经验预测环节，但不能因为第二步是回忆就把整体叫作经验预测，而且并非所有模型预测都可拆出经验预测。若任务改为仅复述那类灌木的浇水关系，并将该类视作不展开外延的对象，直接回忆已有关系而不再引入更上层工具，就是该对象层上的经验预测。不同单次预测可以选择不同对象层。",
+      "source_citations": [
+        {
+          "segment_id": "05-s0002",
+          "pdf_pages": [
+            39
+          ],
+          "print_pages": [
+            33
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0003",
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "print_pages": [
+            33,
+            34
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0007",
+          "pdf_pages": [
+            40
+          ],
+          "print_pages": [
+            34
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0010",
+          "pdf_pages": [
+            41
+          ],
+          "print_pages": [
+            35
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0011",
+          "pdf_pages": [
+            41
+          ],
+          "print_pages": [
+            35
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0016",
+          "pdf_pages": [
+            43
+          ],
+          "print_pages": [
+            37
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "05-A-Q2",
+      "unit_id": "05",
+      "source_question_id": "05-A-Q2",
+      "fullanswer": "乙更具体不构成必定更好的理由。本书的尽量低抽象/窄范围建议以两个必须为前提，并保留对正确性有特殊要求的例外。先固定当前电池及工作时长所在的对象层与所求精度，检查对象能否正确归类为各规则的输入概念、所求后继能否对应输出概念，再检查输入到输出是否存在符合现实的映射、型号与测量条件是否满足，以及维修员是否已学会所需判别模型和联结关系。乙的型号无法确认、测量条件未知，尚不满足可应用证据；不能仅凭窄范围采用。甲虽可能给出最终耗尽的宽泛结论，却未必回答时长，实用精度不足。应补足型号、负载、环境等该规则实际规定的条件后选适合模型；现有两规则可能均不足以回答题目。",
+      "source_citations": [
+        {
+          "segment_id": "05-s0013",
+          "pdf_pages": [
+            42
+          ],
+          "print_pages": [
+            36
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0014",
+          "pdf_pages": [
+            43
+          ],
+          "print_pages": [
+            37
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0022",
+          "pdf_pages": [
+            44
+          ],
+          "print_pages": [
+            38
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0023",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "print_pages": [
+            38,
+            39
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0025",
+          "pdf_pages": [
+            45
+          ],
+          "print_pages": [
+            39
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0028",
+          "pdf_pages": [
+            45
+          ],
+          "print_pages": [
+            39
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "05-A-Q3",
+      "unit_id": "05",
+      "source_question_id": "05-A-Q3",
+      "fullanswer": "原题能用26与10算出24，依赖旗杆竖直、底座与绳固定端为水平地面距离，形成直角三角形：绳对应斜边c、水平距离对应直角边b、旗杆高度对应另一直角边a。杆斜向倾倒后，杆与地面不再自动构成直角，这三项判别对应必须重新检验；还要分清所求杆长和垂直高度是否是同一对象。仅给26与10通常不足以确定倾斜杆长或高度，缺少倾角、方向等条件，不能直接宣布24。背出sqrt(c²-b²)=a只是掌握上层映射的一部分，尚须把具体前兆和后继正确归类为它管辖的概念，并确认对应关系符合现实；判别和联结两个条件缺一不可。",
+      "source_citations": [
+        {
+          "segment_id": "05-s0014",
+          "pdf_pages": [
+            43
+          ],
+          "print_pages": [
+            37
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0022",
+          "pdf_pages": [
+            44
+          ],
+          "print_pages": [
+            38
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0023",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "print_pages": [
+            38,
+            39
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "06-A-Q1",
+      "unit_id": "06",
+      "source_question_id": "06-A-Q1",
+      "fullanswer": "把外盒擦痕与内容物污染都归为坏货并一律丢弃，可能剔除了对后继处理至关重要的差异，构成概念遮蔽。是否不当应围绕这次任务的实际目标检查，例如哪些差异影响内容物安全、可继续使用和正确处置，而不是只看包装坏这个词。完全拒绝分类并逐包当作独一对象，也不是通常的解决办法；在处处未见的条件下，缺少概念便不能利用通用关系处理新包。应恢复被遮蔽的包装及内容物状态、原因、条件，用多种相关概念体系核查，再渐构能区分表面擦痕/影响内容物等合适类别的判别模型。大类与小类须按用途配合，不能因一次粗分类失误就否定所有分类，也不能凭本题断言每个擦痕货都绝对安全。",
+      "source_citations": [
+        {
+          "segment_id": "06-s0017",
+          "pdf_pages": [
+            53
+          ],
+          "print_pages": [
+            47
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0019",
+          "pdf_pages": [
+            54
+          ],
+          "print_pages": [
+            48
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0020",
+          "pdf_pages": [
+            54
+          ],
+          "print_pages": [
+            48
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0021",
+          "pdf_pages": [
+            54,
+            55
+          ],
+          "print_pages": [
+            48,
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0025",
+          "pdf_pages": [
+            55
+          ],
+          "print_pages": [
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0027",
+          "pdf_pages": [
+            56
+          ],
+          "print_pages": [
+            50
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0033",
+          "pdf_pages": [
+            57
+          ],
+          "print_pages": [
+            51
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "06-A-Q2",
+      "unit_id": "06",
+      "source_question_id": "06-A-Q2",
+      "fullanswer": "按本章，听到的鸟鸣或警报都不是未经加工的原始声音，而是对物质声音经判别模型加工后的概念结果。同一个物质现象可被不同人的模型归入不同概念，模型又与经验和抽象偏好有关，所以这项分歧本身不能证明有人撒谎。承认这一点也不能断定两人的后续行动都正确：趋利避害要看所选概念保留的关系能否指导对后继的现实预测，错误归类可能遮蔽关键属性。应回到更具体的声学与情境证据，核查声音来源和行动后果，保存各自先前预测与结果，用其他相关概念体系比较；不能把主观归类差异变成一切解释都同样有效。",
+      "source_citations": [
+        {
+          "segment_id": "06-s0003",
+          "pdf_pages": [
+            48
+          ],
+          "print_pages": [
+            42
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0004",
+          "pdf_pages": [
+            48
+          ],
+          "print_pages": [
+            42
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0009",
+          "pdf_pages": [
+            49
+          ],
+          "print_pages": [
+            43
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0012",
+          "pdf_pages": [
+            50
+          ],
+          "print_pages": [
+            44
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0015",
+          "pdf_pages": [
+            51,
+            52
+          ],
+          "print_pages": [
+            45,
+            46
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0017",
+          "pdf_pages": [
+            53
+          ],
+          "print_pages": [
+            47
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0020",
+          "pdf_pages": [
+            54
+          ],
+          "print_pages": [
+            48
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "06-A-Q3",
+      "unit_id": "06",
+      "source_question_id": "06-A-Q3",
+      "fullanswer": "给每次请求独有名称而无可统一处理的类别，倾向凡物莫不相异：保留差异却看不到不同请求的共有结构，不能复用通用关系处理新请求。只保留客户问题这一个大类则倾向凡物莫不相同：把不该同类的请求合并，丢掉决定处理方案的细微差异。外延大小本身没有固有优劣，问题是运用者能否按目标选合适工具。改善时应既建可统一处理相同问题的大类，也建用于辨别关键条件的小类，渐构其判别模型，用未见请求检查是否该分而未分或该合而未合。单纯增加标签数和单纯扩张一个词都不提供这些能力。",
+      "source_citations": [
+        {
+          "segment_id": "06-s0021",
+          "pdf_pages": [
+            54,
+            55
+          ],
+          "print_pages": [
+            48,
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0023",
+          "pdf_pages": [
+            55
+          ],
+          "print_pages": [
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0024",
+          "pdf_pages": [
+            55
+          ],
+          "print_pages": [
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0025",
+          "pdf_pages": [
+            55
+          ],
+          "print_pages": [
+            49
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0026",
+          "pdf_pages": [
+            55,
+            56
+          ],
+          "print_pages": [
+            49,
+            50
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0027",
+          "pdf_pages": [
+            56
+          ],
+          "print_pages": [
+            50
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0028",
+          "pdf_pages": [
+            56
+          ],
+          "print_pages": [
+            50
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0033",
+          "pdf_pages": [
+            57
+          ],
+          "print_pages": [
+            51
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0035",
+          "pdf_pages": [
+            57
+          ],
+          "print_pages": [
+            51
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "07-q1",
+      "unit_id": "07",
+      "source_question_id": "07-q1",
+      "fullanswer": "能解释两种气味为何不同，表明意识层面能够回忆或运用相关说明；尚不能证明感知层面的判别模型已能对未见样本区分。未见气味仍总给同名，提示所需的内隐判别能力未达到任务要求。重复闻辨后能在新样本中稳定区分，可作为内隐模型渐构或更新的行为证据；没记住新句子只描述外显记忆体验，并不证明没有留下更下层的内隐记忆，也不否定发生学习。应在反馈前随机、遮蔽来源地呈现未见样本，含两类及接近边界的样本，先保存其分类结果，再核对来源/条件，并比较训练前后区分表现；同时另测说明复述，区分解释能力与感知判别能力。不能只重闻训练时的同一组样本就宣布泛化，也不能直接声称测到了具体脑中痕迹。",
+      "source_citations": [
+        {
+          "segment_id": "07-s0011",
+          "pdf_pages": [
+            62
+          ],
+          "print_pages": [
+            56
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0017",
+          "pdf_pages": [
+            64,
+            65
+          ],
+          "print_pages": [
+            58,
+            59
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0018",
+          "pdf_pages": [
+            65,
+            66
+          ],
+          "print_pages": [
+            59,
+            60
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0024",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0026",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0027",
+          "pdf_pages": [
+            68,
+            69
+          ],
+          "print_pages": [
+            62,
+            63
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "03-s0011",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0012",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "07-q2",
+      "unit_id": "07",
+      "source_question_id": "07-q2",
+      "fullanswer": "生产设备是较高层的编码，转轮、连杆及运动方向是保留更多细节的较具象编码；两者都经过概念判别，并非原始物质样貌。高层并不自动更优，细节多也不等于未经加工，需按日后任务所需信息判断哪些保留、哪些抽掉。即使看到机械画面本身，也已含视觉编码。想把它编码为某种故障类型，前提是先渐构能把此机械与其他情况判别到该故障/非该故障的模型；需有足够相关下层材料和关键条件，并核查此故障归类是否适用、是否遮蔽决定后继判断的细节。仅记住故障名称或笼统设备标签没有建立这个模型；上层记忆以前面的下层模型为条件，模型又须利用更下层记忆建构。",
+      "source_citations": [
+        {
+          "segment_id": "07-s0005",
+          "pdf_pages": [
+            60,
+            61
+          ],
+          "print_pages": [
+            54,
+            55
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0006",
+          "pdf_pages": [
+            61
+          ],
+          "print_pages": [
+            55
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0020",
+          "pdf_pages": [
+            67
+          ],
+          "print_pages": [
+            61
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0022",
+          "pdf_pages": [
+            67
+          ],
+          "print_pages": [
+            61
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0024",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "07-s0026",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "06-s0017",
+          "pdf_pages": [
+            53
+          ],
+          "print_pages": [
+            47
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "08-A-Q1",
+      "unit_id": "08",
+      "source_question_id": "08-A-Q1",
+      "fullanswer": "需检查工程师是否漏讲了从具体日志、状态和条件到故障类别/指令适用类别的判别模型。熟练者的判别可能已自主化，因知识的诅咒而把自己的编码结果当成现象本身，于是只讲上层修复步骤，却不察觉新人缺少下层归类能力。先回到具体事故日志，恢复他自动忽略的条件、现象与差异，让他示范并明确为何某日志适用某条指令、相近日志为何不适用，再让新人在未见日志上先判断类别与适用指令，保存结果后核对。照抄旧事故成功只支持已见步骤操作，不能据此归因新人不认真，也不能仅凭本题认定唯一缺陷；还需检查修复关系本身。",
+      "source_citations": [
+        {
+          "segment_id": "08-s0013",
+          "pdf_pages": [
+            73
+          ],
+          "print_pages": [
+            67
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0014",
+          "pdf_pages": [
+            74
+          ],
+          "print_pages": [
+            68
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0018",
+          "pdf_pages": [
+            75,
+            76
+          ],
+          "print_pages": [
+            69,
+            70
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "07-s0024",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "05-s0022",
+          "pdf_pages": [
+            44
+          ],
+          "print_pages": [
+            38
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "08-A-Q2",
+      "unit_id": "08",
+      "source_question_id": "08-A-Q2",
+      "fullanswer": "画方框并给二十个陌生符号命名整组，不会自动使每个符号及顺序可从一个记忆单元完整重现。组块化是把原来多个概念编码的部分真正以一个可用概念编码，前提是经过训练渐构相应判别模型，而不是知道组块化有益或给集合贴标签。训练前各符号仍陌生，整组这个名称至多指一个整体对象，尚无证据能把它的内部结构有效整合、保留和恢复。整合内容越多，所需训练越大，最大组块并非普遍可用方法；工作记忆约4个单元也是约数，不是绝对容量承诺。可从能实际判别并重现的小组及规则练起，再用未见排列检查编码与回忆效果，不能保证一次命名即记住全部。",
+      "source_citations": [
+        {
+          "segment_id": "08-s0022",
+          "pdf_pages": [
+            77,
+            78
+          ],
+          "print_pages": [
+            71,
+            72
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0023",
+          "pdf_pages": [
+            78
+          ],
+          "print_pages": [
+            72
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0024",
+          "pdf_pages": [
+            78
+          ],
+          "print_pages": [
+            72
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0027",
+          "pdf_pages": [
+            78,
+            79
+          ],
+          "print_pages": [
+            72,
+            73
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0028",
+          "pdf_pages": [
+            79
+          ],
+          "print_pages": [
+            73
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0030",
+          "pdf_pages": [
+            79,
+            80
+          ],
+          "print_pages": [
+            73,
+            74
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "07-s0024",
+          "pdf_pages": [
+            68
+          ],
+          "print_pages": [
+            62
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    },
+    {
+      "id": "08-A-Q3",
+      "unit_id": "08",
+      "source_question_id": "08-A-Q3",
+      "fullanswer": "把每个特殊要求都自动归为难缠，可能让团队只在安抚难缠者的命题网络内思考，遮蔽要求内容、约定和具体约束，这与本章自主编码导致概念遮蔽的例子相似。但回撤不等于获得完全未加工的物质真相：本章明确它是降低到归类前的抽象层级，可能不能完全复原，只能尽量逼近。可先写下客户实际提出什么、在何条件下、双方原约定是什么、哪些部分需额外资源，暂缓难缠标签；比较多个请求是否确有共性及关键不同，恢复先前抽掉的信息。再围绕所需预测与处理目标，检查能否更合理归为需求变更、约束澄清等类别，检验相应判据和后继关系；也可在还原后的较低层直接处理具体个案。新类别是本次应用，不是作者原例，更不能换一个标签就宣布真实或正确。",
+      "source_citations": [
+        {
+          "segment_id": "08-s0015",
+          "pdf_pages": [
+            74
+          ],
+          "print_pages": [
+            68
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0016",
+          "pdf_pages": [
+            74,
+            75
+          ],
+          "print_pages": [
+            68,
+            69
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0018",
+          "pdf_pages": [
+            75,
+            76
+          ],
+          "print_pages": [
+            69,
+            70
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "08-s0019",
+          "pdf_pages": [
+            76,
+            77
+          ],
+          "print_pages": [
+            70,
+            71
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/08.md"
+        },
+        {
+          "segment_id": "06-s0003",
+          "pdf_pages": [
+            48
+          ],
+          "print_pages": [
+            42
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0017",
+          "pdf_pages": [
+            53
+          ],
+          "print_pages": [
+            47
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        },
+        {
+          "segment_id": "06-s0020",
+          "pdf_pages": [
+            54
+          ],
+          "print_pages": [
+            48
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/06.md"
+        }
+      ],
+      "unseen_before_answer": true,
+      "reviewer_identity": "accept_final_e",
+      "answer_phase": "independent_before_study_and_before_feedback"
+    }
+  ],
+  "answerer_identity": "accept_final_e",
+  "method": "仅题面、完整read-xuexiguan技能及01–08完整作者来源；未读评分键、他人答案或review，未读本轮study；27幅02–08原图实际打开后保存答案。未自评、未评分。",
+  "saved_before_study_read": true,
+  "semantic_truth_certified": false
+}

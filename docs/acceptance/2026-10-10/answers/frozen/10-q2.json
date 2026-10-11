@@ -1,0 +1,23 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "10-q2",
+  "unit_id": "10",
+  "answer": {
+    "id": "10-q2",
+    "unit_id": "10",
+    "question_source": "shard-8/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "买方、卖方、货物表达的是一宗交易内的相互依存角色结构，不是脱离交易而永久附着于人的类别。同一人在两份合同中处于不同关系位置，分别作为买方代表与卖方代表并不自相矛盾。拆成孤立词卡只记定义，丢掉合同语境、谁向谁买卖什么及关系方向，就会把不同关系中的角色混为同一个绝对属性。应以完整交易为单位共同理解和迁移角色：指明双方或其代表、交易对象、哪一方向发生购买/交付等关系，并给出各角色的判别依据；换一笔新交易时共同找出依存位置，再判断该人在本宗交易内是什么角色。来源强调调换对象间关系方向会变成另一关系，所以不能只搬一个买方标签或同名定义。若同一合同的同一关系位置被赋予冲突判断，才应检查具体规则；题中的跨合同变化本身不是这种矛盾。",
+    "source_citations": [
+      "10-s0012",
+      "10-s0020",
+      "10-s0021",
+      "10-s0023",
+      "10-s0025"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/3",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "28-Q1",
+  "unit_id": "28",
+  "answer": {
+    "id": "28-Q1",
+    "unit_id": "28",
+    "answer": "教材明确给出新概念的组合办法，读者利用能够重复清洗和织物这两个已有概念，按照种差加属的方式做旧义重组，渐构蓝标件的判别模型。小说没有这样的重组指令；读者依据蓝标件与放进洗衣机、晾干、穿等词语的语法和常识关系接受语境赋性，借词络约束形成部分属性认识。这种含待学词用法的语料也是间接的上层材料。单凭这一句只能支持这个具体蓝标件被洗、晾干并继续穿着等约束，不能确定所有蓝标件都是什么、完整的必要充分判别条件，亦不能把可能的可穿可洗属性直接充当教材全部定义。应增加足够多样的语料逐步收紧含义，或读取明确的组合定义并验证对新对象的判别。",
+    "source_citations": [
+      {
+        "segment_id": "28-s0007",
+        "pdf_pages": [
+          272
+        ]
+      },
+      {
+        "segment_id": "28-s0008",
+        "pdf_pages": [
+          272
+        ]
+      },
+      {
+        "segment_id": "28-s0010",
+        "pdf_pages": [
+          272
+        ]
+      },
+      {
+        "segment_id": "28-s0012",
+        "pdf_pages": [
+          273
+        ]
+      },
+      {
+        "segment_id": "28-s0013",
+        "pdf_pages": [
+          273
+        ]
+      },
+      {
+        "segment_id": "28-s0014",
+        "pdf_pages": [
+          273,
+          274
+        ]
+      },
+      {
+        "segment_id": "28-s0015",
+        "pdf_pages": [
+          274
+        ]
+      },
+      {
+        "segment_id": "28-s0019",
+        "pdf_pages": [
+          275
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+  "answer_file_sha256": "59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a",
+  "answer_pointer": "/answers/4",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "14-b-q2",
+  "unit_id": "14",
+  "answer": {
+    "id": "14-b-q2",
+    "unit_id": "14",
+    "question_source": "shard-13/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "销售在同一次询问中隐蔽把约定的无需任何费用替换成仅免注册费，用同一词作肯定回答，属于偷换概念：他没有按对方原问的所指回答。行业几年后公开普遍改用免注册费，是群体约定从一种所指转到另一种所指的语义变迁，带有时期及群体范围；应据当时语境判断，不用后来约定倒改先前答复。符号与含义没有先天搭配，意味着可建多种指代，不意味着已有个人/群体对应在表达一个具体问题时可无痕改变而仍算回答该问题。应把两次免费分别展开为具体现象群/费用范围，查销售回答时的共同约定和听者理解，并将注册与使用费用分开核验。书中讨论偷换有时服务争权目的，是对用途的说明，不是证明此答复在描述费用上正确。即使后来新义成立，也须清楚传达其使用费条件，方能避免误解。",
+    "source_citations": [
+      "14-s0017",
+      "14-s0022",
+      "14-s0025",
+      "14-s0027",
+      "14-s0029",
+      "14-s0031",
+      "14-s0035"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/11",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "09-q1",
+  "unit_id": "09",
+  "answer": {
+    "id": "09-q1",
+    "unit_id": "09",
+    "question_source": "shard-8/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "物品相同不强迫分类相同。管理员要预测两周内是否过期，采购员要预测再购是否值得；各自为应对目标抽取关键共性，忽略不同的差异，因此外延交叉并不构成谁错误的证据。该主张把物品群本身当作天然唯一分类的依据，漏掉了人的处理目的。但不能因此宣布两套都正确：还要分别明确在什么储存、时间、价格、需求等条件下用何规则始终如一地归类，明确各类与预测结果的关系；再拿各组实际对象的过期结果、再购收益或损失等材料，尤其预先归类的未见物品，检查所宣称概念关系能否囊括相应对象关系。目标、范围或条件不同，应在各自任务内评价；若要比较统一决策效果，还须先确定共同目标。保持外延明确且不为失败临时改类，发现反例便报告关系或分类需调整，不能只凭标签有无自然实物或两种分组交叉来判对错。",
+    "source_citations": [
+      "09-s0005",
+      "09-s0009",
+      "09-s0010",
+      "09-s0011",
+      "09-s0012",
+      "10-s0003",
+      "10-s0004",
+      "10-s0007"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/0",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

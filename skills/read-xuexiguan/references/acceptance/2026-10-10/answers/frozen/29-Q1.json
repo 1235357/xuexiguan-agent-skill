@@ -1,0 +1,68 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "29-Q1",
+  "unit_id": "29",
+  "answer": {
+    "id": "29-Q1",
+    "unit_id": "29",
+    "answer": "要依次检查自上学习的三个前提。第一是词语所指的前置概念：把课程术语自由变量的自由当成日常不受管束，已经发生专业指代错配，能朗读或觉得整句通顺不说明掌握了该概念；还应检查变量、自由变量与捕获等课程实际使用的概念，而不能自行用日常含义替换。第二是语法组合：检查是否能正确解析对自由变量的捕获所表达的关系，题目没有提供足以断定语法错误的证据。第三是泛化目标：若目标是判断未见代码是否属于闭包，就应找能建立该概念判别条件的材料，并把条件与具体代码对齐。教程历史介绍可以记忆，但背熟发明背景不能替代判别能力。下一份材料应针对已经定位的缺口：先补适配其知识结构的自由变量、捕获等解释与具体对比代码，再取直接或间接给出闭包判别条件、完整展示新代码如何满足或不满足条件的材料，最后独立判断不同的新代码来检查。缺语法就补组合解析，缺下层对象就补实例；不能只根据材料名叫定义或学生自报读懂来决定。",
+    "source_citations": [
+      {
+        "segment_id": "29-s0002",
+        "pdf_pages": [
+          277
+        ]
+      },
+      {
+        "segment_id": "29-s0003",
+        "pdf_pages": [
+          277
+        ]
+      },
+      {
+        "segment_id": "29-s0004",
+        "pdf_pages": [
+          277,
+          278
+        ]
+      },
+      {
+        "segment_id": "29-s0012",
+        "pdf_pages": [
+          280
+        ]
+      },
+      {
+        "segment_id": "29-s0013",
+        "pdf_pages": [
+          280
+        ]
+      },
+      {
+        "segment_id": "29-s0017",
+        "pdf_pages": [
+          281
+        ]
+      },
+      {
+        "segment_id": "29-s0018",
+        "pdf_pages": [
+          281,
+          282
+        ]
+      },
+      {
+        "segment_id": "29-s0019",
+        "pdf_pages": [
+          282,
+          283
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ab72558c715e0d6674d7a6a581e2faa41e0ac41b49551bdffdeea1e72a1b474c.json",
+  "answer_file_sha256": "ab72558c715e0d6674d7a6a581e2faa41e0ac41b49551bdffdeea1e72a1b474c",
+  "answer_pointer": "/answers/6",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

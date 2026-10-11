@@ -1,0 +1,25 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "12-b-q1",
+  "unit_id": "12",
+  "answer": {
+    "id": "12-b-q1",
+    "unit_id": "12",
+    "question_source": "shard-13/blind-questions.json",
+    "unseen_before_answer": true,
+    "answer": "货车改步行配送是处理目标改变，属于可能推动知识革新的主体方面：步行可通行性、耗时、路幅等关键属性与原货车任务不同，应据新目标重划类别并调整路线关系。把旧图未收录的既有巷道调查加入，是未见情况的新增；道路没有施工，不代表认识范围没有扩大，但不能说那条巷道刚才才被造出来。这与原有道路实际拆改所致的已见情况变化应区别。电脑换新型号不是被认识对象即道路改变；它可能改变建模方法、可用计算或主体框架并促成更新，也可能仅是工具替换而原模型无须改，须查实际影响。应检查新任务下哪些道路满足步行配送条件、连接路线到达及时间等概念关系是否囊括对应实际道路和配送过程，并检查新巷道对旧范围外延和预测的影响。不能只凭任一物理变化就宣布客体改变，也不能只凭对象原来已存在就否定新增经验会推动模型更新。",
+    "source_citations": [
+      "12-s0005",
+      "12-s0006",
+      "12-s0013",
+      "12-s0014",
+      "12-s0015",
+      "12-s0016",
+      "10-s0004"
+    ]
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+  "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+  "answer_pointer": "/answers/6",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json"
+}

@@ -332,7 +332,102 @@
       "uncertainties": []
     }
   ],
-  "held_out_validation": [],
+  "held_out_validation": [
+    {
+      "id": "shard1-01-q1",
+      "unit_id": "01",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "先把要预测的前兆范围与后继固定：维修员先前经历并保存了三声后停机这一完整情况，听到相同前兆再回想停机才符合经验预测。今天只有前两声，若他保存的前兆就是完整三声，则尚不能说完全相同；需要检验两声是否已构成他保存过且足够辨识的前兆，或第三声尚未响便预测所用的是泛化模型。要留下停机前的预测记录、当时声音和后续反馈；仅有事后一句“我早猜到了”无法显示预测先于后继，也不能显示回忆机制。定义已见包括听过，所以声音不因非视觉而排除经验。微观物质的原始声音每次不同，此章留给下一章解释如何加工成同一类。",
+      "answer_response": {
+        "id": "shard1-01-q1",
+        "unit_id": "01",
+        "answer": "先把要预测的前兆范围与后继固定：维修员先前经历并保存了三声后停机这一完整情况，听到相同前兆再回想停机才符合经验预测。今天只有前两声，若他保存的前兆就是完整三声，则尚不能说完全相同；需要检验两声是否已构成他保存过且足够辨识的前兆，或第三声尚未响便预测所用的是泛化模型。要留下停机前的预测记录、当时声音和后续反馈；仅有事后一句“我早猜到了”无法显示预测先于后继，也不能显示回忆机制。定义已见包括听过，所以声音不因非视觉而排除经验。微观物质的原始声音每次不同，此章留给下一章解释如何加工成同一类。",
+        "source_citations": [
+          "01-s0008",
+          "01-s0011",
+          "01-s0012",
+          "01-s0013",
+          "01-s0020"
+        ],
+        "unseen_before_answer": true,
+        "answer_sha256": "9de65e2d76bf974ec7a44e53d08aab8e9fdfa9e4afd60a1527eb7c75be79a8fa",
+        "question_file": "docs/acceptance/2026-10-10/shard-1/blind-questions.json",
+        "question_file_sha256": "a88ffb0fc64997286e7d0ecfacb21b1e6177a4e2cda3abb6b631decf9da14519",
+        "source_unit_sha256": "3a8d24d5911d88e065f06e0ea7260e0c840f5d65223a5a1ec537a11cdc911127",
+        "answered_before_peer_evidence_read": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+      "answer_file_sha256": "7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9",
+      "answer_pointer": "/answers/0",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/shard1-01-q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-16/answers/by-e.json",
+      "source_citations": [
+        "01-s0008",
+        "01-s0011",
+        "01-s0012",
+        "01-s0013",
+        "01-s0020"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0009"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/finish_distribution",
+      "graded_at_utc": "2026-10-11T05:37:08.653596+00:00",
+      "feedback": "将三声→停机拆为前兆／后继，保留听觉也属已见。对只响两声没有冒称完全相同：要求界定记忆范围并区分回忆与模型泛化；事后追述不证明提前预测。新增记录办法是当前验收应用，不冒称原书提出此维修案例。",
+      "method": "实际阅读本章完整原文、相关原图及已冻结未见回答，再独立对照出题者标准；核对原回答快照 SHA-256 和 JSON pointer。有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "shard1-01-q2",
+      "unit_id": "01",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "本章支持未经大脑加工的物质世界中微观状态时刻变、完全重复现象概率几乎为零，所以依靠原始前兆原封重复的经验预测难以直接用于物质交互。它没有推出“任何经历都不必保存”：经验预测仍被规定为预测的第一来源，失效论的范围是未经加工的物质世界；也没有推出“杯子不能再认出”。我们实际认出的宏观杯子已是大脑对微观信号的加工/预测结果，而非原始微观状态严格重复。如何把不同原始现象处理成可识别类别、如何据此应对未见，是末问留下的下一章问题；不能在第一章假称已经给出完整判别机制。",
+      "answer_response": {
+        "id": "shard1-01-q2",
+        "unit_id": "01",
+        "answer": "本章支持未经大脑加工的物质世界中微观状态时刻变、完全重复现象概率几乎为零，所以依靠原始前兆原封重复的经验预测难以直接用于物质交互。它没有推出“任何经历都不必保存”：经验预测仍被规定为预测的第一来源，失效论的范围是未经加工的物质世界；也没有推出“杯子不能再认出”。我们实际认出的宏观杯子已是大脑对微观信号的加工/预测结果，而非原始微观状态严格重复。如何把不同原始现象处理成可识别类别、如何据此应对未见，是末问留下的下一章问题；不能在第一章假称已经给出完整判别机制。",
+        "source_citations": [
+          "01-s0012",
+          "01-s0013",
+          "01-s0015",
+          "01-s0016",
+          "01-s0018",
+          "01-s0019",
+          "01-s0020"
+        ],
+        "unseen_before_answer": true,
+        "answer_sha256": "eefd652c4b1b0f0b840f83b368e223272858fd29534f2f6b7f00a3ff534d9304",
+        "question_file": "docs/acceptance/2026-10-10/shard-1/blind-questions.json",
+        "question_file_sha256": "a88ffb0fc64997286e7d0ecfacb21b1e6177a4e2cda3abb6b631decf9da14519",
+        "source_unit_sha256": "3a8d24d5911d88e065f06e0ea7260e0c840f5d65223a5a1ec537a11cdc911127",
+        "answered_before_peer_evidence_read": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+      "answer_file_sha256": "7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9",
+      "answer_pointer": "/answers/1",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/shard1-01-q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-16/answers/by-e.json",
+      "source_citations": [
+        "01-s0012",
+        "01-s0013",
+        "01-s0015",
+        "01-s0016",
+        "01-s0018",
+        "01-s0019",
+        "01-s0020"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/finish_distribution",
+      "graded_at_utc": "2026-10-11T05:37:08.653694+00:00",
+      "feedback": "准确限定未经大脑加工的微观物质世界与几乎为零概率，没有把经验失效扩大为全部经验无用或杯子不可再次辨认；宏观杯子是加工结果，具体分类机制由下一章承接。",
+      "method": "实际阅读本章完整原文、相关原图及已冻结未见回答，再独立对照出题者标准；核对原回答快照 SHA-256 和 JSON pointer。有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    }
+  ],
   "independent_review": {
     "unit_id": "01",
     "reviewer_identity": "read_finish_e",
