@@ -1,0 +1,190 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "18",
+  "grader_identity": "/root/complete_a",
+  "cases": [
+    {
+      "id": "18-Q1",
+      "unit_id": "18",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "仅看两个正例不能支持能判所有垃圾：训练选取范围太小且没有非A对象，也可能只留下“容器样子”的偏差判别。应明确本次相对输入空间，例如某回收制度下包装对象，包含可回收与非可回收；补足材料、洁净程度等判别条件的正负及相近对比情境，特别是仅改变油污条件的纸盒，再用真正未见对象先判后核对。铝罐和干净纸盒的两个成功例只支持有限局部表现。绝对输入在书中是所有对象，广播录音在所选包装领域外时要搭配“是否属于包装”的判别，不能直接因像容器的经验规则把录音归为可回收；若目标真是所有垃圾，须扩输入范围并补针对不同对象的判别材料。这里不能凭常识替题中制度决定油污纸盒最终是否回收，要先取得该制度的条件。",
+      "answer_response": {
+        "id": "18-Q1",
+        "unit_id": "18",
+        "fullanswer": "仅看两个正例不能支持能判所有垃圾：训练选取范围太小且没有非A对象，也可能只留下“容器样子”的偏差判别。应明确本次相对输入空间，例如某回收制度下包装对象，包含可回收与非可回收；补足材料、洁净程度等判别条件的正负及相近对比情境，特别是仅改变油污条件的纸盒，再用真正未见对象先判后核对。铝罐和干净纸盒的两个成功例只支持有限局部表现。绝对输入在书中是所有对象，广播录音在所选包装领域外时要搭配“是否属于包装”的判别，不能直接因像容器的经验规则把录音归为可回收；若目标真是所有垃圾，须扩输入范围并补针对不同对象的判别材料。这里不能凭常识替题中制度决定油污纸盒最终是否回收，要先取得该制度的条件。",
+        "source_citations": [
+          "18-s0007",
+          "18-s0008",
+          "18-s0009",
+          "18-s0011",
+          "18-s0012",
+          "18-s0018",
+          "18-s0025"
+        ],
+        "unseen_before_answer": true,
+        "answer": "仅看两个正例不能支持能判所有垃圾：训练选取范围太小且没有非A对象，也可能只留下“容器样子”的偏差判别。应明确本次相对输入空间，例如某回收制度下包装对象，包含可回收与非可回收；补足材料、洁净程度等判别条件的正负及相近对比情境，特别是仅改变油污条件的纸盒，再用真正未见对象先判后核对。铝罐和干净纸盒的两个成功例只支持有限局部表现。绝对输入在书中是所有对象，广播录音在所选包装领域外时要搭配“是否属于包装”的判别，不能直接因像容器的经验规则把录音归为可回收；若目标真是所有垃圾，须扩输入范围并补针对不同对象的判别材料。这里不能凭常识替题中制度决定油污纸盒最终是否回收，要先取得该制度的条件。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/8",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/18-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "18-s0007",
+        "18-s0008",
+        "18-s0009",
+        "18-s0011",
+        "18-s0012",
+        "18-s0025"
+      ],
+      "answer_source_citations_preserved": [
+        "18-s0007",
+        "18-s0008",
+        "18-s0009",
+        "18-s0011",
+        "18-s0012",
+        "18-s0018",
+        "18-s0025"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0168",
+        "figure-page-0169",
+        "figure-page-0171-part-1",
+        "figure-page-0171-part-2",
+        "figure-page-0173",
+        "figure-page-0174",
+        "figure-page-0183"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.752981+00:00",
+      "feedback": "正确指出两正例不能支持全部垃圾判别，需明确含正负的相对输入和关键条件，并搭配领域判别处理广播录音。补油污对照而先核当地规则合理：评分键把受污染包装直接列负例，题目并未给回收制度，作者18章也未给此技术规则，故不能机械按键强判油污必负。回答保留该条件且只承認局部证据，更忠于完整来源边界。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "18-Q2",
+      "unit_id": "18",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "不都属同一类模型。甲把这一次报警现象按“误报/非误报”标签划类，输入报警与输出标签具有实例－类意义，所以是判别用途。乙从温度具体状态推测十分钟后报警状态，是两个已划分变量之间联系的用途；温度不是报警/不报警类别的实例，属于联结用途，不能因输出也二值就当成判别。输出形式和模型成分不足以区分，须看现实意义、用途及每个输入输出常量有无实例－类关系。",
+      "answer_response": {
+        "id": "18-Q2",
+        "unit_id": "18",
+        "fullanswer": "不都属同一类模型。甲把这一次报警现象按“误报/非误报”标签划类，输入报警与输出标签具有实例－类意义，所以是判别用途。乙从温度具体状态推测十分钟后报警状态，是两个已划分变量之间联系的用途；温度不是报警/不报警类别的实例，属于联结用途，不能因输出也二值就当成判别。输出形式和模型成分不足以区分，须看现实意义、用途及每个输入输出常量有无实例－类关系。",
+        "source_citations": [
+          "18-s0021",
+          "18-s0022",
+          "18-s0024",
+          "19-s0019",
+          "19-s0020"
+        ],
+        "unseen_before_answer": true,
+        "answer": "不都属同一类模型。甲把这一次报警现象按“误报/非误报”标签划类，输入报警与输出标签具有实例－类意义，所以是判别用途。乙从温度具体状态推测十分钟后报警状态，是两个已划分变量之间联系的用途；温度不是报警/不报警类别的实例，属于联结用途，不能因输出也二值就当成判别。输出形式和模型成分不足以区分，须看现实意义、用途及每个输入输出常量有无实例－类关系。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/9",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/18-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "18-s0021",
+        "18-s0022",
+        "18-s0024",
+        "19-s0019",
+        "19-s0020"
+      ],
+      "answer_source_citations_preserved": [
+        "18-s0021",
+        "18-s0022",
+        "18-s0024",
+        "19-s0019",
+        "19-s0020"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0168",
+        "figure-page-0169",
+        "figure-page-0171-part-1",
+        "figure-page-0171-part-2",
+        "figure-page-0173",
+        "figure-page-0174",
+        "figure-page-0183"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.753546+00:00",
+      "feedback": "甲的当次报警实例归误报/非误报标签是判别，乙温度状态到未来报警状态是已划分变量间联结；二值输出不能代替现实实例—类用途判据。已同时读完整18、19章，18划分依据/判模用途及19非归类、酒精浓度例直接支持该判断。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "18-Q3",
+      "unit_id": "18",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "两表现不矛盾。遇到未见具体诗句能判断是否含比喻，是从给定现象到类别的判别能力；仅听概念名时构想实例需要从标签联想具体对象的具象能力，判别模型本身不保证这一能力。更不能据此说能列出全部比喻实例：完整外延可能含未见甚至无限对象，理论上要给所有对象判别才能收集完整外延，实际不可能收齐；已有证据只支持所验新诗句范围内判别。",
+      "answer_response": {
+        "id": "18-Q3",
+        "unit_id": "18",
+        "fullanswer": "两表现不矛盾。遇到未见具体诗句能判断是否含比喻，是从给定现象到类别的判别能力；仅听概念名时构想实例需要从标签联想具体对象的具象能力，判别模型本身不保证这一能力。更不能据此说能列出全部比喻实例：完整外延可能含未见甚至无限对象，理论上要给所有对象判别才能收集完整外延，实际不可能收齐；已有证据只支持所验新诗句范围内判别。",
+        "source_citations": [
+          "18-s0003",
+          "18-s0025",
+          "18-s0026",
+          "18-s0029"
+        ],
+        "unseen_before_answer": true,
+        "answer": "两表现不矛盾。遇到未见具体诗句能判断是否含比喻，是从给定现象到类别的判别能力；仅听概念名时构想实例需要从标签联想具体对象的具象能力，判别模型本身不保证这一能力。更不能据此说能列出全部比喻实例：完整外延可能含未见甚至无限对象，理论上要给所有对象判别才能收集完整外延，实际不可能收齐；已有证据只支持所验新诗句范围内判别。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/10",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/18-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "18-s0003",
+        "18-s0025",
+        "18-s0026",
+        "18-s0029"
+      ],
+      "answer_source_citations_preserved": [
+        "18-s0003",
+        "18-s0025",
+        "18-s0026",
+        "18-s0029"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0168",
+        "figure-page-0169",
+        "figure-page-0171-part-1",
+        "figure-page-0171-part-2",
+        "figure-page-0173",
+        "figure-page-0174",
+        "figure-page-0183"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.753884+00:00",
+      "feedback": "给定新诗句判类与听概念名想例分别是判别/具象能力，表现可分离；能判局部新例不意味着凭空罗列完整无限外延。回答未因想不出例否定所有判别，也没有宣称所有诗句都已验证。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}

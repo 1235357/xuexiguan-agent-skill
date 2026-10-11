@@ -1,0 +1,1005 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "32",
+  "reviewer_identity": "/root/complete_b",
+  "reviewer_is_independent": true,
+  "method": "独立实例先核实冻结回答快照，阅读回答后再读来源；本章全文按原段顺序实际读取，旧注全体叙述和其链接目标已读（长obsidian地址仅投影成原段ID）。逐段对照study-data完整解释和study-evidence九项重构；实际打开本章扫描接触图及每张原始PNG核对文字位置、图文、续句与限定。没有评价本人的回答，也不把哈希或结构检查当理解证明。",
+  "source_support_findings": [
+    {
+      "segment_id": "32-s0001",
+      "source_citations": [
+        {
+          "segment_id": "32-s0001",
+          "pdf_pages": [
+            298
+          ],
+          "print_pages": [
+            292
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "标题为一般上下料用法转向判别的入口，未从标题编造新定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0002",
+      "source_citations": [
+        {
+          "segment_id": "32-s0002",
+          "pdf_pages": [
+            298
+          ],
+          "print_pages": [
+            292
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "一般上下料乘判别/联结的四专料完整，缺例习要说明针对哪个模型的目的保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0003",
+      "source_citations": [
+        {
+          "segment_id": "32-s0003",
+          "pdf_pages": [
+            298,
+            299
+          ],
+          "print_pages": [
+            292,
+            293
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "固定格式的两个分支和直接表述内涵/间接获得仍归语料的区别完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0004",
+      "source_citations": [
+        {
+          "segment_id": "32-s0004",
+          "pdf_pages": [
+            299
+          ],
+          "print_pages": [
+            293
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "旧义重组、词络约束取属性后配固定格式的操作准确，不把记句子说成已经建模。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0005",
+      "source_citations": [
+        {
+          "segment_id": "32-s0005",
+          "pdf_pages": [
+            299
+          ],
+          "print_pages": [
+            293
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "偶数整数属项转属性与整除相且，1623/苹果负和8正准确，负补集非奇数。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0006",
+      "source_citations": [
+        {
+          "segment_id": "32-s0006",
+          "pdf_pages": [
+            299,
+            300
+          ],
+          "print_pages": [
+            293,
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "意识规模有限为遗漏细节的作者动机保留，带读不强制所有简易内涵都拆。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0007",
+      "source_citations": [
+        {
+          "segment_id": "32-s0007",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "0无倒数是原书失败理由，1/2与1/4不在B的第二缺口标明本轮留疑，未改原源集合。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0008",
+      "source_citations": [
+        {
+          "segment_id": "32-s0008",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "特征为单判别依据、完整特征相且回内涵准确，未以零散一项充分认定A。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0009",
+      "source_citations": [
+        {
+          "segment_id": "32-s0009",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "直接表述才特征描述，某某性须实际用于判别，未按词尾机械判材。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0010",
+      "source_citations": [
+        {
+          "segment_id": "32-s0010",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "质数大于1仅单特征的作用准确，未冒充完整定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0011",
+      "source_citations": [
+        {
+          "segment_id": "32-s0011",
+          "pdf_pages": [
+            301
+          ],
+          "print_pages": [
+            295
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "内涵充分与单特征必要未必充分、缺则排除的三向区分完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0012",
+      "source_citations": [
+        {
+          "segment_id": "32-s0012",
+          "pdf_pages": [
+            301
+          ],
+          "print_pages": [
+            295
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "大于1自然数与仅被1/本身整除两特征相且，自然数论域保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0013",
+      "source_citations": [
+        {
+          "segment_id": "32-s0013",
+          "pdf_pages": [
+            301
+          ],
+          "print_pages": [
+            295
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "自行拆特征用于理解/计数提醒正确，数目本身不代条件检查。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0014",
+      "source_citations": [
+        {
+          "segment_id": "32-s0014",
+          "pdf_pages": [
+            301
+          ],
+          "print_pages": [
+            295
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "拆数量无统一标准、不拆更易则不用拆的原限制明确。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0015",
+      "source_citations": [
+        {
+          "segment_id": "32-s0015",
+          "pdf_pages": [
+            301,
+            302
+          ],
+          "print_pages": [
+            295,
+            296
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "完备、唯一允许多对一、两集非空三项完整，非空按本书定义保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0016",
+      "source_citations": [
+        {
+          "segment_id": "32-s0016",
+          "pdf_pages": [
+            302,
+            303
+          ],
+          "print_pages": [
+            296,
+            297
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "特征对比是内涵关键异同，言不尽性动机和辨析用途完整，未误当外延集合比较。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0017",
+      "source_citations": [
+        {
+          "segment_id": "32-s0017",
+          "pdf_pages": [
+            303
+          ],
+          "print_pages": [
+            297
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "矩形角/对角线与平行四边形未必的差异及三组共性准确，未把未必改成不可能。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0018",
+      "source_citations": [
+        {
+          "segment_id": "32-s0018",
+          "pdf_pages": [
+            303
+          ],
+          "print_pages": [
+            297
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "特征对比异同与类比相似区别清楚，A像B只迁指定某些特征。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0019",
+      "source_citations": [
+        {
+          "segment_id": "32-s0019",
+          "pdf_pages": [
+            304
+          ],
+          "print_pages": [
+            298
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "DNA双链结合对应拉链准确，没有把拉链全部属性转给DNA或编造图像。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0020",
+      "source_citations": [
+        {
+          "segment_id": "32-s0020",
+          "pdf_pages": [
+            304
+          ],
+          "print_pages": [
+            298
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "上特殊料到下特殊料的说明过渡实际覆盖，非漏读说明段。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0021",
+      "source_citations": [
+        {
+          "segment_id": "32-s0021",
+          "pdf_pages": [
+            304
+          ],
+          "print_pages": [
+            298
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "判别例述以模型为中心，A与非A同模型两输出；概念中心则两概念，未混淆。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0022",
+      "source_citations": [
+        {
+          "segment_id": "32-s0022",
+          "pdf_pages": [
+            304,
+            305
+          ],
+          "print_pages": [
+            298,
+            299
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "正负按输出分类、最好结合及有时负更有益保留，负例与推翻规律反例不混。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0023",
+      "source_citations": [
+        {
+          "segment_id": "32-s0023",
+          "pdf_pages": [
+            305
+          ],
+          "print_pages": [
+            299
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "3/11正、1和4分别缺一个质数条件负的作用准确，1非合仍是非质。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0024",
+      "source_citations": [
+        {
+          "segment_id": "32-s0024",
+          "pdf_pages": [
+            305
+          ],
+          "print_pages": [
+            299
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "负类是对象层补集、对立未必覆全集，质/合和黑/白不是互补均准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0025",
+      "source_citations": [
+        {
+          "segment_id": "32-s0025",
+          "pdf_pages": [
+            305,
+            306
+          ],
+          "print_pages": [
+            299,
+            300
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "P为A正B负、N为B正A负条件完整，本轮明确包含时一方向不存在的推论身份。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0026",
+      "source_citations": [
+        {
+          "segment_id": "32-s0026",
+          "pdf_pages": [
+            306
+          ],
+          "print_pages": [
+            300
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "2与9分别交叉两条件，正/负方向和整除判断全部准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0027",
+      "source_citations": [
+        {
+          "segment_id": "32-s0027",
+          "pdf_pages": [
+            306,
+            307
+          ],
+          "print_pages": [
+            300,
+            301
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "外延四关系按集合比较，存在交集未被额外改定义成严格不包含。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0028",
+      "source_citations": [
+        {
+          "segment_id": "32-s0028",
+          "pdf_pages": [
+            307
+          ],
+          "print_pages": [
+            301
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "每种两例全部保留，矩形/平行四边形及正方形/矩形包含方向不倒置。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0029",
+      "source_citations": [
+        {
+          "segment_id": "32-s0029",
+          "pdf_pages": [
+            307
+          ],
+          "print_pages": [
+            301
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "四关系仅一种分类及互斥并集是否等对象层的两细分完整，猫狗/整数奇偶是标本轮示意。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0030",
+      "source_citations": [
+        {
+          "segment_id": "32-s0030",
+          "pdf_pages": [
+            307,
+            308
+          ],
+          "print_pages": [
+            301,
+            302
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "12条提要在综合前的原位置及完整角色正确，没有以提要跳过后半案例。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0031",
+      "source_citations": [
+        {
+          "segment_id": "32-s0031",
+          "pdf_pages": [
+            308,
+            309
+          ],
+          "print_pages": [
+            302,
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "22概念跨308–309全覆盖，特征先部分判别后合完整内涵的步骤保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0032",
+      "source_citations": [
+        {
+          "segment_id": "32-s0032",
+          "pdf_pages": [
+            309
+          ],
+          "print_pages": [
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "综合写全思考只是演示、不要求以后每次都写的限制准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0033",
+      "source_citations": [
+        {
+          "segment_id": "32-s0033",
+          "pdf_pages": [
+            309,
+            310
+          ],
+          "print_pages": [
+            303,
+            304
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "完整五段外来材料的引用身份、重复及不严谨词汇保留，未归成全部作者理论定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0034",
+      "source_citations": [
+        {
+          "segment_id": "32-s0034",
+          "pdf_pages": [
+            310
+          ],
+          "print_pages": [
+            304
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "先设可判任意现象是否负强化的模型目标，记全篇不是概念学习目的。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0035",
+      "source_citations": [
+        {
+          "segment_id": "32-s0035",
+          "pdf_pages": [
+            310,
+            311
+          ],
+          "print_pages": [
+            304,
+            305
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "第一段谓语往往含属性、自满自负的充分性缺口与继续找后果条件完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0036",
+      "source_citations": [
+        {
+          "segment_id": "32-s0036",
+          "pdf_pages": [
+            311,
+            312
+          ],
+          "print_pages": [
+            305,
+            306
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "第二段六项拆解与五待明问题全部保留，两角色未变成两个不同人的已证必要条件。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0037",
+      "source_citations": [
+        {
+          "segment_id": "32-s0037",
+          "pdf_pages": [
+            312,
+            313
+          ],
+          "print_pages": [
+            306,
+            307
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "第三段异同、推得正增加、七奖励先对齐再抽象、消极/厌恶同义和解3/4疑点全保留，外部刺激未外推。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0038",
+      "source_citations": [
+        {
+          "segment_id": "32-s0038",
+          "pdf_pages": [
+            313
+          ],
+          "print_pages": [
+            307
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "第四段姓名需记忆、行为后果关系及应用三任务清楚，来源为引文与作者分析非独立心理证实。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0039",
+      "source_citations": [
+        {
+          "segment_id": "32-s0039",
+          "pdf_pages": [
+            313,
+            314
+          ],
+          "print_pages": [
+            307,
+            308
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "第五段重复原文仍完整，新增后果/四撤销例以及先对齐再抽象均准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0040",
+      "source_citations": [
+        {
+          "segment_id": "32-s0040",
+          "pdf_pages": [
+            314
+          ],
+          "print_pages": [
+            308
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "三内涵照录，强化总义含发生或不发生与正负只发生的范围冲突明示保留，没有静默按外部标准改正。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0041",
+      "source_citations": [
+        {
+          "segment_id": "32-s0041",
+          "pdf_pages": [
+            314,
+            315,
+            316
+          ],
+          "print_pages": [
+            308,
+            309,
+            310
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "三现象行为/刺激/后来频率逐项完整，验2成绩/学习与验3加班/积极不同指标问题明确留疑。",
+      "supported": true
+    },
+    {
+      "segment_id": "32-s0042",
+      "source_citations": [
+        {
+          "segment_id": "32-s0042",
+          "pdf_pages": [
+            316
+          ],
+          "print_pages": [
+            310
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "最终未解1/2/5需其他材料，目标逐段更新与主动掌控有据，未把读完冒充所有强化边界已明。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "一般上下料与两模型交叉后，判别取内涵拆特征、正负辨界并主动读复杂材料的问题准确。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "直接/间接材料、内涵/必要特征、正负/对立/规律反例、特征对比/类比/外延四关系清晰有据。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "42原段实际全读，两提要在综合前、五段完整引用与逐段分析在后，没有改变编排或漏重复材料。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "偶数、映射、质数、矩平、DNA、2/9、八集合例及强化三验证全部保留具体条件，新增缺口标本轮。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "实际查看19扫描PDF298–316，无原编号图/表；材料颜色、引用框、跨页提要与综合尾三页完整核对。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "拆分个人需要、有时负例更有益、类比仅某些属性、负类论域、对比例可满足性及写全仅演示限制保留。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "30-s0013–0015全文补读，特别上每变量须下有常量的对齐定义支持0037/0039；33只为下一主题不充未读来源。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "外来网络材料、作者分析、完整前阶段数组新例及本轮解释/留疑层次分明，未冒称作者右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "倒数B成员缺口、强化总义冲突、验2/3指标不一致和角色/行为范围未解全部明确留存，原件没有覆盖修改。",
+      "supported": true
+    }
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "coverage": {
+    "source_segments_in_order": [
+      "32-s0001",
+      "32-s0002",
+      "32-s0003",
+      "32-s0004",
+      "32-s0005",
+      "32-s0006",
+      "32-s0007",
+      "32-s0008",
+      "32-s0009",
+      "32-s0010",
+      "32-s0011",
+      "32-s0012",
+      "32-s0013",
+      "32-s0014",
+      "32-s0015",
+      "32-s0016",
+      "32-s0017",
+      "32-s0018",
+      "32-s0019",
+      "32-s0020",
+      "32-s0021",
+      "32-s0022",
+      "32-s0023",
+      "32-s0024",
+      "32-s0025",
+      "32-s0026",
+      "32-s0027",
+      "32-s0028",
+      "32-s0029",
+      "32-s0030",
+      "32-s0031",
+      "32-s0032",
+      "32-s0033",
+      "32-s0034",
+      "32-s0035",
+      "32-s0036",
+      "32-s0037",
+      "32-s0038",
+      "32-s0039",
+      "32-s0040",
+      "32-s0041",
+      "32-s0042"
+    ],
+    "source_segment_count": 42,
+    "pdf_pages_actually_viewed": [
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316
+    ],
+    "original_figures_actually_viewed": [],
+    "annotation_actually_read_complete": true
+  },
+  "independent_visual_findings": [
+    {
+      "scope": "PDF298–301",
+      "finding": "偶数整除/整数、映射A={0,2,4} B={0,1,2}与0无倒数、必要不充分特征均在扫描可辨。"
+    },
+    {
+      "scope": "PDF302–309",
+      "finding": "拆三特征允许多对一、矩平未必、正负补集、质奇2/9、四外延关系、12主干与22概念续页完整。"
+    },
+    {
+      "scope": "PDF309–314",
+      "finding": "五段外来引文在浅色框中完整保存，六特征/五问题、正负七奖励、三任务及重复引用实际核对。"
+    },
+    {
+      "scope": "PDF314–316",
+      "finding": "强化发生或不发生概率增加原字、三验证行为指标切换及最后未解1/2/5原页核实，study留疑忠实。"
+    }
+  ],
+  "prior_definition_findings": [
+    {
+      "source_citations": [
+        {
+          "segment_id": "30-s0013",
+          "pdf_pages": [
+            288
+          ],
+          "print_pages": [
+            282
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/30.md"
+        }
+      ],
+      "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "30-s0014",
+          "pdf_pages": [
+            289
+          ],
+          "print_pages": [
+            283
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/30.md"
+        }
+      ],
+      "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "30-s0015",
+          "pdf_pages": [
+            289
+          ],
+          "print_pages": [
+            283
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/30.md"
+        }
+      ],
+      "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+    }
+  ],
+  "reviewed_files": [
+    {
+      "path": "skills/read-xuexiguan/references/units/32.md",
+      "sha256": "2fb33203869f0dae3eea01c0fd28d87e1888a1bc53afef4ee60132beab966a23"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/annotations/32.md",
+      "sha256": "e828c376119a485db6fc228c491dbed897db19d195d5bd8ae35d89a5a129290c"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study-data/32.json",
+      "sha256": "c3ec546c6a367a26e431fb65e17a2d022956641a2b17b16d67c3c4b6cfb87227"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study-evidence/32.json",
+      "sha256": "cb6f40f5d605efd76ad2fa20dc969de8b147d0b170cbd6204ebca5940c10e90d"
+    }
+  ],
+  "reviewed_at_utc": "2026-10-11T14:24:45.635280+00:00"
+}

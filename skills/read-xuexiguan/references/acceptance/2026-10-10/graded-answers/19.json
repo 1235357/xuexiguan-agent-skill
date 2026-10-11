@@ -1,0 +1,191 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "19",
+  "grader_identity": "/root/complete_a",
+  "cases": [
+    {
+      "id": "19-Q1",
+      "unit_id": "19",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "表征必须针对某个输入→特定输出任务，并且在推测该输出时能完全代表输入。票价由线路和站数共同估算时，仅站数是否足够要检查同站数、不同线路会不会有不同票价；只要有此差异，站数不足，需要线路和站数组合或其他保留同等信息的表征，不能无条件称完全代表一次乘车。能否到达医院是另一个输出任务，原票价表征不自动可迁用；须检查线路走向/站点和目标医院等，验证站数是否足以唯一正确推测到达。两任务都要保留特定任务身份，单一特征不等于表征。",
+      "answer_response": {
+        "id": "19-Q1",
+        "unit_id": "19",
+        "fullanswer": "表征必须针对某个输入→特定输出任务，并且在推测该输出时能完全代表输入。票价由线路和站数共同估算时，仅站数是否足够要检查同站数、不同线路会不会有不同票价；只要有此差异，站数不足，需要线路和站数组合或其他保留同等信息的表征，不能无条件称完全代表一次乘车。能否到达医院是另一个输出任务，原票价表征不自动可迁用；须检查线路走向/站点和目标医院等，验证站数是否足以唯一正确推测到达。两任务都要保留特定任务身份，单一特征不等于表征。",
+        "source_citations": [
+          "19-s0009",
+          "19-s0010",
+          "19-s0011",
+          "19-s0012"
+        ],
+        "unseen_before_answer": true,
+        "answer": "表征必须针对某个输入→特定输出任务，并且在推测该输出时能完全代表输入。票价由线路和站数共同估算时，仅站数是否足够要检查同站数、不同线路会不会有不同票价；只要有此差异，站数不足，需要线路和站数组合或其他保留同等信息的表征，不能无条件称完全代表一次乘车。能否到达医院是另一个输出任务，原票价表征不自动可迁用；须检查线路走向/站点和目标医院等，验证站数是否足以唯一正确推测到达。两任务都要保留特定任务身份，单一特征不等于表征。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/11",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/19-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "19-s0009",
+        "19-s0010",
+        "19-s0011",
+        "19-s0012"
+      ],
+      "answer_source_citations_preserved": [
+        "19-s0009",
+        "19-s0010",
+        "19-s0011",
+        "19-s0012"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0177",
+        "figure-page-0178",
+        "figure-page-0179",
+        "figure-page-0180",
+        "figure-page-0181",
+        "figure-page-0183",
+        "figure-page-0186",
+        "figure-page-0187"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.754784+00:00",
+      "feedback": "严格按特定输出检验表征能否完全代表输入：同站数不同线路票价若不同，站数不足；到医院是另一任务，不能自动借票价表征。检查线路/站点/目标和相同表征不同结果的反例是本情境合理应用，未把一个特征直接封为全域表征。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "0afb8ecd781bb161b5bff42bdced1954ea2e96fae212d7c0ba369df9bc0b6f42",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "19-Q2",
+      "unit_id": "19",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "“面包包含全麦面包”是在把两类别整体类对象化为常量后比较外延集合的包含，是对象间关系，未给每一具体面包到哪个具体全麦面包的映射。“所有全麦面包都是面包”是面包判别模型在各具体全麦对象上的批量划类，输出为面包/非面包标签，而不是每个具体面包与某具体全麦面包的联结。两句方向与作用也不同，不能一律当面包→全麦面包通用规则。若真要那样的联结，需规定输入面包实例空间和输出全麦实例空间及每个适用输入对应唯一输出的现实规则，并有未见泛化依据；包含关系本身不能提供它。按本书相对对象/概念用法，不把日常广义概念关系全部塞入判别/联结。",
+      "answer_response": {
+        "id": "19-Q2",
+        "unit_id": "19",
+        "fullanswer": "“面包包含全麦面包”是在把两类别整体类对象化为常量后比较外延集合的包含，是对象间关系，未给每一具体面包到哪个具体全麦面包的映射。“所有全麦面包都是面包”是面包判别模型在各具体全麦对象上的批量划类，输出为面包/非面包标签，而不是每个具体面包与某具体全麦面包的联结。两句方向与作用也不同，不能一律当面包→全麦面包通用规则。若真要那样的联结，需规定输入面包实例空间和输出全麦实例空间及每个适用输入对应唯一输出的现实规则，并有未见泛化依据；包含关系本身不能提供它。按本书相对对象/概念用法，不把日常广义概念关系全部塞入判别/联结。",
+        "source_citations": [
+          "19-s0005",
+          "19-s0006",
+          "19-s0007",
+          "19-s0019",
+          "19-s0021"
+        ],
+        "unseen_before_answer": true,
+        "answer": "“面包包含全麦面包”是在把两类别整体类对象化为常量后比较外延集合的包含，是对象间关系，未给每一具体面包到哪个具体全麦面包的映射。“所有全麦面包都是面包”是面包判别模型在各具体全麦对象上的批量划类，输出为面包/非面包标签，而不是每个具体面包与某具体全麦面包的联结。两句方向与作用也不同，不能一律当面包→全麦面包通用规则。若真要那样的联结，需规定输入面包实例空间和输出全麦实例空间及每个适用输入对应唯一输出的现实规则，并有未见泛化依据；包含关系本身不能提供它。按本书相对对象/概念用法，不把日常广义概念关系全部塞入判别/联结。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/12",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/19-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "19-s0005",
+        "19-s0006",
+        "19-s0007",
+        "19-s0019",
+        "19-s0021"
+      ],
+      "answer_source_citations_preserved": [
+        "19-s0005",
+        "19-s0006",
+        "19-s0007",
+        "19-s0019",
+        "19-s0021"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0177",
+        "figure-page-0178",
+        "figure-page-0179",
+        "figure-page-0180",
+        "figure-page-0181",
+        "figure-page-0183",
+        "figure-page-0186",
+        "figure-page-0187"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.755155+00:00",
+      "feedback": "包含句处理两类整体对象化后的集合关系；全麦皆面包是面包判别模型对全麦实例批量使用，方向与用途都不提供面包→某具体全麦对象联结。回答要求两变量外延及逐输入唯一现实映射和未见泛化，忠实迁用人包含男人/男人皆人原例。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "0afb8ecd781bb161b5bff42bdced1954ea2e96fae212d7c0ba369df9bc0b6f42",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "19-Q3",
+      "unit_id": "19",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "不能唯一倒推商品。净重与单价可作为多维输入映射到总价，但不同商品或不同净重单价组合可以同价；两件均20元说明逆向可能一对多，不满足每输入唯一输出的映射条件。原知识的单向可用不意味着其逆向也成为知识。现实应用还要判别眼前商品是否属于适用商品输入空间，识别净重、每克单价各维，判别总价输出含义并运用联结规则；至少输入/输出两判别与一联结，多维则额外维各须判别。背公式不等于已经具备这些能力，价格的货币、单位及适用条件须对齐。",
+      "answer_response": {
+        "id": "19-Q3",
+        "unit_id": "19",
+        "fullanswer": "不能唯一倒推商品。净重与单价可作为多维输入映射到总价，但不同商品或不同净重单价组合可以同价；两件均20元说明逆向可能一对多，不满足每输入唯一输出的映射条件。原知识的单向可用不意味着其逆向也成为知识。现实应用还要判别眼前商品是否属于适用商品输入空间，识别净重、每克单价各维，判别总价输出含义并运用联结规则；至少输入/输出两判别与一联结，多维则额外维各须判别。背公式不等于已经具备这些能力，价格的货币、单位及适用条件须对齐。",
+        "source_citations": [
+          "19-s0003",
+          "19-s0004",
+          "19-s0015",
+          "19-s0023",
+          "19-s0025",
+          "19-s0026"
+        ],
+        "unseen_before_answer": true,
+        "answer": "不能唯一倒推商品。净重与单价可作为多维输入映射到总价，但不同商品或不同净重单价组合可以同价；两件均20元说明逆向可能一对多，不满足每输入唯一输出的映射条件。原知识的单向可用不意味着其逆向也成为知识。现实应用还要判别眼前商品是否属于适用商品输入空间，识别净重、每克单价各维，判别总价输出含义并运用联结规则；至少输入/输出两判别与一联结，多维则额外维各须判别。背公式不等于已经具备这些能力，价格的货币、单位及适用条件须对齐。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/13",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/19-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "19-s0003",
+        "19-s0004",
+        "19-s0015",
+        "19-s0023",
+        "19-s0025",
+        "19-s0026"
+      ],
+      "answer_source_citations_preserved": [
+        "19-s0003",
+        "19-s0004",
+        "19-s0015",
+        "19-s0023",
+        "19-s0025",
+        "19-s0026"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0177",
+        "figure-page-0178",
+        "figure-page-0179",
+        "figure-page-0180",
+        "figure-page-0181",
+        "figure-page-0183",
+        "figure-page-0186",
+        "figure-page-0187"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:23:59.755490+00:00",
+      "feedback": "同价两商品使20元逆向对应不唯一，原单向总价知识不自动反转成唯一商品推测，和手指数反推人原例一致。现实应用要求输入/输出判别、一联结及各额外维判别；单位与适用范围对齐是合理应用，未以背公式认证能力。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "0afb8ecd781bb161b5bff42bdced1954ea2e96fae212d7c0ba369df9bc0b6f42",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}
