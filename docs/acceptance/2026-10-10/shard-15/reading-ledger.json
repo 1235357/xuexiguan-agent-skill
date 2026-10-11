@@ -40,12 +40,40 @@
     "231": {
       "text_read_sha256": "964d14925d1dd4158446afdc4770091ec24420b6539b3c26c0144ff3945823ca",
       "scan_viewed_sha256": "41d31433c1b1568a53ef70cf5280bb3a6dfddcbef4a57692fff1316366a2a26e"
+    },
+    "232": {
+      "text_read_sha256": "6372c36249ce24ebafa2d65d3abc519b7430d8fe75a2dbf3d2e86a0fd92393ae",
+      "scan_viewed_sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+    },
+    "233": {
+      "text_read_sha256": "4e2d1a6c0154616dcd55d549c6a7a07fbaa6e2b57acb89bd1186fd1e732ac04b",
+      "scan_viewed_sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+    },
+    "234": {
+      "text_read_sha256": "67837c69e404cad8564dafb3f8e91819457d973f206d72a919621d42d60cd2f8",
+      "scan_viewed_sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+    },
+    "235": {
+      "text_read_sha256": "460c3a892b7718080c94de574bb896e87aec96b2785509c6cabd0f9f7b4ae947",
+      "scan_viewed_sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f"
+    },
+    "236": {
+      "text_read_sha256": "78fefbfd869ee054f660e631830e8235b80885f7e9c8ec01d7229c2df8bf07f2",
+      "scan_viewed_sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c"
+    },
+    "237": {
+      "text_read_sha256": "e4cdca7db9ffee0c0a6cee4410a7c743eb9d8b33118f5b281447788976c4a59c",
+      "scan_viewed_sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2"
     }
   },
   "notes": [
     {
       "pages": "222-231",
       "note": "/root/read_finish_d实际读全文和逐张view_image original；见chapter-23-evidence.json"
+    },
+    {
+      "pages": "232-237",
+      "note": "/root/read_finish_d实际读全文和逐张view_image original；见chapter-24-evidence.json"
     }
   ]
 }

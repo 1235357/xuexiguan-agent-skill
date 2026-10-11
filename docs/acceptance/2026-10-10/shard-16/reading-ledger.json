@@ -1,0 +1,87 @@
+{
+  "schema": "xuexiguan-reading-ledger/1",
+  "pages": {
+    "317": {
+      "text_read_sha256": "f8d191585f42f3566bb4cee0b644f6fe38f9249ccd12fb35af306c0ad94c9296",
+      "scan_viewed_sha256": "2377a4d2db6689ce676b3915f36e0bc251090461bd49bdd8958f48c2575d71e5"
+    },
+    "318": {
+      "text_read_sha256": "c705d8021323c87eba4433ed03c6b45f0b790ee40908b80908c62abd3b1d45a7",
+      "scan_viewed_sha256": "ddb6cef21a37332e9f5c5538860392babea56d3438609fb7aeb3c17f4f85d467"
+    },
+    "319": {
+      "text_read_sha256": "3780d9fc130384541d7a87f20962d5c42f0d92d33d78133acb1342a22e1dd7c3",
+      "scan_viewed_sha256": "f69c2614e2b2b32efc90058facf8d1630675b00a2744b12ac3b62e2b212698eb"
+    },
+    "320": {
+      "text_read_sha256": "9a2c9d47424cf79c77e3a69e749905e44561c36e3f4766a7d2ee59171fcc391c",
+      "scan_viewed_sha256": "0fac1221d31ac84318e27986ec4bb2866a85ca0bee63d83ec4bac9373d2c86ee"
+    },
+    "321": {
+      "text_read_sha256": "684893b4b214b7d024e8808db0b311d612f7a5bf0534e49b76cf84c3101ddfc2",
+      "scan_viewed_sha256": "cbb43ebc4613c7310619a1bf2bbb902c66a3bcc71289d213096417ef23940455"
+    },
+    "322": {
+      "text_read_sha256": "3af86d259f11fb07de07b688b0d9bd7562072a042ef1ebadaf788e4720275d20",
+      "scan_viewed_sha256": "e74908c42ebd230239bece63b0695b790386d5bb54faa7e5c456b2eec8566138"
+    },
+    "323": {
+      "text_read_sha256": "b6fe1988d49a259bd3169bbb3b088766b35e74647af80589c88d4d813790b231",
+      "scan_viewed_sha256": "bb771f141770ec0edded7c64d6d0ec56c9ac1383cb3850f6b9076ed44db8402a"
+    },
+    "324": {
+      "text_read_sha256": "48118a0f69b78b09dde1a7b123fbc8a099ad46b092959dc91099a4e48a0274ba",
+      "scan_viewed_sha256": "1b19e5ee9c4ab76703ad2eff06fafbc0804558dc6f2667b7e2ecdb6664173c50"
+    },
+    "325": {
+      "text_read_sha256": "488c4dd275fa12d0192ae3f2b1c551dc92bbbd24094595aa7f6d4d367b5c7498",
+      "scan_viewed_sha256": "af98a026e38b5710faef9dd3f57087c30b0e319ad158df1d34851ab4280c3199"
+    },
+    "326": {
+      "text_read_sha256": "57bd55fb7c1a3fc161fb9d755a728d43c5b5a2cc164fde730b32bba23be1705a",
+      "scan_viewed_sha256": "012ee62b835dfc6c7180d3c4fec4c33bbc722f17e3749df3abd2148379ee66a0"
+    },
+    "327": {
+      "text_read_sha256": "6d0cf457e1efcf8500317fff49313721518068994affa34a2e5cf16c6c375adc",
+      "scan_viewed_sha256": "049941a0c4055ed334e28098ab683950121cf9d3a765d7b2ee0a541efb9ebd8d"
+    },
+    "328": {
+      "text_read_sha256": "72aab4d2137ad39c36cca01183843184f29c881e208948c47dbddcdd468d8a82",
+      "scan_viewed_sha256": "e00c4d114f6b9b079ba7a292cf0bfa707cc76af19650da85c8c48ba50af1c226"
+    },
+    "329": {
+      "text_read_sha256": "cf3ca827e026efd2d678acd3b2cde10258b435f15e590204656cbac45068fe26",
+      "scan_viewed_sha256": "d168c14f3dcf5c6c3e3f73eee08ec1525a97ccd5e75719ff07673da3e14de4f4"
+    },
+    "330": {
+      "text_read_sha256": "7dcdf6df2bebe8ad65c1381d021d7d880f5a289bdc8b59b6507597ba1b627252",
+      "scan_viewed_sha256": "2f3a227891b3b32b1496cb940e58de27963f8e67db94a905497f6cc9b01524ab"
+    },
+    "331": {
+      "text_read_sha256": "fe477cd32df68e5e7e4595588e13606143e7c798eda22656a8be7decb6fa49dd",
+      "scan_viewed_sha256": "d0f23be0c658be25d46b1c9837d5bf8df24bb8a23d89df890ac0415a253ebafc"
+    },
+    "332": {
+      "text_read_sha256": "542083cf8b9a474af002a97094ce42ecefab1ba0130e5132570ddc6a68ac92e7",
+      "scan_viewed_sha256": "1cc0ad25df3093dc2352d09fac3b8ebebd2f7e80e2cad39b01e8410217630b5f"
+    },
+    "333": {
+      "text_read_sha256": "12eab63fd00e42e21d9de8caa53a76114e9925731c670b1fa9be294436f3fa17",
+      "scan_viewed_sha256": "8c9646c144b08db0e94272fa54b6f73a7bfe06ff5af5700a95cd83a78726136d"
+    },
+    "334": {
+      "text_read_sha256": "699eee65eb827fafbb77721e2c6964f55ded617d0942dfd267a088e89e2a80fd",
+      "scan_viewed_sha256": "86d03400a83f021b1a7d75310a500f4f84bc0335f56827ce92e712223b623873"
+    },
+    "335": {
+      "text_read_sha256": "cffef3326f87dbf6703633aa9eaa0cc35fe978562d95f7445a3c8262f303e223",
+      "scan_viewed_sha256": "8e1a963ba698d2029b9af9319921fc9cc4f783cf9a3a6468eef797a1ebc35862"
+    }
+  },
+  "notes": [
+    {
+      "pages": "317-335",
+      "note": "read_finish_e：33章62原段完整分批补读，PDF317–335逐张view_image，原表33-1另view_image；具体观察及SHA见chapter-33-evidence.json。"
+    }
+  ]
+}

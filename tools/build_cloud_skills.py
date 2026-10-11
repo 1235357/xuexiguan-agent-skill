@@ -229,7 +229,7 @@ description: Read and apply the complete original Chinese book 学习观 by 于�
 4. 从 `python scripts/book.py page PAGE` 或 `figure ID` 返回的路径打开本包当前单元的PNG，核对原页和图示；先执行 `python scripts/platform_package.py` 判断视觉范围。
 5. 执行 `python scripts/understanding.py packet {uid} --json --with-prior-definitions --include-annotations`，读取全部相关先前定义。对于全书问题，仍须按依赖顺序逐章读取全书完整文字，不能用单一摘要替代正文。
 6. 作者网站包含两份原HTML及SVG属性完整版本；用 `python scripts/author_site.py preread`、`guide g1 --include-original` 和 `atlas` 读取作者带读以及34章296概念的配套网站导航，按 [网站来源边界](references/author-site.md) 区分它与书籍原文。
-7. 实际回答新情境时，先写答案和原段定位，再给反馈。依据 [学习诊断](references/apply-learning-diagnosis.md) 分辨模型与代理、材料与测试，保持 `semantic_truth_certified=false`；37章有限源复核和未见应用不能承诺吸收所有可能作者意图。
+7. 实际回答新情境时，先写答案和原段定位，再给反馈。依据 [学习诊断](references/apply-learning-diagnosis.md) 分辨模型与代理、材料与测试，保持 `semantic_truth_certified=false`；37单元（34章及前置／分部文字）的有限源复核和未见应用不能承诺吸收所有可能作者意图。
 
 书内56份原Markdown（包括4份Excalidraw文件）、四个完整场景、原SVG/HTML、审校数据与所有新阅读证据均可读取。大型JSON仅使用标准gzip可逆存储；`common.py`自动读取同名`.json.gz`。完整原`common.py`另存 `scripts/canonical-common.py`。
 
@@ -286,14 +286,14 @@ def entries_for_unit(root: Path, unit: dict, acceptance: dict) -> tuple[list[dic
                 "full_release_url": "https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0",
                 "gzip_is_reversible_source_storage": True,
                 "max_uncompressed_bytes": BUDGET,
-                "combined_request_budget": "Select only the needed units: Claude API total uncompressed Skill size must remain below 30 MB and no more than 20 Skills per request. Do not load all 37 image packages into one request.",
+                "request_selection": "Each uploaded Skill is below the official 30 MB uncompressed upload limit. Claude API allows at most 20 Skills per request; select only needed units. The official upload limit is per Skill, not a documented combined-request byte limit. Do not load all 37 image packages into one request.",
                 "acceptance_evidence": acceptance,
                 "hosted_import_tested": False,
                 "semantic_truth_certified": False}
     entries.append(bytes_entry("platform-package.json", json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"))
     interface = f'''interface:
   display_name: "学习观 · {unit['id']}"
-  short_description: "全书完整文字与分章原页视觉证据"
+  short_description: "全书完整原文、逐段带读、前后依赖与分章原页视觉证据"
   default_prompt: "Use ${name} to read the full source and chapter dependencies before applying the author's reasoning."
 '''
     entries.append(bytes_entry("agents/openai.yaml", interface))

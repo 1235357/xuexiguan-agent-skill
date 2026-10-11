@@ -1,0 +1,42 @@
+{
+  "schema": "installation-executed/1",
+  "community_cli": "skills@1.7.2",
+  "telemetry_disabled": true,
+  "actual_offline_installation": true,
+  "actual_community_local_installation": true,
+  "actual_private_git_community_installation": false,
+  "checks": [
+    {
+      "source_kind": "offline",
+      "installed_files": 1255,
+      "source_files": 1255,
+      "complete_byte_match_at_execution": true,
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "all_original_assets_match": true
+    },
+    {
+      "source_kind": "community-local",
+      "installed_files": 1255,
+      "source_files": 1255,
+      "complete_byte_match_at_execution": true,
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "all_original_assets_match": true
+    },
+    {
+      "source_kind": "community-local",
+      "installed_files": 1255,
+      "source_files": 1255,
+      "complete_byte_match_at_execution": true,
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "all_original_assets_match": true
+    }
+  ],
+  "tested_at_utc": "2026-10-11",
+  "scope": "Actual full Skill source snapshot during acceptance work, not the final Release snapshot."
+}
