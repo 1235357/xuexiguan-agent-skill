@@ -528,7 +528,8 @@
         "32-s0001",
         "32-s0002",
         "32-s0003"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 299,
@@ -542,7 +543,8 @@
         "32-s0004",
         "32-s0005",
         "32-s0006"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 300,
@@ -557,7 +559,8 @@
         "32-s0008",
         "32-s0009",
         "32-s0010"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 301,
@@ -572,7 +575,8 @@
         "32-s0013",
         "32-s0014",
         "32-s0015"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 302,
@@ -584,7 +588,8 @@
       "source_citations": [
         "32-s0015",
         "32-s0016"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 303,
@@ -597,7 +602,8 @@
         "32-s0016",
         "32-s0017",
         "32-s0018"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 304,
@@ -611,7 +617,8 @@
         "32-s0020",
         "32-s0021",
         "32-s0022"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 305,
@@ -625,7 +632,8 @@
         "32-s0023",
         "32-s0024",
         "32-s0025"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 306,
@@ -638,7 +646,8 @@
         "32-s0025",
         "32-s0026",
         "32-s0027"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 307,
@@ -652,7 +661,8 @@
         "32-s0028",
         "32-s0029",
         "32-s0030"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 308,
@@ -664,7 +674,8 @@
       "source_citations": [
         "32-s0030",
         "32-s0031"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 309,
@@ -677,7 +688,8 @@
         "32-s0031",
         "32-s0032",
         "32-s0033"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 310,
@@ -690,7 +702,8 @@
         "32-s0033",
         "32-s0034",
         "32-s0035"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 311,
@@ -702,7 +715,8 @@
       "source_citations": [
         "32-s0035",
         "32-s0036"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 312,
@@ -714,7 +728,8 @@
       "source_citations": [
         "32-s0036",
         "32-s0037"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 313,
@@ -727,7 +742,8 @@
         "32-s0037",
         "32-s0038",
         "32-s0039"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 314,
@@ -740,7 +756,8 @@
         "32-s0039",
         "32-s0040",
         "32-s0041"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 315,
@@ -751,7 +768,8 @@
       "method": "Actual original page PNG opened with view_image; compared with complete source blocks.",
       "source_citations": [
         "32-s0041"
-      ]
+      ],
+      "actually_viewed": true
     },
     {
       "pdf_page": 316,
@@ -763,7 +781,8 @@
       "source_citations": [
         "32-s0041",
         "32-s0042"
-      ]
+      ],
+      "actually_viewed": true
     }
   ],
   "figure_absence_checked": {

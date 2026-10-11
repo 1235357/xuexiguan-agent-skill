@@ -444,6 +444,19 @@
       "semantic_truth_certified": false
     },
     {
+      "unit_id": "32",
+      "path": "references/study/32.md",
+      "data_path": "references/study-data/32.json",
+      "evidence_path": "references/study-evidence/32.json",
+      "segments": 42,
+      "scans": 19,
+      "figures": 0,
+      "independent_review": "pending",
+      "held_out_cases": 0,
+      "planned_held_out_cases": 1,
+      "semantic_truth_certified": false
+    },
+    {
       "unit_id": "33",
       "path": "references/study/33.md",
       "data_path": "references/study-data/33.json",
@@ -457,13 +470,12 @@
       "semantic_truth_certified": false
     }
   ],
-  "completed_units": 35,
+  "completed_units": 36,
   "pending_units": [
-    "32",
     "34"
   ],
-  "paragraphs_explained": 989,
-  "scan_pages_actually_viewed": 316,
+  "paragraphs_explained": 1031,
+  "scan_pages_actually_viewed": 335,
   "original_figures_actually_viewed": 73,
   "semantic_truth_certified": false,
   "boundary": "Actual activity and source-based interpretation. Peer reviews and held-out tests are separate finite evidence, not certification of all possible author intent."
