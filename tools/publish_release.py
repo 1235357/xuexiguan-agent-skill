@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 from datetime import datetime, timezone
 import hashlib
-import http.client
 import json
 import mimetypes
 from pathlib import Path
@@ -68,19 +67,15 @@ def upload(release,path,token):
  endpoint=release['upload_url'].split('{',1)[0]+'?'+urlencode({'name':path.name})
  parsed=urlsplit(endpoint)
  if parsed.scheme!='https' or parsed.netloc!='uploads.github.com':raise ValueError('Unexpected GitHub upload host')
- connection=http.client.HTTPSConnection(parsed.netloc,timeout=180)
- try:
-  connection.putrequest('POST',parsed.path+'?'+parsed.query)
-  for name,value in {**HEADERS,'Authorization':'Bearer '+token,
-   'Content-Type':mimetypes.guess_type(path.name)[0] or 'application/octet-stream',
-   'Content-Length':str(path.stat().st_size)}.items():connection.putheader(name,value)
-  connection.endheaders()
-  with path.open('rb') as stream:
-   for block in iter(lambda:stream.read(4*1024*1024),b''):connection.send(block)
-  response=connection.getresponse();raw=response.read()
-  if response.status not in (200,201):raise ValueError('GitHub asset upload HTTP '+str(response.status))
-  return json.loads(raw)
- finally:connection.close()
+ # urllib honors the workspace HTTPS proxy and streams a readable file body.
+ # Explicit Content-Length avoids chunked uploads and loading a GiB into RAM.
+ with path.open('rb') as stream:
+  request=Request(endpoint,data=stream,method='POST',headers={**HEADERS,
+   'Authorization':'Bearer '+token,'Content-Type':mimetypes.guess_type(path.name)[0] or 'application/octet-stream',
+   'Content-Length':str(path.stat().st_size)})
+  with build_opener(SafeRedirect()).open(request,timeout=180) as response:
+   if response.status not in (200,201):raise ValueError('GitHub asset upload HTTP '+str(response.status))
+   return json.loads(response.read())
 
 def save(path,value):
  path.parent.mkdir(parents=True,exist_ok=True);temp=path.with_suffix(path.suffix+'.tmp')
@@ -130,7 +125,7 @@ def publish(args):
   'tag_name':args.tag,'packaged_source_commit':args.commit,'release_id':release['id'],
   'assets':[],'published':False,'boundary':'Asset download and source identity; host UI import and marketplace listing are separate checks.'}
  save(args.report,record)
- for path,row in paths:
+ for path,row in sorted(paths,key=lambda pair:(pair[1]['size'],pair[0].name)):
   asset=remote.get(path.name)
   if asset is None:asset=upload(release,path,token)
   if asset.get('size')!=row['size']:raise ValueError('Server asset size differs: '+path.name)

@@ -471,12 +471,312 @@
   ],
   "held_out_validation": [],
   "independent_review": {
-    "reviewer_identity": "",
-    "reviewer_is_independent": false,
-    "method": "",
-    "source_support_findings": [],
+    "unit_id": "20",
+    "reviewer_identity": "/root/complete_c",
+    "reviewer_is_independent": true,
+    "reviewed_evidence_path": "skills/read-xuexiguan/references/study-evidence/20.json",
+    "reviewed_evidence_sha256": "fd714d8ae65912815de122c2aa875a943af40b88d39b5b7482c51a3232cfafef",
+    "reviewed_study_path": "skills/read-xuexiguan/references/study-data/20.json",
+    "reviewed_study_sha256": "622a98acf5975c47a67320938c8fd8a68bca608215555375183c32c255491e43",
+    "source_sha256": "46d63580d1ac843ecb6409fb5dfb738e0d02f340ffce3e4a20e7fe48984eeded",
+    "annotation_sha256": "7e6591c609bc5ebac78c227bfb6a16dba976558c29e85c49474fb1d684e2f8ca",
+    "method": "独立实际读取完整作者原段、全部前阶段编者批注、本轮逐段解释与九项重构；按原段逐项核对定义、条件、例子、论证顺序、来源身份，实际打开所列相关原图与扫描，并补读被重构引用的前章原段。原文连续拼接字节核对用于来源身份，不能替代阅读与语义审查。仅声明本次列出的视觉检查，不重复代称此前350页阅读台账。",
+    "source_support_findings": [
+      {
+        "segment_id": "20-s0001",
+        "source_citations": [
+          "20-s0001"
+        ],
+        "finding": "章题解释的诊断方向由开头四种组合与末尾对症训练支持。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0002",
+        "source_citations": [
+          "20-s0002"
+        ],
+        "finding": "四种判联组合顺序完整，未把三种坍缩结果误列为四种原因。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0003",
+        "source_citations": [
+          "20-s0003"
+        ],
+        "finding": "保留知识学习时双模均无条件，上层丢失与经验记忆关系正确。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0004",
+        "source_citations": [
+          "20-s0004"
+        ],
+        "finding": "只有小前提的缺环和脱离联结后分类评价失据两层均保留；继承既定定义的补充边界不冒充原句。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0005",
+        "source_citations": [
+          "20-s0005"
+        ],
+        "finding": "苏格拉底归人却不知道任何人的联结关系这个假设完整，没有偷补大前提。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0006",
+        "source_citations": [
+          "20-s0006"
+        ],
+        "finding": "鱼分类信息的效用限定一般受众缺相关关系；此前或未来补学联结的条件未漏。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0007",
+        "source_citations": [
+          "20-s0007"
+        ],
+        "finding": "文件归夹和夹后续操作的映射忠实，明确类比范围，未作脑机制实证。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0008",
+        "source_citations": [
+          "20-s0008"
+        ],
+        "finding": "先学概念后学关系的许可明确，未把最终两模合用改成必须同时教学。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0009",
+        "source_citations": [
+          "20-s0009"
+        ],
+        "finding": "跨页读完联结模型必须依靠判别的前提；图20-1对象层剪断、共象误当对象层与单经验的结构均吻合。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0010",
+        "source_citations": [
+          "20-s0010"
+        ],
+        "finding": "悬空经验只能语言回忆和特定考试/谈资的后果、误认知识无用均覆盖，未扩成考试整体无效。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0011",
+        "source_citations": [
+          "20-s0011"
+        ],
+        "finding": "公式字母不能对应现实对象的条件保留，背公式与未学会应用区分正确。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0012",
+        "source_citations": [
+          "20-s0012"
+        ],
+        "finding": "对数、真数、底数三个入口完整；未以所有学生等原文概括冒充统计调查。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0013",
+        "source_citations": [
+          "20-s0013"
+        ],
+        "finding": "原作者强因果诊断完整呈现，并明确现实其他原因未在此段排尽，没有将补充限界写成作者原句。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0014",
+        "source_citations": [
+          "20-s0014"
+        ],
+        "finding": "贝叶斯四个概念与等式一致，实际查看PDF193确认分子分母；原章未展开分母条件的限制诚实。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0015",
+        "source_citations": [
+          "20-s0015"
+        ],
+        "finding": "顶替对应判别的定义正确。实图20-2两圈部分交叠，带读不重合应理解为未完全重合、边界不一致，不能理解成互不相交；重构已明确部分交叠。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0016",
+        "source_citations": [
+          "20-s0016"
+        ],
+        "finding": "数字人与人的错判、改衰老为版本过时导致新知识的反例完整；图20-3人物与数字人位置吻合。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0017",
+        "source_citations": [
+          "20-s0017"
+        ],
+        "finding": "举办方规定和传统生理判别两个假定均保留，没有借书中结构例裁决现实制度。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0018",
+        "source_citations": [
+          "20-s0018"
+        ],
+        "finding": "跨三页长例的三种错判、猫呼吸、宿命论与错模传播均实际核对；指出图20-4正确输入蓝圈与正文红圈冲突，未改原件。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0019",
+        "source_citations": [
+          "20-s0019"
+        ],
+        "finding": "创造者对象群、匹配判别与未见验证完整，类固有观的危险未偷换为否认自然现象。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0020",
+        "source_citations": [
+          "20-s0020"
+        ],
+        "finding": "个人体系可用于简单预测、物理学群体积累与人为概念、继承对错及自建新联结的条件均保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0021",
+        "source_citations": [
+          "20-s0021"
+        ],
+        "finding": "输入输出原指空间/概念外延和推测依据目标，听课讲课误套含义明确区分。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0022",
+        "source_citations": [
+          "20-s0022"
+        ],
+        "finding": "对症训练承接三类坍缩原因，未以诊断等同已完成训练。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0023",
+        "source_citations": [
+          "20-s0023"
+        ],
+        "finding": "两模渐构与下一章正式学习定义的过渡未漏。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0024",
+        "source_citations": [
+          "20-s0024"
+        ],
+        "finding": "八条主干均有对应原段；第5条强因果没有被升格为外部科学定论。",
+        "supported": true
+      },
+      {
+        "segment_id": "20-s0025",
+        "source_citations": [
+          "20-s0025"
+        ],
+        "finding": "唯一概念判联错配准确回到20-s0015，未泛指所有错误。",
+        "supported": true
+      }
+    ],
+    "chapter_reconstruction_findings": [
+      {
+        "field": "chapter_question",
+        "finding": "全章问题从三类坍缩转向四类判联组合原因，末段训练与学习分类定位准确。",
+        "supported": true
+      },
+      {
+        "field": "definitions_and_distinctions",
+        "finding": "严格仅有联结不成立、原因与三种结构结果有别、改义后知识变化均有来源。",
+        "supported": true
+      },
+      {
+        "field": "argument_in_source_order",
+        "finding": "四种组合依原顺序展开，公式缺入口与错配长例在正确位置，未漏物理与本书误读。",
+        "supported": true
+      },
+      {
+        "field": "examples_and_analogies",
+        "finding": "各例的假设、类比的对应及真结论不保证推导有效完整，比赛制度边界得到保留。",
+        "supported": true
+      },
+      {
+        "field": "figures_and_tables",
+        "finding": "实际打开四原图，剪断层、正确/错误输入部分交叠、数字人错判、熵圈蓝红冲突与重构一致，无独立表格。",
+        "supported": true
+      },
+      {
+        "field": "conditions_and_limits",
+        "finding": "允许分阶段、完整联結需判别、改义換知识及原文强概括缺外证的边界保留。",
+        "supported": true
+      },
+      {
+        "field": "links_to_previous_and_next",
+        "finding": "补读所列16/19/17/09/12原段，坍缩、变量空间、映射及类固有观关系均可追溯；向21过渡有末段直接依据。",
+        "supported": true
+      },
+      {
+        "field": "author_editor_new_separation",
+        "finding": "完整旧批注与本轮解释明确分开，官网框架只作另版本导航，未声称取得本章作者右栏。",
+        "supported": true
+      },
+      {
+        "field": "unresolved_questions",
+        "finding": "蓝红圈、想不到强诊断、贝叶斯分母与熵社会结论未外验均具体可定位；原重构尚无独立复核为其创建时状态，本记录补足本次独立审查。",
+        "supported": true
+      }
+    ],
+    "scan_checks": [
+      {
+        "pdf_page": 193,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0193.png",
+        "source_sha256": "816a006149045f924703422c5d3b9c494e3b618fd04e0f277f580ec14e8705ad",
+        "actually_viewed": true,
+        "observation": "贝叶斯等式P(A|B)=P(A)P(B|A)/P(B)完整可辨；想不到段确有真正原因的强表述。"
+      }
+    ],
+    "visual_checks": [
+      {
+        "figure_id": "figure-page-0192",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0192.png",
+        "source_sha256": "4dcc84100898e027ef12ebd0df49f879db7bbe151498a24398159c9dd7e19bf9",
+        "actually_viewed": true,
+        "observation": "剪刀虚线切断对象层；上层输入概念→输出概念被误当单个经验。"
+      },
+      {
+        "figure_id": "figure-page-0194",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0194.png",
+        "source_sha256": "d692cf5dde50edbdbe8bb4025cc3c17db4f52bd34073804cb393e3461798e591",
+        "actually_viewed": true,
+        "observation": "蓝实线正确输入圈和红虚线错误输入圈部分交叠；错误范围被送入学偏的联结模型。"
+      },
+      {
+        "figure_id": "figure-page-0195",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0195.png",
+        "source_sha256": "13bb6668f2757dc0853de41d00e2b037f82c6d784b9c21200deae93713590d43",
+        "actually_viewed": true,
+        "observation": "孔子、嬴政在蓝圈内，数字人在扩大的红虚圈内；输出会/不会衰老。"
+      },
+      {
+        "figure_id": "figure-page-0197",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0197.png",
+        "source_sha256": "d4da44e14989d6e547c626dfd74627cf2bb118808b879fb0b6d351c66f027566",
+        "actually_viewed": true,
+        "observation": "物理粒子/能量分散度在蓝实线圈，生活糟糕度和企业官僚度在红虚圈；正文实线红圈与图不一致。"
+      }
+    ],
     "missing_or_distorted_content": [],
-    "result": "pending"
+    "result": "supported",
+    "semantic_truth_certified": false,
+    "complete_original_text_read": true,
+    "complete_previous_editor_annotation_read": true,
+    "reviewed_at_utc": "2026-10-11T14:16:51.855985+00:00",
+    "source_review_path": "docs/acceptance/2026-10-10/shard-24/reviews/20.json",
+    "source_review_sha256": "b6920e1961325ce0eb5b71a75481d74cd1120320bc4acd2593bb061649fb1ddd"
   },
   "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
   "scan_checks": [

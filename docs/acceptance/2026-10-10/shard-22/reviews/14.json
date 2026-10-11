@@ -1,0 +1,397 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "14",
+  "reviewer_identity": "/root/complete_a",
+  "reviewer_is_independent": true,
+  "reviewed_at_utc": "2026-10-11T14:16:19.631238+00:00",
+  "method": "实际读完本单元连续完整原文、全部前阶段编者批注、本轮全部逐段带读和九项章节重构，再逐原段独立核对。实际查看列示原图及疑点扫描；补读涉及的前章原段。所评是新增解释的来源忠实性，不以原文哈希、阅读者声明或结构检查代替内容判断。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/14.json",
+  "source_evidence_sha256": "5127fa411e434d690eeec15bb146dcc121d40943875982e9dfa7b02eb3348112",
+  "source_data_file": "skills/read-xuexiguan/references/study-data/14.json",
+  "source_data_sha256": "6a5523241a00e2924bbddc113b9ad582a37744690325b22140e4ae025ec3d4d6",
+  "source_unit_sha256": "28ee0662fa29739443dbc98155f52f49ecd5d2c52a10089845deeb1ce24cae44",
+  "all_original_segments_actually_read": true,
+  "previous_editor_annotation_actually_read": true,
+  "source_support_findings": [
+    {
+      "segment_id": "14-s0001",
+      "source_citations": [
+        "14-s0001"
+      ],
+      "finding": "章名准确承接概念代理，解释把双方资格与建立规则作为本章任务。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0002",
+      "source_citations": [
+        "14-s0002"
+      ],
+      "finding": "法律例原有代理人、被代理人、二者关系三个角色；解释只借结构，没有引入诉讼规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0003",
+      "source_citations": [
+        "14-s0003"
+      ],
+      "finding": "替身例中的实施者、承受者分别保留，未把替身属性全盘等同原演员。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0004",
+      "source_citations": [
+        "14-s0004"
+      ],
+      "finding": "指代物/符号/能指与被指代物/含义/所指分成两侧，指代关系另列，六名没有被当六实体。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0005",
+      "source_citations": [
+        "14-s0005"
+      ],
+      "finding": "原问双方资格；带读将内容范围与形式类化分开，引向后续条件，未凭本问自造答案。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0006",
+      "source_citations": [
+        "14-s0006"
+      ],
+      "finding": "内容不受限的规定仍和后段类化条件并存，不误解为瞬时未经抽象对象可复用。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0007",
+      "source_citations": [
+        "14-s0007"
+      ],
+      "finding": "措辞、时机、是否说话与日语例的表情语调均有来源；没有把いいです每次使用都判为拒绝。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0008",
+      "source_citations": [
+        "14-s0008"
+      ],
+      "finding": "词语以外的表情/语气以及文字沟通中的常常不安保留，没有绝对化成必定误解。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0009",
+      "source_citations": [
+        "14-s0009"
+      ],
+      "finding": "双方需绝对意义类化后的概念这一形式限制准确，原物质对象各异的理由保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0010",
+      "source_citations": [
+        "14-s0010"
+      ],
+      "finding": "实际图14-1是一次彩色猫字形；带读把多字体同一类归于正文，未误说原图已展示多个字体。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0011",
+      "source_citations": [
+        "14-s0011"
+      ],
+      "finding": "跨页的符号R和含义E两个判别模型均保留，认识符号一侧未被当作懂含义。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0012",
+      "source_citations": [
+        "14-s0012"
+      ],
+      "finding": "类对象化后的整体直接对应与外延逐对象映射严格区别，解释按当前任务判别而不按箭头判别。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0013",
+      "source_citations": [
+        "14-s0013"
+      ],
+      "finding": "苹果字形/可食水果两侧类化、视觉层相对设置和照片示意都保留；图14-3原标签指代关系与正文模型预测的冲突明确留存。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0014",
+      "source_citations": [
+        "14-s0014"
+      ],
+      "finding": "同符号多含义与同含义多符号两个方向都有解释，未缩成一对一。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0015",
+      "source_citations": [
+        "14-s0015"
+      ],
+      "finding": "实际图14-4两符号两含义四箭头均被带读确认，未漏apple到手机；水果和手机作为所指不同类。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0016",
+      "source_citations": [
+        "14-s0016"
+      ],
+      "finding": "天然规定问题依原序提出，没有先把历史倾向当先天规定。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0017",
+      "source_citations": [
+        "14-s0017"
+      ],
+      "finding": "原文自由搭配的范围在建立关系阶段；解释结合后文保留个人目标与群体约定，不误导同一论证任意换义。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0018",
+      "source_citations": [
+        "14-s0018"
+      ],
+      "finding": "汉英日不同书写名作为无唯一天然搭配的例证，未扩大为跨语言一切用法同义。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0019",
+      "source_citations": [
+        "14-s0019"
+      ],
+      "finding": "自由命名与已定保留字限制及创始初期选择都覆盖，没有声称现行编程命名无约束。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0020",
+      "source_citations": [
+        "14-s0020"
+      ],
+      "finding": "词源/历史解释与自然法则式必用名称区分准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0021",
+      "source_citations": [
+        "14-s0021"
+      ],
+      "finding": "便捷和易懂性是选择倾向，声音/手语、图画/拟声以及为便捷牺牲易懂性均有原文支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0022",
+      "source_citations": [
+        "14-s0022"
+      ],
+      "finding": "稳固指代源于个人为了目标自行遵守，解释没有说稳固来自天然关系。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0023",
+      "source_citations": [
+        "14-s0023"
+      ],
+      "finding": "程序变量实例支持命名后遵守；同步更新是带读的应用说明，不被冒充原书新规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0024",
+      "source_citations": [
+        "14-s0024"
+      ],
+      "finding": "颜色/标记笔记支持个人一贯规则；不同人同色不同义是合理边界说明而非作者例子。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0025",
+      "source_citations": [
+        "14-s0025"
+      ],
+      "finding": "群体约定的时期和地域局限保留，未宣称永久全球统一。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0026",
+      "source_citations": [
+        "14-s0026"
+      ],
+      "finding": "实际图14-5左宽叶白色基部、右束长茎可辨，两束无固定名称；解释忠实保留地域重名未裁定正名。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0027",
+      "source_citations": [
+        "14-s0027"
+      ],
+      "finding": "背景差异导致误解的原因保留，没有把一切争论都归为词义差异。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0028",
+      "source_citations": [
+        "14-s0028"
+      ],
+      "finding": "科学的方法论/有效知识两义与其他网络争论举例完整；消歧未被说成已经解决中医等实质判断。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0029",
+      "source_citations": [
+        "14-s0029"
+      ],
+      "finding": "语义变迁解释为形成新约定，区别一人在一段对话临时换义。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0030",
+      "source_citations": [
+        "14-s0030"
+      ],
+      "finding": "哈基咪/はちみ措辞与PDF129相符；带读保留作者词源例身份且不假称独立词源证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0031",
+      "source_citations": [
+        "14-s0031"
+      ],
+      "finding": "偷换可有意或无意、偷为隐蔽，以及作者关于争权目标与策略正面用途的观点都保留，未只用编者态度覆盖作者论点。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0032",
+      "source_citations": [
+        "14-s0032"
+      ],
+      "finding": "跨页饭桌例时间所指换为空间所指的结构准确；下方玩没有被判满足妈妈原意。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0033",
+      "source_citations": [
+        "14-s0033"
+      ],
+      "finding": "厕所总量改类别数准确，并保留民间故事真假未知、六亿为故事设定。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0034",
+      "source_citations": [
+        "14-s0034"
+      ],
+      "finding": "不存在从胡编乱造换为尚未创造的分析准确，没有因字面重复接受无人说谎的推论。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0035",
+      "source_citations": [
+        "14-s0035"
+      ],
+      "finding": "先定义后描述与自然语言句内确定指代的对比保留，解释未假定任何句子都毫无歧义。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0036",
+      "source_citations": [
+        "14-s0036"
+      ],
+      "finding": "三句light依次光、轻、浅的用法有原句支持，未仅取单一译名。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0037",
+      "source_citations": [
+        "14-s0037"
+      ],
+      "finding": "意思段子完整八句的多种情境用法覆盖，未当真实官员事件。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0038",
+      "source_citations": [
+        "14-s0038"
+      ],
+      "finding": "语言作为概念世界基础上的新工具依结尾提出，解释合理引向下一章组织规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0039",
+      "source_citations": [
+        "14-s0039"
+      ],
+      "finding": "十条主干涵盖命名、类化、两模型、多对多、非天定、约定、变迁、偷换与使用确定，解释没有漏掉策略用途。",
+      "supported": true
+    },
+    {
+      "segment_id": "14-s0040",
+      "source_citations": [
+        "14-s0040"
+      ],
+      "finding": "七项术语回收两侧同名与两类变化，偷换与语义变迁的语境差异准确。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "三角色与双方资格、建立指代、自由搭配为何仍需约定，完整对应开头类比及中后段问题。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "两侧同名、内容不限/类化条件、整体指代/外延映射、群体变迁/对话偷换四组区别均能回到原段。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "按两类比→资格→指代与模型预测→多对多→非天定及倾向→遵守/约定→误解变迁偷换→语句确定→语言与提要顺序重构。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "法律和替身角色类比、五幅图、变量/植物/争论/三偷换例、三light和八意思例全部列明，边界未扩大。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "独立实际打开五幅PNG；14-3标签冲突与364/367未被当前年份箭头命中均忠实保留。来源阅读者十页扫描的陈述未被当作本复核者全页查看声明。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "绝对意义类化、视觉层设定、已有保留字、倾向/必然、地区时期和外交真假未知完整保留；策略评价归作者。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "已实际补读02-s0021–0023、04-s0003–0005及0018–0020、13完整章；关系对应判别、类对象化、相对层级和代理机制，末段确引向语言。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书、旧批注的离线情境和图注、新带读分别标识；未取得右栏不宣称作者原话。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "14-3图文标签与日语词源原表述均明确保留，不替换原图原文；有限审查边界准确。",
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [
+    "figure-page-0124",
+    "figure-page-0125",
+    "figure-page-0126-part-1",
+    "figure-page-0126-part-2",
+    "figure-page-0128"
+  ],
+  "scan_pages_actually_checked": [
+    129
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

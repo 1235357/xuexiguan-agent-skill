@@ -1,0 +1,347 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "13",
+  "reviewer_identity": "/root/complete_a",
+  "reviewer_is_independent": true,
+  "reviewed_at_utc": "2026-10-11T14:17:31.901021+00:00",
+  "method": "实际读完本单元连续完整原文、全部前阶段编者批注、本轮全部逐段带读和九项章节重构，再逐原段独立核对。实际查看列示原图及疑点扫描；补读涉及的前章原段。所评是新增解释的来源忠实性，不以原文哈希、阅读者声明或结构检查代替内容判断。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/13.json",
+  "source_evidence_sha256": "9d8db41f39329e790c138690520568135f2ab8965914f588590ee5cdcce200d7",
+  "source_data_file": "skills/read-xuexiguan/references/study-data/13.json",
+  "source_data_sha256": "bcba0788aab5c519cd0f5858cf5b25e0c490731ac6ac2088ec2b17a6187949c9",
+  "source_unit_sha256": "f746cd18a456c211e1985254041996d41e13f24d9b6f8ace352d9905717095df",
+  "all_original_segments_actually_read": true,
+  "previous_editor_annotation_actually_read": true,
+  "source_support_findings": [
+    {
+      "segment_id": "13-s0001",
+      "source_citations": [
+        "13-s0001"
+      ],
+      "finding": "标题提出代理线索问题而非重新定义概念；解释的定位和章内任务一致。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0002",
+      "source_citations": [
+        "13-s0002"
+      ],
+      "finding": "三挑战名称和日常例子路径完整，解释逐项区分缺席、容量、经验。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0003",
+      "source_citations": [
+        "13-s0003"
+      ],
+      "finding": "已有念头提取不出与重走场景动作的线索作用准确，没有把提取失败当原内容消失。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0004",
+      "source_citations": [
+        "13-s0004"
+      ],
+      "finding": "L前K的顺链回想保留大概与可从中间字母开始，未当每人必需同一路径。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0005",
+      "source_citations": [
+        "13-s0005"
+      ],
+      "finding": "跨PDF117–118的信息回忆和模型归类两条完整，带读页码与独立所见扫描一致；机制陈述归于原书。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0006",
+      "source_citations": [
+        "13-s0006"
+      ],
+      "finding": "不能同触发的线索缺席与超过工作记忆的容量分别界定。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0007",
+      "source_citations": [
+        "13-s0007"
+      ],
+      "finding": "老子/牛顿/聊天/菜肴构成想象情境而非真实历史，缺席挑战说明准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0008",
+      "source_citations": [
+        "13-s0008"
+      ],
+      "finding": "概念量超过工作记忆容量条件保留，没有编固定容量数值。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0009",
+      "source_citations": [
+        "13-s0009"
+      ],
+      "finding": "每模型依赖亲历且不可承受的经验问题准确，未被外存就解决的说法覆盖。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0010",
+      "source_citations": [
+        "13-s0010"
+      ],
+      "finding": "何以破局依原序向代理机制过渡，未合并成记性差。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0011",
+      "source_citations": [
+        "13-s0011"
+      ],
+      "finding": "代理替无法同时出现的真实线索唤起目标概念准确，未说展示符号已证明含义触发。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0012",
+      "source_citations": [
+        "13-s0012"
+      ],
+      "finding": "修订后独立解释写跨PDF118–119；实际扫描118末认知空与119首间相续，定义完整。此来源定位问题已修复。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0013",
+      "source_citations": [
+        "13-s0013"
+      ],
+      "finding": "四组代理鱼/苹果/渔网/花生与四目标一一保留，建立联系的假定和非天然含义均清楚。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0014",
+      "source_citations": [
+        "13-s0014"
+      ],
+      "finding": "现场能发特定空气振动的便利性准确，不外推声音对所有目标最佳。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0015",
+      "source_citations": [
+        "13-s0015"
+      ],
+      "finding": "树落叶避暑与鱼树顶教鸟两未亲历句子完整，解释区分想象与事实。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0016",
+      "source_citations": [
+        "13-s0016"
+      ],
+      "finding": "两个违常组合均对应原文，未将语言可表达当现实可执行。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0017",
+      "source_citations": [
+        "13-s0017"
+      ],
+      "finding": "文字保存优势保留没有录音技术条件及石头/竹简/纸三载体。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0018",
+      "source_citations": [
+        "13-s0018"
+      ],
+      "finding": "读书和汇成体系同处扫描120红色例段，解释忠实保留独立一行的原排版而不伪造新索引段。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0019",
+      "source_citations": [
+        "13-s0019"
+      ],
+      "finding": "外部随用随取是工作记忆功能扩展，没有说脑内永久容量变大。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0020",
+      "source_citations": [
+        "13-s0020"
+      ],
+      "finding": "23×47的中间结果依赖与外存作用准确，数字未被换掉也未当必要普遍数值。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0021",
+      "source_citations": [
+        "13-s0021"
+      ],
+      "finding": "算式符号保存中间思考作用有来源，历史作用表述归作者而不当充分产生正确知识。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0022",
+      "source_citations": [
+        "13-s0022"
+      ],
+      "finding": "内部/外部复读刷新信息和语音环名称完整，区别于文字外存。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0023",
+      "source_citations": [
+        "13-s0023"
+      ],
+      "finding": "图表种类和一个重要原因限定准确；本章没有提供原插图，未凭工具名称造图号。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0024",
+      "source_citations": [
+        "13-s0024"
+      ],
+      "finding": "写作兼跨时整合与扩展工作记忆、对纸笔计算的功能类比保留，未许诺推理必真。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0025",
+      "source_citations": [
+        "13-s0025"
+      ],
+      "finding": "视频可含文字视觉听觉、密度由作者控制及可回放均保留；文字优势放在所需内容回顾整合而非绝对媒介密度。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0026",
+      "source_citations": [
+        "13-s0026"
+      ],
+      "finding": "减少经验的过渡准确定位第三挑战，没有误用先前两种优势替代回答。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0027",
+      "source_citations": [
+        "13-s0027"
+      ],
+      "finding": "组织规则零经验造新概念和关系的主张保留，解释以实例限定新组合未亲历，没有删除旧概念/规则基础。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0028",
+      "source_citations": [
+        "13-s0028"
+      ],
+      "finding": "飞马组合的零亲历与现实存在分开，未把新概念等同已验证属性。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0029",
+      "source_citations": [
+        "13-s0029"
+      ],
+      "finding": "实际扫描122确写动词＋する又说由名词性造动词性；带读把此原书措辞冲突独立保留，原件未改。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0030",
+      "source_citations": [
+        "13-s0030"
+      ],
+      "finding": "book/books即使仅见一本的条件保留，解释区别可造复数概念与掌握对象全部事实。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0031",
+      "source_citations": [
+        "13-s0031"
+      ],
+      "finding": "learn到learning和完整英语例句对应原文，题名与正文方向疑点忠实保存。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0032",
+      "source_citations": [
+        "13-s0032"
+      ],
+      "finding": "如何建立提出资格与机制的后章问题，未把本章优势当建立程序已完成。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0033",
+      "source_citations": [
+        "13-s0033"
+      ],
+      "finding": "五条主干按限制→代理→整合→外存→组织规则重构，没有靠提要替代例子边界。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "第12章末引入三挑战已实际补读；本章代理三优势与末问建立机制按原章重构。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "三挑战、两触发路径、跨时整合和扩展工作记忆的定义与条件准确且分开。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "全部33原段在原序中逐项覆盖，实物/声音/文字、外存各例与零经验语言例没有跳过。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "回想、四代理、四荒诞句、计算/算式/语音环、写作与四组合例的作用和范围符合完整来源。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "本章0原图0表；独立实际查看PDF117–122六页，含三处跨页与原书红蓝灰段落关系，未虚构图表。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "大概/更多地、无录音、一个重要原因、视频可回放等限制完整；零经验不抹掉旧概念与规则。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "已读02-s0011/0022/0024、03-s0016/0018、06-s0002、12-s0021，以及完整14章；概念判别、记忆学习和下章代理资格链接能回到来源。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书连续段、旧批注中的视频索引建议、本轮解释/新题、官网框架身份分开，未伪称其他章作者右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "原扫描122的日语措辞和英名变动方向、120汇成体系排版疑点均忠实保留；13-s0012页码修订有独立记录并已核对。",
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [],
+  "scan_pages_actually_checked": [
+    117,
+    118,
+    119,
+    120,
+    121,
+    122
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "correction_layer_reviewed": "docs/acceptance/2026-10-10/corrections/13.json",
+  "correction_layer_sha256": "6ae6b4ae4788ad7c5d8149d0a9c23a77a18893a3ffd0cb91ffba56fc38660258",
+  "initial_changes_required_preserved": "docs/acceptance/2026-10-10/review-history/13-first-changes-required.json",
+  "supplemental_figures_actually_checked": [
+    "figure-page-0017",
+    "figure-page-0047"
+  ]
+}

@@ -191,7 +191,7 @@
       "segments": 33,
       "scans": 6,
       "figures": 0,
-      "independent_review": "changes_required",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 0,
       "semantic_truth_certified": false
@@ -204,7 +204,7 @@
       "segments": 40,
       "scans": 10,
       "figures": 5,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 2,
       "semantic_truth_certified": false
@@ -230,7 +230,7 @@
       "segments": 43,
       "scans": 12,
       "figures": 2,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
@@ -243,7 +243,7 @@
       "segments": 1,
       "scans": 1,
       "figures": 0,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 2,
       "semantic_truth_certified": false
@@ -295,7 +295,7 @@
       "segments": 25,
       "scans": 11,
       "figures": 4,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 0,
       "semantic_truth_certified": false
