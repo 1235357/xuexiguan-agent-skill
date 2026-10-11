@@ -7,6 +7,7 @@ import json
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 
 from build_cloud_skills import CLOUD_COMMON, PLATFORM_CHECK, acceptance_gate, cloud_skill, encoded_entry
@@ -67,8 +68,16 @@ class CloudReleaseTests(unittest.TestCase):
               "paragraphs_explained": 0, "scan_pages_actually_viewed": 0,
               "original_figures_actually_viewed": 0, "pending_units": ["01"], "units": []}))
             (p / "references/catalog.json").write_text('{"units":[{"id":"01"}]}')
-            with self.assertRaisesRegex(ValueError, "publication gate is not satisfied"):
-                acceptance_gate(p)
+            fixture_check = subprocess.CompletedProcess([], 0, '{"passed":true,"independently_reviewed_paragraphs":1055}', '')
+            with patch("build_cloud_skills.subprocess.run", return_value=fixture_check):
+                with self.assertRaisesRegex(ValueError, "publication gate is not satisfied"):
+                    acceptance_gate(p)
+
+    def test_rejected_real_acceptance_provenance_blocks_publication(self):
+        rejected = subprocess.CompletedProcess([], 1, '{"errors":["Held-out answer provenance missing 01"]}', '')
+        with patch("build_cloud_skills.subprocess.run", return_value=rejected):
+            with self.assertRaisesRegex(ValueError, "saved-answer provenance gate failed"):
+                acceptance_gate(Path('/fixture/skills/read-fixture'))
 
     def test_cloud_skill_keeps_scope_visible_in_actual_entry(self):
         text = cloud_skill("read-xuexiguan-33", {"id": "33", "title": "33 联结材料", "pdf_start": 317, "pdf_end": 335})

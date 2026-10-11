@@ -1,0 +1,666 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "08",
+  "source_sha256": "85e2c8d27f8b051cecc008f7fc06b14cc258483b8ab0558d5f45308c04f0d406",
+  "attempt_identity": "2026-10-10 / read_finish_a / shard-12",
+  "source_reconstruction": {
+    "chapter_question": "07-s0028问任务能否从意识转自主及两者优劣，08-s0002按任务性质回答；0005–0007进一步提出快速自主的收益与四种缺点，0018–0030给回撤再归类及组块的条件性改进。",
+    "definitions_and_distinctions": "自主化/内隐化是只能意识到可以自主的任务转变，非所有任务（0002）；知识诅咒是不觉已有编码/模型而难理解他人（0013）；现象还原/编码回撤是降归类前抽象层，并非物质原貌，重新归类/转换另择码（0018）；编码繁重是不佳自主码浪费过多概念单元（0023），组块是优化码减少单元（0024）。",
+    "argument_in_source_order": "0002–0004以任务条件、打字和新乐手说明转变；0005–0012快答数量/字序陷阱及三误判例展开局部模式范围；0013–0014转知识诅咒及漏判别入口；0015–0021遮蔽、回撤/重码及应用；0022–0030串编码、容量、组块与成本，最后模型训练；0031问新概念科学依据，0032–0033提要。",
+    "examples_and_analogies": "打字四步骤内隐化/培养新乐手（0003–0004）；11总10差的两价格及倒字双陷阱（0006），误扔手机、吃墨故事、魔术反模式（0010–0012）。消元缺未知数/方程判别（0014）。员工加班关系、母语低层替述、资本论及本书学习回撤（0016–0021）。字符串五法、水果箱、汉语成长、专业概念及相机手动对焦各说明编码收益与成本（0022–0030）。",
+    "figures_and_tables": "四原图及PDF71–80实际看。8-1意识组合A/B/…G经自主化为新内隐Z，上功能等价。8-2实为有X者自动下→上编码，无X者只下层且不理解为何对方不懂，未画编码回撤。8-3左不当概念向下现象x标复原关键细节，右x向适当概念标非关键细节剔除。8-4字符43DC65FE87HG逐字一致（0002、0018、0022）。正文0018指8-2的图文邻接疑点保留，无数表。",
+    "conditions_and_limits": "th感知本不可意识执行，强复合须意识，非自主化（0002）。自主快但内隐局部模式超范围会错，非快即必错（0007–0009）。还原可逼近未必完全且可直接留低层不再码（0018）。约4单元为通常概括（0023）；组块先训练判别，越整合成本越大，直接用途有时（0027、0030）。例子与故事不独立证实真实个体机制。",
+    "links_to_previous_and_next": "实际补读07全文，尤其07-s0011/0014意识可控可觉区分，0017–0018编码/记忆，0024–0027上层编码先下层模型、内隐记忆支持模型；07-s0028是本章引问。06-s0017遮蔽按关键属性，0021扩世界是建判别，支撑本章。08-s0031问新概念依据，交下一章09而不在本段伪造已答。",
+    "author_editor_new_separation": "33原段、十扫描与四图为原书。完整references/annotations/08.md为前阶段编者，日志重启新情境和解释者入口提醒属于编者。这里逐段带读、数量推导展开、图8-2实际图文疑点以及新盲题为本轮带读；本章作者官网逐段解说未取得。",
+    "unresolved_questions": "08-s0018正文恢复被抽象属性指图8-2，但实际8-2是有无模型X双方编码差异，8-3才显回撤下箭头/重码上箭头；扫描与原裁皆确认，保留原图号待审。工作记忆约4及资本论全都揭示为作者说法非本轮独立证实。图8-4已预读内容及编码法，不将本轮查看谎称无预告盲测。独立复核/盲答pending。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "08-s0001",
+      "explanation": "【本轮带读】章题要求评价自主处理的收益与代价，接第七章意识与自主关系，不把自主化预设为任何任务的终极理想。",
+      "source_citations": [
+        "08-s0001"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        71
+      ]
+    },
+    {
+      "segment_id": "08-s0002",
+      "explanation": "【本轮带读】自主化/内隐化为某任务从只能意识执行到可以自主执行；取决任务性质。th感知原本不能意识直接完成，强复合调用任务仍需意识，均非这种转变；可转任务经执行积累内隐记忆建新模型，图8-1为功能等价而非万能升级。",
+      "source_citations": [
+        "08-s0002"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        71
+      ]
+    },
+    {
+      "segment_id": "08-s0003",
+      "explanation": "【本轮带读】打字起初意识组合确定字母、找键、判手指、敲击，实操后依内隐记忆建对应模型，才可自主。四步骤体现组合，不是看键位表或听讲便已有自动打字技能。",
+      "source_citations": [
+        "08-s0003"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "segment_id": "08-s0004",
+      "explanation": "【本轮带读】新任务/新乐器、新模型/新乐手，意识/指挥可直接调遣已培养的能力。类比强调新能力先经培养，未宣称指挥从此无用或所有乐器任务都能一人包办。",
+      "source_citations": [
+        "08-s0004"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "segment_id": "08-s0005",
+      "explanation": "【本轮带读】引问自主化后好坏，转入时间压力下快速答题。后面的缺点必须与轻松快捷的收益一并保留，不能把自主全部说成错误。",
+      "source_citations": [
+        "08-s0005"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "segment_id": "08-s0006",
+      "explanation": "【本轮带读】11总价与10差价不能以减法得铅笔1：差后剩两份铅笔，故0.5，笔记本10.5。同时句中加来起与少多钱字序颠倒，数量答对也可能忽略读字；本轮已经读题及答案，不虚报为未见快答测试。",
+      "source_citations": [
+        "08-s0006"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "segment_id": "08-s0007",
+      "explanation": "【本轮带读】自主快速轻松，但内隐模型从日常内隐经验建成局部模式，遇超范围新情况会产生四种问题。局部适用与新情况超范围是解释条件，不把快处理等同必错或没有知识。",
+      "source_citations": [
+        "08-s0007"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "segment_id": "08-s0008",
+      "explanation": "【本轮带读】某非典型问题一侧碰巧像已有内隐模式，便可能错误归类到概念体系并选错应对法。错误首先可在模型选择，不只在后面运算执行，须看整体条件能否适用。",
+      "source_citations": [
+        "08-s0008"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        72,
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0009",
+      "explanation": "【本轮带读】铅笔例被时间紧迫下内隐判别为典型减法，是作者给的误判解释；往往保留，不用一次答错断言人不聪明，也不宣称意识处理每次必对。",
+      "source_citations": [
+        "08-s0009"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0010",
+      "explanation": "【本轮带读】聊天占意识、一手手机一手饮料，手机错当空杯扔掉，展示熟悉扔垃圾模式错用对象。是具体条件例，不是每次误扔都已证明同一心理机制。",
+      "source_citations": [
+        "08-s0010"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0011",
+      "explanation": "【本轮带读】王羲之吃墨是故事：写字占意识，墨误作蒜泥；承接分心时应对误判。保留故事身份，本轮不冒充外部证实的人物史实。",
+      "source_citations": [
+        "08-s0011"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0012",
+      "explanation": "【本轮带读】魔术师有意营造似日常却反模式的特殊情况，引导观众误判。例子显示适用外的相似能被利用，不保证所有魔术原理都仅这一机制。",
+      "source_citations": [
+        "08-s0012"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0013",
+      "explanation": "【本轮带读】知识的诅咒源自主归类后不觉已有模型，把编码结果当现象，难理解新人缺模型或用别编码。指导时因未觉知识便漏讲而归他因；它是缺入口的可能，不是专家熟练必不能教。",
+      "source_citations": [
+        "08-s0013"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "segment_id": "08-s0014",
+      "explanation": "【本轮带读】家长完整演消元x+y=11,x−y=10→2y=1→y=.5，却漏讲从题中现象到未知数和方程判别。例中特定孩子缺的不是消元步骤；对现实学习者须检查入口，不能把所有不会一概归不认真或此唯一原因。",
+      "source_citations": [
+        "08-s0014"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        74
+      ]
+    },
+    {
+      "segment_id": "08-s0015",
+      "explanation": "【本轮带读】自主处理还可将不该剔细节的现象归类，屏蔽关键属性。要连06-s0017当前预测目标来检验何为关键，不能因编码自主就认每次省略有害。",
+      "source_citations": [
+        "08-s0015"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        74
+      ]
+    },
+    {
+      "segment_id": "08-s0016",
+      "explanation": "【本轮带读】索加班费被归自私后，员工在自私不好的命题网络中想反驳而语塞；遮蔽出在归类是否合理、原关系是什么，不在必须反对自私不好。这段从叙事进编码层分析，不将老板标签当事实。",
+      "source_citations": [
+        "08-s0016"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "segment_id": "08-s0017",
+      "explanation": "【本轮带读】母语惯用高层勤俭节约卡住英语表达，可以降为不浪费东西或善存钱等相近意思。两英文句保留相近而非完全同义；不是说外语任何复杂意图都无需新增词。",
+      "source_citations": [
+        "08-s0017"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        75
+      ]
+    },
+    {
+      "segment_id": "08-s0018",
+      "explanation": "【本轮带读】现象还原/编码回撤先降至归类前抽象层恢复细节，后重新归类/编码转换选合理码；可不再归类，且逼近未必完全同。并非回物质原貌。图8-2实际画有无X模型的编码差异，回撤箭头见8-3，原指号疑点保留。",
+      "source_citations": [
+        "08-s0018"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        75,
+        76
+      ]
+    },
+    {
+      "segment_id": "08-s0019",
+      "explanation": "【本轮带读】先退自私/奉献乃至员工/老板/薪水，描述时间换回报和额外时间求额外回报；这是多种可选层级之一。作者将关系归交换/交易，并可把不给额外报酬归剥削；判断属题设关系和作者解释，不自动扩到所有劳动关系。",
+      "source_citations": [
+        "08-s0019"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "segment_id": "08-s0020",
+      "explanation": "【本轮带读】作者把马克思资本论理解为还原薪水、雇佣、资本、劳动而揭遮蔽，并以副标题政治经济学批判说明归类批判。保留作者评价及全都的原语气，本轮未阅读资本论全文而不宣称独立验证这一评价。",
+      "source_citations": [
+        "08-s0020"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        77
+      ]
+    },
+    {
+      "segment_id": "08-s0021",
+      "explanation": "【本轮带读】作者用本书学习定义说明自己也从社会视角编码回撤，再归现象层揭被遮属性。这是方法对自身术语的应用，不意味着日常所有学习词都需被本书定义取代。",
+      "source_citations": [
+        "08-s0021"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        77
+      ]
+    },
+    {
+      "segment_id": "08-s0022",
+      "explanation": "【本轮带读】图8-4串43DC65FE87HG先看10秒，再明确记忆尝试五方式：二/四字符组、数母分开、数字映字母、345678两两交换。能否记取决编码，本轮仅读并查图，不伪造无预告首看后的回忆结果。",
+      "source_citations": [
+        "08-s0022"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        77,
+        78
+      ]
+    },
+    {
+      "segment_id": "08-s0023",
+      "explanation": "【本轮带读】工作记忆意识同时保留通常约4单元，单位是概念可代表数字到故事；自主拆出过多概念而记不住为编码繁重。通常/约及可能保留，不固定每人任务恰4，也不说编码只有字数计量。",
+      "source_citations": [
+        "08-s0023"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        78
+      ]
+    },
+    {
+      "segment_id": "08-s0024",
+      "explanation": "【本轮带读】组块化是有意识优化编码，把原多个概念编码的部分以一个概念代表，减少所需概念数至工作记忆可容。它降低本任务所需容量，未说直接扩大脑的固定容量，前提由后文补齐。",
+      "source_citations": [
+        "08-s0024"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        78
+      ]
+    },
+    {
+      "segment_id": "08-s0025",
+      "explanation": "【本轮带读】字符由一概念一字改一概念两字乃至六字，解释如何少单元。合并不是只画括号，必须已能把组合判别作可用整体，否则纸面分组未成为认知组块。",
+      "source_citations": [
+        "08-s0025"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        78
+      ]
+    },
+    {
+      "segment_id": "08-s0026",
+      "explanation": "【本轮带读】水果/箱子类比组块：一箱多果使箱总数减少，对应更多内容一个概念。前提先有此箱/此判别模型在后段明确，不能类比成随便装下任何无限材料。",
+      "source_citations": [
+        "08-s0026"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        78
+      ]
+    },
+    {
+      "segment_id": "08-s0027",
+      "explanation": "【本轮带读】澄清记忆神器：知道名称和好处不足，要训练渐构组块判别模型；整合越多需训练越大，最大一概念包所有内容代价过高实际不可用。此段是条件和成本核心，不能只摘优化容量。",
+      "source_citations": [
+        "08-s0027"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        78,
+        79
+      ]
+    },
+    {
+      "segment_id": "08-s0028",
+      "explanation": "【本轮带读】汉语从偏旁部首到整体汉字，再词语短语句子是成长中组块；任意段落通用性差、训练难兼无穷变化，使多数人止于短语零星句。并非只缺一句组块窍门，也非所有段落永不能建概念。",
+      "source_citations": [
+        "08-s0028"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        79
+      ]
+    },
+    {
+      "segment_id": "08-s0029",
+      "explanation": "【本轮带读】专业概念也是组块，喜欢神器却讨厌专业概念是难接受训练代价的反问。很多人限定保留，本轮不因不爱术语就诊断其全部动机。",
+      "source_citations": [
+        "08-s0029"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        79
+      ]
+    },
+    {
+      "segment_id": "08-s0030",
+      "explanation": "【本轮带读】直接启示是有意识编码有时可救自主单元过多，类比自动对焦不准可手动；长期提升靠训练更多判别模型、扩概念世界。非自动全差或手动全胜，亦非学会口诀即免训练。",
+      "source_citations": [
+        "08-s0030"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        79,
+        80
+      ]
+    },
+    {
+      "segment_id": "08-s0031",
+      "explanation": "【本轮带读】组块与还原再归类都回归渐构概念世界，接问新概念能否随意造、依据什么判断科学。本章提出新问题，后章才能给效用等标准，不提前补成此段已说。",
+      "source_citations": [
+        "08-s0031"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        80
+      ]
+    },
+    {
+      "segment_id": "08-s0032",
+      "explanation": "【本轮带读】五项提要保留有些任务、四缺点、回撤再码、组块及代价；克服是方法的用途，须由正文0018可能逼近/0030有时和0027先建模限定，不读成保证所有例都解决。",
+      "source_citations": [
+        "08-s0032"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        80
+      ]
+    },
+    {
+      "segment_id": "08-s0033",
+      "explanation": "【本轮带读】五概念提要命名自主化、诅咒、还原、再类、组块；还原短句原现象需正文0018解释为较低抽象层而非物质原貌。组块需判别训练与整合代价，短定义不取消。",
+      "source_citations": [
+        "08-s0033"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        80
+      ]
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0071",
+      "actually_viewed": true,
+      "observation": "实际原裁：左虚框绿色意识处理圈标意识组合，下分支三个黑圈内隐模型A/B/…G；中自主化箭头向右，上写功能等价=；右自主处理仅粉新内隐模型Z。不是所有任务从绿变粉的保证。",
+      "uncertainties": [],
+      "sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8"
+    },
+    {
+      "figure_id": "figure-page-0075",
+      "actually_viewed": true,
+      "observation": "实际原裁：左有X模型者大脑，下层粉框自动归类虚箭头朝上层蓝框，右括号内隐模型X，当前编码在上；右无X者仅粉下层概念，缺内隐X空缺箭头，当前编码在下。上横注不理解对方为何不理解。与正文指此图作还原有邻接疑点。",
+      "uncertainties": [],
+      "sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06"
+    },
+    {
+      "figure_id": "figure-page-0076",
+      "actually_viewed": true,
+      "observation": "实际原裁：左现象还原，上蓝不当概念点虚箭头向下粉现象x，旁编码回撤复原关键细节；右重新归类由同x虚箭头向上适当概念，蓝框并列不当/适当，标非关键细节被剔除。两侧均模型括罩与当前编码。",
+      "uncertainties": [],
+      "sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb"
+    },
+    {
+      "figure_id": "figure-page-0077",
+      "actually_viewed": true,
+      "observation": "实际原裁与扫描：大字顺序43DC65FE87HG，底图8-4；共12字符，数字4/3、6/5、8/7与字母D/C、F/E、H/G成对逆序。原字符串未更改为自然升序。",
+      "uncertainties": [],
+      "sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545"
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "08-A-Q1",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "08-A-Q2",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "08-A-Q3",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待其他复核者实际对照完整原文、扫描和原图；结构检查不替代语义复核。",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 71,
+      "book_page": 65,
+      "actually_viewed": true,
+      "observation": "章題自主优劣，自主化蓝栏区分th感知不能意识与复合必须意识；图8-1左意识组合内隐A B …G，右新内隐Z，功能等价及向右自主化。",
+      "uncertainties": [],
+      "sha256": "f5849fffe90c6884570d0bbae48867f8e66753e5aa249ebf6450b6e1e05e8f8c",
+      "text_sha256": "a9e059b178074469b581dafd7006bfa4ec82add96ebde7d8b9e2077cf15d3b7f"
+    },
+    {
+      "pdf_page": 72,
+      "book_page": 66,
+      "actually_viewed": true,
+      "observation": "打字四步骤及乐手类比，快答题实际加来起和少多钱倒序；0.5/10.5与1错误相对；几大缺点列四种，页底应对误判跨页。",
+      "uncertainties": [],
+      "sha256": "14338f05259e62d6e464106871eed4e72c0f9c13c9cb93b59b1d48fb16738b00",
+      "text_sha256": "2fe80f37d61d0d8093c15cec80cfd76679a2a713f86337d5bd959953e3d3fc1f"
+    },
+    {
+      "pdf_page": 73,
+      "book_page": 67,
+      "actually_viewed": true,
+      "observation": "页首续误判；减法、扔手机、吃墨、魔术四粉栏；知识诅咒蓝栏说明有模型者漏讲且别人未必有/可能另编码，末段完整。",
+      "uncertainties": [],
+      "sha256": "bba03bf1e6650aa362b3c896167166aae51bae8a4b66bf8502cd577cea953664",
+      "text_sha256": "eac0686a12422a15d033a7b4c3b64bdbd8f61298674c907108999444e4974831"
+    },
+    {
+      "pdf_page": 74,
+      "book_page": 68,
+      "actually_viewed": true,
+      "observation": "辅导消元例原方程x+y=11/x−y=10/2y=1/y=.5，与未知数方程判别缺失相对；概念遮蔽后老板索加班反应粉栏，分析续75。",
+      "uncertainties": [],
+      "sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604",
+      "text_sha256": "deaeb36e4c36bd41a04fce56ae39ece7c172a08073154d6e92462fed33d9593a"
+    },
+    {
+      "pdf_page": 75,
+      "book_page": 69,
+      "actually_viewed": true,
+      "observation": "页首员工陷自私不好命题；母语遮蔽两英文低层替述；回撤转码正文指8-2，但图实有X/无X、下上当前编码差异而非回撤箭头。",
+      "uncertainties": [],
+      "sha256": "07bb769b036f81408dfc54ffc74446d770d815d70af29b43ba6be5eb3bb17861",
+      "text_sha256": "14ba78af5ea051cc508cb86e5ff0e23e3b16121bd2ed0283b78dd22e57f24bd0"
+    },
+    {
+      "pdf_page": 76,
+      "book_page": 70,
+      "actually_viewed": true,
+      "observation": "页首命名回撤/再归类；图8-3左向下复原关键细节右向上适当概念；正文非物质/未必同/可不再码限定；关系回撤先时间回报展开，续77。",
+      "uncertainties": [],
+      "sha256": "17a6319b88957eeef7475bfb8485315069fd81b21f01a7e6b81dbb1fa0e7956a",
+      "text_sha256": "dd2bb30cc713d5909b985132bd612e2947e8b85c607b6b1dc001cc9ad0d11853"
+    },
+    {
+      "pdf_page": 77,
+      "book_page": 71,
+      "actually_viewed": true,
+      "observation": "续交换/交易/剥削，资本论和渐构回撤粉栏；43DC65FE87HG图8-4后看10秒与再记，五种编码法完整，结果说明续78。",
+      "uncertainties": [],
+      "sha256": "d7a4ef79f31ca248e8d3b2103c2c08e541f743f20eb3ecced7ea03798b9be2b3",
+      "text_sha256": "bbeda0f38b7e4b954c9a8a01c80a543d8ccc76bb134254708718df4d27f2f1c8"
+    },
+    {
+      "pdf_page": 78,
+      "book_page": 72,
+      "actually_viewed": true,
+      "observation": "页首编码影响效果；繁重通常约4概念单位、电话号码3～4数例；组块/字符串/一箱多装，组块代价首句记忆神器续79。",
+      "uncertainties": [],
+      "sha256": "18428dadecead7cb510b4891658bce023f46920a3e41992c5d58b565e204b282",
+      "text_sha256": "30c90ee97bf3a773fd45a5000c3bc58648b504055d367b523dd6142372374f5d"
+    },
+    {
+      "pdf_page": 79,
+      "book_page": 73,
+      "actually_viewed": true,
+      "observation": "续组块条件先大量训练判别、整合越多成本越大；汉语偏旁到字/词/句/段落通用性差；专业化粉栏，组块启示有时优化续80。",
+      "uncertainties": [],
+      "sha256": "5ecf070ef1e4c5be2531d7ff796e4ca829141a66c09a96c9186e76bf6d026a0e",
+      "text_sha256": "a905a1c886a0b02c459ae9efc32561f16a97fda3b3062d133c696fa702c5bb2e"
+    },
+    {
+      "pdf_page": 80,
+      "book_page": 74,
+      "actually_viewed": true,
+      "observation": "页首手动对焦类比及最终训练；凭何而造问科学依据；五条主干提要、五项概念提要完整；还原短定义需回76页降抽象限定。",
+      "uncertainties": [],
+      "sha256": "6c5cf55d83d86d5c87222230bcbb562689ae1a4057b0dc6c02b6907849974ece",
+      "text_sha256": "bbbe6556e1bcf8672860bd6fe6a70a02dd672db582e7dbb47e45979ba0fa0f6d"
+    }
+  ],
+  "annotation_read": {
+    "source": "references/annotations/08.md",
+    "actually_read_complete": true,
+    "identity": "前阶段编者完整批注，非作者右栏",
+    "sha256": "c975ea9de55c50a3212eac9347f5a47eb600b2a53681ea9428df74e990f40d07"
+  },
+  "source_inventory": [
+    {
+      "path": "references/units/08.md",
+      "sha256": "85e2c8d27f8b051cecc008f7fc06b14cc258483b8ab0558d5f45308c04f0d406"
+    },
+    {
+      "path": "references/annotations/08.md",
+      "sha256": "c975ea9de55c50a3212eac9347f5a47eb600b2a53681ea9428df74e990f40d07"
+    },
+    {
+      "path": "references/pages/p0071.md",
+      "sha256": "a9e059b178074469b581dafd7006bfa4ec82add96ebde7d8b9e2077cf15d3b7f"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0071.png",
+      "sha256": "f5849fffe90c6884570d0bbae48867f8e66753e5aa249ebf6450b6e1e05e8f8c"
+    },
+    {
+      "path": "references/pages/p0072.md",
+      "sha256": "2fe80f37d61d0d8093c15cec80cfd76679a2a713f86337d5bd959953e3d3fc1f"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0072.png",
+      "sha256": "14338f05259e62d6e464106871eed4e72c0f9c13c9cb93b59b1d48fb16738b00"
+    },
+    {
+      "path": "references/pages/p0073.md",
+      "sha256": "eac0686a12422a15d033a7b4c3b64bdbd8f61298674c907108999444e4974831"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0073.png",
+      "sha256": "bba03bf1e6650aa362b3c896167166aae51bae8a4b66bf8502cd577cea953664"
+    },
+    {
+      "path": "references/pages/p0074.md",
+      "sha256": "deaeb36e4c36bd41a04fce56ae39ece7c172a08073154d6e92462fed33d9593a"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0074.png",
+      "sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604"
+    },
+    {
+      "path": "references/pages/p0075.md",
+      "sha256": "14ba78af5ea051cc508cb86e5ff0e23e3b16121bd2ed0283b78dd22e57f24bd0"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0075.png",
+      "sha256": "07bb769b036f81408dfc54ffc74446d770d815d70af29b43ba6be5eb3bb17861"
+    },
+    {
+      "path": "references/pages/p0076.md",
+      "sha256": "dd2bb30cc713d5909b985132bd612e2947e8b85c607b6b1dc001cc9ad0d11853"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0076.png",
+      "sha256": "17a6319b88957eeef7475bfb8485315069fd81b21f01a7e6b81dbb1fa0e7956a"
+    },
+    {
+      "path": "references/pages/p0077.md",
+      "sha256": "bbeda0f38b7e4b954c9a8a01c80a543d8ccc76bb134254708718df4d27f2f1c8"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0077.png",
+      "sha256": "d7a4ef79f31ca248e8d3b2103c2c08e541f743f20eb3ecced7ea03798b9be2b3"
+    },
+    {
+      "path": "references/pages/p0078.md",
+      "sha256": "30c90ee97bf3a773fd45a5000c3bc58648b504055d367b523dd6142372374f5d"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0078.png",
+      "sha256": "18428dadecead7cb510b4891658bce023f46920a3e41992c5d58b565e204b282"
+    },
+    {
+      "path": "references/pages/p0079.md",
+      "sha256": "a905a1c886a0b02c459ae9efc32561f16a97fda3b3062d133c696fa702c5bb2e"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0079.png",
+      "sha256": "5ecf070ef1e4c5be2531d7ff796e4ca829141a66c09a96c9186e76bf6d026a0e"
+    },
+    {
+      "path": "references/pages/p0080.md",
+      "sha256": "bbbe6556e1bcf8672860bd6fe6a70a02dd672db582e7dbb47e45979ba0fa0f6d"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0080.png",
+      "sha256": "6c5cf55d83d86d5c87222230bcbb562689ae1a4057b0dc6c02b6907849974ece"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0071.png",
+      "sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0075.png",
+      "sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0076.png",
+      "sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0077.png",
+      "sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545"
+    }
+  ],
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "support_source_inventory": [
+    {
+      "path": "references/units/06.md",
+      "sha256": "bc7a3bb20f32c8d6dc3cbd7d78ee3a9aa278f863830d71933d056c22e572cfb0",
+      "reading_scope": "完整单元原文已文本读取；不据此声明扫描或全部原图已看"
+    },
+    {
+      "path": "references/units/07.md",
+      "sha256": "d41dcdf95fbfbec505e761857b43a98dbac6d0967a1590f0b888cf32a6d5f956",
+      "reading_scope": "完整单元原文已文本读取；不据此声明扫描或全部原图已看"
+    }
+  ]
+}

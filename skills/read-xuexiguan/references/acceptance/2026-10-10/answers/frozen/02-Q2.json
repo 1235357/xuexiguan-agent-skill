@@ -1,0 +1,28 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "02-Q2",
+  "unit_id": "02",
+  "answer": {
+    "id": "02-Q2",
+    "unit_id": "02",
+    "answer": "原模型忽略1/4/8数量差异，提取积分增加共性，以星形作为适用拾取的候选判别依据，适用于只求增分目标；这不等于已知任意星形道具恰加4。新目标使此前忽略的分值差异变重要，应保留原增分分类但另建恰加4与非恰加4的判别/应对，查星形之外能区分4与1/8的条件，并用未见道具检验。不能只复用大类别名称，也不能由前三个正例就保证未来所有星形结果。",
+    "source_citations": [
+      "02-s0005",
+      "02-s0009",
+      "02-s0010",
+      "02-s0016",
+      "02-s0023",
+      "02-s0025"
+    ],
+    "unseen_before_answer": true,
+    "answer_sha256": "f9dc695e0ae9e39b6ba5f0105fd5d61d7a73ebc55403e450f68051e681154bd2",
+    "question_file": "docs/acceptance/2026-10-10/shard-7/blind-questions.json",
+    "question_file_sha256": "9fc0794b7f0dc71587e3d844815a545af65aca33bc4b42d035645e7056b9a3c4",
+    "source_unit_sha256": "3d956c566cc80e560bb374229bdcca8e8841c3906bba79d27790e101f2c63cbe",
+    "answered_before_peer_evidence_read": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+  "answer_file_sha256": "7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9",
+  "answer_pointer": "/answers/3",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-16/answers/by-e.json"
+}

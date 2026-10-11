@@ -28,6 +28,14 @@ def load(path: Path):
 
 def acceptance_gate(skill: Path) -> dict:
     """Require actual complete compiled activity plus recorded peer/application checks."""
+    source_repository = skill.parents[1]
+    comprehensive = subprocess.run(["python", str(source_repository / "tools/verify_acceptance.py"), "--require-complete"],
+        capture_output=True, text=True, check=False)
+    if comprehensive.returncode:
+        raise ValueError("Full original-byte, per-segment peer review and saved-answer provenance gate failed:\n" + comprehensive.stdout + comprehensive.stderr)
+    complete_report = json.loads(comprehensive.stdout)
+    if not complete_report.get("passed") or complete_report.get("independently_reviewed_paragraphs") != 1055:
+        raise ValueError("The comprehensive acceptance checker did not verify every source segment")
     index = load(skill / "references/study-index.json")
     expected = {"completed_units": 37, "paragraphs_explained": 1055,
                 "scan_pages_actually_viewed": 350, "original_figures_actually_viewed": 83}
@@ -69,19 +77,22 @@ def acceptance_gate(skill: Path) -> dict:
         raise ValueError("Cloud publication gate is not satisfied:\n" + "\n".join(errors))
     return {**expected, "independently_reviewed_units": 37,
             "held_out_cases": cases, "semantic_truth_certified": False,
+            "full_source_and_saved_answer_acceptance": complete_report,
             "boundary": "Recorded actual reading, independent review and finite applications; no guarantee of every possible interpretation of author intent."}
 
 
-def encoded_entry(skill: Path, relative: str) -> dict:
+def encoded_entry(skill: Path, relative: str, *, archive_path: str | None = None, source_relative: str | None = None) -> dict:
     source = skill / relative
+    path = archive_path or relative
+    provenance = source_relative or SKILL_REL + "/" + relative
     if relative.endswith(".json") and source.stat().st_size >= JSON_THRESHOLD:
         original = source.read_bytes()
-        return {"path": relative + ".gz", "data": gzip.compress(original, compresslevel=9, mtime=0),
-                "source_relative": SKILL_REL + "/" + relative,
+        return {"path": path + ".gz", "data": gzip.compress(original, compresslevel=9, mtime=0),
+                "source_relative": provenance,
                 "encoding": "gzip", "decoded_size": len(original),
                 "decoded_sha256": hashlib.sha256(original).hexdigest()}
-    return {"path": relative, "source": source,
-            "source_relative": SKILL_REL + "/" + relative}
+    return {"path": path, "source": source,
+            "source_relative": provenance}
 
 
 def bytes_entry(relative: str, value: str | bytes) -> dict:
@@ -241,7 +252,8 @@ def entries_for_unit(root: Path, unit: dict, acceptance: dict) -> tuple[list[dic
     skill = root / SKILL_REL
     c = load(skill / "references/catalog.json")
     prefix = SKILL_REL + "/"
-    names = [name[len(prefix):] for name in tracked(root) if name.startswith(prefix)]
+    all_names = tracked(root)
+    names = [name[len(prefix):] for name in all_names if name.startswith(prefix)]
     selected = set()
     for relative in names:
         if relative.startswith(("references/", "scripts/")) or relative.startswith(("assets/web-snapshots/", "assets/supplements/")) or relative == "assets/preservation-manifest.json":
@@ -288,6 +300,7 @@ def entries_for_unit(root: Path, unit: dict, acceptance: dict) -> tuple[list[dic
                 "max_uncompressed_bytes": BUDGET,
                 "request_selection": "Each uploaded Skill is below the official 30 MB uncompressed upload limit. Claude API allows at most 20 Skills per request; select only needed units. The official upload limit is per Skill, not a documented combined-request byte limit. Do not load all 37 image packages into one request.",
                 "acceptance_evidence": acceptance,
+                "acceptance_source_artifacts": "Complete source artifacts at references/acceptance/; each accepted answer records an answer_skill_path and the exact original answer file SHA-256.",
                 "hosted_import_tested": False,
                 "semantic_truth_certified": False}
     entries.append(bytes_entry("platform-package.json", json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"))

@@ -13,6 +13,8 @@ def actual(e,u,segments,figures,sha):
  scans={r['pdf_page'] for r in e.get('scan_checks',[]) if r.get('actually_viewed') is True}
  return e['source_sha256']==sha and [r['segment_id'] for r in e['segment_checks']]==[s['id'] for s in segments] and all(r.get('explanation','').strip() and r.get('source_citations') for r in e['segment_checks']) and all(e['source_reconstruction'].get(k,'').strip() for k in FIELDS) and scans==set(range(u['pdf_start'],u['pdf_end']+1)) and len(e['visual_checks'])==len(figures) and all(r.get('actually_viewed') and r.get('observation','').strip() for r in e['visual_checks'])
 def compile(require_complete=False):
+ from sync_acceptance import sync
+ sync()
  c=load(SKILL/'references/catalog.json');entries=[];pending=[];pages={};paragraphs=0;figures_count=0
  for u in c['units']:
   uid=u['id'];segments=[s for s in c['segments'] if s['unit_id']==uid];figures=[f for f in c['figures'] if f['unit_id']==uid];original=(SKILL/u['text_path']).read_bytes().decode('utf8');sha=hashlib.sha256(original.encode()).hexdigest();candidates=[]
@@ -50,6 +52,10 @@ def compile(require_complete=False):
  report={'schema':'book-study-index/1','units':entries,'completed_units':len(entries),'pending_units':pending,'paragraphs_explained':paragraphs,'scan_pages_actually_viewed':len(pages),'original_figures_actually_viewed':figures_count,'semantic_truth_certified':False,'boundary':'Actual activity and source-based interpretation. Peer reviews and held-out tests are separate finite evidence, not certification of all possible author intent.'}
  save(SKILL/'references/study-index.json',json.dumps(report,ensure_ascii=False,indent=2)+'\n');save(SKILL/'references/actual-reading-ledger.json',json.dumps({'schema':'xuexiguan-reading-ledger/1','pages':pages,'notes':['Merged only completed actual per-unit source reading and scan viewing evidence; not a mastery certificate.']},ensure_ascii=False,indent=2)+'\n')
  if require_complete and (pending or paragraphs!=1055 or len(pages)!=350 or figures_count!=83):raise ValueError('Actual reading incomplete: '+str(pending))
+ for src in AUDIT.rglob('*'):
+  if not src.is_file() or '__pycache__' in src.parts or src.suffix in ['.pyc','.tmp','.partial']:continue
+  destination=SKILL/'references/acceptance/2026-10-10'/src.relative_to(AUDIT)
+  destination.parent.mkdir(parents=True,exist_ok=True);temp=destination.with_suffix(destination.suffix+'.tmp');temp.write_bytes(src.read_bytes());temp.replace(destination)
  return report
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--require-complete',action='store_true');a=p.parse_args();r=compile(a.require_complete);print(json.dumps({k:v for k,v in r.items() if k!='units'},ensure_ascii=False,indent=2))

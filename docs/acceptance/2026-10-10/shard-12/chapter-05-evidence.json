@@ -557,5 +557,12 @@
     }
   ],
   "semantic_truth_certified": false,
-  "mastery_claim": false
+  "mastery_claim": false,
+  "support_source_inventory": [
+    {
+      "path": "references/units/04.md",
+      "sha256": "a70243e8ac99b8e80b84cc2b2899f619b61f4e38cc347fdf8c34d6de15aae8b4",
+      "reading_scope": "04-s0019/0023–0025完整段"
+    }
+  ]
 }

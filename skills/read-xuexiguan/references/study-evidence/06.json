@@ -754,5 +754,12 @@
   ],
   "semantic_truth_certified": false,
   "mastery_claim": false,
-  "source_reading_evidence_sha256": "3eef7321386f88009772bdb0846ae5ec56efabadea714c7b969de361eaf5e38d"
+  "support_source_inventory": [
+    {
+      "path": "references/units/05.md",
+      "sha256": "580501f323a474d7cda94293d2575f96e2c62badd12346999fb8547712586f07",
+      "reading_scope": "完整单元原文已文本读取；不据此声明扫描或全部原图已看"
+    }
+  ],
+  "source_reading_evidence_sha256": "1553fa335f8145b92a9063f97147f050117cb7a71d212b21f989fd2863516872"
 }

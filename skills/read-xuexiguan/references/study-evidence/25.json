@@ -1,0 +1,462 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "25",
+  "source_sha256": "91bc806565ecf4a40b12270ced7ec7b43e5451a877bbab2b201bd08b7783f7d9",
+  "attempt_identity": "/root/read_finish_d; 2026-10-10; shard-15",
+  "source_reconstruction": {
+    "chapter_question": "25-s0002提出范例懂但写不了、抽象懂但无实际应用；0003用两层连接方向定位缺环。0010—0016解释方向与创验/证明的关系，0017—0030按三尺度诊断；0031引向26材料。",
+    "definitions_and_distinctions": "25-s0003下层实践对象/上层抽象规律，自下从下向上、自上从上向下；0006—0008分开方向与直接经验及局部归纳推理；0012新知识采用新概念关系口径，允许自上创验；0016/0033区分定理、公理、定律；0027分偏全与完全不泛化。",
+    "argument_in_source_order": "25-s0002困境→0003两层与方向→0004—0007草例及间接自下→0008—0009非仅归纳→0010—0012奇偶与定义依赖自上创验→0013龙证明有下层→0014科学/数学证据→0015同知识归演比较→0016公理/定理及例外→0017三尺度→0018普遍性、0019—0022理解对象→0023—0028脱节及三丢上例/丢下例→0029—0030丧失验证→0031材料接口→0032—0033提要。",
+    "examples_and_analogies": "25-s0004—0007草同模型对照路径与经验来源；0009三数列包含交换律/梯形类推；0011奇偶形式推导保留整数前提与五旧知；0013/图25-1具体龙图可判；0015造用锤子和女人/人四环节揭隐前提；0021竖式变量示缺对象；0024旋转左上角、0025随例跑、0026长范例示缺共性；0028矩阵向量与0030政治术语示缺现实触发。",
+    "figures_and_tables": "25唯一图25-1的420×335原裁图及PDF242扫描已实际view_image original：左右古画/像素画两龙、风格色彩不同但曲长躯体角爪等共享。无箭头、关系线或数值表。PDF238—249十二scan逐张读看，所有跨页长段及八主干/六概念已连读；0011推导五条、0009三等式完整核对。",
+    "conditions_and_limits": "25-s0012自上创造新知识依采用A定义，B非简单错；0014数学科学“主要”及现实验证有限；0016也有非归纳公理；0017相对优劣、0018通常/易/不易、0019必须准确理解、0022暂时对象感、0026可能有头绪。0015大前提全归纳与0016例外须并置；0021原进位表述边界有疑点，不能當完整算法。",
+    "links_to_previous_and_next": "实际读05-s0031确认对象/共象相对层与下上整体，22-s0003—0004来源和方向独立，23完整创验继承草例、24-s0015语言材料不等于知识。本章0003/0013把两层结构应用到下上起点，0029呼应23-s0008来源比对与实践泛化。0031交接26两种学习材料，未预写下一章细分。",
+    "author_editor_new_separation": "33原段、12扫描和图25-1是作者原书；官网25标题/简介独立框架不当右栏。完整旧批注含数组边界题和现实适用/体系推导的编者理解，均标编者。所有本轮例子提醒、三新创作题和运算边界观察独立派生，原图原字未修改。",
+    "unresolved_questions": "PDF246/25-s0021“若和超过10，则向前进1”扫描一致：恰10及多十进位未覆盖，保留原式，待作者意图复核；PDF243/0015大前提追根归纳的概括与PDF244/0016非归纳公理例外要限定而不悄改；PDF242—243/0014无法证明却“一定程度上证明”用词范围保留。正文与图已全读看，无其它确定转录差异；独立review/heldout pending，semantic_truth_certified=false。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "25-s0001",
+      "explanation": "【本轮带读】标题从来源分类转到两层连接起点：接续24章材料/知识区别，检查先有具体对象还是先有抽象表述，不以材料是不是文字替代方向。",
+      "source_citations": [
+        "25-s0001"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0002",
+      "explanation": "【本轮带读】小说案例全懂却无从写、矩阵向量能理解却不用于生活，分别提出实例没有共性和抽象没有实践联系的困难。这里的“懂”是学习者自我感觉，不预先等同作者要求的真正学会。",
+      "source_citations": [
+        "25-s0002"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0003",
+      "explanation": "【本轮带读】下层实践对象、上层抽象规律必须连接成整体才能使用；按起点向上或向下划自下/自上。方向是渐构路径，不是最终少一层，也不是把所有抽象概念都当最高绝对层。",
+      "source_citations": [
+        "25-s0003"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0004",
+      "explanation": "【本轮带读】3、5根拽草事件为下层，干植物、根数、费劲程度及其关系为上层；由具体向抽象连接。数字只是此例取值，关键是由它们形成可代表未见取值的概念与关系。",
+      "source_citations": [
+        "25-s0004"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0005",
+      "explanation": "【本轮带读】伙伴先听“根数越多越费劲”的上层表述，再接具体对象并应用秋千，是自上。即使应用时动手，也不因行动改为自下；判别要看最初建模所依赖哪层。",
+      "source_citations": [
+        "25-s0005"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0006",
+      "explanation": "【本轮带读】自下可从亲身经验或他人告知经验出发；直接/间接划材料来源，下上划连接方向，二轴不能互换。",
+      "source_citations": [
+        "25-s0006"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0007",
+      "explanation": "【本轮带读】若不给草的抽象关系，只讲3、5根具体事件让伙伴自己抽象，其路径是间接经验自下；讲述者存在不使它自动变为自上。",
+      "source_citations": [
+        "25-s0007"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0008",
+      "explanation": "【本轮带读】旧“归纳/指令”名称以方式和材料混轴，易误解自下仅能归纳。实际上可演绎其他知识或类推，局部推理最后服务对目标知识的归纳；不要把学习过程整体与一次推理混为一类。",
+      "source_citations": [
+        "25-s0008"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0009",
+      "explanation": "【本轮带读】三个数列5050、650、4100具体结果共同通向首末项乘项数除2；过程还可调用交换律演绎、梯形面积类推。保留三个序列及项数100/25/40，不把乘项数误成末项数，也不因用了演绎就改路径类别。",
+      "source_citations": [
+        "25-s0009"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0010",
+      "explanation": "【本轮带读】转问创验与下上关系，是否只有自下能创“新知识”；作者先让结论取决于新知识定义，避免按旧日常词义直接断言。",
+      "source_citations": [
+        "25-s0010"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0011",
+      "explanation": "【本轮带读】任意偶数2k与奇数2m+1，k/m均整数，相加得到2(k+m)+1；整数封闭性确保仍奇数。三步调用奇偶定义、结合律、分配律逆向和封闭性，是既有知识推出概念关系，不需逐个归纳具体整数。",
+      "source_citations": [
+        "25-s0011"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0012",
+      "explanation": "【本轮带读】A以出现新概念关系判新知识，B以是否扩展前提蕴含边界判新知识；作者认可演绎显化但采用A，因人的有限能力与可评估目标。自上可创验是此口径条件下结论，不宣布说逻辑不创知识者必错或要求掌握一切蕴含。",
+      "source_citations": [
+        "25-s0012"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0013",
+      "explanation": "【本轮带读】自上也需下层；依龙抽象描述能判未见具体龙形象，才有下层。图25-1左右古画与像素画虽外观不同仍示同概念；虚构对象也可作为相对具体对象。数学会表述不识别具体问题是半会状态，不能因没在物质世界找到活龙就判无下层。",
+      "source_citations": [
+        "25-s0013"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0014",
+      "explanation": "【本轮带读】数学新知主要自上、科学主要自下，所问证据分别前提推导证明与现实实验验证。作者同时写“无法证明其为真”及“一定程度上证明”，本轮保留其用词，理解为有限现实支持而非全域逻辑证明；尚未证伪也不扩大为无条件正确。",
+      "source_citations": [
+        "25-s0014"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0015",
+      "explanation": "【本轮带读】锤子造/用类比与女人/人非永生例要求以同一知识分归纳A/演绎A、归纳B/演绎B。不能把B应用的条件保证和A建构的风险直接比较并隐去B前提来源。书中“大前提追根归纳”概括需与下一段非归纳公理一并读；演绎的有效性也有推理正确条件，不只前提名称正确。",
+      "source_citations": [
+        "25-s0015"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0016",
+      "explanation": "【本轮带读】定理以其他知识作前提证明，追溯到体系内不再由其他知识证明的公理；作者先说生活归纳来源，再明示也有凭空构思且不必反映现实的公理。这项例外不能漏，否则会把所有数学前提误写为经验归纳；体系内可推导不证明现实适用。",
+      "source_citations": [
+        "25-s0016"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0017",
+      "explanation": "【本轮带读】普遍性、理解性、脱节性是相对比较三尺度。不要从某一尺度的优势推出另一方式总体更低级；后面分别讲条件与失败表现。",
+      "source_citations": [
+        "25-s0017"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0018",
+      "explanation": "【本轮带读】自下已见少、组合顺序影响抽象，易局部共性泛化，需反复试错；自上继承他人规律与验证成果，方向明确较不易偏全。原文“容易/通常/不容易”是倾向，仍需正确理解和检查原模型范围，不等于自上绝不错误。",
+      "source_citations": [
+        "25-s0018"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0019",
+      "explanation": "【本轮带读】自上普遍性优势以准确理解表述为条件，误解可变零甚至负；直接经验自下不用理解别人的语言，间接自下需理解具体叙述且较易。不是凡文字都难，也不以这个相对结论排除自上。",
+      "source_citations": [
+        "25-s0019"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0020",
+      "explanation": "【本轮带读】自上需后天训练和经验，抽象概念作为多状态变量尤其新概念不知外延，脑内缺可加工对象；具体叙述常量在场较易。无力感可导致只记语言，补对象要连接外延而非再多背词。",
+      "source_citations": [
+        "25-s0020"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0021",
+      "explanation": "【本轮带读】i位、j位、积i+j−1位及和作为变量，展示文字熟而无具体位数对象的理解难度。扫描原句确作“若和超过10，则向前进1”，在恰好10和多十进位边界有运算范围疑点；保留原字并记录，不把此例作完整通用乘法算法。",
+      "source_citations": [
+        "25-s0021"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0022",
+      "explanation": "【本轮带读】概念图以一个个图形代表概念关系，暂时提供对象感帮助整体把握。此段没有新独立原图；图形是加工支架而非替代具体外延或未见检查，关键“一个原因”“暂时”须保留。",
+      "source_citations": [
+        "25-s0022"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0023",
+      "explanation": "【本轮带读】双层可坍塌：自下更易只记实例丢上层，不能泛化；自上更易无现实对象触发丢下层，只由交流考试触发。两种都是风险倾向，不是必然；完整学习须同时有对象和可用规律。",
+      "source_citations": [
+        "25-s0023"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0024",
+      "explanation": "【本轮带读】孩子记“长方形左上角”而非直角特征；旋转90度，四角轮流在左上仍只认该位置，显示无关位置绑定。教师“一种”本为角度共性却被读作一具体角，例子用来追问泛化，不能把孩子描述推广成所有儿童机制。",
+      "source_citations": [
+        "25-s0024"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0025",
+      "explanation": "【本轮带读】高中听课也可被具体例带走忘目标共性，说明丢上层不限儿童。应用时应让读者指出这个例子承担哪条规律，而非只增加更生动细节。",
+      "source_citations": [
+        "25-s0025"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0026",
+      "explanation": "【本轮带读】长小说/论文范例占注意，理解事件分析不等于取得可用于新内容的共性，回应开头第一困境。原文“若理解共性，可能有头绪”不是保证会写全部作品。",
+      "source_citations": [
+        "25-s0026"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0027",
+      "explanation": "【本轮带读】以偏概全至少在试图泛化，上层丢失则完全不把经验用作建模材料；诊断区分误建上层与根本没有上层。作者允许实际中不分很细，这不授权解释把两定义偷换。",
+      "source_citations": [
+        "25-s0027"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0028",
+      "explanation": "【本轮带读】会考矩阵向量但未生活应用而觉无用，回应第二困境并示缺下层。它提出可能的连接问题，不证明每个没用过概念的学生都未学会，或概念客观无用途。",
+      "source_citations": [
+        "25-s0028"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0029",
+      "explanation": "【本轮带读】下层实践结果还承担理解纠错；断开它即不能用实际来检查自己的抽象，可能陷入空转。补下层不是只列用途清单，而要把预测/判别与可获得结果重新联系。",
+      "source_citations": [
+        "25-s0029"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0030",
+      "explanation": "【本轮带读】政治术语背熟却认不出所指现象，反例进入不了上层，仍重复原文，示自上脱节的验证障碍。例子不否定政治知识或所有背诵，批评语言重复取代实际识别。",
+      "source_citations": [
+        "25-s0030"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0031",
+      "explanation": "【本轮带读】结尾由路径特点转到其材料，这是下一章问题的直接接口：为了连接两层，先识别材料提供具体输入输出还是一般关系。当前说明不预先代替未读材料章细分。",
+      "source_citations": [
+        "25-s0031"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0032",
+      "explanation": "【本轮带读】八条主干按所用新知识定义、两层、数学科学、同知识归演比较和三尺度回收。回想每条的限制：主要、条件式准确理解、容易而非必然、存在自上创验而非全部创验自上。",
+      "source_citations": [
+        "25-s0032"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "25-s0033",
+      "explanation": "【本轮带读】六概念条目说明两方向都可用归纳演绎，自下与经验来源无关，定理/公理/定律各按作者体系规定。跨页首尾完整；提要不抹去0016非归纳公理例外，也不把定律的“普遍”认作已证明全域永真。",
+      "source_citations": [
+        "25-s0033"
+      ],
+      "status": "supported"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0242",
+      "actually_viewed": true,
+      "observation": "图25-1两具体龙并排：左古画金褐曲躯，右红色像素龙在蓝天云背景；两者角、爪、长卷躯等共属性在不同画风中仍可辨。无箭头、关系线、文字定义或数值；图用于把抽象龙判模接到具体形象，并不证明现实存在活龙或仅凭两图覆盖全部龙边界。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0242.png",
+      "source_citations": [
+        "25-s0013"
+      ],
+      "source_sha256": "a966a77b5a6a70bc2c2c285d2b4755a9066b8e1cd9a618c6b433771ba737c1ad"
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "25-new-01",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "source_citations": [],
+      "review_result": "pending"
+    },
+    {
+      "question_id": "25-new-02",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "source_citations": [],
+      "review_result": "pending"
+    },
+    {
+      "question_id": "25-new-03",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "source_citations": [],
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 238,
+      "print_page": 232,
+      "actually_viewed": true,
+      "observation": "章首25，两困境、下上层定义和两个圆圈方向均清楚；红草自下到根数跨239续。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0238.png",
+      "source_sha256": "f388308b938c2a9d82321d196b8166ec128af0d608349094e64e0ccc19fa34e9"
+    },
+    {
+      "pdf_page": 239,
+      "print_page": 233,
+      "actually_viewed": true,
+      "observation": "书页233首续草自下，上草例/有别直接/仅讲事件完整；旧名称工整问题与非仅归纳两条；数列第一5050在页底。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0239.png",
+      "source_sha256": "951f6f5aaed876561b434fe42a5cb4448a7a3f6161d0f6d6130f7a129debf5fd"
+    },
+    {
+      "pdf_page": 240,
+      "print_page": 234,
+      "actually_viewed": true,
+      "observation": "书页234续650与4100两等式；奇偶三推导及五旧知识列表全在页内，2k、2m+1及整数前提可辨；自上创验开段续页。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0240.png",
+      "source_sha256": "e6225fafa214f8ed43dff01a40eed1668dfa832048558bc74eac3b1bfbeb3332"
+    },
+    {
+      "pdf_page": 241,
+      "print_page": 235,
+      "actually_viewed": true,
+      "observation": "书页235两观点圆圈、采用A及人有限说明清楚；也有下层龙蛇身鹿角鹰爪鱼鳞描述，图跨下一页。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0241.png",
+      "source_sha256": "a14d8e8d6999facacfe32cd7bf2d6db1d1637c24d3e71112173d295c7f133aaa"
+    },
+    {
+      "pdf_page": 242,
+      "print_page": 236,
+      "actually_viewed": true,
+      "observation": "书页236顶两种龙图25-1，蓝也有下层续段与数学半会状态完整；数学科学两个“主要”、证明和实验问题，括号最后跨243。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0242.png",
+      "source_sha256": "f3bf7325ed2796ed4f1c163e43896d5ecf91f31fba9b19ac3ac49f2c3a67361f"
+    },
+    {
+      "pdf_page": 243,
+      "print_page": 237,
+      "actually_viewed": true,
+      "observation": "书页237首续“其为真，只能在一定程度上证明”；归演误区造/用锤子、归纳A与演绎B以及四环节前二，后两跨244。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0243.png",
+      "source_sha256": "95b73e0eb861a2aec56f483581200dbd6701d5735381db2f6c7f5394f56f9435"
+    },
+    {
+      "pdf_page": 244,
+      "print_page": 238,
+      "actually_viewed": true,
+      "observation": "书页238首归纳B与演绎B，追同知识要求；公理定理含生活归纳及非归纳构思例外；三方面前二在页底。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0244.png",
+      "source_sha256": "3e36075b129c5b800725c9a7f176da62db439979391a2cb14862101034979a77"
+    },
+    {
+      "pdf_page": 245,
+      "print_page": 239,
+      "actually_viewed": true,
+      "observation": "书页239首脱节性第三项及相对优劣限定，蓝普遍性、理解性和缺乏对象，最后具象常量段跨246。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0245.png",
+      "source_sha256": "3173af65a815cde76c3d353bb8f8a23ebb6f58235e9218ec6ac289c642caffc1"
+    },
+    {
+      "pdf_page": 246,
+      "print_page": 240,
+      "actually_viewed": true,
+      "observation": "书页240续抽象变量，乘法框内确作“若和超过10，则向前进1”；正文又写“和的第i+j−1位”，原框“积”与讨论用词均保留。概念图、脱节性双风险完整；直角开头续247。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0246.png",
+      "source_sha256": "e5eca1a0e7af83acabd42f4d74550452549a47dc9ffcbe5f692ea53afc0eb755"
+    },
+    {
+      "pdf_page": 247,
+      "print_page": 241,
+      "actually_viewed": true,
+      "observation": "书页241长方形左上角旋转90度框例完整；随例跑偏/长范例/丢—概解释；矩阵向量例末“抽”字跨248。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0247.png",
+      "source_sha256": "21f1f12f7eca16c032c4b2b4f5bdb583c8844c32d0442c2cd646292f0330a1e7"
+    },
+    {
+      "pdf_page": 248,
+      "print_page": 242,
+      "actually_viewed": true,
+      "observation": "书页242续矩阵向量，丧失验证和政治叶公好龙完整；方式材料、八主干及概念第一条在本页。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0248.png",
+      "source_sha256": "b249dcf227930a07cb4519f99a67892b8b6b87e979523ee85e7559be3291080b"
+    },
+    {
+      "pdf_page": 249,
+      "print_page": 243,
+      "actually_viewed": true,
+      "observation": "书页243概念余五条含双方向可归纳演绎、自下直接间接、定理公理定律齐全，余页留白，无另表脚注。",
+      "uncertainties": [],
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0249.png",
+      "source_sha256": "829a1b7e1c13759a34d6aa2822ebcf51ae6c2f0f9b12153fd993da3c91496bdf"
+    }
+  ],
+  "semantic_truth_certified": false,
+  "actual_reading_activities": {
+    "all_original_segments_read": true,
+    "all_scan_pages_viewed": true,
+    "previous_editor_annotation_read_completely": true,
+    "annotation_source": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/references/annotations/25.md",
+    "annotation_sha256": "dcf6b1936cf9fd8177c6c50a8ef6fbbb8d85fd1e352505c4fd92445831acd78a",
+    "author_site_chapter_frame_read": true,
+    "author_right_column_for_this_chapter_obtained": false,
+    "prior_definition_segments_actually_read": [
+      "05-s0031",
+      "22-s0003",
+      "22-s0004",
+      "23-s0003",
+      "23-s0006",
+      "23-s0008",
+      "23-s0009",
+      "24-s0015"
+    ]
+  },
+  "source_reading_evidence_sha256": "4e468d5a11825e6e6041d2df969b83633e0fb1c94e368db9adfcd683de8f0053"
+}

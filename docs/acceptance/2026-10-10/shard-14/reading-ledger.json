@@ -92,6 +92,58 @@
     "176": {
       "text_read_sha256": "2be3ec5fe0d608802c50f361bbb20a5a7b2495e6afc4ea714239db1ff0863150",
       "scan_viewed_sha256": "112239800ce09d9217fae6cb215386eb112caf3059bb039fa55dfdd62e3be379"
+    },
+    "177": {
+      "text_read_sha256": "21e81f3d44b438535ba88e1ab191b4a72ba3cdbce63f8e9803e4881336dd7253",
+      "scan_viewed_sha256": "7bb30c6bb0da641ca2890aa667a213a3ec57cae49814512705bc89773d4e4c77"
+    },
+    "178": {
+      "text_read_sha256": "0e392252f0b5dbf049ca6dff81dcd44465cb31a5120712cc70bdb265783a2f98",
+      "scan_viewed_sha256": "1fb731338b533e77cbeefb711c5e1373bf930366fe94fd0bdc2f8c2eb05b25e4"
+    },
+    "179": {
+      "text_read_sha256": "eec648e0f55fef01756f613161229a9ef8349912d837e662cf3ca1f93cec0dea",
+      "scan_viewed_sha256": "83eac9d2a1d35e0c9132ebdc22afcb374b3a6feb13dcafb84371d583964d2bfa"
+    },
+    "180": {
+      "text_read_sha256": "4d143a2ef43bf18f961fbc833c3da6317c336cbf0d5af216c5c2717dc2abbf56",
+      "scan_viewed_sha256": "b3fdbbcfc3a4b7687c9b591dd50d3787befc7da3c7a9e740c1d15f4783bcb000"
+    },
+    "181": {
+      "text_read_sha256": "7359ca04561f72f1a80796b554c4a039614ba960d7473b4d144326601a387752",
+      "scan_viewed_sha256": "90b17783cf2dda97884ed223bbf6386e8f2956fa28330da3ec97409ad766fb6f"
+    },
+    "182": {
+      "text_read_sha256": "a9b9d5b451191163448e0a7ef903a140aef5e09f51a9cfc5eacd9e95e131a84f",
+      "scan_viewed_sha256": "7a7112ec57195b6622350087a8a6744fa3a36a7702af57d8c5dc31e73571e1a6"
+    },
+    "183": {
+      "text_read_sha256": "4b898e49461eb3b53c6a7a4440249f45228aaed54468887b4f030c713dc5a224",
+      "scan_viewed_sha256": "f3cc8d44a410ba1854ec0c67a2e8608b8a52674c2e99ce1a75593485392f12a8"
+    },
+    "184": {
+      "text_read_sha256": "ee071c2e39298047cd7649d843c3a240dc3edaf5ca78673ad40201d415a47134",
+      "scan_viewed_sha256": "f63dde573b450355b3e081c1d8f52fc83910e060a38a3872070175fca3b08c73"
+    },
+    "185": {
+      "text_read_sha256": "70ae685d8516b3db6d867429ca94f60ebbebac18cbb1fdd8b20d2e1164bbb87b",
+      "scan_viewed_sha256": "d3a82b5464f500448f39c8512800b0bf6615b3518dbd8f3f375dfdcfbe8563fe"
+    },
+    "186": {
+      "text_read_sha256": "c6c6330930914759eed4d321e346a5216f2e291275e7ae4e656f97cdf613ba17",
+      "scan_viewed_sha256": "cb57d575808ddc21d255914724aeafce38d634499754c67dc7456cfaf9e79b97"
+    },
+    "187": {
+      "text_read_sha256": "b0399f9c4fb8a43d9126b5a2023f735b6c8dc40b36492ccdded8f694f41f8df8",
+      "scan_viewed_sha256": "eb94a3c0c1cb1a7dcdcda1c252e9d9b5910f72effe6e85ff45b2af2524991bbd"
+    },
+    "188": {
+      "text_read_sha256": "1f814e881fa827f373da33d731ec2fe6c47732d69b8b057ef3e4839f71e818d3",
+      "scan_viewed_sha256": "78f73c9efe4de320ef7faaf0490c14f737eb9771be85daf6f8319a907a75d8d7"
+    },
+    "189": {
+      "text_read_sha256": "5d7ae36325b923524838a357cdfc75b139d4151b2ee970d9c490dcf38c6d74e0",
+      "scan_viewed_sha256": "b532dd759b8a3f9fa0023a21817663a569fcbf9887f231d69f0c8ce2397b7cdf"
     }
   },
   "notes": [
@@ -102,6 +154,10 @@
     {
       "pages": "168-176",
       "note": "18全文逐段、完整编者批注、全部扫描和原图已实际读取；详见对应evidence扫描逐页观察，语义验收待独立复核。"
+    },
+    {
+      "pages": "177-189",
+      "note": "19全文逐段、完整编者批注、全部扫描和原图已实际读取；详见对应evidence扫描逐页观察，语义验收待独立复核。"
     }
   ]
 }

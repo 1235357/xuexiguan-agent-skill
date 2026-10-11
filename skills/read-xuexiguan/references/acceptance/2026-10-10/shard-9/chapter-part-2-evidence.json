@@ -1,0 +1,74 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "part-2",
+  "source_sha256": "fc8cbd514c38f048ba9841e4e14e187af29aa25b857189817c658ad99029b482",
+  "attempt_identity": "read_remaining_c / shard-9 / 2026-10-10",
+  "source_reconstruction": {
+    "chapter_question": "在第一部分认识世界与语言的框架之后，接下来怎样让学习可分析、调整、复现？part-2-s0001承接16-s0041的更系统描述承诺。",
+    "definitions_and_distinctions": "本扉页未正式规定新概念。它并列知识基本组成、学习材料类型、选择使用、验证标准四项未来描述对象（part-2-s0001），不能将标题量化自行定义为把学习时长数值化。",
+    "argument_in_source_order": "先确认已有认识世界框架，再以医学概念作类比，引入数学语言的四类描述；随后把这些描述放进四步循环，最后提出由依赖感觉走向可分析系统的目标（part-2-s0001）。",
+    "examples_and_analogies": "只有医学专业概念描述人体疾病的类比，无独立知识案例。对应点是精确描述支持分析和执行；它没有证明医学与学习各机制同构（part-2-s0001）。",
+    "figures_and_tables": "PDF153已实际打开，上部有星空、行星、火箭及坐椅读者的装饰画，下部为第二部分如何量化学习和三段引言。没有数据轴、推理箭头、表格或单列编号原图；装饰不构成数学模型证据。",
+    "conditions_and_limits": "引言宣布的是后续安排，不是已经证明每种学习都可按同一公式量化。分析依据与执行方法都要置入循环，实际验证仍在后章展开（part-2-s0001）。",
+    "links_to_previous_and_next": "已全文阅读16-s0041：先清晰描述再选方法；本页将其细化到四类描述与四步循环。下一第17章以信息推测起步，后续实际阅读才确认具体定义。",
+    "author_editor_new_separation": "作者层是PDF153完整扉页文字与扫描。完整references/annotations/part-2.md已读，为旧编者解释与新案例。本轮逐段解说与下列新问题独立标本轮，未冒充官网作者右栏。",
+    "unresolved_questions": "此页还未说明复现的具体判据、各学习类型适用边界；需在后续章实际读取，不用扉页承诺代替证明。未见明确扫描转写差异；未完成逐字无漏校勘。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "part-2-s0001",
+      "explanation": "【本轮带读】扉页把认识世界的分析接到学习框架，承诺用数学语言描述知识组成、材料类型、选择使用与学会标准，再放进诊断→开方→执行→复诊循环。医学专业概念只是精确描述的类比；可分析、调整、复现是这一系统的目标，不能用读页数或填表直接充当达到能力标准。",
+      "source_citations": [
+        "part-2-s0001",
+        "16-s0041"
+      ],
+      "status": "supported",
+      "review_scope": "本轮作者原段对照；独立语义复核仍待完成"
+    }
+  ],
+  "visual_checks": [],
+  "held_out_validation": [
+    {
+      "question_id": "part-2-Q1",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "part-2-Q2",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待另一分片独立对照作者原段、扫描和原图；未执行",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 153,
+      "print_page": 147,
+      "actually_viewed": true,
+      "observation": "装饰画占上部：星空行星火箭从坐椅读者处展开；下部大字第二部分如何量化学习，三段引言完整，诊断→开方→执行→复诊符号顺序清楚。无数据表、脚注、编号知识图。",
+      "uncertainties": []
+    }
+  ],
+  "annotation_read": {
+    "content_layer": "前阶段编者批注",
+    "path": "references/annotations/part-2.md",
+    "complete_text_actually_read": true,
+    "status": "read_not_author_right_column"
+  },
+  "semantic_truth_certified": false,
+  "unread_original_segments": [],
+  "unviewed_scan_pages": [],
+  "unviewed_original_figures": []
+}

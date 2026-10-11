@@ -1,0 +1,313 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "28",
+  "source_sha256": "8dfa41027364f1ae3b6d60a813aef32b529ad626b9d2cc82da623539e29cd2de",
+  "attempt_identity": "read_remaining_e / 本轮带读 / 2026-10-10",
+  "source_reconstruction": {
+    "chapter_question": "承27-s0017，28-s0002–s0006用语言代理的组合回答自上学习何以可能；s0007–s0020分别展示显性的旧义重组与隐性的词络约束；s0021–s0023再指出获得该能力的前提。",
+    "definitions_and_distinctions": "旧义重组是按给定组合重组已有概念（s0007）；指令明确给重组方式（s0010）；词络约束以待学词在多样用法中的关系网赋属性（s0014），区别在是否给指示（s0015）；语料含待学词用法，是间接上料（s0019）。",
+    "argument_in_source_order": "s0002语言扩展→s0003–s0006超验例分判模/联模→s0007命名显性方式→s0008–s0010属种差及指令→s0011重申两模型目标→s0012–s0014语境赋属性到多重约束→s0015–s0017区分/数独/君子→s0018–s0020学习观及语料价值→s0021–s0023后天能力对比→s0024–s0025两提要。",
+    "examples_and_analogies": "鱼讲课、定语名词、龙与吸血鬼分别展示组合整体、新判模及新联模（s0003–s0006）；偶数/积木展示属加种差（s0008–s0009）；欧佑迪斯单句留多个可能，君子多句约束仅大致认识（s0013、s0017）；数独对应多重约束，未论证语义唯一解；婴儿/犬对比交互与复杂语言学习（s0022–s0023）。",
+    "figures_and_tables": "本章无独立原图或表格。已逐张打开PDF271–276扫描，灰说明、蓝知识、红例子、棕类比边线清晰；跨页龙组合、隐性目标、词络结尾、学习五句及婴儿月龄均连续读。",
+    "conditions_and_limits": "旧义重组依赖旧概念已知；词络必须足够多样，单两句恐怕不足（s0007、s0014）；学到何种知识取决于语料（s0019），社会视角话语未给认知机制（s0018）。虚构可组合不证明现实真；“只有人类”与婴儿月龄是作者概括，未独立事实核验（s0021–s0023）。",
+    "links_to_previous_and_next": "27-s0017的问题被语言组合法回答，前章s0014无语言模型与本章语言自上方法相补。实际补读13-s0013–s0016，确认代理与超验思考原例；并承已读26-s0037上料/规述身份。本章旧概念和语料前提引出29上料前提，将在全文后具体核对。",
+    "author_editor_new_separation": "作者正文、六页扫描已实际读；完整28.md前阶段编者批注另归编者，其中虚构现实边界、语境多相容解释和幂等新情境并非作者原话。官网只有框架，未得本章右栏。逐段带读、新题和评分判据为本轮新作。",
+    "unresolved_questions": "s0017由“坦荡荡”推“不拘小节”的训诂为作者释义，本轮不替其改为别释，未独立核验原典。s0021人类独有概括及s0022具体月龄未独立实证；s0010新概念与提要新知识范围不同但不强行统一。独立复核/盲答pending，semantic_truth_certified=false。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "28-s0001",
+      "explanation": "【本轮带读】章名与前章下料用法相对。27-s0017留下从上层如何找到下层的问句，本章要展示语言材料的两种加工方法。",
+      "source_citations": [
+        "28-s0001"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0002",
+      "explanation": "【本轮带读】作者用语言世界扩展概念世界来回答自上何以可能：人可重组旧概念，想象从未经历的事物。这里说明语言组合的能力，不等于词语本身自带已被理解的知识；物种对比作为作者论述保留，未独立验证。",
+      "source_citations": [
+        "28-s0002"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0003",
+      "explanation": "【本轮带读】鱼在树顶给鸟讲游泳没有亲历，组成它的站、讲解、鱼却来自旧情境；符号把旧概念汇聚后按规则重组。关键是已有概念，不是记住一串声音。请回想：能想象此景是否证明现实中出现过？本段只说明超验组合。",
+      "source_citations": [
+        "28-s0003"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0004",
+      "explanation": "【本轮带读】瑜伽蛇与绿色云展示定语加名词的限制与组合，可以不曾亲见整体。它们说明新概念可由熟悉属性构造；不能由可组合直接判现实有此对象。",
+      "source_citations": [
+        "28-s0004"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0005",
+      "explanation": "【本轮带读】中国龙由蛇身、鹿角、鹰爪、鱼鳞等旧概念构成共有属性，得到新判模。重点是判别条件的组合，不是证明龙为生物事实；“中国”限定也不能省。",
+      "source_citations": [
+        "28-s0005"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0006",
+      "explanation": "【本轮带读】在吸血鬼概念之上将被阳光照到与化灰连接，展示超验概念也能再建联模。要先有输入概念，再组合输出关系。这是给定设定里的模型，不应未经现实依据外推。",
+      "source_citations": [
+        "28-s0006"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0007",
+      "explanation": "【本轮带读】旧义重组被正式规定为依材料给出的组合方式重组已有概念以渐构待学知识。所谓“旧义”是已掌握的概念而非旧词；复述组合句却无法操作所指，仍未完成。",
+      "source_citations": [
+        "28-s0007"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0008",
+      "explanation": "【本轮带读】偶数定义将整数作属、可被2整除作种差，限制属的外延到目标外延。完整说明属为何是上层概念、种差为何区分同属成员，给出种差+属形式。对新数进行判别才显示该组合法被使用；没掌握整数/整除则旧义缺失。",
+      "source_citations": [
+        "28-s0008"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0009",
+      "explanation": "【本轮带读】积木的已有大形对应属，细节积木对应种差，新造型对应新概念。类比保留选择已知部分再组合的过程；真实概念的外延限定不能被实物拼装的空间关系完全替代。标签t为类比而非练习。",
+      "source_citations": [
+        "28-s0009"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0010",
+      "explanation": "【本轮带读】明确交代旧概念如何重组的上料简称指令/指示。这是材料身份，不能与已完成渐构的脑中知识混同；正文说新概念、概念提要说新知识，后者范围较宽。",
+      "source_citations": [
+        "28-s0010"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0011",
+      "explanation": "【本轮带读】从显性方法转向隐性方法，回顾判模需共有属性、联模需输入输出普遍关系两个目标，再问没有组合指示是否也可学。这个问题把后面的语法/搭配约束连接到模型功能。",
+      "source_citations": [
+        "28-s0011"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0012",
+      "explanation": "【本轮带读】词在句中的语法位置和常识搭配约束指代物，从而赋予所指概念属性。应区分词与概念两层，不能只看字形相似就归属性；这种推测依赖理解其他词与语境。",
+      "source_citations": [
+        "28-s0012"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0013",
+      "explanation": "【本轮带读】欧佑迪斯被“一杯”限定为可置杯中，被“喝”的宾语位置限定可饮液体，被暖感限定为热或引暖（举酒精饮品可能）。最后保留两个可能方向，绝非已断定其是热水或酒；单句只能提供部分约束。",
+      "source_citations": [
+        "28-s0013"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0014",
+      "explanation": "【本轮带读】一两句恐怕不足，足够多样语句形成关系网，多重约束赋足属性才可建判模，称词络约束。关键是多样关系和足够约束，不是任意重复次数；无字典也可渐构词义，不保证每次猜词正确。",
+      "source_citations": [
+        "28-s0014"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0015",
+      "explanation": "【本轮带读】显隐区别以材料是否给出组合指示为轴：旧义重组按指示组合，词络约束从与其他词的网络决定内涵。二者同借上料，不能误按“有语言/无语言”或“主动/被动”分类。",
+      "source_citations": [
+        "28-s0015"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0016",
+      "explanation": "【本轮带读】数独与词络约束相似在多重关系共同确定目标，不是都靠单线索猜。类比未保证语言语义像标准数独必有唯一解，仍须留出多解释相容的可能。",
+      "source_citations": [
+        "28-s0016"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0017",
+      "explanation": "【本轮带读】《论语》含君子的多句用法，被作者读为多做少说、不拘小节以及与小人对立，从网络形成大致认识。保留“大致”“至少需要”等限定；不把两句理解当完整判模，不将作者对引句的释义误成原典唯一训诂。",
+      "source_citations": [
+        "28-s0017"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0018",
+      "explanation": "【本轮带读】孩子的学习观来自被夸行为的自下归纳和五句日常语料的词络约束。五项分别引出与玩对立、效仿、负面所得、实践/品质、就业及努力关系；作者指出这些材料主要为社会评价视角，不能凭它们了解认知内部过程。所引大人话不是本轮认可的普遍学习规律。",
+      "source_citations": [
+        "28-s0018"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0019",
+      "explanation": "【本轮带读】所学受材料限制；包含待学词用法的语料是一种间接抽象描述，故也列为上料/规述。文本具体写出一句话，并不自动意味着它对待学知识是下料；要看它在任务中怎样约束所指。",
+      "source_citations": [
+        "28-s0019"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0020",
+      "explanation": "【本轮带读】家长通过持续生成来源于其认知结构的语料而影响孩子，不只通过系统授课。“不好好学习找不到好工作”还隐含工作好坏价值划分；这一分析指语言的多重信息，不能替父母全部价值模型作确定推断。作者使用“往往”限定无形传递。",
+      "source_citations": [
+        "28-s0020"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0021",
+      "explanation": "【本轮带读】作者断言自上学习需后天训练、不同于自下且人类独有。本轮保留其论证位置：语言、概念组合能力有前提；不将本章物种概括当作已独立实证结论。",
+      "source_citations": [
+        "28-s0021"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0022",
+      "explanation": "【本轮带读】婴儿三个月识别面孔、五个月抓握、一岁多走路/双词组合与无法由复杂正外部性定义理解该概念对照。各月龄带“大约”“开始”限定，作为作者例证；不要改成个体诊断标准，也不能因会发几个词便判具备复杂旧义重组。",
+      "source_citations": [
+        "28-s0022"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0023",
+      "explanation": "【本轮带读】牧羊犬可由交互学羊群走位及语音—行为对应，却不能据加速度/包抄解释来重组抽象技巧。区别是通过具体交互建立对应与依复杂概念规述学习，不是动物完全不会学或听声音就等同自上。",
+      "source_citations": [
+        "28-s0023"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0024",
+      "explanation": "【本轮带读】六条提要依次回想语言重组、用词约束、多句网络、无需字典、家长价值传递、后天精通。它们压缩主线；第五条不应超过正文“往往”的有限性，末条强调精通所需训练。",
+      "source_citations": [
+        "28-s0024"
+      ],
+      "status": "supported"
+    },
+    {
+      "segment_id": "28-s0025",
+      "explanation": "【本轮带读】概念提要列旧义重组、指令、词络约束、二者区别、语料，作为复述后的回想检索点。应回到偶数/欧佑迪斯例判功能；仅背“给出重组方式vs没给”不足以在新材料上区分。",
+      "source_citations": [
+        "28-s0025"
+      ],
+      "status": "supported"
+    }
+  ],
+  "visual_checks": [],
+  "held_out_validation": [
+    {
+      "question_id": "28-Q1",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "source_citations": [],
+      "review_result": "pending"
+    },
+    {
+      "question_id": "28-Q2",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "source_citations": [],
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 271,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0271.png",
+      "actually_viewed": true,
+      "observation": "大章号28；依靠语言蓝线，鱼/形名/龙红线；龙组合末句跨页于蛇身；没有图表。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 272,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0272.png",
+      "actually_viewed": true,
+      "observation": "页首续鹿角鹰爪鱼鳞；吸血鬼虚构联结；偶数属种差形式完整；积木棕线，指令蓝线；隐性用法灰线起。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 273,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0273.png",
+      "actually_viewed": true,
+      "observation": "顶部续判模/联模目标；语境赋性蓝线；欧佑迪斯三条推测第三保留热或引暖两可能；词络约束末句跨页。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 274,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0274.png",
+      "actually_viewed": true,
+      "observation": "页首续词络结论；二者区别灰线，数独棕线，君子红线两引句；学习概念五句中前三在此页，后两跨页。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 275,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0275.png",
+      "actually_viewed": true,
+      "observation": "续学习实践品质/就业两句及社会视角限定；语料蓝线，第一老师灰线，非先天蓝线；初生儿末端断“5”。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 276,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0276.png",
+      "actually_viewed": true,
+      "observation": "顶部接五个月、一岁多月龄和正外部性长定义；牧羊犬声—行为对应与复杂讲解对比；主干六条、概念五条均清晰，未见图表脚注。",
+      "text_and_layout_checked": true,
+      "uncertainties": []
+    }
+  ],
+  "semantic_truth_certified": false,
+  "structured_evidence_complete": false,
+  "previous_editor_annotation_read": {
+    "path": "skills/read-xuexiguan/references/annotations/28.md",
+    "complete_text_read": true,
+    "attribution": "前阶段编者批注，不能归作作者右栏"
+  },
+  "supplemental_sources_read": [
+    "13-s0013",
+    "13-s0014",
+    "13-s0015",
+    "13-s0016",
+    "26-s0037",
+    "27-s0014",
+    "27-s0017"
+  ]
+}

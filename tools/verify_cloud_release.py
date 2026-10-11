@@ -2,6 +2,8 @@
 """Verify every cloud ZIP and execute each shipped read-only CLI from extracted bytes."""
 from __future__ import annotations
 import argparse
+import gzip
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -12,6 +14,12 @@ from build_cloud_skills import acceptance_gate
 from build_release import digest, verify_archive
 
 ROOT = Path(__file__).resolve().parents[1]
+
+def packaged_bytes(package: Path, relative: str) -> bytes:
+    path = (package / relative).resolve()
+    if package not in path.parents or path.is_symlink():
+        raise ValueError("Unsafe packaged source path")
+    return path.read_bytes() if path.is_file() else gzip.decompress(Path(str(path) + ".gz").read_bytes())
 
 
 def run(package: Path, script: str, *args: str):
@@ -46,6 +54,13 @@ def check(root: Path, assets: Path) -> dict:
                 z.extractall(temporary)
             package = Path(temporary) / archive_check["root"]
             integrity = run(package, "platform_package.py", "--verify")
+            evidence = json.loads(packaged_bytes(package, f"references/study-evidence/{unit['id']}.json"))
+            for case in evidence.get("held_out_validation", []):
+                if not case.get("answer_skill_path"):
+                    raise ValueError("Held-out raw answer source is not independently packaged")
+                raw_answer = packaged_bytes(package, case["answer_skill_path"])
+                if hashlib.sha256(raw_answer).hexdigest() != case.get("answer_file_sha256"):
+                    raise ValueError("Packaged held-out answer provenance differs")
             index = run(package, "book.py", "index")
             if index["counts"] != {"pages": 350, "units": 37, "segments": 1055,
                                     "concepts": 247, "figures": 83, "drawings": 4, "notes": 56}:

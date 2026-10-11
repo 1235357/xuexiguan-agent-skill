@@ -80,6 +80,38 @@
     "132": {
       "text_read_sha256": "3e1f5b3fec3d1d56554d54934d3bd5f9204b00de5ed8fb2a091d6ebe982dc084",
       "scan_viewed_sha256": "d8d953f321b211da3d3274934c400cd2e9e43ba68922f9ed973bc47fabe6d8e2"
+    },
+    "133": {
+      "text_read_sha256": "0ce0b17b898d11b15872325ca5ea7ee908add924677541ef38cfb2dc4473e1c9",
+      "scan_viewed_sha256": "b8d5b8f66d9f11136d984e9f980f12f6653b633999bcf547be84ff6f56cb95a9"
+    },
+    "134": {
+      "text_read_sha256": "6323d23854f9a60981491d2f4256e2bab9b80d65541e1e01b45ccaf16cf6fe3c",
+      "scan_viewed_sha256": "7c9ac61c266d309e7c756b420e92c3ed45b95675878c23c673bf094fdcc8ffb6"
+    },
+    "135": {
+      "text_read_sha256": "331b15821ba1dc95252f5df67965e2b86a0e954a6c5e1db50d30ef04129ce04b",
+      "scan_viewed_sha256": "7541833d76a11dc993c1822cc7d2ce838c0ddbfbc1a59d32d6a65a9e8c35dbae"
+    },
+    "136": {
+      "text_read_sha256": "b721b1d744f7f7b5fdd368e0fda28bc7fabadaf3384a147c82fa41dc5255961b",
+      "scan_viewed_sha256": "8598c522d682f507891bddf384cd08713db952719bbd8f4c37c1c61b2543a4bf"
+    },
+    "137": {
+      "text_read_sha256": "1a96c53667354a293e61158a7b9715de4198cbb1ff1b18f728333972215aeced",
+      "scan_viewed_sha256": "c1d26accc026f7e0b459a2264a924e6ec4802a317e07eb66362ac0b02efd9648"
+    },
+    "138": {
+      "text_read_sha256": "ca8ec48a4be54f41092b1d9a7d4b192eee11d6e16b0f535a220e6a0ca2e1f54d",
+      "scan_viewed_sha256": "c492d914bcc034bb2860f7cb82f4baa92ec93cbe44ba21a81eb28769c448f445"
+    },
+    "139": {
+      "text_read_sha256": "c68671e54d03793395304a6ae9e0de75b2b17c0e76289969bb728ed066cc2273",
+      "scan_viewed_sha256": "6d1445276c44d0d74f25d257f852d2e2a31ada157f6db4ab49501cc1cee16e61"
+    },
+    "140": {
+      "text_read_sha256": "524e7bd9607ee8f5230d3860cc81a1cb3282c2161070b1a59c82bf0dc6e7a689",
+      "scan_viewed_sha256": "ae43a31932f63a2f8ecdfcc0ad90fc365cb28e2c08a94e0704f3cfd13e363774"
     }
   },
   "notes": [
@@ -90,6 +122,10 @@
     {
       "pages": "123-132",
       "note": "read_finish_b: 14 full source blocks, full prior annotation, each original scan and all 5 figure PNGs actually viewed; see chapter evidence"
+    },
+    {
+      "pages": "133-140",
+      "note": "read_finish_b: 15 full source blocks, full prior annotation, each original scan and all 2 figure PNGs actually viewed; see chapter evidence"
     }
   ]
 }

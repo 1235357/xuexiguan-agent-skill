@@ -1,0 +1,568 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "05",
+  "source_sha256": "580501f323a474d7cda94293d2575f96e2c62badd12346999fb8547712586f07",
+  "attempt_identity": "2026-10-10 / read_finish_a / shard-12",
+  "source_reconstruction": {
+    "chapter_question": "05-s0002承接04-s0024的混淆：高层关系可回忆，整个预测是否就成经验？通过固定目标层区分预测类型（0003、0010），再回答已见未见怎样判定（0015–0017）、已成模型如何选择（0018–0028）。",
+    "definitions_and_distinctions": "对象层是当前相对第一层，本次固定且元素类对象化（0003）；对象为其中元素，概念为更抽象者（0008）。经验无上层指导，模型有上层指导（0010–0013）。共象层为工具、对象层为实际问题；构造阶段选上下、应用对象须在下层（0013–0014）。已见未见在当前下层判定（0016）。",
+    "argument_in_source_order": "0002纠正以局部经验给整体改名；0003–0009固定目标并定义相对角色；0010–0014按跨层区分经模，建立图示结构与阶段；0015–0017消除已见未见换层混淆；0018–0023区分已见直接回忆与未见两必须；0024–0028限制抽象过高，求针对性；0029留下概念为何必要，0030–0031收束并保留提要疑点。",
+    "examples_and_analogies": "浆果/人/动物在不同目标中角色移动（0004–0005、0009、0011、0017、0020）；参考系对应固定基准（0006），鸡蛋/蛋清仅反对局部命名整体（0002）。旗杆26/10的c、b、a归类和映射皆不可缺（0023）。寿命60/120/500展示精度损失（0026）；老板发言及通用工具展示针对性（0027–0028）。",
+    "figures_and_tables": "图5-1实际打开原图及PDF42：上方紫框共象层左动物、右能否永生，一箭头标通用关系；粉绿虚线分别标判别模型连下方对象群。下方蓝框内嬴政、苏格拉底、未见个体三个对应关系箭头均指不能永生，右另有能永生选项；空心未见点区别旧个体。图是模型管辖与对应结构，不独立证明动物寿命事实（0013）。无数表。",
+    "conditions_and_limits": "单次对象层不换，多次拆分可换（0007）；不是所有模型预测能拆经验步骤（0002）。可用必须归类成立且映射符合现实，使用者还需学会两模型（0022–0023）。尽量低以两必须和正确性要求为前提（0025），宽泛工具不自动精确；0016仅限当前下上结构的见未见判定。",
+    "links_to_previous_and_next": "实际补读04-s0019相对层级及04-s0023–0025完整原段；相对层级服务当前过程，概念名称可停作对象但无判别模型不能处理具体。这章固定对象层回答04-s0024经模疑惑。05-s0029提出不用概念可否认识世界的问题，交给06，当前不先填作者未给的感官机制。",
+    "author_editor_new_separation": "05全部31段、8页及图5-1为原书；references/annotations/05.md完整读过是前阶段编者批注，24米计算、检索系统例及疑点提示属其层。本轮逐段解释、条件提醒、新盲题另标本轮带读。本章作者官网右栏未取得，不能用官网框架冒充作者逐段解说。",
+    "unresolved_questions": "PDF46/书40主干提要第3项重复应用阶段，与05-s0014构造时选上下不一致；扫描证实原书同句，保留待独立复核。图5-1动物通用关系与不能永生的对应不能作为本轮外部科学证实。两必须涉及后继对象归类，如何由概念输出到具体未见后继还需后续联结模型章展开。独立复核/未见验证pending。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "05-s0001",
+      "explanation": "【本轮带读】章名把问题方向定为实际对象先于工具。回想上一章的换层疑问：不是再给经验预测换个名字，而是先固定预测针对哪里。",
+      "source_citations": [
+        "05-s0001"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        39
+      ]
+    },
+    {
+      "segment_id": "05-s0002",
+      "explanation": "【本轮带读】浆果是目标，人是工具。归人后回忆人的应对，只是这个模型预测中可拆出的经验步骤；原文明说并非所有模型都能这样拆。鸡蛋含蛋清不等于鸡蛋叫蛋清，类比针对用局部给整体改名的错误。",
+      "source_citations": [
+        "05-s0002"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        39
+      ]
+    },
+    {
+      "segment_id": "05-s0003",
+      "explanation": "【本轮带读】对象层是本次相对第一层，固定有两个约束：本次不换层，并把其中元素看成没有外延的对象。没有外延是本次处理办法，不是宣称此物绝对没有组成、阶段或实例。",
+      "source_citations": [
+        "05-s0003"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        39,
+        40
+      ]
+    },
+    {
+      "segment_id": "05-s0004",
+      "explanation": "【本轮带读】以浆果能否永生为目标，8岁、20岁及睡觉、吃饭都可继续下展；本次将浆果对象化正是停住这些下展。此例说明讨论边界的选择，不是年龄状态从此不能在别的预测中研究。",
+      "source_citations": [
+        "05-s0004"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "segment_id": "05-s0005",
+      "explanation": "【本轮带读】另一次目标可直接是人能否永生；此时人不展开到嬴政、苏格拉底、图灵。与前例对照，同一名称的角色取决于本次目标，而非天生永远属于概念或对象。",
+      "source_citations": [
+        "05-s0005"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "segment_id": "05-s0006",
+      "explanation": "【本轮带读】固定对象层对应固定运动参考系：只有基准固定才有预测类型的描述。相似之处是讨论基准的稳定，并未把认知层级变成物理空间坐标或据此推导物理规律。",
+      "source_citations": [
+        "05-s0006"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "segment_id": "05-s0007",
+      "explanation": "【本轮带读】对象层保持不变的规则针对单次预测。连续思考可拆成多次单次预测，每次各自固定，并可采用不同对象层；不能拿这项许可在同一次判别中偷偷换层。",
+      "source_citations": [
+        "05-s0007"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "segment_id": "05-s0008",
+      "explanation": "【本轮带读】相对对象是对象层元素，相对概念是比这些元素更抽象者。一个预测的对象能在另一个预测作概念，解决万物皆概念后无法区分的问题；必须先说清当前比较范围。",
+      "source_citations": [
+        "05-s0008"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "segment_id": "05-s0009",
+      "explanation": "【本轮带读】浆果的上层可选人，人作为另一任务的对象时上层可选动物。两个配对展示相对角色移动，选择还须符合后文两必须；不是列出动物名称就已经证明任何推断可靠。",
+      "source_citations": [
+        "05-s0009"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        41
+      ]
+    },
+    {
+      "segment_id": "05-s0010",
+      "explanation": "【本轮带读】固定对象层后，判据是上层概念是否指导对象层：没有这种指导是经验预测，有则为模型预测。名称是否抽象、是否背过公式，均不能脱离当前层级代替这个判据。",
+      "source_citations": [
+        "05-s0010"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        41
+      ]
+    },
+    {
+      "segment_id": "05-s0011",
+      "explanation": "【本轮带读】以人为对象直接回忆人不能永生停留本层，是经验；改借动物、生物、有机体关系来预测人则跨层，是模型。这里不是把同一句结论固定归一种预测，处理过程不同可以得到相同结论。",
+      "source_citations": [
+        "05-s0011"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        41
+      ]
+    },
+    {
+      "segment_id": "05-s0012",
+      "explanation": "【本轮带读】无结构指经验预测无本章的跨两抽象层级结构，始终停留当前对象层。不要误解为脑中经验没有任何组织、关系或记忆结构，原文只在经模的对比范围说无双层。",
+      "source_citations": [
+        "05-s0012"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        41
+      ]
+    },
+    {
+      "segment_id": "05-s0013",
+      "explanation": "【本轮带读】图5-1上层用动物至能否永生的通用关系，下层为嬴政、苏格拉底与未见个体到后继的关系；上下通过两端判别模型联通。下层是实际问题，上层为工具，下上次序强调问题优先；泛化目的不能只剩工具词的连接。",
+      "source_citations": [
+        "05-s0013"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        42
+      ]
+    },
+    {
+      "segment_id": "05-s0014",
+      "explanation": "【本轮带读】模型有构造及应用两阶段。下层和上层在构造时选择，界定能管辖的问题，学习亦属构造；应用时对象须在已选下层内。这段不能被章末两个应用阶段的疑句替换。",
+      "source_citations": [
+        "05-s0014"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0015",
+      "explanation": "【本轮带读】浆果未来似未见，而人非永生关系又熟悉，造成同一任务似两种情况的疑惑。这段是引问，答案要保留对象层，不能把熟悉工具改成经历过浆果的后继。",
+      "source_citations": [
+        "05-s0015"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0016",
+      "explanation": "【本轮带读】当前模型应用的已见未见只在实际问题所在下层判定，共象层正为未见而构造。此处范围是固定这一次预测的下上结构，不是否认上层可在另一次预测成为对象层并有其经验。",
+      "source_citations": [
+        "05-s0016"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0017",
+      "explanation": "【本轮带读】浆果能否永生是未见个体的情况，才需要归人处理。知道人的关系不是观察到此人全部未来；例子回扣下层判定而非用上层熟悉度消去未见。",
+      "source_citations": [
+        "05-s0017"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0018",
+      "explanation": "【本轮带读】论证转向多个已构造模型中如何选择，区分会有某个工具与能为当前实际问题选择工具。后文先排除已见情况的无谓升层，再处理未见。",
+      "source_citations": [
+        "05-s0018"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0019",
+      "explanation": "【本轮带读】已见以前兆与后继相同、一模一样的对应经验为前提，可以直接回忆本层，反而更精准。不能把看着熟、见过同类或听过词名等同这项相同经验。",
+      "source_citations": [
+        "05-s0019"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "segment_id": "05-s0020",
+      "explanation": "【本轮带读】若当前对象就是人能否永生且已保存人不能永生，直接回忆即可，无须上升动物。与浆果例的目标不同，正好说明固定对象层后才判断能否省模型。",
+      "source_citations": [
+        "05-s0020"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        44
+      ]
+    },
+    {
+      "segment_id": "05-s0021",
+      "explanation": "【本轮带读】面对未见才进入两必须一尽量的模型选择。注意两类强度不同：必须是可用条件，尽量是满足可用条件后追求针对性，不能用最细类别替代前两项。",
+      "source_citations": [
+        "05-s0021"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        44
+      ]
+    },
+    {
+      "segment_id": "05-s0022",
+      "explanation": "【本轮带读】第一必须是前兆及后继对象能分别归入上层前兆及后继概念；第二是概念间映射符合现实。考虑使用者还要求实际学会判别模型及联结模型；关系写在纸上不等于使用者会用。",
+      "source_citations": [
+        "05-s0022"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        44
+      ]
+    },
+    {
+      "segment_id": "05-s0023",
+      "explanation": "【本轮带读】旗杆问题对学生A未见：26米绳归斜边c，10米水平距离归直角边b，高度归另一边a，调用根号(c²−b²)=a。只会归类或只会关系都不能用；在题设直角对应成立下，本轮算出24米，计算是解释展开。",
+      "source_citations": [
+        "05-s0023"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0024",
+      "explanation": "【本轮带读】反问每次选能囊括一切的最高概念是否省选。它挑战的是模型选择的实用精度，不是取消归类必要性；后文需解释广泛覆盖为什么可能给不够具体的结果。",
+      "source_citations": [
+        "05-s0024"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0025",
+      "explanation": "【本轮带读】层级越高范围越广，共性越宽泛，可能损失针对性。除正确性有特殊要求外，应尽量选较低共象层、较窄模型管辖下层。尽量是条件性选择，不能解释成越窄必越正确。",
+      "source_citations": [
+        "05-s0025"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0026",
+      "explanation": "【本轮带读】嬴政最大可能寿命以秦国人、人、动物作上层，分别约60、120、500岁；范围增大但答案愈粗，500几乎无意义。这些是原书示意数值，本轮未把它们当经独立核实的寿命统计。",
+      "source_citations": [
+        "05-s0026"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0027",
+      "explanation": "【本轮带读】老板为确保宽泛正确而倾向高层话语，是针对性不足的生活例。原文有有时、一些、往往等范围，不能泛化为全部老板发言必空、或准确性要求永远没有意义。",
+      "source_citations": [
+        "05-s0027"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0028",
+      "explanation": "【本轮带读】模型选择类比工具选择：通用性强往往难兼顾具体细节，因此不能一味追求抽象高度。对应点是工具适合实际任务，并非任何通用工具都无用或必须唯一最窄工具。",
+      "source_citations": [
+        "05-s0028"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        45
+      ]
+    },
+    {
+      "segment_id": "05-s0029",
+      "explanation": "【本轮带读】章末回到概念为何是思维基本单位、为何不能直接认识世界的问题，将本章的层级与结构交给下一章解释必要性。这段只提出问题，没有在此声称已经回答感官原理。",
+      "source_citations": [
+        "05-s0029"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        46
+      ]
+    },
+    {
+      "segment_id": "05-s0030",
+      "explanation": "【本轮带读】七项提要回收固定对象层、单次/多次、管辖范围、经模区分与尽量低。第3项印刷和转写均两次写应用阶段，内部不成区分；应保留原句，旁注正文0014说构造阶段选择，不能静默修正。",
+      "source_citations": [
+        "05-s0030"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        46
+      ]
+    },
+    {
+      "segment_id": "05-s0031",
+      "explanation": "【本轮带读】十一项概念提要将对象/概念、经验/模型、构造/应用与已见/未见对照收束。简写须由正文补回单次固定、类对象化、两必须及尽量条件，不能只背这十一条便跳过实际归类。",
+      "source_citations": [
+        "05-s0031"
+      ],
+      "status": "supported",
+      "pdf_pages": [
+        46
+      ]
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0042",
+      "actually_viewed": true,
+      "observation": "实际查看原裁图：紫框共象层左动物(前兆概念)右能否永生(后继概念)，箭头通用关系。粉/绿两条虚线标判别模型，连蓝框内左右虚框；左嬴政、苏格拉底实心，未见个体空心；对应关系1、2、n箭头均到右不能永生，右上另能永生点。上下是概念与对象结构，不是时间先后。",
+      "uncertainties": [],
+      "sha256": "a2fa39d18c8b2047b5364528167d6ba40b1bea70cd643bcbec2ae2e5bac8714a"
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "05-A-Q1",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "05-A-Q2",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    },
+    {
+      "question_id": "05-A-Q3",
+      "result": "pending",
+      "review_result": "pending",
+      "answer_before_feedback": null
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待其他复核者实际对照完整原文、扫描和原图；结构检查不替代语义复核。",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 39,
+      "book_page": 33,
+      "actually_viewed": true,
+      "observation": "章题下上结构；灰栏两步分别印模型预测和经验预测，紧接并非所有模型可拆。页末蓝栏对象层定义只到相对第一层，须续40页读两约束。",
+      "uncertainties": [],
+      "sha256": "4fcf9d8f06bf69e1050e1997bdbdd37dc0184864e070415ddfbb0dd8ce9397d9",
+      "text_sha256": "cbe735ae7f9b2a5576cf08ad110bdb33f010e27b10b055a5cd21b7d4d9f36e63"
+    },
+    {
+      "pdf_page": 40,
+      "book_page": 34,
+      "actually_viewed": true,
+      "observation": "续对象层两约束固定不变/类对象化；笔者8岁、20岁再细分睡觉吃饭，人例三姓名外延；参考系金色栏，多次预测蓝栏限制单次。页末现象概念万字后跨页。",
+      "uncertainties": [],
+      "sha256": "d31860de0eb9ab069cc9ffce7ed08bf55a593d259d5ec6a021eca70e7e061272",
+      "text_sha256": "0517852b0894df3f3bcef153c800a0f1647e44b838a35686ea6cfe7e4fd6b1ee"
+    },
+    {
+      "pdf_page": 41,
+      "book_page": 35,
+      "actually_viewed": true,
+      "observation": "页首续万物是概念；相对对象/概念两项目，人/动物角色例；经模区分两行以不会/必会对照。无结构只有经验停本层，并无新增图。",
+      "uncertainties": [],
+      "sha256": "934ebedd522100981d1ff0176408ad4252bcedd266d7b5f568065a6fbba82f91",
+      "text_sha256": "62cf5871aa2e36b170f6069afa80a81fff5f5c14247896a39a6787866ddd1d68"
+    },
+    {
+      "pdf_page": 42,
+      "book_page": 36,
+      "actually_viewed": true,
+      "observation": "整页下上结构蓝栏和图5-1；上动物到能否永生，下三对象箭头到不能永生，两端判别模型虚线；正文实际问题/工具两个角色和下上命名理由完整。",
+      "uncertainties": [],
+      "sha256": "a1420e731d76761b5c9e06c5867bbf9bb2a7435e61bfca9b21774f196fc56496",
+      "text_sha256": "2cb6ee778fc92101d303392610f3635cfd88f4783d2582a7b0c9f0c3ca6b5ff6"
+    },
+    {
+      "pdf_page": 43,
+      "book_page": 37,
+      "actually_viewed": true,
+      "observation": "应用构造正文明确上下在构造阶段选；区分未见→已见未见→笔者未见后转模型选择，页底不必上升要求一模一样经验。无脚注。",
+      "uncertainties": [],
+      "sha256": "90ae148c5310393bd7e867863905348e33c36ff5c0915deb3543de11eb48a1e2",
+      "text_sha256": "ca61744943e6014914a7d39c3bf7205c187cb0f9879c2cbc1e8f21cd69d29d75"
+    },
+    {
+      "pdf_page": 44,
+      "book_page": 38,
+      "actually_viewed": true,
+      "observation": "人非永生后两必一尽；蓝栏两必须及使用者须学会判别/联结。旗杆题框26米、10米，三边c b a并列，公式根号c²−b²=a；缺一不可续下页。",
+      "uncertainties": [],
+      "sha256": "c7dec78922ae0ef758b5a084709e79398507e44b9987c104c5e766ee7ade750f",
+      "text_sha256": "ffbca474be5529117f18636f9a0efbff688a637e5fc4141f4e9c5f006b89d77c"
+    },
+    {
+      "pdf_page": 45,
+      "book_page": 39,
+      "actually_viewed": true,
+      "observation": "页首续两种单缺无法应用；高不好吗/一个尽量后寿命三数60、120、500；大道理有一些/往往限定，工具选择金色栏。",
+      "uncertainties": [],
+      "sha256": "d849c9ade70278596f8e218560ebb9c0f22b79e74c8f048414b70c07572b8fb2",
+      "text_sha256": "d8eef64770d7cfcea312220bbf43c04f15c1487000dacb7b610f285d874aca51"
+    },
+    {
+      "pdf_page": 46,
+      "book_page": 40,
+      "actually_viewed": true,
+      "observation": "何为概念提问后七项主干提要，第3项实际印两次应用阶段；十一项概念提要完整至未见情况，与转写同句，保留疑点。",
+      "uncertainties": [],
+      "sha256": "6e2d80cbab9e896c116a4e36d682fc342aff1576db4b85124de53068471ced63",
+      "text_sha256": "1d60b8f91a59fbeade88f322be3e0070ecd3c3aeba40bbe4407967e9fa658690"
+    }
+  ],
+  "annotation_read": {
+    "source": "references/annotations/05.md",
+    "actually_read_complete": true,
+    "identity": "前阶段编者完整批注，非作者右栏",
+    "sha256": "39db057e14e6f4f3df79c73c16bbb7a6e3f99aa8db72bf369c10b0e1f1318110"
+  },
+  "source_inventory": [
+    {
+      "path": "references/units/05.md",
+      "sha256": "580501f323a474d7cda94293d2575f96e2c62badd12346999fb8547712586f07"
+    },
+    {
+      "path": "references/annotations/05.md",
+      "sha256": "39db057e14e6f4f3df79c73c16bbb7a6e3f99aa8db72bf369c10b0e1f1318110"
+    },
+    {
+      "path": "references/pages/p0039.md",
+      "sha256": "cbe735ae7f9b2a5576cf08ad110bdb33f010e27b10b055a5cd21b7d4d9f36e63"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0039.png",
+      "sha256": "4fcf9d8f06bf69e1050e1997bdbdd37dc0184864e070415ddfbb0dd8ce9397d9"
+    },
+    {
+      "path": "references/pages/p0040.md",
+      "sha256": "0517852b0894df3f3bcef153c800a0f1647e44b838a35686ea6cfe7e4fd6b1ee"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0040.png",
+      "sha256": "d31860de0eb9ab069cc9ffce7ed08bf55a593d259d5ec6a021eca70e7e061272"
+    },
+    {
+      "path": "references/pages/p0041.md",
+      "sha256": "62cf5871aa2e36b170f6069afa80a81fff5f5c14247896a39a6787866ddd1d68"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0041.png",
+      "sha256": "934ebedd522100981d1ff0176408ad4252bcedd266d7b5f568065a6fbba82f91"
+    },
+    {
+      "path": "references/pages/p0042.md",
+      "sha256": "2cb6ee778fc92101d303392610f3635cfd88f4783d2582a7b0c9f0c3ca6b5ff6"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0042.png",
+      "sha256": "a1420e731d76761b5c9e06c5867bbf9bb2a7435e61bfca9b21774f196fc56496"
+    },
+    {
+      "path": "references/pages/p0043.md",
+      "sha256": "ca61744943e6014914a7d39c3bf7205c187cb0f9879c2cbc1e8f21cd69d29d75"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0043.png",
+      "sha256": "90ae148c5310393bd7e867863905348e33c36ff5c0915deb3543de11eb48a1e2"
+    },
+    {
+      "path": "references/pages/p0044.md",
+      "sha256": "ffbca474be5529117f18636f9a0efbff688a637e5fc4141f4e9c5f006b89d77c"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0044.png",
+      "sha256": "c7dec78922ae0ef758b5a084709e79398507e44b9987c104c5e766ee7ade750f"
+    },
+    {
+      "path": "references/pages/p0045.md",
+      "sha256": "d8eef64770d7cfcea312220bbf43c04f15c1487000dacb7b610f285d874aca51"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0045.png",
+      "sha256": "d849c9ade70278596f8e218560ebb9c0f22b79e74c8f048414b70c07572b8fb2"
+    },
+    {
+      "path": "references/pages/p0046.md",
+      "sha256": "1d60b8f91a59fbeade88f322be3e0070ecd3c3aeba40bbe4407967e9fa658690"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0046.png",
+      "sha256": "6e2d80cbab9e896c116a4e36d682fc342aff1576db4b85124de53068471ced63"
+    },
+    {
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0042.png",
+      "sha256": "a2fa39d18c8b2047b5364528167d6ba40b1bea70cd643bcbec2ae2e5bac8714a"
+    }
+  ],
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "support_source_inventory": [
+    {
+      "path": "references/units/04.md",
+      "sha256": "a70243e8ac99b8e80b84cc2b2899f619b61f4e38cc347fdf8c34d6de15aae8b4",
+      "reading_scope": "04-s0019/0023–0025完整段"
+    }
+  ]
+}

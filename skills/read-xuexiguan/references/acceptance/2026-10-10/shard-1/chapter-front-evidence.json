@@ -1,0 +1,179 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "front",
+  "source_sha256": "8838ee2bcfffdeb80031b24109401a52bdc0e555834f543b793a0b8077d18b79",
+  "attempt_identity": "2026-10-10 /root/book_read_1 actual-reading round",
+  "source_reconstruction": {
+    "chapter_question": "前置问题是为何用了许多高效方法仍低效；序言把关键转为学习行为要完成什么可验证目标（front-s0004），简介给描述框架的总目标（front-s0002）。",
+    "definitions_and_distinctions": "此单元预告感觉懂了/真正学会、目标/手段、记住讲解/学会知识的区别，尚未给后者完整技术定义。出版信息是元信息，不是待泛化知识（front-s0001–4）。",
+    "argument_in_source_order": "书名提出距离→简介说明描述语言不足→版权出版固定身份→序言用自测暴露模糊目标和仪式结束→两部分目录给出后续路线（front-s0001–7）。",
+    "examples_and_analogies": "增肌、枪、刀、医学是结构类比；函数文字是检查当前学习方式的材料，并非序言完成函数教学。类比的医学/生理细节不构成学习机制证实（front-s0002、4）。",
+    "figures_and_tables": "封面有脑与分层连接装饰；目录表为两列、完整34章起页；无正文编号原图。本轮实看PDF1–6，CIP ISBN分行排印而转写连写（front-s0001、3、6、7）。",
+    "conditions_and_limits": "序言明确面向愿意重建学习系统者，期待速成技巧/方法清单者或不适合；不否定复习专注等手段，只指出目标驱动必要。实际诊断规则将在后文建立（front-s0004）。",
+    "links_to_previous_and_next": "无前章。序言与第一部分扉页共同要求先理解认识过程，再选择讲解与学习方式；第二部分目录预告量化、材料与验证（front-s0004、6、7）。",
+    "author_editor_new_separation": "扫描书PDF1–6是作者/出版文本；references/annotations/front.md是前阶段编者完整批注，已读；此解释为本轮带读。官网pre1另强调材料供应链黑箱，不能回写序言原文。",
+    "unresolved_questions": "“只有以肌纤维微损伤为目标的运动才能增肌”是作者类比陈述，本轮未外部核验；不能据它独立推出训练指导。出版CIP字母数字保存扫描，不作外部认证（front-s0003、4）。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "front-s0001",
+      "explanation": "书名与副标题提出内部熟悉感和实际学会之间的距离；作者、出版社中英文和北京标识固定书籍身份。封面脑与分层图是视觉主题，不可把装饰图当作正文定义或脑科学证据。",
+      "source_citations": [
+        "front-s0001"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 1,
+        "pdf_end": 1,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0002",
+      "explanation": "内容简介先指出学习目标、知识和学会标准缺少精确语言，再宣布以分类和定义搭建描述框架。物理学、医学、工程系统是描述与诊断作用的类比；“学习的解剖学”不宣称此处已证明全部机制。末尾版权声明是保存与使用的元信息。",
+      "source_citations": [
+        "front-s0002"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 2,
+        "pdf_end": 2,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0003",
+      "explanation": "CIP、ISBN 978-7-121-53141-5、G442分类、2026年7月首版首印、457.6千字和129.00元等是此份文本的出版身份。编辑、印装发行、邮编、质量与咨询联系方式均完整保留，不转为学习规律。",
+      "source_citations": [
+        "front-s0003"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 2,
+        "pdf_end": 2,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0004",
+      "explanation": "序言把问题从找更强的方法移到明确可验证的行为目标。增肌/运动、把枪当石头、刀原理分别类比目标驱动和使用依据；不能将类比当成本书已证实的生理学。函数定义让读者观察自己是否只反复看、记句子；“感觉懂了”缺明确完成度，会把次数、抄写、图变成结束仪式，把复习变成重学。结尾诊断→开方→执行→复诊预告知识组成、材料选择用法和验证标准；它没有否定所列方法，而是要求它们被合适目标驱动。",
+      "source_citations": [
+        "front-s0004"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 3,
+        "pdf_end": 4,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0005",
+      "explanation": "目录标题启动导航层；它不新增知识，却不能因非正文而漏读。随后两段表格按部分与章名给出完整顺序，数字是印刷页序。",
+      "source_citations": [
+        "front-s0005"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 5,
+        "pdf_end": 5,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0006",
+      "explanation": "第一部分目录以两列列出01–08和09–16章及书页2、7、19、26、33、41、53、65、75、87、96、101、111、117、127、135。部分本身在书页1/PDF7；路线由避害、类化、模型到概念、语言与脱离现实。目录仅预告结构，不能把章名当作已经读完各章内容。",
+      "source_citations": [
+        "front-s0006"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 5,
+        "pdf_end": 5,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "front-s0007",
+      "explanation": "第二部分从书页147/PDF153扉页进入17–34章，目录左列17–25、右列26–34；起页148、162、171、184、195、211、216、226、232、244、257、265、271、280、286、292、311、330。它预告从信息推测、判别联结到材料与验证、渐构靶图的路线；不能用导航完成度证明学习能力。",
+      "source_citations": [
+        "front-s0007"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 6,
+        "pdf_end": 6,
+        "source_path": "references/units/front.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    }
+  ],
+  "visual_checks": [],
+  "held_out_validation": [],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "not_assessed"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "semantic_truth_certified": false,
+  "scan_checks": [
+    {
+      "pdf_page": 1,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "大标题“学习观”、副标题、作者和出版社清晰；中央脑与三层透明网络板是封面装饰，无正文编号图。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0001.png"
+    },
+    {
+      "pdf_page": 2,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "上部内容简介四段，下部版权、CIP和版印发行信息。ISBN排印为978-7-121后下一行-53141-5；457.6千字、129.00元及三类邮箱可读。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0002.png"
+    },
+    {
+      "pdf_page": 3,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "大灰“序言”下先谈目标与手段，再给函数定义与“你会怎么学”自测；末行是反复阅读直到感觉懂了。增肌类比原文确用肌纤维微损伤。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0003.png"
+    },
+    {
+      "pdf_page": 4,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "左上罗马IV；承上自测后列感觉式学习后果，末段“诊断→开方→执行→复诊”四步箭头完整。担子越重有下画线，扫描不改变其范围。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0004.png"
+    },
+    {
+      "pdf_page": 5,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "大灰目录，蓝横条第一部分/1；两列01–08与09–16，共16章。印刷数字与PDF前置6页偏移一致。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0005.png"
+    },
+    {
+      "pdf_page": 6,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "左上罗马VI，蓝横条第二部分/147；左列17–25右列26–34，末条34渐构靶图/330。没有漏行或续表冲突。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0006.png"
+    }
+  ],
+  "reading_activity": {
+    "complete_author_text_read": true,
+    "complete_previous_editor_annotation_read": true,
+    "independent_review_status": "pending",
+    "held_out_answer_status": "pending"
+  }
+}

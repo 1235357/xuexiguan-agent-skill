@@ -1,0 +1,74 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "part-1",
+  "source_sha256": "33f652c618adc9e576d2e399fbff9fb74227ddd5bc380da5d41980fd96fa4b13",
+  "attempt_identity": "2026-10-10 /root/book_read_1 actual-reading round",
+  "source_reconstruction": {
+    "chapter_question": "本部分为何先谈认识世界而非方法清单？选择材料需知道学习者当前状况、认识过程和知识特性（part-1-s0002）。",
+    "definitions_and_distinctions": "此页规定四种颜色的材料身份，尚未定义概念、语言和学习目标；“对症”指依当前状况分析材料/方式（part-1-s0002）。",
+    "argument_in_source_order": "无万能药/仪式→关键是对症→诊断要理解认识与知识→先梳理概念语言→暂用红黄归蓝的阅读提示（part-1-s0001–2）。",
+    "examples_and_analogies": "医学诊断是结构类比，不把学习失败等同疾病。页上宇宙星球与读书者为装饰；不是书内预测模型图（part-1-s0002）。",
+    "figures_and_tables": "扫描PDF7有读书者投影宇宙的彩色大插画，文字在下部，无正文编号图。末尾手写风注释完整列四色（part-1-s0002）。",
+    "conditions_and_limits": "颜色说明说具体学习方式后续会讲，此处“只需试着”归纳是初读提示；不能据此认为蓝段全部背熟就掌握本书（part-1-s0002）。",
+    "links_to_previous_and_next": "承front-s0004的目标驱动与诊断框架，启01-s0002的生命预测设问；本页并未提前给下一章的概念结论。",
+    "author_editor_new_separation": "作者扉页、前阶段编者part-1批注与本轮解释三层分开。官网pre2额外用黑箱作用说明不讨论实现机制；作为官网来源另列。",
+    "unresolved_questions": "本页以“科学分析”表述任务，本轮阅读只重构此任务，不认证理论科学性。颜色导航与具体实例身份须回源逐段确认。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "part-1-s0001",
+      "explanation": "“第一部分”作为结构层标题，把后文01–16与后半量化学习分开；它不是一条知识定义，职责是定位顺序。",
+      "source_citations": [
+        "part-1-s0001"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 7,
+        "pdf_end": 7,
+        "source_path": "references/units/part-1.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    },
+    {
+      "segment_id": "part-1-s0002",
+      "explanation": "扉页先以对症下药类比因材施教：方法有效性要依学习者当前状态选择合适材料与方式。为诊断而先理解人脑如何认识世界以及知识特性；部分任务是概念、语言如何参与认识现实，使可验证学习目标显现。页尾颜色注释明确蓝抽象、红具体例子、黄类比/对比、灰说明；初读先把红黄材料依对应蓝段归纳。颜色表示材料作用，黄色不是练习，灰色不能因此漏读。",
+      "source_citations": [
+        "part-1-s0002"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_page": 7,
+        "pdf_end": 7,
+        "source_path": "references/units/part-1.md",
+        "layer": "prior_page_transcription_checked_against_scan"
+      }
+    }
+  ],
+  "visual_checks": [],
+  "held_out_validation": [],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "not_assessed"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "semantic_truth_certified": false,
+  "scan_checks": [
+    {
+      "pdf_page": 7,
+      "actually_viewed": true,
+      "method": "tools.view_image opened original page PNG during this round",
+      "observation": "“第一部分 如何认识世界”在中下部，顶部宇宙来自左下坐着读书者的展开形象；正文三段后有注，蓝/红/黄/灰的文字说明清楚，无编号图。",
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0007.png"
+    }
+  ],
+  "reading_activity": {
+    "complete_author_text_read": true,
+    "complete_previous_editor_annotation_read": true,
+    "independent_review_status": "pending",
+    "held_out_answer_status": "pending"
+  }
+}

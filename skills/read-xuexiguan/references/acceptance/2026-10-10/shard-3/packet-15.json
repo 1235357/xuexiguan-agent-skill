@@ -1,0 +1,804 @@
+{
+  "route": {
+    "unit_id": "15",
+    "title": "15 语言世界",
+    "sequence": 17,
+    "previous_unit": "14",
+    "next_unit": "16",
+    "pdf_pages": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "text_path": "references/units/15.md",
+    "text_sha256": "4635226ebdd87a2f4c8965b1fccc24a6a62f15e88752b08d1c818d89e1c97a6d",
+    "segment_ids": [
+      "15-s0001",
+      "15-s0002",
+      "15-s0003",
+      "15-s0004",
+      "15-s0005",
+      "15-s0006",
+      "15-s0007",
+      "15-s0008",
+      "15-s0009",
+      "15-s0010",
+      "15-s0011",
+      "15-s0012",
+      "15-s0013",
+      "15-s0014",
+      "15-s0015",
+      "15-s0016",
+      "15-s0017",
+      "15-s0018",
+      "15-s0019",
+      "15-s0020",
+      "15-s0021",
+      "15-s0022",
+      "15-s0023"
+    ],
+    "material_counts": {
+      "h": 3,
+      "d": 10,
+      "c": 4,
+      "e": 6
+    },
+    "figure_ids": [
+      "figure-page-0137",
+      "figure-page-0138"
+    ],
+    "concepts_located_in_unit": [
+      {
+        "term": "语言",
+        "definition": "代理其他概念的符号及其组织规则所构成的系统。",
+        "unitId": "15",
+        "segmentId": "15-s0002",
+        "page": 133
+      },
+      {
+        "term": "自然语言",
+        "definition": "由人们的约定俗成自然演化出来的语言。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "数学语言",
+        "definition": "用符号、公理和逻辑规则描述关系的语言。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "编程语言",
+        "definition": "用于向电脑描述算法和控制其执行的语言。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "图形语言",
+        "definition": "用图形来代表不同概念和概念间关系的语言。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "概念 vs 语言",
+        "definition": "对现象的扩展 vs 对概念的代理。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "“××”",
+        "definition": "强调语言。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "<u>××</u>",
+        "definition": "强调概念。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "语言世界/符号世界",
+        "definition": "所有符号构成的集合。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "意义世界/含义世界",
+        "definition": "所有含义构成的集合。",
+        "unitId": "15",
+        "segmentId": "15-s0023",
+        "page": 140
+      },
+      {
+        "term": "现象世界",
+        "definition": "可被认识的所有客体组成的集合。",
+        "unitId": "15",
+        "segmentId": "15-s0017",
+        "page": 138
+      }
+    ],
+    "earlier_definition_candidates": [
+      {
+        "term": "经验",
+        "definition": "已经历的情况。",
+        "unitId": "01",
+        "segmentId": "01-s0011",
+        "page": 10
+      },
+      {
+        "term": "物质世界",
+        "definition": "未经大脑处理的自然现象的集合。",
+        "unitId": "01",
+        "segmentId": "01-s0015",
+        "page": 11
+      },
+      {
+        "term": "抽象",
+        "definition": "提取一群现象的共有属性的过程。",
+        "unitId": "02",
+        "segmentId": "02-s0008",
+        "page": 15
+      },
+      {
+        "term": "概念",
+        "definition": "代表一群特定现象的类别。",
+        "unitId": "02",
+        "segmentId": "02-s0011",
+        "page": 16
+      },
+      {
+        "term": "判别模型",
+        "definition": "万能判别法的正式称呼。",
+        "unitId": "02",
+        "segmentId": "02-s0022",
+        "page": 19
+      },
+      {
+        "term": "判别",
+        "definition": "运用判别模型对一个现象进行归类的行为。",
+        "unitId": "02",
+        "segmentId": "02-s0024",
+        "page": 20
+      },
+      {
+        "term": "模型",
+        "definition": "以虚构类别（概念）代替和模拟实际现象的结构。",
+        "unitId": "03",
+        "segmentId": "03-s0004",
+        "page": 25
+      },
+      {
+        "term": "知识",
+        "definition": "普适性足够强的模型。",
+        "unitId": "03",
+        "segmentId": "03-s0012",
+        "page": 27
+      },
+      {
+        "term": "信息",
+        "definition": "不表达普遍性的单一情况或现象。",
+        "unitId": "03",
+        "segmentId": "03-s0014",
+        "page": 27
+      },
+      {
+        "term": "记忆",
+        "definition": "塑造重现已见情况的能力的行为。",
+        "unitId": "03",
+        "segmentId": "03-s0016",
+        "page": 28
+      },
+      {
+        "term": "学习",
+        "definition": "塑造泛化未见情况的能力的行为。",
+        "unitId": "03",
+        "segmentId": "03-s0018",
+        "page": 28
+      },
+      {
+        "term": "渐构",
+        "definition": "学习的别名——迭代建构可泛化模型的行为。",
+        "unitId": "03",
+        "segmentId": "03-s0023",
+        "page": 29
+      },
+      {
+        "term": "概念世界",
+        "definition": "一个人脑中所有概念构成的集合。",
+        "unitId": "06",
+        "segmentId": "06-s0002",
+        "page": 47
+      },
+      {
+        "term": "物质",
+        "definition": "无法被言说的原始自然现象。",
+        "unitId": "06",
+        "segmentId": "06-s0003",
+        "page": 48
+      },
+      {
+        "term": "认知",
+        "definition": "在感知基础上进一步加工的阶段。",
+        "unitId": "07",
+        "segmentId": "07-s0030",
+        "page": 70
+      },
+      {
+        "term": "类固有观",
+        "definition": "物质世界中存在天然固有的类别，科学地创造概念就是去发现它们。",
+        "unitId": "09",
+        "segmentId": "09-s0012",
+        "page": 84
+      },
+      {
+        "term": "规律",
+        "definition": "多个对象间关系所共享的关系。",
+        "unitId": "12",
+        "segmentId": "12-s0023",
+        "page": 116
+      },
+      {
+        "term": "指代关系",
+        "definition": "指代物与被指代物之间建立的关系。",
+        "unitId": "14",
+        "segmentId": "14-s0040",
+        "page": 132
+      }
+    ],
+    "author_site_chapter_frame": {
+      "id": 15,
+      "title": "语言不只是说话，它是一整套“用符号代替概念”的工具。",
+      "intro": "自然语言、数学公式、编程语言、图形，本质上都能用来代理和组织概念。正因为有了这些东西，我们才能不用亲自经历，就从别人那里继承知识。"
+    },
+    "reconstruction_fields": [
+      "chapter_question",
+      "definitions_and_distinctions",
+      "argument_in_source_order",
+      "examples_and_analogies",
+      "figures_and_tables",
+      "conditions_and_limits",
+      "links_to_previous_and_next",
+      "author_editor_new_separation",
+      "unresolved_questions"
+    ]
+  },
+  "source_layer": "prior_page_transcription",
+  "source_blocks": [
+    {
+      "source": {
+        "id": "15-s0001",
+        "unit_id": "15",
+        "type": "h",
+        "title": "15 语言世界",
+        "prior_manifest_title": "15 语言世界",
+        "heading_alignment": "exact",
+        "pdf_page": 133,
+        "prior_manifest_page": 133,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 0,
+        "page_start_char": 0,
+        "end_char": 11,
+        "pdf_end": 133
+      },
+      "complete_original_text": "# 15 语言世界\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "15-s0002",
+        "unit_id": "15",
+        "type": "d",
+        "title": "语言",
+        "prior_manifest_title": "语言",
+        "heading_alignment": "exact",
+        "pdf_page": 133,
+        "prior_manifest_page": 133,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 11,
+        "page_start_char": 11,
+        "end_char": 403,
+        "pdf_end": 133
+      },
+      "complete_original_text": "#d 语言\n\n现在，我们便给“语言”一词界定明确的范围，让大家明白本书中的“语言”指代哪些现象。\n\n在本书中，“语言”指：用于代理其他概念的符号及其组织规则所构成的系统。\n\n其中，代理可以是任意形式的符号，如视觉的、听觉的、触觉的、嗅觉的、味觉的、痛觉的，甚至可以是引力波。这意味着，该系统可以仅有语音（听觉符号），也可以仅有文字（视觉符号）。这还意味着，概念地图、流程图等图表（视觉符号）也属于本书中“语言”一词所指的对象。\n\n本书的描述中并未限定这种符号系统的用途。这意味着，这种系统可以仅用于个人思考，而不被用于<u>与他人交流</u>。之所以加<u>“与他人”这个限定词</u>，是因为<u>用于个人思考</u>也可被解释为<u>用于跨时空的自我交流</u>。\n\n本书的描述中用了“系统”一词，代表着<u>代理符号</u>和<u>代理符号的组织规则</u>整体被视为语言。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0003",
+        "unit_id": "15",
+        "type": "d",
+        "title": "关注目的",
+        "prior_manifest_title": "关注目的",
+        "heading_alignment": "exact",
+        "pdf_page": 133,
+        "prior_manifest_page": 133,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 403,
+        "page_start_char": 403,
+        "end_char": 653,
+        "pdf_end": 133
+      },
+      "complete_original_text": "#d 关注目的\n\n你会看到，本书先介绍所关注的语言功能，然后给出“语言”在书中的定义。\n\n因为语言不是孤立存在的，它参与人类的所有活动，可被用于传递信息、渐构知识、增强认知、传承文化、<u>塑造身份</u>、争夺权力、控制机器，等等。不同的目的会影响人们<u>忽略差异、提取共性</u>的方式，导致人们抽象出不同的“语言”概念。仅语言学这一领域，就包含了众多分支学科，如语音学、语法学、语义学、语用学、认知语言学、计算语言学等，每个分支都有不同的研究目标和侧重点，对“语言”的定义也不尽相同。\n\n\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0004",
+        "unit_id": "15",
+        "type": "c",
+        "title": "本质盲求",
+        "prior_manifest_title": "本质盲求",
+        "heading_alignment": "exact",
+        "pdf_page": 134,
+        "prior_manifest_page": 134,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 653,
+        "page_start_char": 0,
+        "end_char": 1172,
+        "pdf_end": 134
+      },
+      "complete_original_text": "#c 说明 本质盲求\n\n如果有人看到这里，第一反应是问：“定义不统一是否意味着人类尚未发现语言的本质？”那便说明仍旧没有摆脱<u>类固有观</u>，习惯性地想找到<u>唯一正确的先天固有的本质</u>。\n\n此前明确讲了，没有<u>脱离关系的本质</u>。强行追求唯一的定义，必然导致一个人在理解“语言”时，脱离其关系和情境，犯了<u>与脱离社会关系去定义“人”</u>相同的错误。\n\n例如，“语言对思维的影响”自古以来就是人们热衷争论的议题，至今没有定论。而且，使这一争论变得更加复杂的是，不同领域的人对“语言”采用了不同的定义。有些领域的人倾向于“语言决定思维”，是因为这些人将一些认知能力（如<u>对现象的编码</u>）划分到了“语言”这一概念下，甚至在一些人的语境中，“语言”和“概念”是可以互替的两个词。\n\n而另一些领域的人则将<u>相同的认知能力</u>划分到了“思维”这一概念下，甚至有些人仅把外部的语音划分为语言，自然就更倾向于“思维独立于语言”的观点。\n\n如果一个人认为“语言”只有唯一正确的定义，就难以意识到“语言”一词在上述两个结论中并不是同一个含义，无法理解不同观点的真正意思，容易越看越混乱，不知道该相信什么。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "15-s0005",
+        "unit_id": "15",
+        "type": "c",
+        "title": "不统咋办",
+        "prior_manifest_title": "不统咋办",
+        "heading_alignment": "exact",
+        "pdf_page": 134,
+        "prior_manifest_page": 134,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 1172,
+        "page_start_char": 519,
+        "end_char": 1554,
+        "pdf_end": 135
+      },
+      "complete_original_text": "#c 说明 不统咋办\n\n那定义不统一该怎么办呢？\n\n无须办。想理解哪里的结论，就用哪里的定义。\n\n生活中难免遇到重名之人，学术中也会遇到重句之论。遇到重名之人时，我们不会本末倒置地去争论哪个人才是这个名字的“真身”，而是去认识这两个人。当遇到重句之论时，我们也不必纠结哪个结论才是这个句子的“真身”，直接在每个结论中把“重名词”替换成其指代的现象群就可以了。\n\n例如，在上面的例子中，把“语言决定思维”替换成“对现象的编码决定思维”，再把“思维独立于语言”替换成“思维独立于外部的语音”。这样一来，看似矛盾的两句话就不矛盾了。\n\n\n\n其实，针对不同的学科，根据其研究侧重提前界定“语言”一词在其结论中的外延，恰恰是科学的做法。因为这样可以明确界定其结论的适用对象和不适用对象，避免人们错误应用其结论。这也是为何本书一定要界定“语言”一词在书中指代的是什么。\r\n\r\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "15-s0006",
+        "unit_id": "15",
+        "type": "c",
+        "title": "语言子类",
+        "prior_manifest_title": "语言子类",
+        "heading_alignment": "exact",
+        "pdf_page": 135,
+        "prior_manifest_page": 135,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 1554,
+        "page_start_char": 115,
+        "end_char": 1727,
+        "pdf_end": 135
+      },
+      "complete_original_text": "#c 说明 语言子类\r\n\r\n接下来介绍三种最常用的语言子类，分别是自然语言、数学语言、编程语言，最后再额外介绍一个子类——图形语言。\r\n\r\n注意，分类方式并不是唯一的，有多少种分类原则就有多少种分类方式，并且基于不同分类方式的类别并不一定互斥。\r\n\r\n例如，根据书写符号种类，语言可以分为文字语言、图像语言，而文字语言和编程语言并不互斥。\r\n\r\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "15-s0007",
+        "unit_id": "15",
+        "type": "e",
+        "title": "自然语言",
+        "prior_manifest_title": "自然语言",
+        "heading_alignment": "exact",
+        "pdf_page": 135,
+        "prior_manifest_page": 135,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 1727,
+        "page_start_char": 288,
+        "end_char": 1833,
+        "pdf_end": 135
+      },
+      "complete_original_text": "#e 自然语言\r\n\r\n第一种语言子类是汉语、英语、日语、德语等自然语言，也就是自然演化而来的语言。\r\n\r\n自然语言通常都有语音（听觉符号），但不一定具备文字（视觉符号）。比如，许多土著方言就没有文字系统。\r\n\r\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0008",
+        "unit_id": "15",
+        "type": "e",
+        "title": "数学语言",
+        "prior_manifest_title": "数学语言",
+        "heading_alignment": "exact",
+        "pdf_page": 135,
+        "prior_manifest_page": 135,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 1833,
+        "page_start_char": 394,
+        "end_char": 2235,
+        "pdf_end": 136
+      },
+      "complete_original_text": "#e 数学语言\r\n\r\n第二种语言子类是数学语言。数学也可被称为语言，因为数学完全符合语言的定义：可用数字代表对象，用字母代表概念，用其他符号来代表不同的关系。这些符号又有严密的组织方式。同时，由于其符号系统具有高度的精确性和一致性，比自然语言更适合描述现实，因此成为了表达科学知识的首选语言。\r\n\r\n例如，“物体从高处落下的速度与时间成正比”可用数学语言 $v=gt$ 来表达，其中 $v$ 是速度，$g$ 是重力加速度，$t$ 是时间。这个公式简单明了，避免了自然语言中的歧义。\r\n\r\n又如，我们可以用 $P$ 代表｛所有具体的人｝的集合，用 $D$ 代表｛永生，非永生｝的集合，再用映射 $f:P\\to D$ 表示“<u>从人</u>到<u>是否永生</u>”的映射关系。最后，用如下公式表示“人皆有一死”。\r\n\r\n\n\n$$\nf(x)=\\text{非永生},\\ \\forall x\\in P\n$$\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0009",
+        "unit_id": "15",
+        "type": "e",
+        "title": "编程语言",
+        "prior_manifest_title": "编程语言",
+        "heading_alignment": "exact",
+        "pdf_page": 136,
+        "prior_manifest_page": 136,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 2235,
+        "page_start_char": 40,
+        "end_char": 2490,
+        "pdf_end": 136
+      },
+      "complete_original_text": "#e 编程语言\n\n一套成体系的编程规则也可被称为语言，因为它同样具备代理符号及其组织规则这一特征，可以通过变量、操作符、关键字等符号来表示现实世界中的概念，并通过语法规则来组织这些符号，从而实现描述现实与控制机器。我们同样可以用编程语言写出“人皆有一死”的模型。\n\n不同的编程规则产生了不同的编程语言。例如，Python、Java、C++等语言虽然共享一些基本的符号（如数字、字母、运算符），但它们的符号组织方式（如语法规则、逻辑结构）有所不同，这使得每种编程语言在设计思路、应用领域和功能表现上各具特色。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0010",
+        "unit_id": "15",
+        "type": "e",
+        "title": "图形语言",
+        "prior_manifest_title": "图形语言",
+        "heading_alignment": "exact",
+        "pdf_page": 136,
+        "prior_manifest_page": 136,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 2490,
+        "page_start_char": 295,
+        "end_char": 2752,
+        "pdf_end": 136
+      },
+      "complete_original_text": "#e 图形语言\n\n流程图、概念地图等图形表达系统也可以被称为语言，这还是因为它们具备代理符号及其组织规则这一特征。\n\n例如，流程图有流程符号、起止符号、输入输出符号等。\n\n本书把这类语言称为“图形语言”，注意要和其他领域（如影视领域）的“图形语言”相区分。此处，我们指代的是有别于纯文字、多用图形来代表不同概念和概念间关系的符号系统。\n\n图形语言的优点是比纯文字更直观，更利于快速检索信息，不过这种“快速”是建立在组织规则简洁的基础上的，所以每种图表的适用范围并没有上面三种语言那么广，不同的应用场景需要使用不同的图表。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0011",
+        "unit_id": "15",
+        "type": "d",
+        "title": "语言概念",
+        "prior_manifest_title": "语言概念",
+        "heading_alignment": "exact",
+        "pdf_page": 136,
+        "prior_manifest_page": 136,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 2752,
+        "page_start_char": 557,
+        "end_char": 2967,
+        "pdf_end": 137
+      },
+      "complete_original_text": "#d 语言概念\n\n最后说一下语言和概念的区别。其实，本书所选的语言定义，还是很方便区别二者的。\n\n<u>语言</u>和<u>概念</u>都是一种<u>替代品</u>，但替代的对象不同：\n\n- 概念是对<u>具体现象群</u>的替代，目的是扩展应对未见现象的能力。\n- 语言是对<u>概念</u>的替代，目的是在缺乏真实触发线索时，可以代为触发对应概念。\n\n\n\n我们可以将上述区别简称为：概念是对现象的扩展，语言是对概念的代理。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0012",
+        "unit_id": "15",
+        "type": "e",
+        "title": "其他区分",
+        "prior_manifest_title": "其他区分",
+        "heading_alignment": "exact",
+        "pdf_page": 137,
+        "prior_manifest_page": 137,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 2967,
+        "page_start_char": 35,
+        "end_char": 3092,
+        "pdf_end": 137
+      },
+      "complete_original_text": "#e 其他区分\n\n当我们说“数学思维”时，是强调数学概念和这些概念间的关系；当我们说“数学语言”时，则是强调代表对应数学概念的符号及其组织方式。\n\n同理，我们还可以说“编程语言”和“编程思维”，“图形语言”和“图形思维”，“英语”和“英语思维”。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0013",
+        "unit_id": "15",
+        "type": "d",
+        "title": "两种符号",
+        "prior_manifest_title": "两种符号",
+        "heading_alignment": "exact",
+        "pdf_page": 137,
+        "prior_manifest_page": 137,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3092,
+        "page_start_char": 160,
+        "end_char": 3179,
+        "pdf_end": 137
+      },
+      "complete_original_text": "#d 两种符号\n\n由于你我是通过语言交流的，容易说不清楚要表达语言还是概念。为此，本书在有些句中用<u>下画线</u>来强调概念本身，用“”来强调概念的名称，也就是语言。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0014",
+        "unit_id": "15",
+        "type": "e",
+        "title": "苹果",
+        "prior_manifest_title": "苹果",
+        "heading_alignment": "exact",
+        "pdf_page": 137,
+        "prior_manifest_page": 137,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3179,
+        "page_start_char": 247,
+        "end_char": 3247,
+        "pdf_end": 137
+      },
+      "complete_original_text": "#e 苹果\n\n例如，<u>苹果</u>强调的是大脑对能吃的一种水果所形成的概念，而“苹果”强调的是代表<u>苹果</u>的语言符号。\n\n",
+      "understanding_task": "还原这个具体例子的对象、条件、过程和结果；说明它对应哪个知识点，以及哪部分只是例子的具体取值。"
+    },
+    {
+      "source": {
+        "id": "15-s0015",
+        "unit_id": "15",
+        "type": "d",
+        "title": "语言世界",
+        "prior_manifest_title": "语言世界",
+        "heading_alignment": "exact",
+        "pdf_page": 137,
+        "prior_manifest_page": 137,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3247,
+        "page_start_char": 315,
+        "end_char": 3439,
+        "pdf_end": 137
+      },
+      "complete_original_text": "#d 语言世界\n\n根据上述特性，我们可以意识到，符号虽然也属于概念，但却具有其独特的属性，蕴含着许多特殊规律。\n\n为了方便研究，我们将<u>所有指代物</u>和<u>所有被指代物</u>划分为两个子集，将前者称为“语言世界”或“符号世界”，将后者称为“意义世界”或“含义世界”，如图15-1所示。\n\n![[Assets/Pages/page-0137.png]]\n\n图15-1\n\n\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0016",
+        "unit_id": "15",
+        "type": "d",
+        "title": "三大世界",
+        "prior_manifest_title": "三大世界",
+        "heading_alignment": "exact",
+        "pdf_page": 138,
+        "prior_manifest_page": 138,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3439,
+        "page_start_char": 0,
+        "end_char": 3672,
+        "pdf_end": 138
+      },
+      "complete_original_text": "#d 三大世界\n\n这样一来，在语言活动中，我们就有了三个世界：物质世界、意义世界、语言世界，如图15-2所示。\n\n![[Assets/Pages/page-0138.png]]\n\n图15-2\n\n物质世界是我们生存的外部世界，但由于物质现象各不相同，无法被用于直接指导未见事件。\n\n为此，我们通过抽象，在意义世界中得到类与类的关系，以此代表物质世界中发生的事件。\n\n为了使这种类与类的关系外显化，实现辅助思维和群体交流等功能，我们又通过语言世界来间接操控意义世界。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0017",
+        "unit_id": "15",
+        "type": "d",
+        "title": "现象世界",
+        "prior_manifest_title": "现象世界",
+        "heading_alignment": "exact",
+        "pdf_page": 138,
+        "prior_manifest_page": 138,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3672,
+        "page_start_char": 233,
+        "end_char": 3779,
+        "pdf_end": 138
+      },
+      "complete_original_text": "#d 现象世界\n\n我们所能认识的事物不单单局限于物质世界，还可以认识概念世界和语言世界中的事物。因此，此后，我们用“现象世界”一词来指代<u>可被认识的所有客体组成的集合</u>，代替三大世界中物质世界的位置。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0018",
+        "unit_id": "15",
+        "type": "d",
+        "title": "符号学习",
+        "prior_manifest_title": "符号学习",
+        "heading_alignment": "exact",
+        "pdf_page": 138,
+        "prior_manifest_page": 138,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3779,
+        "page_start_char": 340,
+        "end_char": 3888,
+        "pdf_end": 139
+      },
+      "complete_original_text": "#d 符号学习\n\n最初，人类的学习是在与物质现象的交互中进行的。但随着语言这一中介的出现，人类扩展出了新的学习方式——基于语言材料的学习。这样一来，群体的经验\n\n\n\n和知识便有了载体，可以跨越时空和个体，不断累积。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0019",
+        "unit_id": "15",
+        "type": "d",
+        "title": "传递信息",
+        "prior_manifest_title": "传递信息",
+        "heading_alignment": "exact",
+        "pdf_page": 139,
+        "prior_manifest_page": 139,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 3888,
+        "page_start_char": 26,
+        "end_char": 4075,
+        "pdf_end": 139
+      },
+      "complete_original_text": "#d 传递信息\n\n然而，这套语言中介系统，对于个人思考十分有效，但对于群体交流却并不完美，存在诸多前提条件。\n\n如果一个人想仅靠语言向另一个人传递信息，那么双方必须预先渐构出<u>指代物（符号）的判别模型</u>、<u>被指代物（含义）的判别模型</u>，并建立<u>二者之间的指代关系</u>。三者缺一不可。当满足条件的符号足够多了以后，对方还要从文字中确定符号含义。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0020",
+        "unit_id": "15",
+        "type": "d",
+        "title": "传授知识",
+        "prior_manifest_title": "传授知识",
+        "heading_alignment": "exact",
+        "pdf_page": 139,
+        "prior_manifest_page": 139,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 4075,
+        "page_start_char": 213,
+        "end_char": 4217,
+        "pdf_end": 139
+      },
+      "complete_original_text": "#d 传授知识\n\n如果一个人想仅靠语言向另一个人传授知识，也就是辅助对方在意义世界中渐构可泛化模型，首先要满足传递信息的条件，将语言学习材料传递给对方。随后，对方还要知道<u>该如何运用语言材料来学习</u>，不能将<u>知识的语言描述</u>误当成<u>知识本身</u>去记忆。\n\n",
+      "understanding_task": "按原文说明知识／概念的规定、适用条件与边界；与易混概念比较，引用完整原段。"
+    },
+    {
+      "source": {
+        "id": "15-s0021",
+        "unit_id": "15",
+        "type": "c",
+        "title": "分析学习",
+        "prior_manifest_title": "分析学习",
+        "heading_alignment": "exact",
+        "pdf_page": 139,
+        "prior_manifest_page": 139,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 4217,
+        "page_start_char": 355,
+        "end_char": 4491,
+        "pdf_end": 139
+      },
+      "complete_original_text": "#c 说明 分析学习\n\n人类天生具备通过与现实互动来学习的能力，但依靠语言材料进行学习则需要后天训练。许多孩子以为自己不擅长“学习”，其实只是不擅长依靠语言学习，不知道拿到语言材料后该怎么运用，以为把语言材料记住就行了。家长往往也不知道，只是要求好好学习，于是很多孩子就更加努力地去记忆语言材料，而非正确地加工语言材料了。一旦这种错误习惯在儿时养成，很多人便认为自己天生不擅长“学习”了，即使长大后也不愿尝试。\n\n有了三大世界的框架，我们才能明白在学习中究竟涉及哪些环节。接下来，我们便要用该框架来分析，不擅“学习”的人到底在哪些环节出了问题。\n\n",
+      "understanding_task": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。"
+    },
+    {
+      "source": {
+        "id": "15-s0022",
+        "unit_id": "15",
+        "type": "h",
+        "title": "主干提要",
+        "prior_manifest_title": "主干提要",
+        "heading_alignment": "exact",
+        "pdf_page": 139,
+        "prior_manifest_page": 139,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 4491,
+        "page_start_char": 629,
+        "end_char": 4682,
+        "pdf_end": 140
+      },
+      "complete_original_text": "### 主干提要\n\n1. 以认知功能为核心明确了“语言”一词在书中指代哪些现象。\n2. 划分了四个常用的语言子类：自然语言、数学语言、编程语言、图形语言。\n3. 人脑依靠符号世界和含义世界共同增强对现实世界的认识能力。\n4. 语言的出现让利用语言材料来学习成为可能。\n\n\n\n5. 用语言材料来学习，多出一个语义理解环节。\n6. 很多人“不擅长学习”，是指不擅长用语言材料来学习。\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    },
+    {
+      "source": {
+        "id": "15-s0023",
+        "unit_id": "15",
+        "type": "h",
+        "title": "概念提要",
+        "prior_manifest_title": "概念提要",
+        "heading_alignment": "exact",
+        "pdf_page": 140,
+        "prior_manifest_page": 140,
+        "unit_text_path": "references/units/15.md",
+        "start_char": 4682,
+        "page_start_char": 54,
+        "end_char": 4958,
+        "pdf_end": 140
+      },
+      "complete_original_text": "### 概念提要\n\n- 语言：代理其他概念的符号及其组织规则所构成的系统。\n- 自然语言：由人们的约定俗成自然演化出来的语言。\n- 数学语言：用符号、公理和逻辑规则描述关系的语言。\n- 编程语言：用于向电脑描述算法和控制其执行的语言。\n- 图形语言：用图形来代表不同概念和概念间关系的语言。\n- 概念 vs 语言：对现象的扩展 vs 对概念的代理。\n- “××”：强调语言。\n- <u>××</u>：强调概念。\n- 语言世界/符号世界：所有符号构成的集合。\n- 意义世界/含义世界：所有含义构成的集合。\n- 现象世界：可被认识的所有客体组成的集合。\n\n",
+      "understanding_task": "保留该标题、提要、版权、目录或格式内容；说明其实际作用，不能因它不是知识定义而跳过。"
+    }
+  ],
+  "scan_pages": [
+    {
+      "pdf_page": 133,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0133.png"
+    },
+    {
+      "pdf_page": 134,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0134.png"
+    },
+    {
+      "pdf_page": 135,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0135.png"
+    },
+    {
+      "pdf_page": 136,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0136.png"
+    },
+    {
+      "pdf_page": 137,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0137.png"
+    },
+    {
+      "pdf_page": 138,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0138.png"
+    },
+    {
+      "pdf_page": 139,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0139.png"
+    },
+    {
+      "pdf_page": 140,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0140.png"
+    }
+  ],
+  "original_figures": [
+    {
+      "id": "figure-page-0137",
+      "pdf_page": 137,
+      "labels": [
+        "15-1"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0137.png",
+      "sha256": "34d22eda679f74ffe75d112ed08eb8f9dc648e130be41f8f5c699d70414aa995",
+      "unit_id": "15",
+      "size_px": [
+        764,
+        376
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0137.png"
+    },
+    {
+      "id": "figure-page-0138",
+      "pdf_page": 138,
+      "labels": [
+        "15-2"
+      ],
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0138.png",
+      "sha256": "48b2faddcc5de139d25a73e5bbda67fc5e02aeed6ca0362f4ce9e451e909ff37",
+      "unit_id": "15",
+      "size_px": [
+        559,
+        511
+      ],
+      "content_layer": "original_figure_crop",
+      "prior_visual_pass": true,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0138.png"
+    }
+  ],
+  "reading_order": [
+    "前言和所属部分任务",
+    "本章全部作者原文与扫描／原图",
+    "按原段顺序重构论证",
+    "复查实际需要的前章定义与跨章联系",
+    "独立编者批注与第一章作者带读",
+    "新情境作答、独立复核与勘误"
+  ],
+  "task_layer": "new_understanding_tasks",
+  "no_mastery_claim": true,
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "text": "## 第15章 语言世界\r\n\r\n### 本章脉络\r\n\r\n本章先按代理功能界定语言，处理多学科定义不一致的问题，再用四种语言显示符号与组织规则的共同点。概念和语言的区别据此清晰，三大世界框架也随之建立，最后指出语言学习比现实交互多了哪些条件。\r\n\r\n### 语言·关注目的·本质盲求·不统咋办\r\n\r\n原文：[原文·语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0002) · [原文·关注目的](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0003) · [原文·本质盲求](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0004) · [原文·不统咋办](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0005)\r\n\r\n这里的定义为分析认知服务，因而包括私人的符号系统和图表，不要求必须口头交流。不同学科的定义围绕各自目标，不宜把同名结论直接互相比对。将“语言决定思维”中的语言换回具体指涉，可以查明争论是否只是词义不同；若指涉相同而证据不同，实质分歧仍需另行解决。\r\n\r\n### 语言子类·自然语言·数学语言·编程语言·图形语言\r\n\r\n原文：[原文·语言子类](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0006) · [原文·自然语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0007) · [原文·数学语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0008) · [原文·编程语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0009) · [原文·图形语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0010)\r\n\r\n四种系统都拥有代理与组织规则：自然语言靠约定演化，数学用符号精确描述关系，编程还规定执行，图表让空间布置承担关系。落体式和寿命映射展示数学表达怎样固定变量，流程图展示符号如何区分操作类型。以落体速度式 v=gt 为例，若把它用于具体预测，编者补充的适用条件包括零初速、所考察范围内g近似恒定且忽略空气阻力；初速不为零或阻力显著时，不能照搬此式。分类按此处的用途成立，不能据此认定四类互斥，或图表在所有任务中都更好。\r\n\r\n### 语言概念·其他区分·两种符号·苹果\r\n\r\n原文：[原文·语言概念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0011) · [原文·其他区分](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0012) · [原文·两种符号](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0013) · [原文·苹果](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0014)\r\n\r\n概念把不同现象视为可统一处理的一类；语言让该概念在原现象缺席时可被唤起。数学思维关注概念和关系，数学语言关注代理这些内容的符号组织。下画线与引号是原书为减少混淆设置的阅读提示：前者让人注意水果概念，后者让人注意其名称，二者仍须经有效指代相连。\r\n\r\n### 语言世界·三大世界·现象世界\r\n\r\n原文：[原文·语言世界](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0015) · [原文·三大世界](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0016) · [原文·现象世界](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0017)\r\n\r\n三大世界是分析角色的框架：现象供认识，意义供类化及建模，语言供外显操作。符号本身也可成为被研究的现象，所以“现象世界”后来比“物质世界”更广。不要把三者当成互不接触的三堆物品；同一文字在读文章时是代理，在研究字体时又是认识对象。\r\n\r\n### 符号学习·传递信息·传授知识·分析学习\r\n\r\n原文：[原文·符号学习](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0018) · [原文·传递信息](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0019) · [原文·传授知识](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0020) · [原文·分析学习](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0021)\r\n\r\n语言让群体经验跨时空传递，但读者须已有符号判别、含义判别及二者指代关系，才能接收相应信息。信息接收以后仍要用材料建构可泛化模型，不能把知道作者说什么等同于会处理相应现实问题。结尾因此把“不擅长学习”细分为不擅长某种语言材料加工，给后章诊断留下入口。\r\n\r\n### 主干提要·概念提要\r\n\r\n原文：[原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0022) · [原文·概念提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=15&segment=15-s0023)\r\n\r\n提要既固定本书词义，也列出语言学习的额外环节。复查时可分别问：这个例子在本书定义下算不算语言？它在代理哪个概念？读者只接收了信息，还是已经形成处理新现象的能力？三个问题能阻止把媒介、材料和知识混成一个对象。\r\n\r\n### 消化后的判断\r\n\r\n读书遇到陌生术语，我先确定它在本书的外延，再寻找相应实例；跨学科比较则先替换回双方各自的含义。语言给知识一个方便入口，入口清楚并不代表模型已经建成。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**一个人用红圆点表示任务未开始、绿圆点表示已完成，只供自己查看。这是否属于本书的语言？他换一套图标后任务知识是否消失？\r\n\r\n**解析：**它有代理与组织规则，符合此处定义，即使没有与别人交流。若含义和任务判别仍在，只是换符号就不必丢失知识；若他只认颜色而不懂完成条件，改图标会暴露含义侧的空缺。\r\n\r\n"
+  },
+  "source_text_rule": "Concatenate source_blocks.complete_original_text in their given order to recover the exact complete unit text."
+}

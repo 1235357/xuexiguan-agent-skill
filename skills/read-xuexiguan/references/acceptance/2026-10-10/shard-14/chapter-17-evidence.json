@@ -1,0 +1,671 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "17",
+  "source_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa",
+  "attempt_identity": "read_finish_c / shard-14 / 2026-10-10",
+  "source_reconstruction": {
+    "chapter_question": "怎样把思考与学习成果描述成可检验任务，而非只觉得懂？17-s0002–0009先抽象信息推测；0010指出简略语言难应用；0046提出明确输入输出，0047把“如何明确”交给后章。",
+    "definitions_and_distinctions": "17-s0005、0006分信息推测与时间限定的预测；0009、0026–0037分常量对应和变量映射；0012分等同/归类；0018分形式/内容；0023与0049规定维度；0035分空间/元素和陪域/值域；0042知识需任务、两空间、映射与现实正确性。",
+    "argument_in_source_order": "车费/打球共性（0002–0006）→组合及两类（0007–0009）→数学工具两误区与两种是（0010–0016）→方向、形式、维度（0017–0025）→经验常量对应（0026–0031）→模型变量空间映射（0032–0038）→思维、经验、知识精确描述及物理例（0039–0044）→完整表及学习原则（0045–0047）→两提要（0048–0049）。",
+    "examples_and_analogies": "打车与打球分外显/内隐输出（0003–0004）；同名和苏格拉底分同层/高低层（0013）；swimming只类比形式（0019）；关系A/高阶函数转换任务角色（0020–0021）；速度与打球组合维度（0024–0025）；数字及苹果分个别/通用（0028、0030）；实心点只结构类比（0031）；溶液、寿命、分数分别演示变量、陪域、唯一输出（0034、0036、0038）；惯性与浮力保留适用条件（0043–0044）。",
+    "figures_and_tables": "14扫描和4原图均实际打开。17-1信息经加工向右，17-2换为输入/输出单向，17-3实心常量点对应；17-4上层变量箭头与下层四输入三输出，输入3/4同指c且斜虚包围一次情况（0005、0017、0026、0032）。PDF165表17-1两列13行全部核对（0045），无续表。",
+    "conditions_and_limits": "预测只是特例（0006）；数学为描述非本体且基本不计算（0011、0015）；角色由任务形式决定（0018）；变量在指定范围取值（0033）；陪域不先写结果（0035–0036）；作者选择确定性映射（0037）；知识要求多种含未见且真实正确（0042）。物理、神经等书中陈述本轮未独立事实核验，原例的数学/物理疑点单列。",
+    "links_to_previous_and_next": "已实际补读03-s0010–0014及0016–0020的泛化、知识、信息、记忆学习，05-s0031对象层/未见，09-s0012类固有观，15-s0023数学语言。对应17-s0009、0011、0028、0042。下一章承接0047明确空间元素要靠判别，尚待全文读取才确认。",
+    "author_editor_new_separation": "作者层为PDF154–167正文/扫描及四图和表；references/annotations/17.md已完整读取，属于前阶段编者，延迟/吞吐量案例归编者。逐段解释及新盲题归本轮应用。本章官网仅框架可导航，未冒称取得作者右栏。",
+    "unresolved_questions": "PDF163/17-s0038以有理数为范围却留59–60及89–90间隙；PDF164/0043在加速度元素中列静止；0037确定输出没有展开不确定任务；0042所有取值正确与03-s0012接受成功率口径需跨章解释；PDF167提要用输出变量而正文用输出取值。均保留原文，不覆盖修正。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "17-s0001",
+      "explanation": "【本轮带读】章题将第二部分的量化任务落实到思考怎样描述。此处先给信息推测的共同结构，尚未解释模型每个部分怎样建立。",
+      "source_citations": [
+        "17-s0001"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0002",
+      "explanation": "【本轮带读】开头把学习成果连接到思考能力，提问如何描述思考；随后的打车和打球是寻找共性的两种材料，而不是以能计算车费概括全部学习。",
+      "source_citations": [
+        "17-s0002"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0003",
+      "explanation": "【本轮带读】车费例明确已知的是距离、起步价、每公里计价等，未知目标是总价。不要将距离当目标或把总价误记为已有依据；例中“等”保留还有其他计价条件的可能。",
+      "source_citations": [
+        "17-s0003"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0004",
+      "explanation": "【本轮带读】打球例的依据是对手动作和球位置，目标是控制反击肌肉的神经信号。输出可以内隐，不限于能说出的一句话；此例保留作者关于大脑处理的描述身份。",
+      "source_citations": [
+        "17-s0004"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0005",
+      "explanation": "【本轮带读】两例被抽象为由信息经加工得到信息；图17-1左依据右目标。过程视角称信息加工，功能视角称已知推未知，作者因强调目的采用信息推测，两种称呼都准许。跨页的“信息加工”须连读。",
+      "source_citations": [
+        "17-s0005"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0006",
+      "explanation": "【本轮带读】预测是从当下到未来的特例；推测还可当下到过去、后果到前因、微观到宏观、行为到心理、局部到全局，并明确不限于这五项。把推测都解成预测会缩小其外延。",
+      "source_citations": [
+        "17-s0006"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0007",
+      "explanation": "【本轮带读】复杂思维被作者主张可拆为若干信息推测的组合。此段是基础组件观点，不能推成组合总是线性、每步都外显或每项推测都正确。",
+      "source_citations": [
+        "17-s0007"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0008",
+      "explanation": "【本轮带读】数学解题被归入多项输入到输出加工的组合，用熟悉活动支持上一段共同描述；作者没有在这里给某一道具体题的拆解步骤。",
+      "source_citations": [
+        "17-s0008"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0009",
+      "explanation": "【本轮带读】分经验与模型的标准是是否运用可泛化模型处理未见信息，沿用前文两类预测但去掉时间方向限制。活动复杂与否、是否数字运算不是这个分类标准。",
+      "source_citations": [
+        "17-s0009",
+        "03-s0012",
+        "03-s0018"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0010",
+      "explanation": "【本轮带读】自然语言的“一堆到另一堆”过于简略，可能造成感觉懂却难用；因此接下来用数学概念细化描述。数学术语在这里服务于执行和检验范围。",
+      "source_citations": [
+        "17-s0010"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0011",
+      "explanation": "【本轮带读】第一误区把描述工具误认成对象本体。“X不过是数学”被作者归为类固有观表现，提醒数学概念分析思考不等于思考在物质本体上变为数学。",
+      "source_citations": [
+        "17-s0011",
+        "09-s0012"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0012",
+      "explanation": "【本轮带读】作者在本书语境按抽象层级解释两种“是”：同层等同、低高层归类；被归于Y意味着用Y的统一处理法处理X。这是本章处理句式的规定，不能宣称已穷尽汉语全部用法。",
+      "source_citations": [
+        "17-s0012"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0013",
+      "explanation": "【本轮带读】同名人和水的化学式例表达等同；苏格拉底归哲学家则临时剥离部分属性，使用哲学家统一应对法。他的具体全部属性不等同于抽象概念。",
+      "source_citations": [
+        "17-s0013"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0014",
+      "explanation": "【本轮带读】数学描述思考也属于以一类统一应对法处理对象，承接苏格拉底例；它许可数学分析，仍不提出思考的物质本体就是数学。",
+      "source_citations": [
+        "17-s0014"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0015",
+      "explanation": "【本轮带读】第二误区是把数学自动等同于困难公式和计算。作者说本书基本不涉及计算，目标是渐构概念并正确造句描述自己的学习思考，措辞“基本”不能改成绝无计算。",
+      "source_citations": [
+        "17-s0015"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0016",
+      "explanation": "【本轮带读】作者选择熟悉的数学概念并先用日常语言说明、随后数学描述，交代带读顺序。读者应检验两种描述是否指向相同任务，而非只背新名词。",
+      "source_citations": [
+        "17-s0016"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0017",
+      "explanation": "【本轮带读】输入为推测依据、输出为推测目标，单向关系表达方向；图17-2左输入箭头右输出。倒转方向会形成另一项任务，不是同一关系自动反用。",
+      "source_citations": [
+        "17-s0017"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0018",
+      "explanation": "【本轮带读】输入输出的状态性、关系的运动性约束形式而非内容；一个动作也可整体包装为输入或输出。作者强调这是描述者的选择，不等于可任意省掉真实任务所需的条件。",
+      "source_citations": [
+        "17-s0018"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0019",
+      "explanation": "【本轮带读】游泳内容上是动作，但swimming形式上作名词后可填名词句式，类比动作整体可作状态输入。类比只说明形式转换，不证明英语语法和思维机制相同。",
+      "source_citations": [
+        "17-s0019"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0020",
+      "explanation": "【本轮带读】传播时间到距离时关系A为规则；另问A是否可导、连续时A可成为输入。相同东西在不同任务承担不同角色，不能从“是关系”推出“永远不能作输入”。",
+      "source_citations": [
+        "17-s0020"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0021",
+      "explanation": "【本轮带读】编程函数平时连接输入输出，也能传给另一函数作参数。此例支持上一段角色转换，未说所有函数传参都一定连续或可导。",
+      "source_citations": [
+        "17-s0021"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0022",
+      "explanation": "【本轮带读】过渡问题专门处理多个依据和多个目标，后文维度是统一表示方式；此处没有把多输入现实强行删成只有一个量。",
+      "source_citations": [
+        "17-s0022"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0023",
+      "explanation": "【本轮带读】将多项信息组合成一多维向量，必要时再拆开，从而保持统一描述。这里“一个”指组织形式，分量仍保有含义；不是说大小、方向等相互区别不存在。",
+      "source_citations": [
+        "17-s0023"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0024",
+      "explanation": "【本轮带读】速度作为一个输入或输出可按大小与方向描述两维。作者用这两个成分示意维度，不应把示意例升级为任意空间中速度只需两个独立数值的普遍断言。",
+      "source_citations": [
+        "17-s0024"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0025",
+      "explanation": "【本轮带读】对手动作、球位置可以共同作一个输入的两维，多项肌肉神经信号共同作多维输出。组合没有去掉输入细节或将反击神经信号误作依据。",
+      "source_citations": [
+        "17-s0025"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0026",
+      "explanation": "【本轮带读】经验推测由较宽的输入到输出结构细化成输入常量到输出常量的对应；图17-3只有一对实心点和一条箭头，描述已见固定情况。",
+      "source_citations": [
+        "17-s0026"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0027",
+      "explanation": "【本轮带读】常量表确定的唯一可能状态，且未必为数字。判断是当前描述把对象当作唯一状态还是可在范围内变换，不能只凭字符有无数字分类。",
+      "source_citations": [
+        "17-s0027"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0028",
+      "explanation": "【本轮带读】对象层设为具体数字时3、1输入而2输出，都是固定值；“被减数－减数＝差”则这些角色可代不同值。对象层限定不可漏，同一表达在不同层面可能被整体作为对象。",
+      "source_citations": [
+        "17-s0028",
+        "05-s0031"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0029",
+      "explanation": "【本轮带读】本书专用“对应”指常量之间个别关系，区别于概念变量间映射。日常语言可泛用的“对应”在阅读此章时应按该规定判断。",
+      "source_citations": [
+        "17-s0029"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0030",
+      "explanation": "【本轮带读】这个苹果到酸的为单一对象关系；苹果类别到可食用的则可遍及不同品种，是映射。例只服务于量与关系的区别，不凭其概括给腐坏苹果安全判定。",
+      "source_citations": [
+        "17-s0030"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0031",
+      "explanation": "【本轮带读】两个实心点和一条实线类比常量、对应，帮助回想个别情况结构。图形不表示空间距离、测量值或物理连线。",
+      "source_citations": [
+        "17-s0031"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0032",
+      "explanation": "【本轮带读】模型推测细化为变量映射，也可说空间到空间。图17-4同时呈现上层变量映射和下层多个固定对应；3、4可汇到同一输出c，唯一输出不等于不同输入输出各不相同。",
+      "source_citations": [
+        "17-s0032"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0033",
+      "explanation": "【本轮带读】变量可在特定范围内任意取值，区别于唯一状态的常量。“任意”受范围约束，不能解释成没有条件随便取值。",
+      "source_citations": [
+        "17-s0033"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0034",
+      "explanation": "【本轮带读】溶液能取温泉水、啤酒、洗衣液、氢氧化钠等，酸碱性能取酸中碱，因此两端都是变量。对象清单只是举例，并非输入空间只含四种溶液。",
+      "source_citations": [
+        "17-s0034"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0035",
+      "explanation": "【本轮带读】空间是变量取值范围；变量对应概念，空间对应外延，元素对应对象。输入空间为定义域，输出空间为到达域/陪域而非实际值域；描述推测目标时保留未推测前可能范围。",
+      "source_citations": [
+        "17-s0035"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0036",
+      "explanation": "【本轮带读】问人寿命是否有限时目标空间含有限和无限；归纳结果只有有限是实际值域。不能将所得结果提前替代原问题，抹掉原来的二选一任务。",
+      "source_citations": [
+        "17-s0036"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0037",
+      "explanation": "【本轮带读】作者因决策需确定输出而采用映射：范围内每个输入有唯一输出。此段约束函数式任务，并未展开概率输出、缺信息或一对多关系的处理，不能私自改定义。",
+      "source_citations": [
+        "17-s0037"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0038",
+      "explanation": "【本轮带读】满分100与150具有不同分数范围和60/90阈值，输出都是及格/不及格；二者不同映射。原文以有理数为输入却用0至59、60至100分段，59与60之间非整数覆盖疑点需保留，不能悄悄修补。",
+      "source_citations": [
+        "17-s0038"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0039",
+      "explanation": "【本轮带读】过渡将新概念集合投入描述思维、经验、知识，说明前面术语为什么需要一起学；不是把每个词分别背下来即自动会诊断。",
+      "source_citations": [
+        "17-s0039"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0040",
+      "explanation": "【本轮带读】思维过程被描述为加工，输入为起点和依据，输出为终点和目标。此定义关乎本章描述结构，尚不宣称每个人实际推测结果都正确。",
+      "source_citations": [
+        "17-s0040"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0041",
+      "explanation": "【本轮带读】事件或情况写成输入常量到输出常量的对应，由此把已见情况即经验数学化。已见关系能重现不等于它已获得处理整类未见情况的能力。",
+      "source_citations": [
+        "17-s0041"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0042",
+      "explanation": "【本轮带读】知识归属于信息推测任务，同任务可有多个知识；必须覆盖多种及广泛未见情况且符合实际。完整描述需输入空间、输出空间、映射三者，适用范围由输入空间表达，不能只留公式。此章“所有取值正确”与第3章可接受成功率的口径差异保留待复核。",
+      "source_citations": [
+        "17-s0042",
+        "03-s0012"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0043",
+      "explanation": "【本轮带读】惯性定律例把受外力为零的物体作范围、加速度作目标、加速度为零作映射，静止/匀速直线运动都是作者例述。扫描确实把“静止”列为加速度空间元素，层次疑点保留；解释时不能把速度为零当唯一输出。",
+      "source_citations": [
+        "17-s0043"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0044",
+      "explanation": "【本轮带读】浮力例输入限浸入液体的物体，可拆浸入体积、液体密度两维，目标为浮力，映射F=ρ液V排g。半浸水木块和全浸油铁球示对象多样，排液体积不能自动换成总体积，g的固定背景未展开。",
+      "source_citations": [
+        "17-s0044"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0045",
+      "explanation": "【本轮带读】表17-1两列13项把自然语言角色与数学角色对齐：过程、依据对象、目标对象、单一有效关系、个别情况、依据概念、目标概念、两种外延、通用关系、知识、适用范围、多维概念。不要只挑变量和空间两行，其余行支撑常量/映射及范围区别。",
+      "source_citations": [
+        "17-s0045"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0046",
+      "explanation": "【本轮带读】输入空间告诉何种情境有效，输出空间告诉能回答什么，因而学习第一原则是先明确输入输出。明确名词还要明白实际外延；否则知道术语也不知道何时能使用。",
+      "source_citations": [
+        "17-s0046"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0047",
+      "explanation": "【本轮带读】最后提问靠什么明确两端，留下执行问题给下一章判别模型。此段没有现成步骤，不能把本次应用答案伪装成作者在此已给的结论。",
+      "source_citations": [
+        "17-s0047"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0048",
+      "explanation": "【本轮带读】11条主干按顺序回想抽象信息推测、拆分、两类、数学非本体、两种是、输入输出、形式、维度、两类数学描述、经验知识、明确入出。要能沿标题回想论证，提要不替代前述完整例子。",
+      "source_citations": [
+        "17-s0048"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "17-s0049",
+      "explanation": "【本轮带读】14项概念提要固定术语；维度明确为独立参数，映射要求每个输入有且仅有一个对应输出；经验和知识均有“反映现实”限定。末尾“输出变量”措辞与正文“输出取值”须对照而不改原字。",
+      "source_citations": [
+        "17-s0049"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0154",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+      "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+      "observation": "图17-1蓝虚框题信息推测，左粉框信息上推测依据，右绿框信息上推测目标；中加工箭头由左向右。无逆箭头、量值或时间轴。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0157",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+      "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+      "observation": "图17-2同样蓝虚框，左粉输入、右绿输出，上各为依据/目标，中单向关系箭头。将日常描述换成形式角色，而不是增加新信息种类。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0159",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+      "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+      "observation": "图17-3蓝虚框题经验推测，左粉实心点输入常量，右绿实心点输出常量，中对应关系箭头左至右；图不画范围，确为单次固定对应。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0161",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+      "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+      "observation": "图17-4顶层输入变量→输出变量标映射关系；下左粉空间四常量1–4，下右绿空间a–c，四箭头1→a、2→b、3→c、4→c。蓝虚包围横向第一情况与斜向第四情况，说明情况为固定对而变量有多取值；非一一映射。",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "17-Q1",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "17-Q2",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "17-Q3",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待不同 Agent 独立对照完整原段、扫描和原图",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 154,
+      "print_page": 148,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+      "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6",
+      "observation": "章首章题17，灰何谓思考后两红例，蓝信息推测内图17-1，底行“信”跨页；图左推测依据右目标，已实际看清。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 155,
+      "print_page": 149,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+      "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7",
+      "observation": "首行接“息加工”，预测红段有五条圆点且“不限于”；基础组件蓝段、做数学题红段后两类推测蓝段，泛化未见划线。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 156,
+      "print_page": 150,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+      "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb",
+      "observation": "本体数学灰段“不过是”带引号；两种是蓝段有两个圆点分层；红是H₂O的下标与苏格拉底例，末红是数学。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 157,
+      "print_page": 151,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+      "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6",
+      "observation": "灰就是计算及双语描述，上部“基本不会”保留；图17-2中箭头单向；底蓝形式约束强调形式不是内容，跨到158。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 158,
+      "print_page": 152,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+      "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08",
+      "observation": "续形式约束后金词性形式包含swim/swimming及英文句；两红例是否可导/函数输入；多输入呢灰段接维度蓝段，维度句跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 159,
+      "print_page": 153,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+      "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291",
+      "observation": "维度续段后两红例速度、打球；图17-3左右两实心点为常量；底常量段的确定唯一状态划线，跨页继续。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 160,
+      "print_page": 154,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+      "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53",
+      "observation": "首段常量明确不必数字；3-1=2红例区分被减数变量；蓝对应关系的专用词限定；苹果红例和金实心点，底模型推测跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 161,
+      "print_page": 155,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+      "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39",
+      "observation": "图17-4上变量下空间，输入3、4都指向输出c；图下注印“如图17-4”；蓝变量、红酸碱性、空间蓝段接下页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 162,
+      "print_page": 156,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+      "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5",
+      "observation": "空间续段明确到达域(陪域)不同值域；红寿命有限含“有限和无限”；映射关系蓝段要求唯一，红及格映射底跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 163,
+      "print_page": 157,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+      "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e",
+      "observation": "及格例先0至59/60至100，随后150满分0至89/90至150；中部有什么用，蓝思维过程、描述经验、描述知识末段跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 164,
+      "print_page": 158,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0164.png",
+      "sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f",
+      "observation": "知识续文有三点要求、三点数学描述及三个要素；惯性红例加速度元素印“或静止等”，确为扫描原字；浮力例末行跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 165,
+      "print_page": 159,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0165.png",
+      "sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400",
+      "observation": "浮力续文公式ρ液V排g下标明确；表17-1蓝表头两列，共13项，末行多维向量；底明确入出跨页，无脚注。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 166,
+      "print_page": 160,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0166.png",
+      "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6",
+      "observation": "明确入出给第一原则，灰如何明确仅问题；主干11项完整；概念提要从信息推测到经验推测六条，到下页续。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 167,
+      "print_page": 161,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0167.png",
+      "sha256": "5223cfaf07db58bdc4e69327a28f7ef981ed1f82741fccc4359a6af50ae4c554",
+      "observation": "概念续八项，自对应关系到知识；映射条件印“输出变量”而正文为取值；经验/知识的“反映现实”括注在扫描可见。",
+      "uncertainties": []
+    }
+  ],
+  "annotation_read": {
+    "content_layer": "前阶段编者批注",
+    "path": "references/annotations/17.md",
+    "sha256": "b689c193694c22901d5b031b340d56870136da944ff6c40a18e5c980f518b0f6",
+    "complete_text_actually_read": true,
+    "status": "read_not_author_right_column"
+  },
+  "semantic_truth_certified": false,
+  "unread_original_segments": [],
+  "unviewed_scan_pages": [],
+  "unviewed_original_figures": [],
+  "source_text_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa"
+}

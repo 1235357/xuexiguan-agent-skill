@@ -1,0 +1,27 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "shard1-01-q1",
+  "unit_id": "01",
+  "answer": {
+    "id": "shard1-01-q1",
+    "unit_id": "01",
+    "answer": "先把要预测的前兆范围与后继固定：维修员先前经历并保存了三声后停机这一完整情况，听到相同前兆再回想停机才符合经验预测。今天只有前两声，若他保存的前兆就是完整三声，则尚不能说完全相同；需要检验两声是否已构成他保存过且足够辨识的前兆，或第三声尚未响便预测所用的是泛化模型。要留下停机前的预测记录、当时声音和后续反馈；仅有事后一句“我早猜到了”无法显示预测先于后继，也不能显示回忆机制。定义已见包括听过，所以声音不因非视觉而排除经验。微观物质的原始声音每次不同，此章留给下一章解释如何加工成同一类。",
+    "source_citations": [
+      "01-s0008",
+      "01-s0011",
+      "01-s0012",
+      "01-s0013",
+      "01-s0020"
+    ],
+    "unseen_before_answer": true,
+    "answer_sha256": "9de65e2d76bf974ec7a44e53d08aab8e9fdfa9e4afd60a1527eb7c75be79a8fa",
+    "question_file": "docs/acceptance/2026-10-10/shard-1/blind-questions.json",
+    "question_file_sha256": "a88ffb0fc64997286e7d0ecfacb21b1e6177a4e2cda3abb6b631decf9da14519",
+    "source_unit_sha256": "3a8d24d5911d88e065f06e0ea7260e0c840f5d65223a5a1ec537a11cdc911127",
+    "answered_before_peer_evidence_read": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+  "answer_file_sha256": "7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9",
+  "answer_pointer": "/answers/0",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-16/answers/by-e.json"
+}

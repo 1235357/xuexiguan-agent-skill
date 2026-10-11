@@ -1,0 +1,28 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "02-Q3",
+  "unit_id": "02",
+  "answer": {
+    "id": "02-Q3",
+    "unit_id": "02",
+    "answer": "只记五个已见成功案例及特征不证已能对任意设备判适用/不适用；概念是判别模型的分类结果，正负同时形成，无法说不同型号哪些不应维修表明边界仍缺。新增检查要包含未见可修正例、外观相似但条件不足的不可修负例、不同型号和非设备对象，并要求在结果/反馈出现前说分类依据与处理决定，再检查事实。有限通过也只是该范围证据，不由题数自动宣布万能能力。",
+    "source_citations": [
+      "02-s0003",
+      "02-s0005",
+      "02-s0022",
+      "02-s0025",
+      "02-s0027",
+      "02-s0029"
+    ],
+    "unseen_before_answer": true,
+    "answer_sha256": "7128735acc60ae8dc968a3370bfe0e7c04c6d81cb8233664fbe007078091cbcc",
+    "question_file": "docs/acceptance/2026-10-10/shard-7/blind-questions.json",
+    "question_file_sha256": "9fc0794b7f0dc71587e3d844815a545af65aca33bc4b42d035645e7056b9a3c4",
+    "source_unit_sha256": "3d956c566cc80e560bb374229bdcca8e8841c3906bba79d27790e101f2c63cbe",
+    "answered_before_peer_evidence_read": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9.json",
+  "answer_file_sha256": "7d4069a21dfb867a76be1877476500a4959137d84d541d9d3fe30fc3139236d9",
+  "answer_pointer": "/answers/4",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-16/answers/by-e.json"
+}

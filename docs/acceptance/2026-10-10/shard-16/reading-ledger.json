@@ -76,12 +76,36 @@
     "335": {
       "text_read_sha256": "cffef3326f87dbf6703633aa9eaa0cc35fe978562d95f7445a3c8262f303e223",
       "scan_viewed_sha256": "8e1a963ba698d2029b9af9319921fc9cc4f783cf9a3a6468eef797a1ebc35862"
+    },
+    "8": {
+      "text_read_sha256": "cf9b31843f705680860791a66a7d08a3b65cd822c54e9fb09806fc37503047ab",
+      "scan_viewed_sha256": "512f60c63005dfadf6d010b45dbb044ee407bae09087388f3570947a04e8b73a"
+    },
+    "9": {
+      "text_read_sha256": "50c4ff699e234670994173ce42df4a88d4e2f7f9718c8c22ea73eb33fc6efb98",
+      "scan_viewed_sha256": "71db372d13af50ebf621f6368993d279d36d6818873161eca44e3e76f70aa4ae"
+    },
+    "10": {
+      "text_read_sha256": "87c7700c3f0325195a177b0a097857efaa36477feb2b74be7a577074fbf2f0c0",
+      "scan_viewed_sha256": "6c53bd84b940fbbb4670da4aed8e1c00787d4c1b51668f868a867f2ff7149854"
+    },
+    "11": {
+      "text_read_sha256": "c22c5229cc3ac184dd571fd1dac125b2c559994c6a673dea26674b778e45a8d8",
+      "scan_viewed_sha256": "efb603fa17dd5d302a59f08f303351cf1ee868d8bf46bf0b2d3e6f1c10a9d039"
+    },
+    "12": {
+      "text_read_sha256": "570c90e96ca98d0191fb766a63e3eab221d6fb0d6f32a8a8bb906603fc717081",
+      "scan_viewed_sha256": "4be9729ae75b7c2a13a3ce6e9dbfd6472936a13ace1b8d967de21343dc87bbb7"
     }
   },
   "notes": [
     {
       "pages": "317-335",
       "note": "read_finish_e：33章62原段完整分批补读，PDF317–335逐张view_image，原表33-1另view_image；具体观察及SHA见chapter-33-evidence.json。"
+    },
+    {
+      "pages": "8-12",
+      "note": "read_finish_e independent source review 01; all scans and original figures viewed; detailed observations and SHA in reviews/01.json"
     }
   ]
 }
