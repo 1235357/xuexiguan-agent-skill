@@ -1,0 +1,428 @@
+{
+  "unit_id": "21",
+  "reviewer_identity": "/root/complete_c",
+  "reviewer_is_independent": true,
+  "reviewed_evidence_path": "skills/read-xuexiguan/references/study-evidence/21.json",
+  "reviewed_evidence_sha256": "95f13386ec51fe5e1bdbe27fad2c24234f9bba322562d79a1192ea0849f24f0d",
+  "reviewed_study_path": "skills/read-xuexiguan/references/study-data/21.json",
+  "reviewed_study_sha256": "c922509f97c1db70a49ca1cb67ba7a92854816a2861e5706460de5522f883041",
+  "source_sha256": "e051de0d350259b95f29bd28becf88669f2a67e1a93bc5f5a913fa279f5b24e6",
+  "annotation_sha256": "0242212b150e3d94e58c550505220e215913d01083ba5009980835ca247347cd",
+  "method": "独立实际读取完整作者原段、全部前阶段编者批注、本轮逐段解释与九项重构；按原段逐项核对定义、条件、例子、论证顺序、来源身份，实际打开所列相关原图与扫描，并补读被重构引用的前章原段。原文连续拼接字节核对用于来源身份，不能替代阅读与语义审查。仅声明本次列出的视觉检查，不重复代称此前350页阅读台账。",
+  "source_support_findings": [
+    {
+      "segment_id": "21-s0001",
+      "source_citations": [
+        "21-s0001"
+      ],
+      "finding": "章题回到学习记忆概念区分，未误作记忆技巧主题。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0002",
+      "source_citations": [
+        "21-s0002"
+      ],
+      "finding": "开头回接第3章并限定讨论弃用日常用法的理由，新释义没有命令日常语言统一改词。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0003",
+      "source_citations": [
+        "21-s0003"
+      ],
+      "finding": "承认日常含义不唯一，概括获取与保存的常见含义完整，未冒充调查定论。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0004",
+      "source_citations": [
+        "21-s0004"
+      ],
+      "finding": "目标输入信息与手段物理键盘的类比完整，方法因人因知识而异的限定保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0005",
+      "source_citations": [
+        "21-s0005"
+      ],
+      "finding": "电脑存诗、学生记诗、围棋AI与旧程序矛盾全部覆盖，香农只作重划概念的类比。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0006",
+      "source_citations": [
+        "21-s0006"
+      ],
+      "finding": "转笔与忘旧题能解新题的范围反例完整。PDF202转笔处原印划为而转写归为，意思一致但字形版本差别须保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0007",
+      "source_citations": [
+        "21-s0007"
+      ],
+      "finding": "已会却回忆不出、背定义却不会的双向错判保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0008",
+      "source_citations": [
+        "21-s0008"
+      ],
+      "finding": "考试科目设想改变社会划分而非认知机制，残缺/完备模式对照未外推所有课堂与游戏。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0009",
+      "source_citations": [
+        "21-s0009"
+      ],
+      "finding": "过渡由旧用法缺陷转向新定义作用的段落角色准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0010",
+      "source_citations": [
+        "21-s0010"
+      ],
+      "finding": "重现已见和泛化未见两种能力定义准确，实际成果须另外检验的提醒由第3章目标判据支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0011",
+      "source_citations": [
+        "21-s0011"
+      ],
+      "finding": "A/C记忆与B/D学习交叉主体完整，E/F按渐构规则主体区分，未将新输出直接当学习。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0012",
+      "source_citations": [
+        "21-s0012"
+      ],
+      "finding": "G的四种变化条件与自主内隐渐构、H解新题忘旧题、I只重现旧题均保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0013",
+      "source_citations": [
+        "21-s0013"
+      ],
+      "finding": "记住嘱咐与未嘱咐时能做同类行为区分正确，婴儿走路例未漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0014",
+      "source_citations": [
+        "21-s0014"
+      ],
+      "finding": "一般定义目标和标准定义手段/对象等价，标准定义容易手段代目的的警告明确。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0015",
+      "source_citations": [
+        "21-s0015"
+      ],
+      "finding": "独立指两种表现互不蕴含，允许同发与原经验不保留而模型仍存，未否定信息暂存。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0016",
+      "source_citations": [
+        "21-s0016"
+      ],
+      "finding": "忘旧题能解同类新题准确作为独立性实例，不由遗忘推模型不存在。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0017",
+      "source_citations": [
+        "21-s0017"
+      ],
+      "finding": "H.M.短时复述、镜描改善、姓名选择熟面孔与不能回忆经历全部覆盖；作者学习能力完好概括没有被包装为临床认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0018",
+      "source_citations": [
+        "21-s0018"
+      ],
+      "finding": "皮克大量逐字复现与动作/抽象困难的反向对照忠实，神经状况解释属于作者层而未独立认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0019",
+      "source_citations": [
+        "21-s0019"
+      ],
+      "finding": "复制信息与可泛化模型两种成果正确，模型保存和原材料不必保存不混同。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0020",
+      "source_citations": [
+        "21-s0020"
+      ],
+      "finding": "故宫临摹与多视角雕刻类比的成果、参照片面性和材料不留存均完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0021",
+      "source_citations": [
+        "21-s0021"
+      ],
+      "finding": "入门/精通按泛化程度评估；记忆二分保留为本书概括，未扩成排除所有部分遗忘。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0022",
+      "source_citations": [
+        "21-s0022"
+      ],
+      "finding": "两套验证及双向错判准确，少量新题只提供局部证据的限制合理且身份为本轮提醒。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0023",
+      "source_citations": [
+        "21-s0023"
+      ],
+      "finding": "考前焦虑、为安全感全背与新题检验的三步完整，不将紧张直接等同不会。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0024",
+      "source_citations": [
+        "21-s0024"
+      ],
+      "finding": "高中材料回忆不出与模型成果区分，不倒推出白读或保证人人模型已成。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0025",
+      "source_citations": [
+        "21-s0025"
+      ],
+      "finding": "课堂复述后停止练习、遇新问题暴露缺口的原例保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0026",
+      "source_citations": [
+        "21-s0026"
+      ],
+      "finding": "医生/警察未见处理两例完整，原文各类都的强概括明确未外验。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0027",
+      "source_citations": [
+        "21-s0027"
+      ],
+      "finding": "费曼方法的检验机制是讲新情况与新例子，未简化成流利复述。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0028",
+      "source_citations": [
+        "21-s0028"
+      ],
+      "finding": "机械记忆按用途目标错配而非动作呆板定义，目标原是保存材料的排除条款明确。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0029",
+      "source_citations": [
+        "21-s0029"
+      ],
+      "finding": "安装包、照片、电影票三类比完整，均按原用途判断并非否定复制或折纸本身。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0030",
+      "source_citations": [
+        "21-s0030"
+      ],
+      "finding": "努力无效→天赋归因→不尝试过程和容易/即使没有限定保留，未写必然单因。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0031",
+      "source_citations": [
+        "21-s0031"
+      ],
+      "finding": "一些学生、低年级近经验内容与简单考试的形成环境忠实，未泛化所有初级内容。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0032",
+      "source_citations": [
+        "21-s0032"
+      ],
+      "finding": "机器定义电影中实例与教科书复述对照完整，剧情非统计、自己的话仍要核边界的限制合适。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0033",
+      "source_citations": [
+        "21-s0033"
+      ],
+      "finding": "E/T四层分析与更可能源于认识习惯保持。实际核PDF211原印学生认识，与转写一致，认知/认识候选现已可排除。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0034",
+      "source_citations": [
+        "21-s0034"
+      ],
+      "finding": "E三种认识、低年级成功强化、高年级加倍背诵、老师同情信号与天赋归因完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0035",
+      "source_citations": [
+        "21-s0035"
+      ],
+      "finding": "E对知识点、抄整段和用回忆验学习的习惯忠实，未直接否定定义/笔记工具。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0036",
+      "source_citations": [
+        "21-s0036"
+      ],
+      "finding": "T攻难题以获聪明评价、把实际思考排除在学习名外、可能掩饰努力的过程完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0037",
+      "source_citations": [
+        "21-s0037"
+      ],
+      "finding": "T多题归纳、难背定义与难归纳信息的局限保留，所有时间有效明确为类型概括。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0038",
+      "source_citations": [
+        "21-s0038"
+      ],
+      "finding": "T转E保留日常认识而丢有效操作的机制、文理变化和自设障碍后果均覆盖，未成普遍规律。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0039",
+      "source_citations": [
+        "21-s0039"
+      ],
+      "finding": "六优势及词义不习惯的劣势完整，记忆误读成一切保存的风险正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0040",
+      "source_citations": [
+        "21-s0040"
+      ],
+      "finding": "本体系概念不可暗换日常功的错配类比准确，回接20章来源已读。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0041",
+      "source_citations": [
+        "21-s0041"
+      ],
+      "finding": "先定义学习再细分子类与方法的过渡保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0042",
+      "source_citations": [
+        "21-s0042"
+      ],
+      "finding": "概括旧词缺陷和九条编号全部源支持，提醒第8条往往未漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "21-s0043",
+      "source_citations": [
+        "21-s0043"
+      ],
+      "finding": "九项术语清单完整，机械记忆目标与E/T标签未被变成人格或医学诊断。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "问题从第3章定义回到旧日常划分的六类缺陷，再检验新定义优势，原段有直接支持。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "两种学习定义、记忆、独立性、模型保存、机械记忆排除条件与E/T用途均准确。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "论证按旧词问题→能力定义→独立/成果→验证→机械→E/T→搭配及细分的原顺序，无段落跳失。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "主体交叉例、规则执行与渐构、两神经个案、故宫与三种用途类比及E/T过程的功能均有对应原文；未冒充全面外部实证。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "本章确无独立图表。重构对既有16页扫描台账属于被审者活动声明，本次仅重新打开PDF202与211并不代称再看16页；两处候选用字已具体核对。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "独立不排除保存模型、目标是保存不属机械记忆、容易/往往和原文强概括未外验的界限完整。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "实际补读03、06、07、16、17指定原段，20错配已读；定义、遮蔽、内隐、记言代学与映射关系确可支持引用联系。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书、官网框架、旧编者数据库情境和本轮释义身份分明，未假称本章右栏已取得。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "本次确认PDF202划为/转写归为为措辞差别；PDF211学生认识与转写一致，候选认知/认识可排除。神经、职业、T型概括继续未外验，保留原件。",
+      "supported": true
+    }
+  ],
+  "scan_checks": [
+    {
+      "pdf_page": 202,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0202.png",
+      "source_sha256": "2725b79ddcf4bb4759c3f051b997c85e3f295e7a4055e9b4c3cdb08ae2f7fd88",
+      "actually_viewed": true,
+      "observation": "转笔行为原印基本不会被划为日常语境下的学习，转写归为；前面的材料来源与成果未变。"
+    },
+    {
+      "pdf_page": 211,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0211.png",
+      "source_sha256": "6588f6826320548b5465f37c63c94f08d7149d662a975f4dec5ad5cad7595382",
+      "actually_viewed": true,
+      "observation": "两类学生段可辨学生认识和学生习惯而非学生认知，与转写一致；四层经历、认识、习惯、效率完整。"
+    }
+  ],
+  "visual_checks": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "complete_original_text_read": true,
+  "complete_previous_editor_annotation_read": true,
+  "reviewed_at_utc": "2026-10-11T14:18:41.596563+00:00"
+}

@@ -88,3 +88,62 @@ def save_prekey(uid, judgments):
         'cases':judgments, 'semantic_truth_certified':False,
     })
 
+def save_grades(uid, key_comparisons, figures_by_case):
+    """Use manually recorded source judgments, then add independently read key comparison."""
+    acceptance = ROOT/'docs/acceptance/2026-10-10'
+    prepath = LOCAL/'source-judgments'/f'{uid}.json'
+    pre = json.loads(prepath.read_text())
+    shard = 'shard-2' if uid=='07' else 'shard-12'
+    keypath = acceptance/shard/'blind-key.json'
+    questionpath = acceptance/shard/'blind-questions.json'
+    cases=[]
+    for judgment in pre['cases']:
+        cid=judgment['id']
+        frozenpath=acceptance/'answers/frozen'/f'{cid}.json'
+        frozen=json.loads(frozenpath.read_text())
+        answerpath=ROOT/frozen['answer_file']
+        assert sha(answerpath)==frozen['answer_file_sha256']
+        response=json.loads(answerpath.read_text())
+        for token in frozen['answer_pointer'].lstrip('/').split('/'):
+            token=token.replace('~1','/').replace('~0','~')
+            response=response[int(token)] if isinstance(response,list) else response[token]
+        assert response==frozen['answer']
+        assert response['id']==cid and response['unit_id']==uid
+        author=response.get('reviewer_identity',response.get('answerer_identity'))
+        assert author not in (IDENTITY,'complete_e','/root/complete_e')
+        case={
+            'id':cid, 'unit_id':uid,
+            'unseen_before_answer':response['unseen_before_answer'],
+            'answer_before_feedback':response.get('answer',response.get('fullanswer')),
+            'answer_response':response,
+            'answer_file':frozen['answer_file'],
+            'answer_file_sha256':frozen['answer_file_sha256'],
+            'answer_pointer':frozen['answer_pointer'],
+            'answer_skill_path':'references/acceptance/2026-10-10/answer-snapshots/'+frozen['answer_file_sha256']+'.json',
+            'frozen_answer_record':str(frozenpath.relative_to(ROOT)),
+            'source_submission_file':frozen['source_submission_file'],
+            'source_citations':judgment['source_citations'],
+            'grader_identity':IDENTITY,
+            'grader_is_independent_of_answerer':True,
+            'review_result':judgment['review_result'],
+            'feedback':judgment['feedback'],
+            'figures_actually_checked':figures_by_case[cid],
+            'source_based_judgment_file':str(prepath.relative_to(ROOT)),
+            'source_based_judgment_sha256':sha(prepath),
+            'source_based_judgment_recorded_at_utc':pre['recorded_at_utc'],
+            'blind_key_path':str(keypath.relative_to(ROOT)),
+            'blind_key_sha256':sha(keypath),
+            'blind_key_comparison_after_source_judgment':key_comparisons[cid],
+            'question_file':str(questionpath.relative_to(ROOT)),
+            'question_file_sha256':sha(questionpath),
+            'graded_at_utc':datetime.now(timezone.utc).isoformat(),
+            'method':'先实际核读冻结前反馈答案与其完整快照、SHA及JSON pointer，再独立阅读完整作者章、有关前定义和所有原图，保存基于来源的逐案判断，最后读本章对应blind-key作比较。原答卷作者与评分者不同；评分来自具体内容核对，不由键或题数自动通过。',
+            'semantic_truth_certified':False,
+        }
+        cases.append(case)
+    out={'schema':'held-out-answers-graded/1','unit_id':uid,'grader_identity':IDENTITY,'cases':cases,'semantic_truth_certified':False}
+    dest=acceptance/'graded-answers'/f'{uid}.json'
+    assert not dest.exists(), f'Do not overwrite another grader: {dest}'
+    atomic_json(dest,out)
+    return dest
+

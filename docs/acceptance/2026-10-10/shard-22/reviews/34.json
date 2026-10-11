@@ -1,0 +1,277 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "34",
+  "reviewer_identity": "/root/complete_a",
+  "reviewer_is_independent": true,
+  "reviewed_at_utc": "2026-10-11T14:20:19.892475+00:00",
+  "method": "实际读完本单元连续完整原文、全部前阶段编者批注、本轮全部逐段带读和九项章节重构，再逐原段独立核对。实际查看列示原图及疑点扫描；补读涉及的前章原段。所评是新增解释的来源忠实性，不以原文哈希、阅读者声明或结构检查代替内容判断。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/34.json",
+  "source_evidence_sha256": "539e7264b3d39e0f4d8304bb2588770a5c85de77222b712a2c692474750fd0bd",
+  "source_data_file": "skills/read-xuexiguan/references/study-data/34.json",
+  "source_data_sha256": "9c57e86e7f132c10282724ae9cc1807214da2eea5e9f240ae116e6c82de50e7d",
+  "source_unit_sha256": "f2cd0ca9e2559f2e104513344cb53ad9675e31fda8a495660d2a230ed9fdc473",
+  "all_original_segments_actually_read": true,
+  "previous_editor_annotation_actually_read": true,
+  "source_support_findings": [
+    {
+      "segment_id": "34-s0001",
+      "source_citations": [
+        "34-s0001"
+      ],
+      "finding": "工具章标题、整合/诊断/笔记/范围任务有完整章内容支持，没有新造知识定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0002",
+      "source_citations": [
+        "34-s0002"
+      ],
+      "finding": "四部分顺序和首项继承学习效率范围完整，未只留下图形工具。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0003",
+      "source_citations": [
+        "34-s0003"
+      ],
+      "finding": "哲学/AI/学校使用可能与此处仅继承学习总结区分，材料诊断—正确使用—反馈循环及医生类比准确；能配合任何学习方法仍归作者概括。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0004",
+      "source_citations": [
+        "34-s0004"
+      ],
+      "finding": "创继等未展开前提、五步以模型为单位、信息走记忆、一般返评估/拆分返描述准确，实际34-1实虚两反馈路径同解释。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0005",
+      "source_citations": [
+        "34-s0005"
+      ],
+      "finding": "从材料分析全部待学知识、改写判别/联结避免同知识异表述误认、子模型拆分和一般三个模型完整；知识分类和迁移未展开边界保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0006",
+      "source_citations": [
+        "34-s0006"
+      ],
+      "finding": "七类首次候选学况、知识历史/验证反馈/一般先验三来源顺序完整；实际扫描338写坍缩而转写塌缩的差异明确保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0007",
+      "source_citations": [
+        "34-s0007"
+      ],
+      "finding": "材料定义/条件/优劣、四适配例、按A/B/C组织、四来源、三扩料技巧及AI出错/未来/工具愿景都有来源；作者AI判断未被冒充本轮已验证掌握证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0008",
+      "source_citations": [
+        "34-s0008"
+      ],
+      "finding": "脑中重建模型、五一般材料用法及特殊判别固定格式用法全部覆盖，未以填表复现文本替代泛化建构。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0009",
+      "source_citations": [
+        "34-s0009"
+      ],
+      "finding": "状态针对验证、循环到泛化达标、记忆重现/学习未见及双层塌缩检查完整，扫描341坍缩异字如实保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0010",
+      "source_citations": [
+        "34-s0010"
+      ],
+      "finding": "从意识懂却回旧阅读习惯引靶图，靶为明确下一步、渐构为迭代反复作用准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0011",
+      "source_citations": [
+        "34-s0011"
+      ],
+      "finding": "六要素含两概念名、两内涵、规律、具体推测，跨341–342最后要素未漏；不能仅用上层表述填满算完成。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0012",
+      "source_citations": [
+        "34-s0012"
+      ],
+      "finding": "实际34-3上下层、两个外延/内涵竖连、规律指所有具体推测及逐对常量箭头与正文相符；陪域/值域区别保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0013",
+      "source_citations": [
+        "34-s0013"
+      ],
+      "finding": "实际34-4加表征变量两映射为横扩、34-5具体/中/上三层为纵扩，复杂可另图和最常用横扩的理由完整，未混为同一操作。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0014",
+      "source_citations": [
+        "34-s0014"
+      ],
+      "finding": "原理在结构组织而不在颜色方框，表格可替载体但要素关系仍要明确，未取消验证。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0015",
+      "source_citations": [
+        "34-s0015"
+      ],
+      "finding": "多维各判别、三表述是脑模型语言反映且不靠它验掌握、归纳与两端抽象、具体细节/步骤、新验后加入和遗忘例条件完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0016",
+      "source_citations": [
+        "34-s0016"
+      ],
+      "finding": "冰球飞船建模→书架书新验→核后转例的流程和静止/变速陪域正确；实际图345的原速度内涵后续字与正文差异被明确保留，物理边界归旧编者。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0017",
+      "source_citations": [
+        "34-s0017"
+      ],
+      "finding": "独立判别靶图取万物及A/非A、免两端内涵、填固定格式准确；实际346输入1和3到A、2到非A，未以位置误配。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0018",
+      "source_citations": [
+        "34-s0018"
+      ],
+      "finding": "实际347三例及免费第三方受益固定判别完整，疫苗/花卉正、食蟹负，未补售价等原图没有的事实；经济行为条件归旧编者。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0019",
+      "source_citations": [
+        "34-s0019"
+      ],
+      "finding": "长例放不下用电子按需展开及书内网站操作顺序完整，未把读取操作描述伪称2026现场登录/功能检验。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0020",
+      "source_citations": [
+        "34-s0020"
+      ],
+      "finding": "渐构段落四规则、表348四列五行、c后接两个汉字判类型、短名记忆锚点和#简写句缺字母的原书问题完整保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0021",
+      "source_citations": [
+        "34-s0021"
+      ],
+      "finding": "颜色低负担并行及条件反射效果归作者论述，线上解析/Markdown/LaTex/AI功能为当时说明，未声称当前服务或实验已验证。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0022",
+      "source_citations": [
+        "34-s0022"
+      ],
+      "finding": "实际表349两列五项及4是整数因为能被2整除原措辞完整，带读不改原字而标正确偶数判别需整数/整除合取；男女仅划分类比。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0023",
+      "source_citations": [
+        "34-s0023"
+      ],
+      "finding": "本书自身使用渐构段落格式这一句的例述功能准确，不把所有c说明变定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "34-s0024",
+      "source_citations": [
+        "34-s0024"
+      ],
+      "finding": "六未展开分支及其范围、其他作品计划、理论持续改进与后续关注信息完整；术语出现未被当穷尽这些分支。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "继承学习效率、靶图克服旧习惯、段落格式与未展开范围四项任务和正文相符。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "诊断/五环节、历史先验与反馈、知识/信息、模型/表述、双层/陪域值域、横纵扩、独立判别简化与段落类型准确。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "全部24原段完整沿四任务顺序重构，长制定材料中的AI来源说明、验证要求和结尾六分支未丢失。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "医生、四适配问题、A/B/C、纵扩人物、牛一新书验证、正外两正一负及偶数格式例都有来源；物理与数学疑点不隐去。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "独立实际打开全部10原PNG及338/341/345/348扫描，结构/反馈/分类树/横纵层次/正负例/两完整表均相符；输入速度后续标签冲突独立确认。作者阅读者15页扫描记录没有被当成本复核者15页查看声明。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "模型单位、继承范围、信息记忆、通常反馈/拆分、诊断为推测、AI出错需鉴别、表述不可替验证、新或遗忘情况与未展开六分支均保留。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "重构明确只确认本章实际点名的前章联系，没有声称所有字面候选已逐条实审；后无下一章，未来作品边界准确。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书当时工具/AI判断、旧编者惯性系/受推期间/经济行为/偶数边界、新带读和验收约束标清，无未取得作者右栏伪称。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "坍/塌、图原速度后续内涵、偶数因果措辞和段落首行简写均可回到真实扫描，保留原件并标疑点的处理支持。",
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [
+    "figure-page-0337",
+    "figure-page-0339",
+    "figure-page-0342",
+    "figure-page-0343-part-1",
+    "figure-page-0343-part-2",
+    "figure-page-0345",
+    "figure-page-0346",
+    "figure-page-0347",
+    "figure-page-0348",
+    "figure-page-0349"
+  ],
+  "scan_pages_actually_checked": [
+    338,
+    341,
+    345,
+    348
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

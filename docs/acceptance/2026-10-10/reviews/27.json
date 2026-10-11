@@ -1,21 +1,26 @@
 {
   "schema": "xuexiguan-independent-source-review/1",
   "unit_id": "27",
-  "reviewer_identity": "/root/accept_final_d",
+  "reviewer_identity": "/root/complete_d",
+  "reviewer_is_independent": true,
   "independent": true,
-  "method": "全部盲答先冻结；实际完整读取原章、必要前段定义、完整前阶段批注及本轮逐段说明和九重构。evidence中的所有说明/重构逐字验证同在study.md，按原段逐项实审；两原图及266、267两表实际查看，比较材料角色、单向条件、原书差异和外推。",
+  "reviewed_at_utc": "2026-10-11T14:19:08.548592+00:00",
+  "method": "实际完整读取全部原段及对应本轮带读、全部前阶段编者批注和九项重构；逐段独立判定，实际打开所列原图及扫描。相关前置定义另行实读。原段拼接核验仅用于来源完整性，不代替阅读或正确性判断；未将原作者的题材断言认证为科学、法律或历史事实。",
   "reviewed_files": [
-    "docs/acceptance/2026-10-10/shard-11/chapter-27-evidence.json",
-    "docs/acceptance/2026-10-10/shard-11/chapter-27-study.md"
+    "skills/read-xuexiguan/references/study-data/27.json",
+    "skills/read-xuexiguan/references/study-evidence/27.json",
+    "skills/read-xuexiguan/references/annotations/27.md"
   ],
-  "reviewed_file_sha256": "ce1b4d9739b66e0b5d42c63da873e8f500c66e414bc85685b625d3bf094fe8ac",
+  "reviewed_file_sha256": "5ad78184830e04a9132db242c70394c74d11bb75e17058164f86e67c76651614",
+  "reviewed_evidence_sha256": "670bae80485f8f0830cf01e7bd0aac00cb28e640285776836ad7e88872e1b684",
+  "source_unit_sha256": "bee566e1d3af5cdd89b9c9532c127ec4d183f176ce73af3ea0981624eb13e79c",
   "source_support_findings": [
     {
       "segment_id": "27-s0001",
       "source_citations": [
         "27-s0001"
       ],
-      "finding": "从26材料身份到27如何加工的章名定位正确，未要求背故事代替建模。",
+      "finding": "章名正确承接26材料分类并转用法，没有把下料等同要背的故事。",
       "supported": true
     },
     {
@@ -23,7 +28,7 @@
       "source_citations": [
         "27-s0002"
       ],
-      "finding": "两故事具体顺序、3万元请求、上司打断及第二次同意完整；新闻真假和预算不是该规律的普遍条件，例子作用未外推。",
+      "finding": "两故事角色、误解/打断及第二次3万元主旨和反应完整；新闻真假和金额未上升为规律条件。",
       "supported": true
     },
     {
@@ -31,7 +36,7 @@
       "source_citations": [
         "27-s0003"
       ],
-      "finding": "两段已见对应且无现成规述，需提炼来处理未见对话，正确区分记忆故事与加工模型。",
+      "finding": "具体已见材料无规述、要自行提炼才能指导未见的任务准确。",
       "supported": true
     },
     {
@@ -39,25 +44,23 @@
       "source_citations": [
         "27-s0004"
       ],
-      "finding": "图27-1实看上下两群常量、对应箭头与上层变量映射；规律不是全部模型，两个输入输出概念的要求正确。",
+      "finding": "规律为下层共享映射、模型为相连双层，必须先确定两个概念变量的解释忠实；两常量群未省略。",
       "supported": true
     },
     {
       "segment_id": "27-s0005",
       "source_citations": [
-        "27-s0005",
-        "19-s0003",
-        "19-s0004"
+        "27-s0005"
       ],
-      "finding": "四种工作及重复、省略抽象、归纳后连接的限定均解释，但将寻因写成“寻找可相互推测的输入输出因素”偏离原文“可由一方推测另一方”。单向映射不必可逆，须改为由一方推测另一方/明确推测方向，不能暗示双向可预测。",
-      "supported": false
+      "finding": "修订后明确由一方推测另一方，并要求确定输入→输出方向，未再将可推测误为双向；19-s0003/4明确单向且反向可能不满足映射。四行为、多次抽象、已有判模可省抽象、归纳后仍需连接均保留。",
+      "supported": true
     },
     {
       "segment_id": "27-s0006",
       "source_citations": [
         "27-s0006"
       ],
-      "finding": "主旨与细节按表达作用抽象，保留内容不同而共同功能相同，未把短句字数当主旨定义。",
+      "finding": "两主题差异抽掉但表达作用同为主旨/细节，准确；未以字数或内容主题定义主旨。",
       "supported": true
     },
     {
@@ -65,7 +68,7 @@
       "source_citations": [
         "27-s0007"
       ],
-      "finding": "表27-1实看五行三列，第一次未主旨与第二次先主旨正确；再次抽编并非必填清单的限定与原文相符。",
+      "finding": "两次编码及表27-1五行三列均覆盖，候选概念并非必须固定清单；韩梅首次未主旨原写法留存。",
       "supported": true
     },
     {
@@ -73,7 +76,7 @@
       "source_citations": [
         "27-s0008"
       ],
-      "finding": "选择表达结构到理解难度的单向推测与多因素候选，原文支持；相关性未冒称已经普遍确证。",
+      "finding": "表达结构输入→理解难度输出的选定准确；同材料可有多个模型和相关性尚未普遍验证的限定清楚。",
       "supported": true
     },
     {
@@ -81,7 +84,7 @@
       "source_citations": [
         "27-s0009"
       ],
-      "finding": "表27-2实看三次常量对应，归纳对象非词的字面；首次韩梅后主旨与前表未主旨的原书差异被明确照录。",
+      "finding": "表27-2变量/常量、三对应及归纳两分支均准确；首次后主旨与上文未主旨差异原样保留，未普遍认证沟通法。",
       "supported": true
     },
     {
@@ -89,7 +92,7 @@
       "source_citations": [
         "27-s0010"
       ],
-      "finding": "图27-2实看三已见输入到高/低、未见点未画线，与模型连接需要主旨细节判模的说明一致。",
+      "finding": "上层规律仍须两判模接新现象，图对象层已经编码、需要主旨/细节判模的条件完整。",
       "supported": true
     },
     {
@@ -97,7 +100,7 @@
       "source_citations": [
         "27-s0011"
       ],
-      "finding": "很多校园学生的习惯解释保留很多限定，未扩为所有学生或人格诊断。",
+      "finding": "校园背重点习惯的说明限定很多学生，无规述使人无处背的机制被保留，未人格化。",
       "supported": true
     },
     {
@@ -105,7 +108,7 @@
       "source_citations": [
         "27-s0012"
       ],
-      "finding": "材料规律不唯一、少料方向更多、未必传授者本意及普遍的三重限制均保留。",
+      "finding": "少材料方向更多及所得未必传授者本意/普遍两限制均完整。",
       "supported": true
     },
     {
@@ -113,7 +116,7 @@
       "source_citations": [
         "27-s0013"
       ],
-      "finding": "农夫与蛇三种寓意被归到不同因素角度，作用是展示非唯一而不是证明人性规律。",
+      "finding": "农夫与蛇同材料三角度归纳准确，寓意没有被当已证明的人性规律。",
       "supported": true
     },
     {
@@ -121,7 +124,7 @@
       "source_citations": [
         "27-s0014"
       ],
-      "finding": "模型可不表达，以新现象归类及状态推测评价；不将讲不出或一次猜中当掌握判据。",
+      "finding": "不必语言表达，检验判别与状态推测两种功能正确，未把无法复述当未学或偶猜当能力。",
       "supported": true
     },
     {
@@ -129,7 +132,7 @@
       "source_citations": [
         "27-s0015"
       ],
-      "finding": "甜辣的感官判模用于表达非必要，所有人的强说法被归作者而无生理机制外推。",
+      "finding": "甜辣用于说明有判模难明说内涵，原作者所有人强词保留而未认证无例外。",
       "supported": true
     },
     {
@@ -137,7 +140,7 @@
       "source_citations": [
         "27-s0016"
       ],
-      "finding": "孩子行为到父母反应作为无语言联模示例，未变成任何家庭都这样或育儿建议。",
+      "finding": "自我行为→父母反应的联模例准确，不推广到全部父母或作为育儿指导。",
       "supported": true
     },
     {
@@ -145,7 +148,7 @@
       "source_citations": [
         "27-s0017"
       ],
-      "finding": "高楼比喻只提出自上何以可能并接28解释，不伪称本段已给机制。",
+      "finding": "高楼比喻只提出为何能从上层接向下层的待解问题，未编造已给机制。",
       "supported": true
     },
     {
@@ -153,7 +156,7 @@
       "source_citations": [
         "27-s0018"
       ],
-      "finding": "三条提要覆盖方向非唯一、少料多方向、语言非必要，未取代四种工作与连接。",
+      "finding": "三条提要性质回顾完整，未替代四行为及双层连接。",
       "supported": true
     },
     {
@@ -161,15 +164,17 @@
       "source_citations": [
         "27-s0019"
       ],
-      "finding": "规律为映射关系、模型为双层结构的区分保留；暂时归纳不被等同已反映现实知识。",
+      "finding": "规律/模型/抽编寻归三个概念完整，现实反映特征不被用来保证临时归纳正确。",
       "supported": true
     }
   ],
   "chapter_reconstruction_findings": [
     {
       "field": "chapter_question",
-      "finding": "两个故事从具体对应引出怎样提炼规律并连接下层，结尾问自上何以可能，问题和前后位置有源支持。",
+      "finding": "由26材料分类转27下料加工，问题和结尾自上何以可能确由原段推进。",
       "source_citations": [
+        "26-s0036",
+        "26-s0037",
         "27-s0002",
         "27-s0003",
         "27-s0017"
@@ -178,25 +183,24 @@
     },
     {
       "field": "definitions_and_distinctions",
-      "finding": "九项重构本身保留四项工作和判模连接且未说映射可逆；但逐段s0005双向措辞须另改，不能用重构的正确概括消除该问题。",
+      "finding": "双层模型/规律及四行为与结果语言非必要准确；修订的单向寻因条件符合原段及19原定义。",
       "source_citations": [
         "27-s0004",
         "27-s0005",
-        "27-s0014"
+        "27-s0014",
+        "19-s0003",
+        "19-s0004"
       ],
       "supported": true
     },
     {
       "field": "argument_in_source_order",
-      "finding": "两故事、结构定义、四种工作演示、连接、方向多样、表达非必要、下一章问题的完整次序准确。",
+      "finding": "两故事、双层、四行为演示、连接、非唯一与表达非必要再下一问的源顺序完整。",
       "source_citations": [
         "27-s0002",
         "27-s0004",
         "27-s0005",
         "27-s0006",
-        "27-s0007",
-        "27-s0008",
-        "27-s0009",
         "27-s0010",
         "27-s0012",
         "27-s0014",
@@ -206,9 +210,11 @@
     },
     {
       "field": "examples_and_analogies",
-      "finding": "各沟通、寓言、感官、孩子和高楼例均说明指定知识点；多方向寓意与生活预测未被当无条件现实规律。",
+      "finding": "沟通、寓言、甜辣、孩子行为各有明确用途，楼层类比只设问题，各例未被无条件泛化。",
       "source_citations": [
         "27-s0002",
+        "27-s0006",
+        "27-s0009",
         "27-s0013",
         "27-s0015",
         "27-s0016",
@@ -218,19 +224,18 @@
     },
     {
       "field": "figures_and_tables",
-      "finding": "两原图及266/267两表实际独立查看，所述常量箭头、编码对象、未见点、五候选行和三对应行准确，B首次两表的差异保留；此前八页活动声明没有被当独立能力证据。",
+      "finding": "两图实看方向和各点相符：1→b、2→a、n→b；三沟通对应高/低、未见点未指输出。266/267两表列行、首次主旨差异实际扫描确认。原作者8页查看声明不当成本复核8页独立视觉完成。",
       "source_citations": [
         "figure-page-0264",
         "figure-page-0268",
         "27-s0007",
-        "27-s0009",
-        "27-s0010"
+        "27-s0009"
       ],
       "supported": true
     },
     {
       "field": "conditions_and_limits",
-      "finding": "找因素非证明因果、所得未必普遍或作者目标、功能不必语言表达皆有限定；具体沟通适用域未说明被如实留待验证。",
+      "finding": "寻因不自动因果、少料非唯一/非普遍、功能非语言及未见检验限制都保留，沟通范围不泛化。",
       "source_citations": [
         "27-s0005",
         "27-s0008",
@@ -241,14 +246,17 @@
     },
     {
       "field": "links_to_previous_and_next",
-      "finding": "26常量/空间、17唯一输出映射、18判别不同具象、19单向联结均实际读有支持，28承高楼问句合理。",
+      "finding": "实际补读26提要、17-s0036—38、18-s0024—26、19-s0002—4，双层、变量映射与判模/联模联系正确；下一28承接自上问题。",
       "source_citations": [
+        "26-s0036",
         "26-s0037",
+        "17-s0036",
         "17-s0037",
         "17-s0038",
         "18-s0024",
         "18-s0025",
         "18-s0026",
+        "19-s0002",
         "19-s0003",
         "19-s0004",
         "27-s0017"
@@ -257,41 +265,41 @@
     },
     {
       "field": "author_editor_new_separation",
-      "finding": "作者故事与前阶段编者控制背景/待验讨论、当前带读新题分开，未声称有27章作者右栏。",
+      "finding": "全读旧注；控制变量不足及会议新例独立归编者/新作，没有假称作者未取得右栏。",
       "source_citations": [
         "references/annotations/27.md",
-        "skills/read-xuexiguan/references/source-policy.md"
+        "27-s0009"
       ],
       "supported": true
     },
     {
       "field": "unresolved_questions",
-      "finding": "第一次没主旨与后表/图后主旨的差异真实存在，267扫描已查；沟通域和所有人甜辣强词未擅自补成事实。",
+      "finding": "首次无主旨与表图后主旨确有源内冲突，沟通范围与甜辣全称未认证均保留；本次修订消除了双向条件误读。",
       "source_citations": [
         "27-s0002",
         "27-s0007",
         "27-s0009",
         "27-s0010",
-        "27-s0015"
+        "27-s0015",
+        "27-s0005"
       ],
       "supported": true
     }
   ],
-  "missing_or_distorted_content": [
-    {
-      "segment_id": "27-s0005",
-      "finding": "本轮将单向寻因写成可相互推测，可能错误要求或暗示可逆关系。",
-      "source_citations": [
-        "27-s0005",
-        "27-s0008",
-        "19-s0003",
-        "19-s0004"
-      ],
-      "required_change": "仅在新增修订层将可相互推测改为可由一方推测另一方，并说明需先明确所选输入到输出的方向；原文不改。"
-    }
+  "figures_actually_checked": [
+    "figure-page-0264",
+    "figure-page-0268"
   ],
-  "result": "changes_required",
+  "scan_pages_actually_checked": [
+    266,
+    267
+  ],
+  "correction_layers_reviewed": [
+    "docs/acceptance/2026-10-10/corrections/27.json"
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
   "semantic_truth_certified": false,
-  "source_review_path": "docs/acceptance/2026-10-10/shard-20/reviews/27.json",
-  "source_review_sha256": "03f31e591317946b148e31db12b4de64c449115e1b477113a825da2f339681b8"
+  "source_review_path": "docs/acceptance/2026-10-10/shard-25/reviews/27.json",
+  "source_review_sha256": "ce0fc5348bf116ecd9619d4092bbdf6118d8386adb21b5dafbe7bb4a4dd3ce1f"
 }

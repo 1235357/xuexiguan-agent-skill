@@ -1,0 +1,375 @@
+{
+  "unit_id": "23",
+  "reviewer_identity": "/root/complete_c",
+  "reviewer_is_independent": true,
+  "reviewed_evidence_path": "skills/read-xuexiguan/references/study-evidence/23.json",
+  "reviewed_evidence_sha256": "5d036c855a28c7d71f06ee67baf23aff3dfef1606f7944b27642c3c6b77a4cdc",
+  "reviewed_study_path": "skills/read-xuexiguan/references/study-data/23.json",
+  "reviewed_study_sha256": "890933076628f83206f598067d4b92149cc98fe93c5c6fc35e0c85efb3eb30b9",
+  "source_sha256": "c44f4b3870da610a707bea8ced4daf6e34f13e366cbc18aa596e60424b7eea1e",
+  "annotation_sha256": "9c82926e06c6f0e2bbdf4bb1d8071cda3378d639f45d25ed1a94a229f1d91556",
+  "method": "独立实际读取完整作者原段、全部前阶段编者批注、本轮逐段解释与九项重构；按原段逐项核对定义、条件、例子、论证顺序、来源身份，实际打开所列相关原图与扫描，并补读被重构引用的前章原段。原文连续拼接字节核对用于来源身份，不能替代阅读与语义审查。仅声明本次列出的视觉检查，不重复代称此前350页阅读台账。",
+  "source_support_findings": [
+    {
+      "segment_id": "23-s0001",
+      "source_citations": [
+        "23-s0001"
+      ],
+      "finding": "章名按模型形成来源展开，而非教师是否在场。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0002",
+      "source_citations": [
+        "23-s0002"
+      ],
+      "finding": "一人学习与研究生误认上课两问题准确定位，未用日常含义先代答。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0003",
+      "source_citations": [
+        "23-s0003"
+      ],
+      "finding": "1/3/5草到另一品种7根的未见验证、两个输入和费劲输出、伙伴重建应用完整，秋千未作承载证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0004",
+      "source_citations": [
+        "23-s0004"
+      ],
+      "finding": "创造并验证的定义准确，与后文非完美、非世界首创边界一致。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0005",
+      "source_citations": [
+        "23-s0005"
+      ],
+      "finding": "重建他人模型的定义正确，模型来源与学习者加工主体分开。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0006",
+      "source_citations": [
+        "23-s0006"
+      ],
+      "finding": "四步数据/类化/关系猜想/未见验证完整，失败可回1—3任一步。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0007",
+      "source_citations": [
+        "23-s0007"
+      ],
+      "finding": "未聚焦数据、具体对象和根数概念的层次保留，是否拧与根数输入及预测对实际验证完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0008",
+      "source_citations": [
+        "23-s0008"
+      ],
+      "finding": "五步继承包含语义，判模联模无固定先后，来源比对与现实泛化及三种失败原因均保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0009",
+      "source_citations": [
+        "23-s0009"
+      ],
+      "finding": "枯叶不属于本意干植物暴露表达问题，补细长回获取材料并调整判模，未伪作泛化证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0010",
+      "source_citations": [
+        "23-s0010"
+      ],
+      "finding": "很少被动的限定保留，继承与被动保存材料不混同。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0011",
+      "source_citations": [
+        "23-s0011"
+      ],
+      "finding": "接受学习外延较小、继承无须教师可自行主导，独处不自动创验。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0012",
+      "source_citations": [
+        "23-s0012"
+      ],
+      "finding": "按塑造能力的目的判行为，未以成败直接判学习身份。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0013",
+      "source_citations": [
+        "23-s0013"
+      ],
+      "finding": "创验失败和材料力学已有模型均不取消个人创造来源。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0014",
+      "source_citations": [
+        "23-s0014"
+      ],
+      "finding": "一人可与自然交互学习的原问回答保留，未额外断言遗留资料不可继承。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0015",
+      "source_citations": [
+        "23-s0015"
+      ],
+      "finding": "科研在作者体系中是额外要求社会新颖的创验子集，未冒充制度学定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0016",
+      "source_citations": [
+        "23-s0016"
+      ],
+      "finding": "儿童由闹到父母妥协的形成过程定位正确，未倡导行为或扩成父母必妥协。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0017",
+      "source_citations": [
+        "23-s0017"
+      ],
+      "finding": "包含内隐的知识数量多数与日常交互理由忠实，未变成每次接触产生有效模型的认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0018",
+      "source_citations": [
+        "23-s0018"
+      ],
+      "finding": "落下、烫伤与反驳力定义说明入学前已有模型，而非模型必然正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0019",
+      "source_citations": [
+        "23-s0019"
+      ],
+      "finding": "长段娱乐的数据/抽象/关系、奖励机制、演化与社会分工均覆盖；相当一部分与科研促进总知识条件保留，未认证多巴胺。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0020",
+      "source_citations": [
+        "23-s0020"
+      ],
+      "finding": "研究生创验为主与此前继承为主保留，未用学历排他判每项任务。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0021",
+      "source_citations": [
+        "23-s0021"
+      ],
+      "finding": "过渡由判别类别转向优劣比较的角色准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0022",
+      "source_citations": [
+        "23-s0022"
+      ],
+      "finding": "四个开放问题及环扣试错成本完整，局部最优不保证模型。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0023",
+      "source_citations": [
+        "23-s0023"
+      ],
+      "finding": "成功设输出、努力选择设输入、两小时看书双归类暴露判别模糊、故事已筛选而需重取数据均保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0024",
+      "source_citations": [
+        "23-s0024"
+      ],
+      "finding": "省原创搜索构建验证成本的优势正确，未删除学习者自己的重建/比对/泛化。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0025",
+      "source_citations": [
+        "23-s0025"
+      ],
+      "finding": "为何划概念与用途两疑问及类固有观/抵触两后果，容易倾向可能限定保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0026",
+      "source_citations": [
+        "23-s0026"
+      ],
+      "finding": "水桶平移与力方向位移条件保持，未泛指搬桶任何力均不做功。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0027",
+      "source_citations": [
+        "23-s0027"
+      ],
+      "finding": "继承高效与学生抵触的反问是待限定问题，未漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0028",
+      "source_citations": [
+        "23-s0028"
+      ],
+      "finding": "同知识、效率上限、有效渐构前提与发收共同协议完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0029",
+      "source_citations": [
+        "23-s0029"
+      ],
+      "finding": "申请表固定信息类型/处理与位置提高效率的类比正确，不预知内容不等于预先会答案。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0030",
+      "source_citations": [
+        "23-s0030"
+      ],
+      "finding": "新知识未知怎样提前知道的疑问承接类型/内容区分。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0031",
+      "source_citations": [
+        "23-s0031"
+      ],
+      "finding": "概念定义特征正反例属性与定律输入输出及关系/公式两组材料功能完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0032",
+      "source_citations": [
+        "23-s0032"
+      ],
+      "finding": "教材编排与学生缺协议的差别正确，多为被动未与继承不等于被动混同。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0033",
+      "source_citations": [
+        "23-s0033"
+      ],
+      "finding": "厨师/帮厨/食材映射聚焦不会加工，未推教师无须指导。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0034",
+      "source_citations": [
+        "23-s0034"
+      ],
+      "finding": "实际打开PDF230确认止步于实践、一直停留在思考在原扫描和转写同现；本轮明确保留矛盾并标示按后半句及提要解释，没有改原字。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0035",
+      "source_citations": [
+        "23-s0035"
+      ],
+      "finding": "末问继承低效感来源保持开放，未抢写下一章答案。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0036",
+      "source_citations": [
+        "23-s0036"
+      ],
+      "finding": "七条主干完整；实践自我消解保留作者概括但未外推所有困难必消。",
+      "supported": true
+    },
+    {
+      "segment_id": "23-s0037",
+      "source_citations": [
+        "23-s0037"
+      ],
+      "finding": "五条概念提要完整，明确提要省略语义而正文五步应优先保留；三个独立划分轴未混。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "两个开头问题、对应回答和后半效率协议主题准确，最后低效感末问定位清楚。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "创验/继承、四步/五步、无固定判联顺序、行为目的与成败/社会新颖、主动/教师边界正确。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "草例→流程→非等同边界→日常/娱乐→研究任务→优劣→材料协议→实践/末问全顺序有对应原段。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "草数与另一品种、枯叶否和细长补材、成功变量及筛选、功、表格与厨师各例条件功能完整。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "确无独立图表；正文编号步骤不是图表。既有十张扫描活动是被审者记录，本次仅核疑点所在PDF230。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "来源比对非现实认证、很少、目的、为主、同知识上限、有效渐构、大多数和未外验娱乐机制均保留。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "所引21/22与19原段已读，补读18-s0003/04确认判别应对未见外延；材料问题及24衔接由末问支持。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "书内37段、网站框架、完整旧编者缓存情境、本轮释义与新题身份清楚，未声称取得23右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "PDF230原措辞矛盾已独立确认，提要省语义由正文补全；量化多数、奖励和实践广泛效果未外验，诚实保留。",
+      "supported": true
+    }
+  ],
+  "scan_checks": [
+    {
+      "pdf_page": 230,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0230.png",
+      "source_sha256": "3c42928aa0fd537a554a2e2d11282f9064cf79a640d0c0492737c9105528d164",
+      "actually_viewed": true,
+      "observation": "实践补全原印确为止步于实践、一直停留在思考层面；与转写一致，构成原书措辞不协调，未用修改原件消除。"
+    }
+  ],
+  "visual_checks": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "complete_original_text_read": true,
+  "complete_previous_editor_annotation_read": true,
+  "reviewed_at_utc": "2026-10-11T14:20:35.448411+00:00",
+  "source_review_path": "docs/acceptance/2026-10-10/shard-24/reviews/23.json",
+  "source_review_sha256": "4c0ebb330711b31e4b2bb34ffcae8389c0e9810fda7a6c542e956904ea643776"
+}

@@ -12,9 +12,44 @@ import zipfile
 
 from build_cloud_skills import CLOUD_COMMON, PLATFORM_CHECK, acceptance_gate, cloud_skill, encoded_entry
 from build_release import write_archive, verify_archive
+from verify_cloud_release import check_packet_original, evidence_sources
 
 
 class CloudReleaseTests(unittest.TestCase):
+    def test_actual_packet_cli_contract_preserves_full_source_without_duplicate_body(self):
+        root = Path(__file__).resolve().parents[1]
+        skill = root / "skills/read-xuexiguan"
+        result = subprocess.run(["python", str(skill / "scripts/understanding.py"),
+                                 "packet", "front", "--json"], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        packet = json.loads(result.stdout)
+        original = (skill / "references/units/front.md").read_bytes().decode("utf-8")
+        check_packet_original(packet, original)
+        self.assertNotIn("complete_original_text", packet)
+        packet["source_blocks"] = packet["source_blocks"][:-1]
+        with self.assertRaisesRegex(ValueError, "full original packet differs"):
+            check_packet_original(packet, original)
+
+    def test_packaged_response_sources_keep_failed_attempts_and_reject_changed_bytes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package = Path(temp)
+            (package / "references").mkdir()
+            raw = b'{"record":"actual pre-feedback response"}\r\n'
+            (package / "references/answer.json.gz").write_bytes(gzip.compress(raw, mtime=0))
+            base = {"answer_skill_path": "references/answer.json",
+                    "answer_file_sha256": hashlib.sha256(raw).hexdigest(),
+                    "unseen_before_answer": True, "source_question_id": "q1"}
+            evidence = {"held_out_validation": [
+                {**base, "id": "failed", "review_result": "changes_required"},
+                {**base, "id": "accepted", "review_result": "supported"},
+                {**base, "id": "repeat", "review_result": "supported"}]}
+            report = evidence_sources(package, evidence)
+            self.assertEqual(report["recorded_attempts"], 3)
+            self.assertEqual(report["distinct_accepted_questions"], 1)
+            (package / "references/answer.json.gz").write_bytes(gzip.compress(raw + b"changed", mtime=0))
+            with self.assertRaisesRegex(ValueError, "answer provenance differs"):
+                evidence_sources(package, evidence)
+
     def test_gzip_adapter_and_expansion_preserve_exact_original_bytes(self):
         with tempfile.TemporaryDirectory(prefix="cloud-skill 空格 ") as temp:
             root = Path(temp)

@@ -1,0 +1,261 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "15",
+  "reviewer_identity": "/root/complete_a",
+  "reviewer_is_independent": true,
+  "reviewed_at_utc": "2026-10-11T14:18:41.301173+00:00",
+  "method": "实际读完本单元连续完整原文、全部前阶段编者批注、本轮全部逐段带读和九项章节重构，再逐原段独立核对。实际查看列示原图及疑点扫描；补读涉及的前章原段。所评是新增解释的来源忠实性，不以原文哈希、阅读者声明或结构检查代替内容判断。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/15.json",
+  "source_evidence_sha256": "1429a5450914262ac391bcc853ed69a82efb96362dd99552d8c19ed0be5515b7",
+  "source_data_file": "skills/read-xuexiguan/references/study-data/15.json",
+  "source_data_sha256": "e89180e86bf1cd6911c1f08f2b569785a82f4c82921e1ab9e87f3b635bd0f811",
+  "source_unit_sha256": "4635226ebdd87a2f4c8965b1fccc24a6a62f15e88752b08d1c818d89e1c97a6d",
+  "all_original_segments_actually_read": true,
+  "previous_editor_annotation_actually_read": true,
+  "source_support_findings": [
+    {
+      "segment_id": "15-s0001",
+      "source_citations": [
+        "15-s0001"
+      ],
+      "finding": "章名接续代理机制并转语言学习条件，解释没有把语言仅限定口头交流。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0002",
+      "source_citations": [
+        "15-s0002"
+      ],
+      "finding": "符号与组织规则整体、任意感官形式、声音/文字可单独、图表和个人思考全部覆盖；引力波只是定义许可而非已实现通信证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0003",
+      "source_citations": [
+        "15-s0003"
+      ],
+      "finding": "认知等不同目的影响语言概念抽象的理由与语言学分支举例保留，未强行统一各研究外延。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0004",
+      "source_citations": [
+        "15-s0004"
+      ],
+      "finding": "类固有观批评和编码/外部语音两种语言定义准确；带读未把消歧当语言影响思维的因果裁断。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0005",
+      "source_citations": [
+        "15-s0005"
+      ],
+      "finding": "按结论当地定义展开重名词与现象群的办法准确，跨页科学做法段保留适用/不适用对象；实质分歧未自动消除。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0006",
+      "source_citations": [
+        "15-s0006"
+      ],
+      "finding": "先三常用类再补图形的顺序、分类原则不唯一和非必互斥完整，未把四子类画成排他集合。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0007",
+      "source_citations": [
+        "15-s0007"
+      ],
+      "finding": "自然语言自然演化、通常有语音但不一定文字条件保留，包括无文字系统方言例。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0008",
+      "source_citations": [
+        "15-s0008"
+      ],
+      "finding": "数学代理和组织规则、v=gt及P到D的映射和∀x∈P公式均保留；实际扫描135–136未写应用条件，带读将零初速等明确归旧编者补充。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0009",
+      "source_citations": [
+        "15-s0009"
+      ],
+      "finding": "变量操作符关键字与语法组织支持编程语言资格；三种语言共同符号/不同组织方式没有混同。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0010",
+      "source_citations": [
+        "15-s0010"
+      ],
+      "finding": "图形代理及组织规则、和影视同名区别、规则简洁带来的快速检索及较有限范围都有来源。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0011",
+      "source_citations": [
+        "15-s0011"
+      ],
+      "finding": "概念替现象群扩展未见与语言替概念触发两功能分开，跨页概括未删关键条件。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0012",
+      "source_citations": [
+        "15-s0012"
+      ],
+      "finding": "数学思维/语言及编程图形英语平行区别忠实，能写符号不被当已有含义模型。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0013",
+      "source_citations": [
+        "15-s0013"
+      ],
+      "finding": "下画线强调概念、引号强调名称保留有些句限定，未误解每处下划线皆此用途。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0014",
+      "source_citations": [
+        "15-s0014"
+      ],
+      "finding": "可食水果概念与苹果语言符号分开，字形判别不代替含义侧判别。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0015",
+      "source_citations": [
+        "15-s0015"
+      ],
+      "finding": "实际15-1语言/意义均在同一概念世界圆内，带读保留符号本身属于概念。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0016",
+      "source_citations": [
+        "15-s0016"
+      ],
+      "finding": "实际15-2两判别指向意义/语言、符号再指含义，分工解释正确，未以分圈断言对象永久互斥。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0017",
+      "source_citations": [
+        "15-s0017"
+      ],
+      "finding": "现象世界包含所有可认识客体而不只外部物质，语言及概念也可被当认识对象的说明准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0018",
+      "source_citations": [
+        "15-s0018"
+      ],
+      "finding": "语言中介使群体经验知识跨时空个体累积，解释明确这是可能性还需后段接收/加工条件。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0019",
+      "source_citations": [
+        "15-s0019"
+      ],
+      "finding": "仅语言传信息必须双方已有符号判别、含义判别和对应三前提，仍需文字确定本次含义；没有少列任一项。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0020",
+      "source_citations": [
+        "15-s0020"
+      ],
+      "finding": "语言传知识先传信后正确加工材料渐构泛化模型，记忆描述不等知识准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0021",
+      "source_citations": [
+        "15-s0021"
+      ],
+      "finding": "许多孩子努力记材料却不知加工的作者论点和后章诊断入口保留；未泛化为全部学习困难单因。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0022",
+      "source_citations": [
+        "15-s0022"
+      ],
+      "finding": "实际扫描139四条/140两条六点主干齐全；语义理解与材料加工区别仍回到完整原文。",
+      "supported": true
+    },
+    {
+      "segment_id": "15-s0023",
+      "source_citations": [
+        "15-s0023"
+      ],
+      "finding": "十一项概念提要完整，包括四类语言、引号/下线、两个世界同名与现象世界范围。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "先界定本书语言再用三世界分析认知、传信、传知条件，和本章顺序与结尾目标相符。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "符号+规则系统、形式用途不限、类别非必互斥、概念扩展/语言代理以及信息接收/知识建构均有完整原段支持。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "23段全覆盖，定义/目的→同词消歧→四类→概念语言提示→三世界扩现象→学习前提→提要的原顺序准确。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "重名之人、编码/语音两句、方言、数学两表达式、三编程系统、图表与苹果等全部覆盖，类比只移用有关结构。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "独立实际打开两幅原PNG及135–136、139–140扫描；两图箭头和圈层角色、跨页数学公式和主干提要准确。阅读者八页扫描声明未被用作本复核者全页视觉声明。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "个人使用、通常/不一定、非互斥、规则简洁、有些句中、仅语言传信三前提、许多孩子等关键限定均保留。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "已读完整14和03-s0010–0014及04-s0003–0005；指代两判模、类对象化与泛化标准支持这里的区别，结尾确送入16学习诊断。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书公式与旧编者补充物理条件、私人圆点情境、新带读身份分开，未冒充作者其他章右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "v=gt缺明写条件和引力波假设载体的边界如实保留；三世界按角色分析并没有替作者强造绝对物品分类。",
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [
+    "figure-page-0137",
+    "figure-page-0138"
+  ],
+  "scan_pages_actually_checked": [
+    135,
+    136,
+    139,
+    140
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

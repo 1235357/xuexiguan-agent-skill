@@ -1,0 +1,339 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "28",
+  "reviewer_identity": "/root/complete_d",
+  "reviewer_is_independent": true,
+  "independent": true,
+  "reviewed_at_utc": "2026-10-11T14:20:06.186095+00:00",
+  "method": "实际完整读取全部原段及对应本轮带读、全部前阶段编者批注和九项重构；逐段独立判定，实际打开所列原图及扫描。相关前置定义另行实读。原段拼接核验仅用于来源完整性，不代替阅读或正确性判断；未将原作者的题材断言认证为科学、法律或历史事实。",
+  "reviewed_files": [
+    "skills/read-xuexiguan/references/study-data/28.json",
+    "skills/read-xuexiguan/references/study-evidence/28.json",
+    "skills/read-xuexiguan/references/annotations/28.md"
+  ],
+  "reviewed_file_sha256": "77a546f489d0e34e156d44a8802600c95caf051a27fad6f00c785d6ad3dc2fe9",
+  "reviewed_evidence_sha256": "88cdfc12674dc15bbc2bb5324f2768ee751dda78ede5ffe9f8925c8355b54ff1",
+  "source_unit_sha256": "8dfa41027364f1ae3b6d60a813aef32b529ad626b9d2cc82da623539e29cd2de",
+  "source_support_findings": [
+    {
+      "segment_id": "28-s0001",
+      "source_citations": [
+        "28-s0001"
+      ],
+      "finding": "章名与27相对，承接自上何以可能的问题准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0002",
+      "source_citations": [
+        "28-s0002"
+      ],
+      "finding": "语言扩展概念世界与想象未经历事物的论点准确，物种说法标作者论述未认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0003",
+      "source_citations": [
+        "28-s0003"
+      ],
+      "finding": "鱼讲课整体未见与站/讲解/鱼旧概念分别已知的区别完整，符号与组合规则未被当现实存在证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0004",
+      "source_citations": [
+        "28-s0004"
+      ],
+      "finding": "瑜伽蛇/绿色云体现定语+名词组合，新概念可组合不等于现实有对象的边界恰当。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0005",
+      "source_citations": [
+        "28-s0005"
+      ],
+      "finding": "中国龙限定及蛇身/鹿角/鹰爪/鱼鳞四旧概念组成判模完整，未现实化。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0006",
+      "source_citations": [
+        "28-s0006"
+      ],
+      "finding": "吸血鬼光照→反应的联模在给定设定内解释正确，输入概念前提没有遗漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0007",
+      "source_citations": [
+        "28-s0007"
+      ],
+      "finding": "按材料组合已有概念的正式定义准确，已有意义与记住旧词区别有实际模型目标支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0008",
+      "source_citations": [
+        "28-s0008"
+      ],
+      "finding": "整数属/能被2整除种差、上层属和外延限定的说明完整，旧概念须已掌握的条件准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0009",
+      "source_citations": [
+        "28-s0009"
+      ],
+      "finding": "积木类比各角色及组合过程对应合理，t正确认类比而非练习，没有以空间拼装替代概念外延。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0010",
+      "source_citations": [
+        "28-s0010"
+      ],
+      "finding": "指令身份为给重组方法的材料，正文新概念/提要新知识范围差异保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0011",
+      "source_citations": [
+        "28-s0011"
+      ],
+      "finding": "显性到隐性问题及判模共有属性/联模普遍关系两个目标完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0012",
+      "source_citations": [
+        "28-s0012"
+      ],
+      "finding": "指代物词与被指代物概念两层、语法与搭配常识约束准确，未凭字形猜属性。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0013",
+      "source_citations": [
+        "28-s0013"
+      ],
+      "finding": "一杯、喝、暖和三约束完整，热或引暖两个可能保留，不擅定热水/酒完整含义。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0014",
+      "source_citations": [
+        "28-s0014"
+      ],
+      "finding": "多样用法、多重关系及足够属性的条件完整，一两句不足不改成重复够多即成功。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0015",
+      "source_citations": [
+        "28-s0015"
+      ],
+      "finding": "以是否明确指示区分两方法准确，未混语言/非语言或主动/被动分类。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0016",
+      "source_citations": [
+        "28-s0016"
+      ],
+      "finding": "数独对应多重约束共同限定目标，未额外保证语言含义必有唯一解。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0017",
+      "source_citations": [
+        "28-s0017"
+      ],
+      "finding": "君子两句及多做少说/不拘小节/对立均作为作者释义保留，大致/至少限定与原典训诂边界清楚。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0018",
+      "source_citations": [
+        "28-s0018"
+      ],
+      "finding": "被夸行为的自下与五句语料的词络两来源完整；社会外部属性与认知内部过程的区别正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0019",
+      "source_citations": [
+        "28-s0019"
+      ],
+      "finding": "语料定义与间接上料身份准确，学到什么受所用语料限制没有遗漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0020",
+      "source_citations": [
+        "28-s0020"
+      ],
+      "finding": "日常语料来源认知结构及往往无形传递的条件保留，工作好坏价值信息未扩大为确定全部父母价值。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0021",
+      "source_citations": [
+        "28-s0021"
+      ],
+      "finding": "后天训练、人类独有作者断言完整保留，未无依据独立认证。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0022",
+      "source_citations": [
+        "28-s0022"
+      ],
+      "finding": "三/五个月、一岁多与正外部性复杂定义的对照完整，约数及开始条件未作个体发育标准。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0023",
+      "source_citations": [
+        "28-s0023"
+      ],
+      "finding": "牧羊犬能交互与语音行为学习，不能由抽象讲解获得包抄技巧的对照准确，不泛化成动物不会学。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0024",
+      "source_citations": [
+        "28-s0024"
+      ],
+      "finding": "六项提要均覆盖，往往与训练精通条件提示回正文而未强化为必然。",
+      "supported": true
+    },
+    {
+      "segment_id": "28-s0025",
+      "source_citations": [
+        "28-s0025"
+      ],
+      "finding": "五概念条目准确，用具体例判断功能而非只背标签的带读有原文方法支持。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "从27的问题转语言代理组合与两用法，再讲能力前提，章问题有明确来源。",
+      "source_citations": [
+        "27-s0017",
+        "28-s0002",
+        "28-s0007",
+        "28-s0014",
+        "28-s0021"
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "旧义重组、指令、词络约束与语料定义准确，区别以是否给组合指示为轴。",
+      "source_citations": [
+        "28-s0007",
+        "28-s0010",
+        "28-s0014",
+        "28-s0015",
+        "28-s0019"
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "语言扩展、超验例、显性组合、两模型目标、语境及网络、语料价值、后天能力和两提要的次序完整。",
+      "source_citations": [
+        "28-s0002",
+        "28-s0003",
+        "28-s0007",
+        "28-s0011",
+        "28-s0014",
+        "28-s0018",
+        "28-s0021",
+        "28-s0024"
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "超验例分判模与联模，偶数/积木、欧佑迪斯/数独/君子、婴儿/犬各自用途清楚；单句可多解释未唯一化。",
+      "source_citations": [
+        "28-s0003",
+        "28-s0005",
+        "28-s0006",
+        "28-s0008",
+        "28-s0009",
+        "28-s0013",
+        "28-s0016",
+        "28-s0017",
+        "28-s0022",
+        "28-s0023"
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "源正文无独立图表与索引一致；原记录六页扫描的活动声明不当成本评审实际独立查看六页的证明。",
+      "source_citations": [
+        "28-s0001",
+        "28-s0025"
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "旧概念已知、多样语料足够属性、知识受语料限及社会语料不提供认知机制完整，虚构和物种/月龄断言保持边界。",
+      "source_citations": [
+        "28-s0007",
+        "28-s0014",
+        "28-s0018",
+        "28-s0019",
+        "28-s0021",
+        "28-s0022"
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "实际补读13-s0013—16代理/超验组合，与已读26上料和27无语言结果相容；29前提问题随后全文核对。",
+      "source_citations": [
+        "13-s0013",
+        "13-s0014",
+        "13-s0015",
+        "13-s0016",
+        "26-s0037",
+        "27-s0014",
+        "27-s0017"
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "已完整旧注，现实边界、多个相容释义及幂等例归独立编辑；本轮与网站框架身份没有冒称右栏。",
+      "source_citations": [
+        "references/annotations/28.md"
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "坦荡荡训诂、物种/月龄和新概念/新知识范围三类疑点均保留原文，不暗改。",
+      "source_citations": [
+        "28-s0010",
+        "28-s0017",
+        "28-s0021",
+        "28-s0022",
+        "28-s0025"
+      ],
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [],
+  "scan_pages_actually_checked": [],
+  "correction_layers_reviewed": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

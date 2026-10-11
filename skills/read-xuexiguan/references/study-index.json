@@ -87,8 +87,8 @@
       "segments": 31,
       "scans": 8,
       "figures": 1,
-      "independent_review": "pending",
-      "held_out_cases": 0,
+      "independent_review": "supported",
+      "held_out_cases": 3,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
     },
@@ -217,7 +217,7 @@
       "segments": 23,
       "scans": 8,
       "figures": 2,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 2,
       "semantic_truth_certified": false
@@ -256,7 +256,7 @@
       "segments": 49,
       "scans": 14,
       "figures": 4,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
@@ -308,7 +308,7 @@
       "segments": 43,
       "scans": 16,
       "figures": 0,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
@@ -321,7 +321,7 @@
       "segments": 13,
       "scans": 5,
       "figures": 0,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
@@ -334,7 +334,7 @@
       "segments": 37,
       "scans": 10,
       "figures": 0,
-      "independent_review": "pending",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
       "semantic_truth_certified": false
@@ -386,7 +386,7 @@
       "segments": 19,
       "scans": 8,
       "figures": 2,
-      "independent_review": "changes_required",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 2,
       "semantic_truth_certified": false
@@ -477,7 +477,7 @@
       "segments": 24,
       "scans": 15,
       "figures": 10,
-      "independent_review": "not_assessed",
+      "independent_review": "supported",
       "held_out_cases": 0,
       "planned_held_out_cases": 0,
       "semantic_truth_certified": false
