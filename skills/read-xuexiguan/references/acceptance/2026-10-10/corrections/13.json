@@ -1,0 +1,30 @@
+{
+  "schema": "independent-interpretation-corrections/1",
+  "unit_id": "13",
+  "corrector_identity": "/root",
+  "reason": "Complete original segment and canonical source span are PDF118–119; independent first reviewer actually viewed both pages and located split 认知空／间. Correction changes only the new interpretation page locator.",
+  "source_citations": [
+    "13-s0012"
+  ],
+  "previous_segment_fields": {
+    "13-s0012": {
+      "explanation": "跨时空整合把原本不能同时触发的概念汇集起来加工。跨117–119的实际跨页处是‘认知空／间’，不应割断定义。优势在操作概念的共同可用性，未保证加工所得判断真实。",
+      "source_citations": [
+        "13-s0012"
+      ]
+    }
+  },
+  "segments": {
+    "13-s0012": {
+      "explanation": "跨时空整合把原本不能同时触发的概念汇集起来加工。跨PDF118–119的实际跨页处是‘认知空／间’，不应割断定义。优势在操作概念的共同可用性，未保证加工所得判断真实。",
+      "source_citations": [
+        "13-s0012"
+      ]
+    }
+  },
+  "source_reconstruction": {},
+  "original_bytes_unchanged": true,
+  "initial_review_path": "docs/acceptance/2026-10-10/review-history/13-first-changes-required.json",
+  "initial_review_sha256": "abc44c57ac79d37d30a673c52ca37a06336cb0c2a5ba1dd2b6717c30ec742e57",
+  "semantic_truth_certified": false
+}
