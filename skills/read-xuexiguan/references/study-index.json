@@ -184,6 +184,19 @@
       "semantic_truth_certified": false
     },
     {
+      "unit_id": "14",
+      "path": "references/study/14.md",
+      "data_path": "references/study-data/14.json",
+      "evidence_path": "references/study-evidence/14.json",
+      "segments": 40,
+      "scans": 10,
+      "figures": 5,
+      "independent_review": "pending",
+      "held_out_cases": 0,
+      "planned_held_out_cases": 2,
+      "semantic_truth_certified": false
+    },
+    {
       "unit_id": "16",
       "path": "references/study/16.md",
       "data_path": "references/study-data/16.json",
@@ -217,6 +230,19 @@
       "segments": 49,
       "scans": 14,
       "figures": 4,
+      "independent_review": "pending",
+      "held_out_cases": 0,
+      "planned_held_out_cases": 3,
+      "semantic_truth_certified": false
+    },
+    {
+      "unit_id": "18",
+      "path": "references/study/18.md",
+      "data_path": "references/study-data/18.json",
+      "evidence_path": "references/study-evidence/18.json",
+      "segments": 29,
+      "scans": 9,
+      "figures": 6,
       "independent_review": "pending",
       "held_out_cases": 0,
       "planned_held_out_cases": 3,
@@ -379,20 +405,18 @@
       "semantic_truth_certified": false
     }
   ],
-  "completed_units": 29,
+  "completed_units": 31,
   "pending_units": [
     "08",
-    "14",
     "15",
-    "18",
     "19",
     "25",
     "32",
     "34"
   ],
-  "paragraphs_explained": 802,
-  "scan_pages_actually_viewed": 254,
-  "original_figures_actually_viewed": 47,
+  "paragraphs_explained": 871,
+  "scan_pages_actually_viewed": 273,
+  "original_figures_actually_viewed": 58,
   "semantic_truth_certified": false,
   "boundary": "Actual activity and source-based interpretation. Peer reviews and held-out tests are separate finite evidence, not certification of all possible author intent."
 }

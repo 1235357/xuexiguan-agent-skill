@@ -1,0 +1,463 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "18",
+  "source_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+  "attempt_identity": "read_finish_c / shard-14 / 2026-10-10",
+  "source_reconstruction": {
+    "chapter_question": "怎样在不能穷举未见/无穷对象时明确知识两端外延？18-s0002–0004提出判别；0006解释本身两端可直接写避免递归；0025进一步限制外延把握的含义。",
+    "definitions_and_distinctions": "绝对输入所有现象（0007），相对输入某范畴现象/对象层且含正反例（0008）；输出可两标签、多标签或概率向量（0013–0020）；用途按实例—类而非成分（0021–0024）；判别给现象判类，具象给类联想实例（0025、0029）。",
+    "argument_in_source_order": "外延不能穷尽→判别模型（0002–0004）→数学描述且两端无需额外明确（0005–0007）→相对范围利弊及领域门槛（0008–0012）→二类/概率与形式骨架（0013–0018）→太极类比保留与多类转换（0019–0020）→用途及实例—类正反例（0021–0024）→能力不等反向举例（0025–0026）→联结过渡与提要（0027–0029）。",
+    "examples_and_analogies": "反射面/高考题示穷举不可能（0003）；偶数及经济活动示范围缩放（0009–0012）；压岁钱例强调领域门槛，归作者设定；两类标签及概率100/0、30/70示输出形式（0014–0017）；太极只是类比未确认古义（0019）；2与给压岁钱支持实例—类，嬴政暴毙为反例（0023–0024）；学霸难举例分判别/具象（0026）。",
+    "figures_and_tables": "9扫描及6原图都实际打开。18-1对象层两空间与共象层变量；18-2全集与内圈领域；18-3所选领域仅保留疫苗而其他淡化；18-4两标签点；18-5底对象层C含已见未见向上到D；18-6左全集内偶数圈右两标签，并标3/4/黄河，与正文2/压岁钱举例不同。无表。",
+    "conditions_and_limits": "相对范围不能只有正例（0008–0009），领域外需补领域判别（0011–0012）；非A是補集不等另一窄类（0013–0015）；概率整个向量作输出（0016–0017）；能写骨架不等掌握具体规则（0018）；太极本义未确认（0019）；能识别不等列全外延（0025）；模型类型看用途（0021–0024）。",
+    "links_to_previous_and_next": "已实际读17-s0035、0046–0047，明确两空间引本章外延问题；补读02-s0025–0027及0036–0037，确认学习概念即建构正负判别及外延内涵。下一章由0027转联结，尚需全文确认。",
+    "author_editor_new_separation": "PDF168–176全部正文扫描、六图为作者层；完整annotations/18.md为前阶段编者，补偶数边界材料属编者新增。每段本轮解释与新盲题另列，没有把编者当作者右栏或将官网框架当完整原文。",
+    "unresolved_questions": "图18-6标3、4、黄河，正文举2、压岁钱，已保留两者不替换；18-s0028第4点“标准输入”与正文“相对输入”用语异；压岁钱非经济活动归作者本例设定，未作外部经济学认证；概率语义与校准未展开；“没有联想能力”只对判别模型功能解释。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "18-s0001",
+      "explanation": "【本轮带读】章题延续明确输入输出的问题，用判别模型处理概念的适用对象，不是让读者先穷举全部现实对象。",
+      "source_citations": [
+        "18-s0001"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0002",
+      "explanation": "【本轮带读】第17章空间对应外延，因此明确输入输出要明确其中每个概念的外延。若输入含多维，不能只确认其中一个概念而省掉其他。",
+      "source_citations": [
+        "18-s0002",
+        "17-s0035",
+        "17-s0046"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0003",
+      "explanation": "【本轮带读】外延有未见甚至无穷现象，反射面和相关高考题不能穷举，形成问题。图18-1用空实心对象及两端变量示外延与概念，不把已见列表等同全部空间。",
+      "source_citations": [
+        "18-s0003"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0004",
+      "explanation": "【本轮带读】解法是抽象类化后渐构判别模型，对新现象判断此概念或非此概念；“确定外延”在此为逐个归属的能力，后文0025明确不是凭空得到完整名单。",
+      "source_citations": [
+        "18-s0004",
+        "02-s0025",
+        "02-s0027"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0005",
+      "explanation": "【本轮带读】本章重用第2章万能判别法，新增第17章数学描述。它不是宣布另造与前章无关的新概念。",
+      "source_citations": [
+        "18-s0005"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0006",
+      "explanation": "【本轮带读】提出判别模型自己也有输入输出的潜在递归问题；作者回答这些可直接明确，不需无限追加模型。回答是两端形式可写，不等于具体内涵无需学习。",
+      "source_citations": [
+        "18-s0006"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0007",
+      "explanation": "【本轮带读】按用途处理任意对象，绝对输入为所有对象/现象即全集。不管概念是否属于日常熟悉领域，原则上仍须能判其属于此类或非此类。",
+      "source_citations": [
+        "18-s0007"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0008",
+      "explanation": "【本轮带读】相对输入将范围暂设某范畴所有现象即对象层，节省工作但缩小能力；范围需含A和非A实例，不能只挑一个类。相对不是取代绝对，而是有成本的实际取巧。",
+      "source_citations": [
+        "18-s0008"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0009",
+      "explanation": "【本轮带读】偶数绝对可问黄河、苹果、3是否偶；实际常限整数或更宽数域。{2,4,6}无非偶例且只三个情况，既不能支持必要区分也不能据此宣称万能。",
+      "source_citations": [
+        "18-s0009"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0010",
+      "explanation": "【本轮带读】正外部性原则可判任意对象，实际可限经济活动或更宽活动领域。作者在这里给范围示例，尚未用疫苗实例构成完整经济学理论。",
+      "source_citations": [
+        "18-s0010"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0011",
+      "explanation": "【本轮带读】相对范围减少经验，但范围外对象须搭配其他判别模型以实现全集判别。学了领域内模型不意味着自动会处理其外全部情况。",
+      "source_citations": [
+        "18-s0011"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0012",
+      "explanation": "【本轮带读】图18-3领域内保留疫苗，其他对象淡化。按作者此例，压岁钱不属于选定经济活动范围，即使有让其他主体获利且无需代价的局部属性，也非正外部性；不得将这项范畴设定偷换成所有经济学定义的结论。",
+      "source_citations": [
+        "18-s0012"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0013",
+      "explanation": "【本轮带读】二类输出空间由此概念/非此概念两个可能标签组成，输出常量取其一。图18-4两个点代表两个类标签，不是两份具体对象或完整外延名单。",
+      "source_citations": [
+        "18-s0013"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0014",
+      "explanation": "【本轮带读】偶数例直接写标签集合{偶数,非偶数}，不是{偶数,奇数}，因为绝对输入还含非整数、苹果等。",
+      "source_citations": [
+        "18-s0014"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0015",
+      "explanation": "【本轮带读】正外部性输出{正外部性,非正外部性}。非正外部性并非只能指负外部性；该补集还包含范围外等对象。",
+      "source_citations": [
+        "18-s0015"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0016",
+      "explanation": "【本轮带读】另一输出形式是所有类别归属概率构成多维向量；二类为[属于A概率,属于非A概率]。整体向量是一次输出，可与第17章唯一输出形式兼容，而不是两个矛盾标签。",
+      "source_citations": [
+        "18-s0016"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0017",
+      "explanation": "【本轮带读】偶数概率例100/0与30/70分别表达归属把握。概率属于当前判别输出，不能读成对象同时三成偶数七成非偶数或更改对象本身。作者未展开概率校准来源。",
+      "source_citations": [
+        "18-s0017"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0018",
+      "explanation": "【本轮带读】直接写全对象输入、A/非A输出、按内涵具备与否归类的映射。能写形式骨架还不等于已经掌握内涵；图18-5从含已见未见对象的C映射到D两标签。",
+      "source_citations": [
+        "18-s0018"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0019",
+      "explanation": "【本轮带读】太极对全集、两仪对A非A的类比表现从整体划分类别；作者明确只是相像且不能确认古语本义。不得把哲学原义认证为已知或说划分创造物质本身。",
+      "source_citations": [
+        "18-s0019"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0020",
+      "explanation": "【本轮带读】二类别和多类别按输出标签数区别，可相互转换，后文选二类方便讲解。小中大只是示例，作者未在此逐项给转换算法或解决重叠类别的条件。",
+      "source_citations": [
+        "18-s0020"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0021",
+      "explanation": "【本轮带读】分类标准是用途不是构件：用于从全集划分正负概念时归判别模型。看它有没有两类输出或复杂运算都不足以断定。",
+      "source_citations": [
+        "18-s0021"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0022",
+      "explanation": "【本轮带读】数学输入输出的现实意义由任务赋予；判别模型输入是归类前现象，输出为类标签，每个固定对应有实例—类关系。这一关系为判别与其他模型的根本区别。",
+      "source_citations": [
+        "18-s0022"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0023",
+      "explanation": "【本轮带读】正文2→偶数及给压岁钱→非偶数均为实例—类关系。图18-6实际标3、4、黄河，不完全等于正文所举对象；4在内圈、3和黄河在外，箭头往偶数/非偶数，两层都保留。",
+      "source_citations": [
+        "18-s0023"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0024",
+      "explanation": "【本轮带读】嬴政到不能永生不是实例—类：人并非死亡状态实例，49岁暴毙才是不能永生的实例。二选一目标也不能只凭形式误归判别模型。",
+      "source_citations": [
+        "18-s0024"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0025",
+      "explanation": "【本轮带读】判别是见一对象确定归属；具象是由标签联想实例。理论可收全对象再归类，实际收不全，故判别本身不能凭空列全外延。不要把“没有此反向能力”说成一个人绝无任何联想能力。",
+      "source_citations": [
+        "18-s0025",
+        "18-s0029"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0026",
+      "explanation": "【本轮带读】学霸见题能识公式相关概念却难主动举例，表现判别与具象任务不同。例只是说明可能分离，不证明所有学霸如此，也不由举不出例子否定其每次判别。",
+      "source_citations": [
+        "18-s0026"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0027",
+      "explanation": "【本轮带读】结尾转向另一种模型即下一章联结，归类后还有不同类别之间如何推测的问题；此段为过渡，不把后章尚未阅读内容倒装成本章结论。",
+      "source_citations": [
+        "18-s0027"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0028",
+      "explanation": "【本轮带读】八条提要回想外延、无需递归明确、省经验、两类映射、多类互转、用途和能力边界。第4项印“标准输入”而正文主讲相对输入，保留用词差别；末项“无联想能力”依0025限定为此判别任务不保证反向生成。",
+      "source_citations": [
+        "18-s0028"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    },
+    {
+      "segment_id": "18-s0029",
+      "explanation": "【本轮带读】八概念固定绝对/相对输入，二/多类输出、概率向量、用途、判别与具象能力。给定现象与给定概念两个起点不同，不能由一个成功表现代证另一个。",
+      "source_citations": [
+        "18-s0029"
+      ],
+      "status": "supported",
+      "review_scope": "本轮完整原段对照，独立语义复核仍待完成"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0168",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0168.png",
+      "sha256": "840153f7d591d96ae7bed2cfff87bb161230916ddc2d60246538cd5d7e759140",
+      "observation": "18-1左粉对象层圈内上粉输入空间、下蓝输出空间，两群均有实心空心对象且细线连接；横向虚箭头把群归到右蓝共象圈的输入变量和输出变量，两变量间黑箭头向下。不是完整穷举名单。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0169",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0169.png",
+      "sha256": "46f0191fec400517182f858097b5f9174024efc6f7742af52ecc47f394578c1c",
+      "observation": "18-2左密点圆全集题所有现象绝对输入；右淡外圈中粉密点内圆某领域题相对输入。内圈包含于全集，缩小范畴不删除其他现象。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0171-part-1",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-1.png",
+      "sha256": "fb3bb350bb4446cd6ad9487138c80fba8900a8b6289802ff20ad8aae00bd2b31",
+      "observation": "18-3左全集标给压岁钱、3、黄河、接种疫苗、苹果；右内圈经济活动中的现象只强调接种疫苗，其他外圈标淡。图支持范围选取，不能将淡化当这些对象不存在。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0171-part-2",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-2.png",
+      "sha256": "e4d63b189cecbeac9c1f6eb4d3a3765ac22d755e551584ed7f284a38bfca80af",
+      "observation": "18-4浅蓝圆角矩形题二类输出空间，里面两个灰点分别此概念/非此概念。不含第三标签，也未画概率。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0173",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0173.png",
+      "sha256": "38f5af3fb1f1cf27b4a60c94036d580e1afb5d2fa73a399c10d237d8dcbb6e72",
+      "observation": "18-5底粉长框对象层输入空间C含实/空心对象，虚括框标已见对象和未见对象；向上箭头为判别模型C到D映射，顶蓝长框共象层输出D有此概念与非此概念两个点。处理未见而不是逆向列举。",
+      "uncertainties": []
+    },
+    {
+      "figure_id": "figure-page-0174",
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0174.png",
+      "sha256": "43cd353842324fe2b33aa7f4ddfbbe5cde157344b7b54798b86d09107a474110",
+      "observation": "18-6左粉全集包含粉内圈，底虚线标3、4、黄河，4在内圈、3与黄河外；虚箭头从内圈到右蓝圈偶数点、外到非偶数点，上实体箭头标判别模型。正文例另用2、给压岁钱，视觉不悄悄换字。",
+      "uncertainties": []
+    }
+  ],
+  "held_out_validation": [
+    {
+      "question_id": "18-Q1",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "18-Q2",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    },
+    {
+      "question_id": "18-Q3",
+      "status": "pending",
+      "unseen_before_answer": null,
+      "answer_before_feedback": "",
+      "review_result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待不同 Agent 独立对照完整原段、扫描和原图",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 168,
+      "print_page": 162,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0168.png",
+      "sha256": "fe0ff3725e396c7f522b058b135e252f568b562686ac5b91ca9343d00e4800ba",
+      "observation": "章题18；灰明确外延/怎么穷尽，图18-1左对象层两椭圆有空实心点，右共象层变量；底依靠判别灰段完整。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 169,
+      "print_page": 163,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0169.png",
+      "sha256": "26d16defc6514779fe5b219967cfe5d0a39b38e273cdedfb6b5cf06a121754c3",
+      "observation": "描述模型与明确模型两个灰段，绝对输入蓝段全集；相对输入蓝段图18-2右小内圈为某领域，页末“现”跨到170。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 170,
+      "print_page": 164,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0170.png",
+      "sha256": "cd65b5de91fc6296957bcea7c868f928378b1b02b1bdb8b1fe04e207e90a218b",
+      "observation": "相对输入续文明确正负两类均需；整数红例{2,4,6}；经济红例活动域；相对优势蓝段末“倘若”跨页。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 171,
+      "print_page": 165,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png",
+      "sha256": "7a9f5e834d0b8a1a9d04e64c7383a1dde338ce2424d16e74ea5703aa13baeb17",
+      "observation": "相对优势续段说范围外搭配模型；图18-3右圈疫苗在经济活动内、其他淡化；压岁钱非经济活动的原文可见；图18-4二类输出两标签点。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 172,
+      "print_page": 166,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0172.png",
+      "sha256": "321687fc71e7003045d095d0682f72e4ca8075c9c0a76072424f8000f069ccb3",
+      "observation": "红偶数/正外输出两集合；蓝概率输出整向量；偶数概率100%,0%与30%,70%数字完整；直接写出三要素及内涵正反条件。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 173,
+      "print_page": 167,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0173.png",
+      "sha256": "f494a1e9c094182c2d24e8259d983e58b4021603581459f3c5b30813ce0ae77b",
+      "observation": "上图18-5对象层输入C向上到共象层输出D，已见/未见分别标括框；金太极两仪最后明确本义不能确认；多类与划分依据蓝段。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 174,
+      "print_page": 168,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0174.png",
+      "sha256": "66df009eb636f3f009841878cf5292e8210d8b7b4c46b84c150c4d4c3fd91a1e",
+      "observation": "判模用途的实例—类现实意义划线；图18-6下标3、4、黄河，正文却2和给压岁钱；暴毙红段嬴政跨页，未作替换。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 175,
+      "print_page": 169,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0175.png",
+      "sha256": "e626df7f5dadd198dc46bb455be0e79257ba9617b1e8510fdfe24772ca6a0787",
+      "observation": "首续49岁暴毙；蓝判别能力说明不能收全对象；红难举例子分具象；八条主干第4项“标准输入”，第8“没有联想能力”确为原字。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 176,
+      "print_page": 170,
+      "actually_viewed": true,
+      "path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0176.png",
+      "sha256": "112239800ce09d9217fae6cb215386eb112caf3059bb039fa55dfdd62e3be379",
+      "observation": "概念提要八条完整；概率输出向量指所有类别概率分布；最后判别给现象与具象给概念两条方向对称，无图脚注。",
+      "uncertainties": []
+    }
+  ],
+  "annotation_read": {
+    "content_layer": "前阶段编者批注",
+    "path": "references/annotations/18.md",
+    "sha256": "d7539adca4d92361ce927a36b6a2a0481bd974988b0b9f75ca802d228cb794c2",
+    "complete_text_actually_read": true,
+    "status": "read_not_author_right_column"
+  },
+  "semantic_truth_certified": false,
+  "unread_original_segments": [],
+  "unviewed_scan_pages": [],
+  "unviewed_original_figures": [],
+  "source_text_sha256": "964471ff15f79e990afa2e1dfb698daef1e744d6cd45f2207c772d72973c3005",
+  "source_reading_evidence_sha256": "7aa6eec48e392ddb91107cd8f56db8c39be0a16e1aeefd3d3b61b432efd0a627"
+}

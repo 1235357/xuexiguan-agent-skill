@@ -56,12 +56,52 @@
     "167": {
       "text_read_sha256": "f3619a06b33d802bdf855404ae178853b90de9c1ed85702bf2e9796ccd6bf391",
       "scan_viewed_sha256": "5223cfaf07db58bdc4e69327a28f7ef981ed1f82741fccc4359a6af50ae4c554"
+    },
+    "168": {
+      "text_read_sha256": "fd7d2b6549a60855401a79026cc951e3e650de4d5e7e4dc78ae7e01935fe6ceb",
+      "scan_viewed_sha256": "fe0ff3725e396c7f522b058b135e252f568b562686ac5b91ca9343d00e4800ba"
+    },
+    "169": {
+      "text_read_sha256": "b92073ddc1d8ce3731cdb2f2e270448c27330902c180899eee4167059338ad2d",
+      "scan_viewed_sha256": "26d16defc6514779fe5b219967cfe5d0a39b38e273cdedfb6b5cf06a121754c3"
+    },
+    "170": {
+      "text_read_sha256": "f10302e400560a327baf543885d3880ccf24ec0359d5e6141cd64c4199c05702",
+      "scan_viewed_sha256": "cd65b5de91fc6296957bcea7c868f928378b1b02b1bdb8b1fe04e207e90a218b"
+    },
+    "171": {
+      "text_read_sha256": "7618b3858032a677fe7376ed85012b444c6b20babec961007d28febc97f55ff7",
+      "scan_viewed_sha256": "7a9f5e834d0b8a1a9d04e64c7383a1dde338ce2424d16e74ea5703aa13baeb17"
+    },
+    "172": {
+      "text_read_sha256": "11308f3c369aaa5c665fd663355cd12c84ed919f9a796cef2b0b42c244ddf58f",
+      "scan_viewed_sha256": "321687fc71e7003045d095d0682f72e4ca8075c9c0a76072424f8000f069ccb3"
+    },
+    "173": {
+      "text_read_sha256": "ca62411741070f09011c91ecef0de5918e52b83cad248304eff7fdd46890629b",
+      "scan_viewed_sha256": "f494a1e9c094182c2d24e8259d983e58b4021603581459f3c5b30813ce0ae77b"
+    },
+    "174": {
+      "text_read_sha256": "4b4972902e53211d29e18c01444c92ae551c0dd8098f416406db59da703104a7",
+      "scan_viewed_sha256": "66df009eb636f3f009841878cf5292e8210d8b7b4c46b84c150c4d4c3fd91a1e"
+    },
+    "175": {
+      "text_read_sha256": "149209c3d341a221e5b3b613472fc834309f7f6b6b5418bdf344ba0f97f8919f",
+      "scan_viewed_sha256": "e626df7f5dadd198dc46bb455be0e79257ba9617b1e8510fdfe24772ca6a0787"
+    },
+    "176": {
+      "text_read_sha256": "2be3ec5fe0d608802c50f361bbb20a5a7b2495e6afc4ea714239db1ff0863150",
+      "scan_viewed_sha256": "112239800ce09d9217fae6cb215386eb112caf3059bb039fa55dfdd62e3be379"
     }
   },
   "notes": [
     {
       "pages": "154-167",
       "note": "17全文逐段、完整编者批注、全部扫描和原图已实际读取；详见对应evidence扫描逐页观察，语义验收待独立复核。"
+    },
+    {
+      "pages": "168-176",
+      "note": "18全文逐段、完整编者批注、全部扫描和原图已实际读取；详见对应evidence扫描逐页观察，语义验收待独立复核。"
     }
   ]
 }

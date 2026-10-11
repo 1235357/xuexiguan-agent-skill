@@ -4,7 +4,7 @@
   "telemetry_disabled": true,
   "actual_offline_installation": true,
   "actual_community_local_installation": true,
-  "actual_private_git_community_installation": false,
+  "actual_private_git_community_installation": true,
   "checks": [
     {
       "source_kind": "offline",
@@ -38,5 +38,25 @@
     }
   ],
   "tested_at_utc": "2026-10-11",
-  "scope": "Actual full Skill source snapshot during acceptance work, not the final Release snapshot."
+  "scope": "Actual complete-source CLI installations at the recorded acceptance checkpoint; final Release builds are separately verified.",
+  "private_git_checks": [
+    {
+      "source_kind": "private-git",
+      "agent": "codex",
+      "installed_files": 1264,
+      "all_original_assets_match": true,
+      "original_asset_count": 704,
+      "original_asset_bytes": 978028380,
+      "installed_study_completed_units": 29
+    },
+    {
+      "source_kind": "private-git",
+      "agent": "claude-code",
+      "installed_files": 1264,
+      "all_original_assets_match": true,
+      "original_asset_count": 704,
+      "original_asset_bytes": 978028380,
+      "installed_study_completed_units": 29
+    }
+  ]
 }

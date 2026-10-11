@@ -40,12 +40,56 @@
     "116": {
       "text_read_sha256": "372af3ada359bccba11c15e1fcc041c3c1b072795672c1e8c4c00eaccb4091a2",
       "scan_viewed_sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+    },
+    "123": {
+      "text_read_sha256": "40806e30cf8df65686ba566d8e0c132ade9ac86fde5ab596e1e70d4f1eabeb94",
+      "scan_viewed_sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+    },
+    "124": {
+      "text_read_sha256": "476875a52922ca398f68f721f2e91a1f03497bc3f9a74c837cbe243b6313d748",
+      "scan_viewed_sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+    },
+    "125": {
+      "text_read_sha256": "02440cdc8833a518d9ce5b6a384d1fa1f0a015557472b3de839fa9e376d0c260",
+      "scan_viewed_sha256": "4e43ad753b8ebc9782d4541d6ac962047116afa12147648f09160053af20e0a0"
+    },
+    "126": {
+      "text_read_sha256": "63e4e56fa6d8fc8a90889a3a28c02945f678969e091f91bd135dbd9d05b16191",
+      "scan_viewed_sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+    },
+    "127": {
+      "text_read_sha256": "35329857d9ba53301c0bd355e13380c462b0d7872a9c078425c3d181615d9486",
+      "scan_viewed_sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+    },
+    "128": {
+      "text_read_sha256": "ed70824fd2cd677ee36d25d9ee9fc380dffbffc1706777866107e45b7c7e9707",
+      "scan_viewed_sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+    },
+    "129": {
+      "text_read_sha256": "12cff0721f6d91fc9a36a9bfd6250881157ca521f3dc7a55bce09f24170b9d90",
+      "scan_viewed_sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+    },
+    "130": {
+      "text_read_sha256": "f50ee276e6fc0fddbce787b1008dabdcfae7848cd390587d46cc0493a8b31f0a",
+      "scan_viewed_sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+    },
+    "131": {
+      "text_read_sha256": "1acc2b2ec0c3f800af39d2f6ebe2f7419402624e079612831f5d3a0fcf8aa0b8",
+      "scan_viewed_sha256": "8df383e993019cb0509525b33c1a3df3696d0f98c1e1ef9ff98582b7cdaad1d3"
+    },
+    "132": {
+      "text_read_sha256": "3e1f5b3fec3d1d56554d54934d3bd5f9204b00de5ed8fb2a091d6ebe982dc084",
+      "scan_viewed_sha256": "d8d953f321b211da3d3274934c400cd2e9e43ba68922f9ed973bc47fabe6d8e2"
     }
   },
   "notes": [
     {
       "pages": "107-116",
       "note": "read_finish_b: 12 full source blocks, full prior annotation, each original scan and all 0 figure PNGs actually viewed; see chapter evidence"
+    },
+    {
+      "pages": "123-132",
+      "note": "read_finish_b: 14 full source blocks, full prior annotation, each original scan and all 5 figure PNGs actually viewed; see chapter evidence"
     }
   ]
 }
