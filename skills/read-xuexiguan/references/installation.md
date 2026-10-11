@@ -8,11 +8,11 @@
 
 | 文件类型 | 解压后入口 | 用途 |
 | --- | --- | --- |
-| `*-skill-full.zip` | `read-xuexiguan/SKILL.md` | 支持Agent Skills的上传入口，或本地技能目录 |
+| `*-skill-full.zip` | `read-xuexiguan/SKILL.md` | 本地完整技能安装；云端导入选Cloud包 |
 | `*-plugin.zip` | `xuexiguan-agent-skill/plugin.json` 与 `.claude-plugin/plugin.json` | Agent Plugins / Claude Code 插件入口 |
 | `read-xuexiguan-<unit>-cloud-skill.zip`（仅学习观） | 同名单根目录里的 `SKILL.md` | 有容量限制的云端技能导入入口 |
 
-ZIP包含一个顶层文件夹；文件夹名与Skill YAML `name`相同。普通聊天附件可供读取，但不会因此自动注册为系统Skill；在ChatGPT支持Skill／插件的环境及Claude Custom Skills中使用相应导入入口。格式兼容、目录审核、账户功能和实际客户端导入是不同条件。本仓库离线验证包结构，不能据此宣称已经通过所有平台的商店审核或登录后上传。
+ZIP包含一个顶层文件夹；文件夹名与Skill YAML `name`相同。Claude Custom Skills支持从其技能管理入口上传Skill ZIP；Codex使用本地技能目录或插件安装入口。ChatGPT Work的插件入口与普通聊天附件不同，当前公开文档未提供适用于所有ChatGPT账户的通用Skill ZIP导入方式，因此不承诺把ZIP附在普通聊天中就注册为系统Skill。格式兼容、目录审核、账户功能和实际客户端导入分别验证。本仓库离线验证包结构，不能据此宣称已经通过所有平台的商店审核或登录后上传。
 
 《学习观》提供完整版 Skill ZIP、完整插件 ZIP 和37份 Cloud Skill ZIP。完整版保留全部225 MB PDF原始字节分片、原始交付ZIP分片、350原扫描、83原图、Obsidian插件、字体及所有文字。Cloud每包保留全书350页文字、37单元正文和旧批注、本轮全部逐段带读与证据、官网来源、56份原始Markdown笔记和4场景；只附该单元扫描和原图。37包合起来覆盖全部350扫描和83原图。PDF、原ZIP及阅读器二进制资源继续完整保存在完整版，Cloud不是原始交付包的替代品。
 

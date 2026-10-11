@@ -3,7 +3,7 @@
   "unit_id": "33",
   "reviewer_identity": "/root/final_cases_5",
   "reviewer_is_independent": true,
-  "method": "独立阅读62全部作者原段，查看PDF317–335全部19扫描及1幅表33-1原裁图，读取完整旧注、62条本轮带读、九项重构及所需13段前后定义。原段/带读与assembled study实际打开比对，保持源版本和解释来源分离；逐段的来源支持依实际内容判断，SHA只固定被复核版本。回答B/D由别的实例已冻结，本实例只评分、不自评。",
+  "method": "独立阅读62全部作者原段，查看PDF317–335全部19扫描及1幅表33-1原裁图，读取完整旧注、62条本轮带读、九项重构及所需13段前后定义。原段/带读与assembled study实际打开比对，保持源版本和解释来源分离；逐段的来源支持依实际内容判断，SHA只固定被复核版本。回答B/D由别的实例已冻结，本实例只评分、不自评。 初次发现PDF326派生扫描观察把五类写六类后保存changes_required原review；root加独立更正层后，本实例再次全文读取PDF326、实际重开整页原扫描，对照当前compiled observation与更正。确认五顶层类型、三角只为周期括号例、末尾“等”未被改成穷尽。",
   "source_support_findings": [
     {
       "segment_id": "33-s0001",
@@ -2109,30 +2109,8 @@
       ]
     }
   ],
-  "missing_or_distorted_content": [
-    {
-      "field": "scan_checks[pdf_page=326].observation",
-      "source_path": "skills/read-xuexiguan/references/study-evidence/33.json",
-      "finding": "该扫描观察写“非线性六类”，但33-s0031和原PDF326列的是指数、对数、周期性（括号例三角函数）、平方、反比，共5个顶层类型。括号例子不应多计成第六类型。正文、原转写、study-data带读和九项重构没有此错误；需要修正派生扫描观察的数量措辞。",
-      "source_citations": [
-        {
-          "segment_id": "33-s0031",
-          "pdf_pages": [
-            326
-          ],
-          "print_pages": [
-            320
-          ],
-          "source_layer": "prior_page_transcription",
-          "source_path": "skills/read-xuexiguan/references/units/33.md"
-        }
-      ],
-      "severity": "minor",
-      "supported": false,
-      "requires_source_edit": false
-    }
-  ],
-  "result": "changes_required",
+  "missing_or_distorted_content": [],
+  "result": "supported",
   "semantic_truth_certified": false,
   "mastery_claim": false,
   "coverage": {
@@ -2245,8 +2223,8 @@
     },
     {
       "scope": "PDF325–327",
-      "finding": "线性恒定比例原措辞、非线性五个顶层类型及反比气体限定实看清楚。表33-1与裁图一致；派生scan_checks把五写六需修正。",
-      "supported": false
+      "finding": "再次实际查看PDF326整页并读取全文：线性恒定比例原措辞和气体限定保留。当前派生扫描观察已准确写指数/对数/周期/平方/反比五种顶层类型，三角只为周期括号例，并保留“等”的非穷尽性质。表33-1与裁图一致。",
+      "supported": true
     },
     {
       "scope": "PDF328–331",
@@ -2503,14 +2481,59 @@
     },
     {
       "path": "skills/read-xuexiguan/references/study-evidence/33.json",
-      "sha256": "62751106f945bd8c4e8ac8edab6dfab02005790f3ecba3c892a59ceaa0f06706"
+      "sha256": "d8b01cd9465fd8113ba89c5f83b02b75cf28c1c5d2ae247fdf479fd46f9648de"
     },
     {
       "path": "skills/read-xuexiguan/references/study/33.md",
       "sha256": "c0acfd299590b7187bec39a169dbd2ce7c6015df831c102f606e36522cb718d4"
+    },
+    {
+      "path": "docs/acceptance/2026-10-10/corrections/33.json",
+      "sha256": "9565ae89226aa522394ddbc4d356a277ba8d8cf84b87ea78e9b8bff429c2b88a"
     }
   ],
-  "reviewed_at_utc": "2026-10-11T20:08:45.614842+00:00",
+  "reviewed_at_utc": "2026-10-11T20:11:26.385443+00:00",
+  "resolved_findings": [
+    {
+      "field": "scan_checks[pdf_page=326].observation",
+      "original_finding": "派生scan观察“非线性六类”计数不忠实。",
+      "resolution": "独立更正层改成五种顶层类型，三角属于周期括号例；“等”仍表示非穷尽列举。只有observation文字改变，实际观看和源SHA身份未改。",
+      "correction_path": "docs/acceptance/2026-10-10/corrections/33.json",
+      "correction_sha256": "9565ae89226aa522394ddbc4d356a277ba8d8cf84b87ea78e9b8bff429c2b88a",
+      "source_citations": [
+        {
+          "segment_id": "33-s0031",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "supported": true
+    }
+  ],
+  "initial_review": {
+    "path": "docs/acceptance/2026-10-10/review-history/33-first-changes-required.json",
+    "sha256": "8ae131910d19b16206d7f7da5b8231c3b62bd03e951b65ef4c9a755d8161d897",
+    "result": "changes_required",
+    "alternate_preserved_path": "docs/acceptance/2026-10-10/shard-29/review-history/33-scan-count-initial.json"
+  },
+  "incremental_review": {
+    "reread_full_page_transcription": 326,
+    "original_scan_reopened": 326,
+    "source_segment_checks_unchanged": true,
+    "chapter_reconstruction_unchanged": true,
+    "original_figure_evidence_unchanged": true,
+    "current_changed_fields": [
+      "scan_checks[326].observation"
+    ],
+    "reviewer_identity": "/root/final_cases_5"
+  },
+  "initial_reviewed_at_utc": "2026-10-11T20:08:45.614842+00:00",
   "source_review_path": "docs/acceptance/2026-10-10/shard-29/reviews/33.json",
-  "source_review_sha256": "8ae131910d19b16206d7f7da5b8231c3b62bd03e951b65ef4c9a755d8161d897"
+  "source_review_sha256": "a51e4ff8ed96b9037b069ef1a48ac3c524408d05e498610199c2f6d06e58a0ed"
 }

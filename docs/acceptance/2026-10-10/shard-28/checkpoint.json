@@ -1,0 +1,48 @@
+{
+  "schema": "independent-final-shard-checkpoint/1",
+  "reviewer_identity": "/root/final_cases_2",
+  "review25": {
+    "source_paragraphs": 33,
+    "chapter_fields": 9,
+    "scan_pages_actually_viewed": 12,
+    "original_figures_actually_viewed": 1,
+    "result": "supported",
+    "review_file": "docs/acceptance/2026-10-10/shard-28/reviews/25.json"
+  },
+  "graded_units": [
+    {
+      "unit_id": "12",
+      "actual_answers_verified": 2,
+      "snapshot_provenance": "exact SHA / pointer / content / independent grader / installable skill snapshot checked"
+    },
+    {
+      "unit_id": "13",
+      "actual_answers_verified": 2,
+      "snapshot_provenance": "exact SHA / pointer / content / independent grader / installable skill snapshot checked"
+    },
+    {
+      "unit_id": "14",
+      "actual_answers_verified": 2,
+      "snapshot_provenance": "exact SHA / pointer / content / independent grader / installable skill snapshot checked"
+    },
+    {
+      "unit_id": "15",
+      "actual_answers_verified": 2,
+      "snapshot_provenance": "exact SHA / pointer / content / independent grader / installable skill snapshot checked"
+    },
+    {
+      "unit_id": "34",
+      "actual_answers_verified": 3,
+      "snapshot_provenance": "exact SHA / pointer / content / independent grader / installable skill snapshot checked"
+    }
+  ],
+  "actual_frozen_cases_verified": 11,
+  "failures": [],
+  "caveats_retained": [
+    "12-b-q2同事追求唯一人本质是进一步推断，题面不证明心理动机。",
+    "34-B-Q1输入表现缺口不能单独确诊原因，仍需历史/反馈。",
+    "25原扫描和/保存转写积的确定差异已记录，原件不改；算法进位、公理概括例外和证明措辞疑点仍未消除。"
+  ],
+  "passed": true,
+  "semantic_truth_certified": false
+}

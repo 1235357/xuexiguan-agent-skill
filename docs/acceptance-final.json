@@ -1,0 +1,15 @@
+{
+  "schema": "actual-book-acceptance/1",
+  "complete_required": true,
+  "source_units": 37,
+  "source_paragraphs": 1055,
+  "independently_reviewed_units": 37,
+  "independently_reviewed_paragraphs": 1055,
+  "accepted_unseen_cases": 93,
+  "scan_pages_actually_viewed": 350,
+  "original_figures_actually_viewed": 83,
+  "errors": [],
+  "passed": true,
+  "semantic_truth_certified": false,
+  "boundary": "Finite documented reading, independent review and held-out applications. No unconditional author-intent or future-performance guarantee."
+}

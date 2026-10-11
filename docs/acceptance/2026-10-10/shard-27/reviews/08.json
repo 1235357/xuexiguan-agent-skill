@@ -23,7 +23,7 @@
     "06-s0020",
     "06-s0021"
   ],
-  "method": "独立完整读取原章、旧批注、全部33段新study及九项证据重构，实际view_image十扫描和四原图，按原段分别判断条件、例子、概率词、图文和来源；实际缺陷保留为changes_required，不修改他人证据。",
+  "method": "首次独立完整读取08原章、完整旧注、33段新study与九项重构，并实际view_image十扫描四原图；发现重构角色错接，保存changes_required原记录。修后独立读当前study-evidence全部九字段、补读0013/0014/0018完整段并重新打开8-2/8-3，核实修正与作者原文和图一致，其他八项及33段未变，逐项来源判断仍支持。稳定原证据与独立correction分别保留路径和SHA，原件不改。",
   "source_support_findings": [
     {
       "segment_id": "08-s0001",
@@ -354,14 +354,15 @@
     },
     {
       "field": "figures_and_tables",
-      "finding": "需修正图8-2角色归属：重构句“无X者只下层且不理解为何对方不懂”把不理解对方的角色接在无X者后。图8-2及08-s0013明确有X／熟练者难理解无X／初学者为何不懂；应写无X者停留在下层，有X者难理解对方不懂。其余8-1功能等价、8-3方向、8-4字符串和图号疑点均准确。",
+      "finding": "已重新实际打开图8-2／8-3并补读08-s0013／0014／0018完整段，当前修正将主语明确为有X者难理解无X者为什么不理解，和图中左有X者指向右无X者及知识诅咒正文相符。8-1功能等价、8-3回撤／转码方向、8-4字符串以及原书图号邻接疑点保持准确。",
       "source_citations": [
         "08-s0013",
+        "08-s0014",
         "08-s0018",
         "08-s0002",
         "08-s0022"
       ],
-      "supported": false
+      "supported": true
     },
     {
       "field": "conditions_and_limits",
@@ -517,19 +518,7 @@
       "observation": "逐字读到43DC65FE87HG，数字与逆字序英文字母组和正文五法一致，未执行未见记忆测验。"
     }
   ],
-  "missing_or_distorted_content": [
-    {
-      "field": "figures_and_tables",
-      "path": "source_reconstruction.figures_and_tables",
-      "source_citations": [
-        "08-s0013",
-        "08-s0018"
-      ],
-      "figure_id": "figure-page-0075",
-      "finding": "图8-2“不理解对方为何不理解”的主语应为有X模型者，现句的且连接误将该状态接到无X者。",
-      "required_change": "将“无X者只下层且不理解为何对方不懂”改为“无X者停留在下层；有X者难理解无X者为何不懂”，保留原图号邻接疑点。"
-    }
-  ],
+  "missing_or_distorted_content": [],
   "source_issues_preserved": [
     {
       "source_citations": [
@@ -539,8 +528,49 @@
       "finding": "原书PDF75正文回撤恢复关键属性指图8-2，而图8-2为有无X模型的编码差异；实际回撤向下箭头见PDF76图8-3，原图号不修改。"
     }
   ],
-  "result": "changes_required",
+  "result": "supported",
   "semantic_truth_certified": false,
-  "reviewed_at_utc": "2026-10-11T20:06:57.281301+00:00",
-  "boundary": "33段解释来源支持；一项重构角色归属需修。此记录保存修前缺陷，有限验收不代表全部作者意图。"
+  "reviewed_at_utc": "2026-10-11T20:11:33.443002+00:00",
+  "boundary": "修正后33段和九项重构在已读取来源范围内支持；首次changes_required历史保留。原书8-2邻接疑点仍留，不证明全部可能作者意图。",
+  "reviewed_correction_path": "docs/acceptance/2026-10-10/corrections/08.json",
+  "reviewed_correction_sha256": "0959b6242efa419597a4669d77ff49b8542b72991510e47d8e20631409c67811",
+  "initial_review_path": "docs/acceptance/2026-10-10/review-history/08-first-changes-required.json",
+  "initial_review_sha256": "ce6e47d111b964c7296c46b3ace2f67463730d78c2a169f31ff6883b5187d13f",
+  "correction_verification": {
+    "reviewer_identity": "/root/final_cases_1",
+    "reviewer_is_independent": true,
+    "current_compiled_evidence_path": "skills/read-xuexiguan/references/study-evidence/08.json",
+    "reviewed_current_source_reconstruction": {
+      "chapter_question": "07-s0028问任务能否从意识转自主及两者优劣，08-s0002按任务性质回答；0005–0007进一步提出快速自主的收益与四种缺点，0018–0030给回撤再归类及组块的条件性改进。",
+      "definitions_and_distinctions": "自主化/内隐化是只能意识到可以自主的任务转变，非所有任务（0002）；知识诅咒是不觉已有编码/模型而难理解他人（0013）；现象还原/编码回撤是降归类前抽象层，并非物质原貌，重新归类/转换另择码（0018）；编码繁重是不佳自主码浪费过多概念单元（0023），组块是优化码减少单元（0024）。",
+      "argument_in_source_order": "0002–0004以任务条件、打字和新乐手说明转变；0005–0012快答数量/字序陷阱及三误判例展开局部模式范围；0013–0014转知识诅咒及漏判别入口；0015–0021遮蔽、回撤/重码及应用；0022–0030串编码、容量、组块与成本，最后模型训练；0031问新概念科学依据，0032–0033提要。",
+      "examples_and_analogies": "打字四步骤内隐化/培养新乐手（0003–0004）；11总10差的两价格及倒字双陷阱（0006），误扔手机、吃墨故事、魔术反模式（0010–0012）。消元缺未知数/方程判别（0014）。员工加班关系、母语低层替述、资本论及本书学习回撤（0016–0021）。字符串五法、水果箱、汉语成长、专业概念及相机手动对焦各说明编码收益与成本（0022–0030）。",
+      "figures_and_tables": "四原图及PDF71–80实际看。8-1意识组合A/B/…G经自主化为新内隐Z，上功能等价。8-2实为有X者自动下→上编码，无X者只停留在下层；有X者因自动编码到上层而难理解无X者为什么不理解，未画编码回撤。8-3左不当概念向下现象x标复原关键细节，右x向适当概念标非关键细节剔除。8-4字符43DC65FE87HG逐字一致（0002、0018、0022）。正文0018指8-2的图文邻接疑点保留，无数表。",
+      "conditions_and_limits": "th感知本不可意识执行，强复合须意识，非自主化（0002）。自主快但内隐局部模式超范围会错，非快即必错（0007–0009）。还原可逼近未必完全且可直接留低层不再码（0018）。约4单元为通常概括（0023）；组块先训练判别，越整合成本越大，直接用途有时（0027、0030）。例子与故事不独立证实真实个体机制。",
+      "links_to_previous_and_next": "实际补读07全文，尤其07-s0011/0014意识可控可觉区分，0017–0018编码/记忆，0024–0027上层编码先下层模型、内隐记忆支持模型；07-s0028是本章引问。06-s0017遮蔽按关键属性，0021扩世界是建判别，支撑本章。08-s0031问新概念依据，交下一章09而不在本段伪造已答。",
+      "author_editor_new_separation": "33原段、十扫描与四图为原书。完整references/annotations/08.md为前阶段编者，日志重启新情境和解释者入口提醒属于编者。这里逐段带读、数量推导展开、图8-2实际图文疑点以及新盲题为本轮带读；本章作者官网逐段解说未取得。",
+      "unresolved_questions": "08-s0018正文恢复被抽象属性指图8-2，但实际8-2是有无模型X双方编码差异，8-3才显回撤下箭头/重码上箭头；扫描与原裁皆确认，保留原图号待审。工作记忆约4及资本论全都揭示为作者说法非本轮独立证实。图8-4已预读内容及编码法，不将本轮查看谎称无预告盲测。独立复核/盲答pending。"
+    },
+    "source_citations": [
+      "08-s0013",
+      "08-s0014",
+      "08-s0018"
+    ],
+    "figures_reopened": [
+      "figure-page-0075",
+      "figure-page-0076"
+    ],
+    "all_nine_current_reconstruction_fields_rechecked": true,
+    "original_unit_and_all_33_study_segments_unchanged": true,
+    "first_failure_retained": true,
+    "resolved_findings": [
+      {
+        "field": "figures_and_tables",
+        "prior_issue": "无X者只下层且不理解为何对方不懂的主语错接。",
+        "current_finding": "明确有X者因自动编码到上层而难理解无X者为何不理解；无X者停留于下层。",
+        "supported": true
+      }
+    ],
+    "semantic_truth_certified": false
+  }
 }

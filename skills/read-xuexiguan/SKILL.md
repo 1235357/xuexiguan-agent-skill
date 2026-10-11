@@ -88,3 +88,8 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 原有指令与全部课程内容完整保留；当前发布版本为 2.0.0。使用 [安装说明](references/installation.md) 选择标准 Skill ZIP、Agent Plugins、Claude Code 或社区 npx skills 安装方式。原始版本标记保留其历史身份。目录结构检查、实际客户端安装与平台市场审核分别记录，不以文件存在推断安装成功。
 
 使用 [原文与本轮逐段带读](references/study-protocol.md) 和 `python scripts/study.py status` 获取实际验收范围；`chapter <单元>` 将每个完整原段放在明显标识的本轮解释之前。独立复核与未见作答单独记录，原书疑点不被悄悄改写；有限验收不证明所有可能作者本意。
+
+
+## 2026-10-11：全书实际验收已执行
+
+37单元、1055原段已逐段解释并独立来源复核；350扫描页、83原图已实际查看；93个不同问题的真实未见回答完成独立评分。读取[严格实际报告](references/acceptance-final.json)及[过程与修正](references/acceptance/2026-10-10/FINAL.md)，不再把早期待审表格当作本轮未执行。原件与原指令字节继续保留；有限验收不担保新任务无需完整来源核对。

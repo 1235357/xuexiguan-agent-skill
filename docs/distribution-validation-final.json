@@ -8,9 +8,10 @@
     "read-xuexiguan"
   ],
   "original_files": 1181,
-  "original_files_exact": 1179,
+  "original_files_exact": 1178,
   "original_files_with_exact_preserved_prefix": [
     "README.md",
+    "docs/GOALS.md",
     "skills/read-xuexiguan/SKILL.md"
   ],
   "claude_online_validation": {

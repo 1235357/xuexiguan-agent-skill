@@ -72,3 +72,10 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 ## 2.0.0：Skill／插件发布与完整安装
 
 原有内容完整保留。本次新增[安装和平台兼容说明](docs/INSTALLATION.md)、[正式发布附件](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0)、标准Skill ZIP、Agent Plugins／Claude插件清单、社区npx与离线字节校验安装器。发布层版本与旧正文里的历史版本号分别记录。
+
+
+## 2026-10-11：全书实际验收已执行
+
+本轮全37单元、1055原段已完成带读与独立复核，350扫描页和83原图已实际查看，93个不同新情境完成先作答后反馈的独立评分；[严格验收](docs/acceptance-final.json)实际通过。早期“未执行／未成功”的说明保留历史身份；本轮[官网浏览器观察](docs/author-site-visual-study.md)和[完整验收过程](docs/acceptance/2026-10-10/FINAL.md)给出当前范围。
+
+`python scripts/study.py chapter 01`按“完整原段 → 明确标签 → 新增带读”读取。37章/前置单元的完整解释、旧批注、真实答案与初次复核缺陷均可追溯，有限验收不承诺所有可能作者意图。正式发布提供完整Skill、完整插件和37份Cloud包；平台入口与实际容量见[安装说明](docs/INSTALLATION.md)。
