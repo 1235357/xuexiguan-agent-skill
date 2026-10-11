@@ -523,16 +523,107 @@
   ],
   "held_out_validation": [
     {
-      "question_id": "09-q1",
-      "status": "pending",
-      "answer_before_feedback": null,
-      "result": "pending"
+      "id": "09-q1",
+      "unit_id": "09",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "物品相同不强迫分类相同。管理员要预测两周内是否过期，采购员要预测再购是否值得；各自为应对目标抽取关键共性，忽略不同的差异，因此外延交叉并不构成谁错误的证据。该主张把物品群本身当作天然唯一分类的依据，漏掉了人的处理目的。但不能因此宣布两套都正确：还要分别明确在什么储存、时间、价格、需求等条件下用何规则始终如一地归类，明确各类与预测结果的关系；再拿各组实际对象的过期结果、再购收益或损失等材料，尤其预先归类的未见物品，检查所宣称概念关系能否囊括相应对象关系。目标、范围或条件不同，应在各自任务内评价；若要比较统一决策效果，还须先确定共同目标。保持外延明确且不为失败临时改类，发现反例便报告关系或分类需调整，不能只凭标签有无自然实物或两种分组交叉来判对错。",
+      "answer_response": {
+        "id": "09-q1",
+        "unit_id": "09",
+        "question_source": "shard-8/blind-questions.json",
+        "unseen_before_answer": true,
+        "answer": "物品相同不强迫分类相同。管理员要预测两周内是否过期，采购员要预测再购是否值得；各自为应对目标抽取关键共性，忽略不同的差异，因此外延交叉并不构成谁错误的证据。该主张把物品群本身当作天然唯一分类的依据，漏掉了人的处理目的。但不能因此宣布两套都正确：还要分别明确在什么储存、时间、价格、需求等条件下用何规则始终如一地归类，明确各类与预测结果的关系；再拿各组实际对象的过期结果、再购收益或损失等材料，尤其预先归类的未见物品，检查所宣称概念关系能否囊括相应对象关系。目标、范围或条件不同，应在各自任务内评价；若要比较统一决策效果，还须先确定共同目标。保持外延明确且不为失败临时改类，发现反例便报告关系或分类需调整，不能只凭标签有无自然实物或两种分组交叉来判对错。",
+        "source_citations": [
+          "09-s0005",
+          "09-s0009",
+          "09-s0010",
+          "09-s0011",
+          "09-s0012",
+          "10-s0003",
+          "10-s0004",
+          "10-s0007"
+        ]
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+      "answer_pointer": "/answers/0",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/09-q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json",
+      "source_citations": [
+        "09-s0005",
+        "09-s0009",
+        "09-s0010",
+        "09-s0011",
+        "09-s0012",
+        "09-s0013",
+        "10-s0003",
+        "10-s0004",
+        "10-s0007"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0082",
+        "figure-page-0094",
+        "figure-page-0097"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:08:38.564559+00:00",
+      "feedback": "准确把同一物品群与同一应对目标分开：过期预测与再购决策抽取不同关键共性，外延交叉本身不证明一套错误。答复还要求明确储存／时间／价格／需求条件和一致判别，并对预先归类的未见物品检过期或收益结果，没有从“人为分类”推成任意分类有效。用10章关系囊括补充现实效果验证是合理跨章应用；若要比较共同决策，先确定共同目标这一补充也保留任务范围。",
+      "complete_original_units_read": [
+        "09",
+        "10"
+      ],
+      "method": "先读真实冻结回答并核快照SHA／pointer，再完整读09及10原章和相关原图，最后读对应blind-key作具体判定；grader未作答这些题，不以自评分验收。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "09-q2",
-      "status": "pending",
-      "answer_before_feedback": null,
-      "result": "pending"
+      "id": "09-q2",
+      "unit_id": "09",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "更换标签提供者没有消除类天然化。学生仍把一种临时、有条件、简化的分析工具当作永恒本质，只把渐构权移交给导师，并以导师的权威替代检验。拒绝沟通训练会回避与标签不符的经验、限制成长，可能继续强化刻板印象；不能据此断言该学生一定适合或一定不适合岗位。应先说明岗位沟通任务和判定适合的具体目标、范围、条件，明确导师类别的稳定判别规则及其预测何种行为，收集在不同情境、训练前后和新任务中的真实表现，让标签到结果的关系接受反例检验。若条件、能力变化，须评估分类和预测是否仍成立，必要时修订，而非为了保住标签挑细节或改规则。一般信任导师不自动等于借真袒权；这里的问题是无条件把导师构造的判断天然化并停止自行验证。",
+      "answer_response": {
+        "id": "09-q2",
+        "unit_id": "09",
+        "question_source": "shard-8/blind-questions.json",
+        "unseen_before_answer": true,
+        "answer": "更换标签提供者没有消除类天然化。学生仍把一种临时、有条件、简化的分析工具当作永恒本质，只把渐构权移交给导师，并以导师的权威替代检验。拒绝沟通训练会回避与标签不符的经验、限制成长，可能继续强化刻板印象；不能据此断言该学生一定适合或一定不适合岗位。应先说明岗位沟通任务和判定适合的具体目标、范围、条件，明确导师类别的稳定判别规则及其预测何种行为，收集在不同情境、训练前后和新任务中的真实表现，让标签到结果的关系接受反例检验。若条件、能力变化，须评估分类和预测是否仍成立，必要时修订，而非为了保住标签挑细节或改规则。一般信任导师不自动等于借真袒权；这里的问题是无条件把导师构造的判断天然化并停止自行验证。",
+        "source_citations": [
+          "09-s0017",
+          "09-s0019",
+          "09-s0021",
+          "09-s0022",
+          "09-s0030",
+          "10-s0007"
+        ]
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+      "answer_pointer": "/answers/1",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/09-q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json",
+      "source_citations": [
+        "09-s0017",
+        "09-s0019",
+        "09-s0021",
+        "09-s0022",
+        "09-s0030",
+        "10-s0007"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:08:38.564559+00:00",
+      "feedback": "指出更换标签来源没有消除永久本质化，也没有恢复本人判断权：导师标签仍被当宿命工具，拒训练会回避不符材料并限制成长。答复要求先定沟通岗位任务、分类规则与预测，再比较不同情境和训练前后新表现，并允许条件变化后的修订，没有预先断言适合／不适合。对一般信任导师与借真袒权作了范围区分，符合原文针对无条件把权威构造等同自然真理的批评。",
+      "complete_original_units_read": [
+        "09",
+        "10"
+      ],
+      "method": "先读真实冻结回答并核快照SHA／pointer，再完整读09及10原章和相关原图，最后读对应blind-key作具体判定；grader未作答这些题，不以自评分验收。",
+      "semantic_truth_certified": false
     }
   ],
   "independent_review": {

@@ -1,0 +1,408 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "33",
+  "grader_identity": "/root/final_cases_5",
+  "grader_is_independent": true,
+  "cases": [
+    {
+      "id": "33-Q1",
+      "unit_id": "33",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲是因素材料：指出等待时间与队列长度存在关系，尚未交代两个概念的判别内涵、方向及怎样变化。乙是判别材料：给出队列长度的内涵，用来识别哪些请求被计入及具体数量，不负责给出长度到等待的映射。丙是带明确条件的关系材料：单台服务器、每请求2秒、先到先服务，且以规定的服务起算点与第n个位置为输入时，输出开始等待为2(n−1)秒，给出了集合间的映射，可以对新的n进行推测。只读甲不能预测新请求等待多久，还要能判别现场的队列和位置、明确输入输出及相关条件，并掌握相应映射规律；服务速率、是否已有任务正在服务及起算时刻等若未纳入定义，就不能把丙的规则无条件套到所有队列现场。知道因素有关不等于知道关系本身，知道名词定义也不等于知道映射。",
+      "answer_response": {
+        "id": "33-Q1",
+        "unit_id": "33",
+        "answer": "甲是因素材料：指出等待时间与队列长度存在关系，尚未交代两个概念的判别内涵、方向及怎样变化。乙是判别材料：给出队列长度的内涵，用来识别哪些请求被计入及具体数量，不负责给出长度到等待的映射。丙是带明确条件的关系材料：单台服务器、每请求2秒、先到先服务，且以规定的服务起算点与第n个位置为输入时，输出开始等待为2(n−1)秒，给出了集合间的映射，可以对新的n进行推测。只读甲不能预测新请求等待多久，还要能判别现场的队列和位置、明确输入输出及相关条件，并掌握相应映射规律；服务速率、是否已有任务正在服务及起算时刻等若未纳入定义，就不能把丙的规则无条件套到所有队列现场。知道因素有关不等于知道关系本身，知道名词定义也不等于知道映射。",
+        "source_citations": [
+          {
+            "segment_id": "33-s0004",
+            "pdf_pages": [
+              317
+            ]
+          },
+          {
+            "segment_id": "33-s0007",
+            "pdf_pages": [
+              318
+            ]
+          },
+          {
+            "segment_id": "33-s0008",
+            "pdf_pages": [
+              318
+            ]
+          },
+          {
+            "segment_id": "33-s0009",
+            "pdf_pages": [
+              318,
+              319
+            ]
+          },
+          {
+            "segment_id": "33-s0011",
+            "pdf_pages": [
+              319
+            ]
+          },
+          {
+            "segment_id": "33-s0012",
+            "pdf_pages": [
+              319,
+              320
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+      "answer_pointer": "/answers/12",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/33-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "33-s0002",
+        "33-s0004",
+        "33-s0005",
+        "33-s0007",
+        "33-s0008",
+        "33-s0009",
+        "33-s0011",
+        "33-s0012"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_5",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:50.846401+00:00",
+      "feedback": "将甲的“有关”判为因素材料而不冒称已定方向或计量规则，将乙概念内涵判为判别材料，丙按固定服务条件给出n到开始时长的集合映射，三者功能准确。回答进一步指出现场的队列/位置判别、输入输出角色及映射仍需补足，符合因素指明概念与判别解释概念的区别。2(n−1)只在题设服务起算约定和条件内使用；对已有服务中任务、速率或起算点变化要求重核，避免把只说“相关”当新请求等待的完整预测。",
+      "method": "先实际打开冻结记录所指B/D原回答快照并校验SHA-256和JSON pointer，读取4题原回答；之后实际全文读取33全部62原段、完整旧注、全部19扫描和表33-1原裁图及必要前章定义；最後才打开33 blind-key，按作者正文与题设逐题独立判断。没有修改冻结回答，不自评；有限案例评分不认证全部作者本意。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "33-Q2",
+      "unit_id": "33",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "第一位只展示了0至4小时内的常量映射一段，1小时和2小时都收费8元，不能声称展示全部规则，遗漏了超过4小时的加价段及边界。需要分段例组分别展示两段，并说明具体输入怎样按规则得到费用；本次新例：4小时收费8元，5小时是8+3×(5−4)=11元，6小时是8+3×(6−4)=14元。如允许连续小时，再用4.1小时收费8.3元验证刚越过阈值只收超出部分，0小时按题设仍属0至4小时段为8元，实际收费若另有规定则另论。第二位把随小时增加的某种趋势误当成总费正比：前段时间增加费用不变；后段增加1小时增加3元，但总费为8+3(t−4)，并不使总费/总时长恒定。1与2小时总费相同、4与5小时总费8与11，均可否定全域正比。超过4小时的新增费用与超出小时数成正比，不能将这项局部比例偷换成总费对全部小时正比。原书出租车表也需分清附加段费用与总费用，不能擅自把原表改成另一收费式。",
+      "answer_response": {
+        "id": "33-Q2",
+        "unit_id": "33",
+        "answer": "第一位只展示了0至4小时内的常量映射一段，1小时和2小时都收费8元，不能声称展示全部规则，遗漏了超过4小时的加价段及边界。需要分段例组分别展示两段，并说明具体输入怎样按规则得到费用；本次新例：4小时收费8元，5小时是8+3×(5−4)=11元，6小时是8+3×(6−4)=14元。如允许连续小时，再用4.1小时收费8.3元验证刚越过阈值只收超出部分，0小时按题设仍属0至4小时段为8元，实际收费若另有规定则另论。第二位把随小时增加的某种趋势误当成总费正比：前段时间增加费用不变；后段增加1小时增加3元，但总费为8+3(t−4)，并不使总费/总时长恒定。1与2小时总费相同、4与5小时总费8与11，均可否定全域正比。超过4小时的新增费用与超出小时数成正比，不能将这项局部比例偷换成总费对全部小时正比。原书出租车表也需分清附加段费用与总费用，不能擅自把原表改成另一收费式。",
+        "source_citations": [
+          {
+            "segment_id": "33-s0023",
+            "pdf_pages": [
+              323
+            ]
+          },
+          {
+            "segment_id": "33-s0027",
+            "pdf_pages": [
+              324,
+              325
+            ]
+          },
+          {
+            "segment_id": "33-s0032",
+            "pdf_pages": [
+              326
+            ]
+          },
+          {
+            "segment_id": "33-s0034",
+            "pdf_pages": [
+              326
+            ]
+          },
+          {
+            "segment_id": "33-s0035",
+            "pdf_pages": [
+              326,
+              327
+            ]
+          },
+          {
+            "segment_id": "33-s0036",
+            "pdf_pages": [
+              327
+            ]
+          },
+          {
+            "segment_id": "33-s0051",
+            "pdf_pages": [
+              332
+            ]
+          },
+          {
+            "segment_id": "33-s0052",
+            "pdf_pages": [
+              332
+            ]
+          },
+          {
+            "figure_id": "figure-page-0327",
+            "pdf_pages": [
+              327
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+      "answer_pointer": "/answers/13",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/33-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "33-s0023",
+        "33-s0027",
+        "33-s0032",
+        "33-s0034",
+        "33-s0035",
+        "33-s0036",
+        "33-s0051",
+        "33-s0052"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0327"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_5",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:50.847137+00:00",
+      "feedback": "两个原例1小时/2小时都落在0至4小时常量段，回答明确不能覆盖超时关系。补4小时8元、5小时11元、6小时14元准确展示边界与另一段，4.1小时8.3元明确以连续计费为约定；0小时8元依据本题而非移植现实收费。总费用在前段不变、后段为8+3(t−4)，总费/总时长不恒定，正确区分超出部分新增费用与总费，未由递增推出正比。已实际查看表33-1，回答没有把本题规则回写成作者出租车表的总式。",
+      "method": "先实际打开冻结记录所指B/D原回答快照并校验SHA-256和JSON pointer，读取4题原回答；之后实际全文读取33全部62原段、完整旧注、全部19扫描和表33-1原裁图及必要前章定义；最後才打开33 blind-key，按作者正文与题设逐题独立判断。没有修改冻结回答，不自评；有限案例评分不认证全部作者本意。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "33-Q3",
+      "unit_id": "33",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲能把新现场归类为公式所涉及变量，再回忆公式准确计算，符合依托语言符号保存映射关系：已有相应概念判别与下上连接，保存的是这些概念之间的关系表述，运用较慢。乙只会默写公式而不清楚现场数字指哪些变量，是只记描述，保存了符号但缺相应判别/连接，不能据此算会。丙在大量变化场景中能迅速反应而说不出公式，符合不依托语言符号的直接渐构表现；无法表达不等于无模型，但训练数量与快反应本身仍须用真实未见任务检查正确性。书中将两种方式的速度、精度、成本、保存与因素容量列为取舍：毫秒判断倾向提供大量不同实例和即时反馈，训练直接映射并实际检查时限内的正确性；仅靠临时回忆公式可能不够。精确审计倾向用明确的因素定义、可追溯的公式表述与分步骤计算，检查变量归类和精度，不能只凭熟练直觉。乙首先需补概念判别，丙若要审计也需补能显性表达的关系与计算材料；已有直接模型与显性模型可以根据任务并用。选择取决于实际速度、精度、建模成本及知识是否高度依赖符号推理，不是凡直接渐构必精确、凡符号保存必不懂。",
+      "answer_response": {
+        "id": "33-Q3",
+        "unit_id": "33",
+        "answer": "甲能把新现场归类为公式所涉及变量，再回忆公式准确计算，符合依托语言符号保存映射关系：已有相应概念判别与下上连接，保存的是这些概念之间的关系表述，运用较慢。乙只会默写公式而不清楚现场数字指哪些变量，是只记描述，保存了符号但缺相应判别/连接，不能据此算会。丙在大量变化场景中能迅速反应而说不出公式，符合不依托语言符号的直接渐构表现；无法表达不等于无模型，但训练数量与快反应本身仍须用真实未见任务检查正确性。书中将两种方式的速度、精度、成本、保存与因素容量列为取舍：毫秒判断倾向提供大量不同实例和即时反馈，训练直接映射并实际检查时限内的正确性；仅靠临时回忆公式可能不够。精确审计倾向用明确的因素定义、可追溯的公式表述与分步骤计算，检查变量归类和精度，不能只凭熟练直觉。乙首先需补概念判别，丙若要审计也需补能显性表达的关系与计算材料；已有直接模型与显性模型可以根据任务并用。选择取决于实际速度、精度、建模成本及知识是否高度依赖符号推理，不是凡直接渐构必精确、凡符号保存必不懂。",
+        "source_citations": [
+          {
+            "segment_id": "33-s0040",
+            "pdf_pages": [
+              328,
+              329
+            ]
+          },
+          {
+            "segment_id": "33-s0041",
+            "pdf_pages": [
+              329
+            ]
+          },
+          {
+            "segment_id": "33-s0042",
+            "pdf_pages": [
+              329,
+              330
+            ]
+          },
+          {
+            "segment_id": "33-s0043",
+            "pdf_pages": [
+              330
+            ]
+          },
+          {
+            "segment_id": "33-s0044",
+            "pdf_pages": [
+              330
+            ]
+          },
+          {
+            "segment_id": "33-s0046",
+            "pdf_pages": [
+              330,
+              331
+            ]
+          },
+          {
+            "segment_id": "33-s0048",
+            "pdf_pages": [
+              331
+            ]
+          },
+          {
+            "segment_id": "33-s0049",
+            "pdf_pages": [
+              331
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+      "answer_pointer": "/answers/14",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/33-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "33-s0040",
+        "33-s0041",
+        "33-s0042",
+        "33-s0043",
+        "33-s0044",
+        "33-s0045",
+        "33-s0046",
+        "33-s0048",
+        "33-s0049",
+        "19-s0003"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0177"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_5",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:50.847623+00:00",
+      "feedback": "甲先能判现场变量再回忆公式慢算，满足作者符号依托的概念前提；乙不知变量所指仍是只记描述；丙快速且难言说被判为直接渐构表现，同时要求未见正确性核验，未由训练多或说不出公式自动证明掌握。毫秒任务使用多样实例训练快速直接映射，精确审计保留显性规则、变量辨认、逐步计算和精度检查，分别对照作者听力、烘焙、考试/对话取舍。即时反馈、可追溯审计和并用建议是本次应用；回答仍明确以速度、精度、成本及高度符号依赖选择，不将“符号”说成不懂或所有直接反应说成必准。",
+      "method": "先实际打开冻结记录所指B/D原回答快照并校验SHA-256和JSON pointer，读取4题原回答；之后实际全文读取33全部62原段、完整旧注、全部19扫描和表33-1原裁图及必要前章定义；最後才打开33 blind-key，按作者正文与题设逐题独立判断。没有修改冻结回答，不自评；有限案例评分不认证全部作者本意。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "33-Q4",
+      "unit_id": "33",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲把双环标记和边长恰为20厘米作为共同的判别条件，对新箱子判断是否属于该类，双环在此是特征；单独有双环还不充分，必须同时满足边长条件。乙已确认属于此类，再推出必有双环，双环在此是性质，即从类别到必然结论的联结。属性成分相同，角色由用途决定，不能把乙的推测方向倒过来当作单特征足够的定义。所有这种货箱都对应8元基本处理费，是输入空间中各该类箱子共同对应8元这一输出的常量映射，描述一类普遍情况，属于本书意义的知识描述；编号K17今天付了8元只陈述某次具体对象与费用的对应，是信息。前者不因输出只有8元便变成单一信息，后者也不因金额恰好与规律相同就自动证明该类别的普遍规律或K17必属于该类。",
+      "answer_response": {
+        "id": "33-Q4",
+        "unit_id": "33",
+        "answer": "甲把双环标记和边长恰为20厘米作为共同的判别条件，对新箱子判断是否属于该类，双环在此是特征；单独有双环还不充分，必须同时满足边长条件。乙已确认属于此类，再推出必有双环，双环在此是性质，即从类别到必然结论的联结。属性成分相同，角色由用途决定，不能把乙的推测方向倒过来当作单特征足够的定义。所有这种货箱都对应8元基本处理费，是输入空间中各该类箱子共同对应8元这一输出的常量映射，描述一类普遍情况，属于本书意义的知识描述；编号K17今天付了8元只陈述某次具体对象与费用的对应，是信息。前者不因输出只有8元便变成单一信息，后者也不因金额恰好与规律相同就自动证明该类别的普遍规律或K17必属于该类。",
+        "source_citations": [
+          {
+            "segment_id": "33-s0023",
+            "pdf_pages": [
+              323
+            ]
+          },
+          {
+            "segment_id": "33-s0024",
+            "pdf_pages": [
+              323,
+              324
+            ]
+          },
+          {
+            "segment_id": "33-s0053",
+            "pdf_pages": [
+              332
+            ]
+          },
+          {
+            "segment_id": "33-s0055",
+            "pdf_pages": [
+              332,
+              333
+            ]
+          },
+          {
+            "segment_id": "33-s0059",
+            "pdf_pages": [
+              333,
+              334
+            ]
+          },
+          {
+            "segment_id": "33-s0060",
+            "pdf_pages": [
+              334
+            ]
+          },
+          {
+            "segment_id": "33-s0014",
+            "pdf_pages": [
+              320
+            ]
+          },
+          {
+            "segment_id": "33-s0015",
+            "pdf_pages": [
+              320,
+              321
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+      "answer_pointer": "/answers/15",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/33-Q4.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "33-s0014",
+        "33-s0015",
+        "33-s0023",
+        "33-s0024",
+        "33-s0053",
+        "33-s0055",
+        "33-s0059",
+        "33-s0060",
+        "32-s0008"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_5",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:50.847861+00:00",
+      "feedback": "甲联合双环和20厘米条件判别未见箱子，其中双环作特征；乙从已经确定类别推出双环，则同属性作性质，按用途而非成分划分准确。特别指出双环单独不充分，防止倒推把性质当完整定义。所有该类箱子对应8元仍是一类输入空间的常量映射知识，K17某天付8元只是一次信息；输出金额相同没有抹去输入普遍性，也不能用一次8元付款证明类别或整条规律。",
+      "method": "先实际打开冻结记录所指B/D原回答快照并校验SHA-256和JSON pointer，读取4题原回答；之后实际全文读取33全部62原段、完整旧注、全部19扫描和表33-1原裁图及必要前章定义；最後才打开33 blind-key，按作者正文与题设逐题独立判断。没有修改冻结回答，不自评；有限案例评分不认证全部作者本意。",
+      "semantic_truth_certified": false
+    }
+  ],
+  "source_reading_coverage": {
+    "all_unit_segments_read": 62,
+    "original_figures_in_unit": 1,
+    "original_figures_actually_viewed": [
+      "figure-page-0327"
+    ],
+    "pdf_scan_pages_actually_viewed": [
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335
+    ],
+    "prior_and_next_segments_actually_read": [
+      "17-s0033",
+      "17-s0035",
+      "17-s0037",
+      "19-s0003",
+      "03-s0014",
+      "03-s0016",
+      "03-s0018",
+      "07-s0030",
+      "32-s0008",
+      "32-s0031",
+      "29-s0014",
+      "34-s0002",
+      "34-s0003"
+    ]
+  },
+  "semantic_truth_certified": false
+}

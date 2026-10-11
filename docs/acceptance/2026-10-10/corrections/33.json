@@ -1,0 +1,26 @@
+{
+  "schema": "independent-interpretation-corrections/1",
+  "unit_id": "33",
+  "corrector_identity": "/root",
+  "reason": "Independent reviewer found a wrong count only in a derived scan observation. Root read full PDF326 transcription and actually viewed the full original scan: five top-level types are listed, with trigonometric functions as the parenthetic example of periodicity. The source list is not exhaustive.",
+  "source_citations": [
+    "PDF326",
+    "33-s0031"
+  ],
+  "previous_scan_checks": {
+    "326": {
+      "observation": "书页320首续数学线性无褒贬及弹簧；非线性六类、正比固定速度、反比恒温定质量理想气体全部可辨。蓝线复合阈值描述，红线打车引表句在页底。"
+    }
+  },
+  "scan_checks": {
+    "326": {
+      "observation": "书页320首续数学线性无褒贬及弹簧；非线性列举指数、对数、周期（括号举三角函数）、平方、反比共五种顶层类型，末尾“等”保留其非穷尽性质、正比固定速度、反比恒温定质量理想气体全部可辨。蓝线复合阈值描述，红线打车引表句在页底。"
+    }
+  },
+  "segments": {},
+  "source_reconstruction": {},
+  "original_bytes_unchanged": true,
+  "initial_review_path": "docs/acceptance/2026-10-10/review-history/33-first-changes-required.json",
+  "initial_review_sha256": "8ae131910d19b16206d7f7da5b8231c3b62bd03e951b65ef4c9a755d8161d897",
+  "semantic_truth_certified": false
+}

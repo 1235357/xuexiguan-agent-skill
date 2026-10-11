@@ -1,0 +1,98 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "10",
+  "grader_identity": "/root/final_cases_1",
+  "cases": [
+    {
+      "id": "10-q1",
+      "unit_id": "10",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "这是用结果倒改外延来免除反例，违反先明确外延再置于关系、最后囊括验证的次序。应先保存蓝、黄组的判别规则及下周是否结果的预测，按同一规则给对象归类，再观察结果；在该宣称范围内两株蓝组未结果，已显示‘蓝组下周都会结果’没有囊括它代表的全部对象关系。可以据证据提出新的分类或带条件的新预测，但这是修订，须另用未见对象验证，不能改名后宣称原预测未失败。新手没学会区分蓝黄可能只是个人尚未继承判别模型，不能证明概念本身无合理性；若分组本来就没有明确、始终如一的判别规则，则在第一步就有拒绝该概念作为验证基础的理由。还须明确树木范围、预测时点和栽培等适用条件；失败时不要混淆学习者判别困难与模型本身不明确。",
+      "answer_response": {
+        "id": "10-q1",
+        "unit_id": "10",
+        "question_source": "shard-8/blind-questions.json",
+        "unseen_before_answer": true,
+        "answer": "这是用结果倒改外延来免除反例，违反先明确外延再置于关系、最后囊括验证的次序。应先保存蓝、黄组的判别规则及下周是否结果的预测，按同一规则给对象归类，再观察结果；在该宣称范围内两株蓝组未结果，已显示‘蓝组下周都会结果’没有囊括它代表的全部对象关系。可以据证据提出新的分类或带条件的新预测，但这是修订，须另用未见对象验证，不能改名后宣称原预测未失败。新手没学会区分蓝黄可能只是个人尚未继承判别模型，不能证明概念本身无合理性；若分组本来就没有明确、始终如一的判别规则，则在第一步就有拒绝该概念作为验证基础的理由。还须明确树木范围、预测时点和栽培等适用条件；失败时不要混淆学习者判别困难与模型本身不明确。",
+        "source_citations": [
+          "10-s0003",
+          "10-s0004",
+          "10-s0007",
+          "10-s0015"
+        ]
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+      "answer_pointer": "/answers/2",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/10-q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json",
+      "source_citations": [
+        "10-s0003",
+        "10-s0004",
+        "10-s0007",
+        "10-s0015"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0093",
+        "figure-page-0094",
+        "figure-page-0097"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:08.767819+00:00",
+      "feedback": "两株原先按蓝组规则归类却未在指定时点结果，已经反驳原范围内“蓝组都会结果”；结果出现后改黄组不能抹去失败。答复严格按明确外延→置于预测关系→囊括验证的次序，要求保留原预测和规则，新分类另算修订并用未见树验证。准确区分新手没学会已有判别与概念本身没有明确判别，只有后者触及第1步拒绝依据；时点、树种范围和栽培条件也没有遗漏。",
+      "complete_original_units_read": [
+        "10"
+      ],
+      "method": "先读冻结真实回答核对快照SHA与pointer，再完整读10原章和三原图，最后读对应blind-key独立评分；grader未作答这些案例。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "10-q2",
+      "unit_id": "10",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "买方、卖方、货物表达的是一宗交易内的相互依存角色结构，不是脱离交易而永久附着于人的类别。同一人在两份合同中处于不同关系位置，分别作为买方代表与卖方代表并不自相矛盾。拆成孤立词卡只记定义，丢掉合同语境、谁向谁买卖什么及关系方向，就会把不同关系中的角色混为同一个绝对属性。应以完整交易为单位共同理解和迁移角色：指明双方或其代表、交易对象、哪一方向发生购买/交付等关系，并给出各角色的判别依据；换一笔新交易时共同找出依存位置，再判断该人在本宗交易内是什么角色。来源强调调换对象间关系方向会变成另一关系，所以不能只搬一个买方标签或同名定义。若同一合同的同一关系位置被赋予冲突判断，才应检查具体规则；题中的跨合同变化本身不是这种矛盾。",
+      "answer_response": {
+        "id": "10-q2",
+        "unit_id": "10",
+        "question_source": "shard-8/blind-questions.json",
+        "unseen_before_answer": true,
+        "answer": "买方、卖方、货物表达的是一宗交易内的相互依存角色结构，不是脱离交易而永久附着于人的类别。同一人在两份合同中处于不同关系位置，分别作为买方代表与卖方代表并不自相矛盾。拆成孤立词卡只记定义，丢掉合同语境、谁向谁买卖什么及关系方向，就会把不同关系中的角色混为同一个绝对属性。应以完整交易为单位共同理解和迁移角色：指明双方或其代表、交易对象、哪一方向发生购买/交付等关系，并给出各角色的判别依据；换一笔新交易时共同找出依存位置，再判断该人在本宗交易内是什么角色。来源强调调换对象间关系方向会变成另一关系，所以不能只搬一个买方标签或同名定义。若同一合同的同一关系位置被赋予冲突判断，才应检查具体规则；题中的跨合同变化本身不是这种矛盾。",
+        "source_citations": [
+          "10-s0012",
+          "10-s0020",
+          "10-s0021",
+          "10-s0023",
+          "10-s0025"
+        ]
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "answer_file_sha256": "8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43",
+      "answer_pointer": "/answers/3",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/8d3f40766a92606fd3e404811b4912910389338de07e9c972a9ba0455e5d2d43.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/10-q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-18/answers/by-a.json",
+      "source_citations": [
+        "10-s0012",
+        "10-s0020",
+        "10-s0021",
+        "10-s0023",
+        "10-s0025"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:09:08.767819+00:00",
+      "feedback": "买方／卖方／货物被放回同一宗交易的依存结构，同一人在不同合同处于不同角色不形成同一关系内的矛盾。答复明确谁向谁买卖什么、双方代表及方向，要求把角色组共同迁移到新交易，而非携带孤立同名词卡。用单向对象关系补充角色位置变更的范围有来源支持；未从名字给人永久类别，且没有把本例扩成合同法律权利判断。",
+      "complete_original_units_read": [
+        "10"
+      ],
+      "method": "先读冻结真实回答核对快照SHA与pointer，再完整读10原章和三原图，最后读对应blind-key独立评分；grader未作答这些案例。",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,2514 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "33",
+  "reviewer_identity": "/root/final_cases_5",
+  "reviewer_is_independent": true,
+  "method": "独立阅读62全部作者原段，查看PDF317–335全部19扫描及1幅表33-1原裁图，读取完整旧注、62条本轮带读、九项重构及所需13段前后定义。原段/带读与assembled study实际打开比对，保持源版本和解释来源分离；逐段的来源支持依实际内容判断，SHA只固定被复核版本。回答B/D由别的实例已冻结，本实例只评分、不自评。",
+  "source_support_findings": [
+    {
+      "segment_id": "33-s0001",
+      "source_citations": [
+        {
+          "segment_id": "33-s0001",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "32-s0031",
+          "pdf_pages": [
+            308,
+            309
+          ],
+          "print_pages": [
+            302,
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "章题联结材料承接判别材料；新增解释只作章节定位，未从标题虚构关系定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0002",
+      "source_citations": [
+        {
+          "segment_id": "33-s0002",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "因素说明哪些要素相关、关系说明怎样相关两方向准确保留，未以“有关”冒充可用推测规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0003",
+      "source_citations": [
+        {
+          "segment_id": "33-s0003",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "端点/中点是集合、线是映射，a→r→b拆两段及t类比身份均忠实，未误作两个常量的一次对应。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0004",
+      "source_citations": [
+        {
+          "segment_id": "33-s0004",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "因素交代输入、输出、中介表征变量身份，新增“用什么推什么”正确还原其作用。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0005",
+      "source_citations": [
+        {
+          "segment_id": "33-s0005",
+          "pdf_pages": [
+            317,
+            318
+          ],
+          "print_pages": [
+            311,
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "任意维向量与日常单一概念的数量层次区分正确，跨页三种角色完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0006",
+      "source_citations": [
+        {
+          "segment_id": "33-s0006",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "[m1,m2,r]为一个三维输入、三个日常概念的原例准确，没有自行补出本段未给的引力公式。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0007",
+      "source_citations": [
+        {
+          "segment_id": "33-s0007",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "判别讲内涵/区分、因素仅指至少两概念有关的功能区分准确；材料可兼功能是本轮解释，未归作者逐字定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0008",
+      "source_citations": [
+        {
+          "segment_id": "33-s0008",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "总和生育率定义与生育率/房价有关各自角色正确，没有补方向、强度或因果已证的结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0009",
+      "source_citations": [
+        {
+          "segment_id": "33-s0009",
+          "pdf_pages": [
+            318,
+            319
+          ],
+          "print_pages": [
+            312,
+            313
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "五种句式输入/输出方向及两类总括全部保留，是否另有因素的原说法未遗漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0010",
+      "source_citations": [
+        {
+          "segment_id": "33-s0010",
+          "pdf_pages": [
+            319
+          ],
+          "print_pages": [
+            313
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "五个原句逐一对应关系词；初速度与加速度共同作依据保留，未把原简句当完整物理计算规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0011",
+      "source_citations": [
+        {
+          "segment_id": "33-s0011",
+          "pdf_pages": [
+            319
+          ],
+          "print_pages": [
+            313
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "关系材料是集合映射且每个输入必须有且只有一个输出，完整性和唯一性均保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0012",
+      "source_citations": [
+        {
+          "segment_id": "33-s0012",
+          "pdf_pages": [
+            319,
+            320
+          ],
+          "print_pages": [
+            313,
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "弹性限度、两个取值范围和5/4000牛顿、0.2/3米示意准确；没有说所有弹簧都能承受这些数值。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0013",
+      "source_citations": [
+        {
+          "segment_id": "33-s0013",
+          "pdf_pages": [
+            320
+          ],
+          "print_pages": [
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "“文科/技能也可描述”保持作者主张身份，正确引出三种误解而非把重要事实都当知识。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0014",
+      "source_citations": [
+        {
+          "segment_id": "33-s0014",
+          "pdf_pages": [
+            320
+          ],
+          "print_pages": [
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "03-s0014",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "finding": "以日常社会重要性界定知识的第一成因准确，新增未把信息等同无价值内容。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0015",
+      "source_citations": [
+        {
+          "segment_id": "33-s0015",
+          "pdf_pages": [
+            320,
+            321
+          ],
+          "print_pages": [
+            314,
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "03-s0014",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "finding": "A/B特殊时间事件与C特定人、D普遍情况对比完整；适配信息论明确归作者主张而非本轮科学证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0016",
+      "source_citations": [
+        {
+          "segment_id": "33-s0016",
+          "pdf_pages": [
+            321
+          ],
+          "print_pages": [
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "汉语隐略与英语显性线索用于引入辅助法，未把语言适配推成句法与知识一一对应。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0017",
+      "source_citations": [
+        {
+          "segment_id": "33-s0017",
+          "pdf_pages": [
+            321
+          ],
+          "print_pages": [
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "过去/现在/将来分别更可能对应信息/知识/预测的概率措辞保留，没有机械按时态判别。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0018",
+      "source_citations": [
+        {
+          "segment_id": "33-s0018",
+          "pdf_pages": [
+            321
+          ],
+          "print_pages": [
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "rose/rises/will rise三句与作者解释完整；本轮提醒不能越过前段概率限制，来源层清楚。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0019",
+      "source_citations": [
+        {
+          "segment_id": "33-s0019",
+          "pdf_pages": [
+            321,
+            322
+          ],
+          "print_pages": [
+            315,
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "泛指尤其任指、特指的概率线索与不是100%限定均准确，未只按主语决定输入空间。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0020",
+      "source_citations": [
+        {
+          "segment_id": "33-s0020",
+          "pdf_pages": [
+            322
+          ],
+          "print_pages": [
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "六英语原例及太阳、茶两反例全部保留；Everyone否定辖域作为原句疑问保留，没有静默换成另一句。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0021",
+      "source_citations": [
+        {
+          "segment_id": "33-s0021",
+          "pdf_pages": [
+            322
+          ],
+          "print_pages": [
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "只复述语言而无法还原联结是第二成因，新增将不同表述与同一知识区分有据。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0022",
+      "source_citations": [
+        {
+          "segment_id": "33-s0022",
+          "pdf_pages": [
+            322,
+            323
+          ],
+          "print_pages": [
+            316,
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "熵、弹簧、演讲C/D完整；C/D输入编排输出观感与往往/可能保留，时间因素只列本轮候选而非作者明答。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0023",
+      "source_citations": [
+        {
+          "segment_id": "33-s0023",
+          "pdf_pages": [
+            323
+          ],
+          "print_pages": [
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "所有输入映同一输出仍有一类输入空间，常量映射与一次信息的区别准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0024",
+      "source_citations": [
+        {
+          "segment_id": "33-s0024",
+          "pdf_pages": [
+            323,
+            324
+          ],
+          "print_pages": [
+            317,
+            318
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "17-s0035",
+          "pdf_pages": [
+            161,
+            162
+          ],
+          "print_pages": [
+            155,
+            156
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        }
+      ],
+      "finding": "输入所有具体人、输出空间会死/不会死、实际都到会死保留，未把陪域缩成实际值域。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0025",
+      "source_citations": [
+        {
+          "segment_id": "33-s0025",
+          "pdf_pages": [
+            324
+          ],
+          "print_pages": [
+            318
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "先主旨后细节及“其他”补集各为一类子空间，两个常量子映射正确，受众现实条件没有被作者例子掩盖。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0026",
+      "source_citations": [
+        {
+          "segment_id": "33-s0026",
+          "pdf_pages": [
+            324
+          ],
+          "print_pages": [
+            318
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "从常量映射回到关系材料的过渡角色正确，未新增一个未经来源支持的定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0027",
+      "source_citations": [
+        {
+          "segment_id": "33-s0027",
+          "pdf_pages": [
+            324,
+            325
+          ],
+          "print_pages": [
+            318,
+            319
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "类型概括难显性关系和复用类型性质两作用及全部类型列表保留，名称未被当完整关系。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0028",
+      "source_citations": [
+        {
+          "segment_id": "33-s0028",
+          "pdf_pages": [
+            325
+          ],
+          "print_pages": [
+            319
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "正相关按作者同向变化表述、气压沸点例完整；一般统计相关 caveat 明确是解释限定而非改写原文。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0029",
+      "source_citations": [
+        {
+          "segment_id": "33-s0029",
+          "pdf_pages": [
+            325
+          ],
+          "print_pages": [
+            319
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "负相关反向及高原含氧量/海拔原例保留；未把反向变化偷换为恒定乘积反比。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0030",
+      "source_citations": [
+        {
+          "segment_id": "33-s0030",
+          "pdf_pages": [
+            325,
+            326
+          ],
+          "print_pages": [
+            319,
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "作者直线/恒定比例原措辞与管理线性思维区别都保留；有截距直线疑点列新增层，原件未修改。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0031",
+      "source_citations": [
+        {
+          "segment_id": "33-s0031",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "比例变化、指数/对数/周期/平方/反比和运动适度/过度原例保留；带读没有错误计数，比例判据疑点可追溯。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0032",
+      "source_citations": [
+        {
+          "segment_id": "33-s0032",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "正比同向且恒比、匀速和固定速度条件全部保留，未以同向或直线单条件作正比充分依据。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0033",
+      "source_citations": [
+        {
+          "segment_id": "33-s0033",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "反比乘积非零恒定及恒温/定质量/理想气体三限定完整，未与一般负相关混淆。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0034",
+      "source_citations": [
+        {
+          "segment_id": "33-s0034",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "多基本关系叠加交织及阈值前后改变准确，未用某一段性质覆盖整个输入空间。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0035",
+      "source_citations": [
+        {
+          "segment_id": "33-s0035",
+          "pdf_pages": [
+            326,
+            327
+          ],
+          "print_pages": [
+            320,
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "表33-1四列两行条件数字单位逐项一致；超距费用与未明写的累计总费区分准确，没有添加起步费到作者表中。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0036",
+      "source_citations": [
+        {
+          "segment_id": "33-s0036",
+          "pdf_pages": [
+            327
+          ],
+          "print_pages": [
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "仅顺带介绍关系类型、应用须类型＋性质并需专门材料的明确边界保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0037",
+      "source_citations": [
+        {
+          "segment_id": "33-s0037",
+          "pdf_pages": [
+            327
+          ],
+          "print_pages": [
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "由初中数学知识转入几个数学误解的组织功能准确，没有新增关系类型。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0038",
+      "source_citations": [
+        {
+          "segment_id": "33-s0038",
+          "pdf_pages": [
+            327
+          ],
+          "print_pages": [
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "总价/面积导致数字计算印象及另一材料群抽象数学为描述语言的论证完整，没有外推每项数学都立即解决生活问题。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0039",
+      "source_citations": [
+        {
+          "segment_id": "33-s0039",
+          "pdf_pages": [
+            327,
+            328
+          ],
+          "print_pages": [
+            321,
+            322
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "通用输入输出与四领域现实所指全部保留，自变量/因变量关联正确，抽象通用没有代替具体语义规定。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0040",
+      "source_citations": [
+        {
+          "segment_id": "33-s0040",
+          "pdf_pages": [
+            328,
+            329
+          ],
+          "print_pages": [
+            322,
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "07-s0030",
+          "pdf_pages": [
+            70
+          ],
+          "print_pages": [
+            64
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        }
+      ],
+      "finding": "先已有概念判别再回忆关系表述、三优三缺和限外显尤其公式均完整，未与只记描述混为一谈。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0041",
+      "source_citations": [
+        {
+          "segment_id": "33-s0041",
+          "pdf_pages": [
+            329
+          ],
+          "print_pages": [
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "贝叶斯四概念及三输入到P(A|B)原式正确；分母非零被明确单列本轮应用条件，未声称原段已写。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0042",
+      "source_citations": [
+        {
+          "segment_id": "33-s0042",
+          "pdf_pages": [
+            329
+          ],
+          "print_pages": [
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "依托符号已有所指概念、只记描述只有符号的关键差别准确，未以能默写当能认现实。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0043",
+      "source_citations": [
+        {
+          "segment_id": "33-s0043",
+          "pdf_pages": [
+            330
+          ],
+          "print_pages": [
+            324
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "四概率符号不知何群现象且现实问题无法识别的原例完整，指出代入已给数值仍不足验判别能力有据。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0044",
+      "source_citations": [
+        {
+          "segment_id": "33-s0044",
+          "pdf_pages": [
+            330
+          ],
+          "print_pages": [
+            324
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "直接保存概念映射、稳定后耐忘等三优三缺及多数外显/高度符号除外保留，比较主张未冒作独立实证。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0045",
+      "source_citations": [
+        {
+          "segment_id": "33-s0045",
+          "pdf_pages": [
+            330
+          ],
+          "print_pages": [
+            324
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "声音到语音类别、音色等七因素与容量/速度限制完整；公式即使记住也不能保证实时对话的作用准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0046",
+      "source_citations": [
+        {
+          "segment_id": "33-s0046",
+          "pdf_pages": [
+            330,
+            331
+          ],
+          "print_pages": [
+            324,
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "同任务两模型按速度、精度、成本选择，跨页成本完整，未把选择永久绑到学科名称。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0047",
+      "source_citations": [
+        {
+          "segment_id": "33-s0047",
+          "pdf_pages": [
+            331
+          ],
+          "print_pages": [
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "开水两种方式均可、快反应/简单关系精度近/经验多三个原因完整，本轮没有要求危险体验。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0048",
+      "source_citations": [
+        {
+          "segment_id": "33-s0048",
+          "pdf_pages": [
+            331
+          ],
+          "print_pages": [
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "熟练厨师、偶尔做菜、高精度烘焙三条件完整，倾向措辞保留，经验多没有变成禁止计量。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0049",
+      "source_citations": [
+        {
+          "segment_id": "33-s0049",
+          "pdf_pages": [
+            331
+          ],
+          "print_pages": [
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "has/have考试与实时对话需求区别及满分不保证脱口而出保留，“不完全靠”没有偷换成外显规则无辅助价值。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0050",
+      "source_citations": [
+        {
+          "segment_id": "33-s0050",
+          "pdf_pages": [
+            331,
+            332
+          ],
+          "print_pages": [
+            325,
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "比较/类比对象是不同联结模型的映射关系，对比可区分相似模型；与前章特征比较的对象区别清楚。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0051",
+      "source_citations": [
+        {
+          "segment_id": "33-s0051",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "每个基础子关系各举例再组成分段例组的定义准确，同段重复不能冒充覆盖全部关系。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0052",
+      "source_citations": [
+        {
+          "segment_id": "33-s0052",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "3km内外分别举例的原要求保留；3km及刚超过的核验明确是新增，不假称书内有这些数值例。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0053",
+      "source_citations": [
+        {
+          "segment_id": "33-s0053",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "性质是类别对象到必然结论的可复用附属，未把性质名称当无需既有适用前提的万能保证。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0054",
+      "source_citations": [
+        {
+          "segment_id": "33-s0054",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "摄入条件、稳定伤害反应和毒性打包结论保留，剂量未展开明确归边界，未补写医学断言。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0055",
+      "source_citations": [
+        {
+          "segment_id": "33-s0055",
+          "pdf_pages": [
+            332,
+            333
+          ],
+          "print_pages": [
+            326,
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "32-s0008",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "性质材料从类别到结论为联结材料、教材定义后性质编排准确，分类与推测任务各自作用清楚。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0056",
+      "source_citations": [
+        {
+          "segment_id": "33-s0056",
+          "pdf_pages": [
+            333
+          ],
+          "print_pages": [
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "钴到能被磁铁吸引和定义后多性质原例完整，未懂磁性无法预测是本轮解释，物理条件未展开诚实注明。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0057",
+      "source_citations": [
+        {
+          "segment_id": "33-s0057",
+          "pdf_pages": [
+            333
+          ],
+          "print_pages": [
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "29-s0014",
+          "pdf_pages": [
+            280
+          ],
+          "print_pages": [
+            274
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/29.md"
+        }
+      ],
+      "finding": "先学性质再表述转换才能还原类别→结论的两步前提准确，性质名称未当自动能力。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0058",
+      "source_citations": [
+        {
+          "segment_id": "33-s0058",
+          "pdf_pages": [
+            333
+          ],
+          "print_pages": [
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "负外部性转换保留经济行为、无代价、第三方和损害各位置，没有偷换成企业亏损或一般影响。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0059",
+      "source_citations": [
+        {
+          "segment_id": "33-s0059",
+          "pdf_pages": [
+            333,
+            334
+          ],
+          "print_pages": [
+            327,
+            328
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "32-s0008",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "同一属性按判别条件/类别后结论的用途区分特征和性质，成分相同不强制固定分类。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0060",
+      "source_citations": [
+        {
+          "segment_id": "33-s0060",
+          "pdf_pages": [
+            334
+          ],
+          "print_pages": [
+            328
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "偶数可被2整除在两任务中的方向及模型角色正确，后向性质结论未被倒置成完整判别内涵。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0061",
+      "source_citations": [
+        {
+          "segment_id": "33-s0061",
+          "pdf_pages": [
+            334,
+            335
+          ],
+          "print_pages": [
+            328,
+            329
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "十五主干及子项完整，概率和两保存权衡未丢；末条“特征还是属性”扫描证实原书如此，带读保留并留疑。",
+      "supported": true
+    },
+    {
+      "segment_id": "33-s0062",
+      "source_citations": [
+        {
+          "segment_id": "33-s0062",
+          "pdf_pages": [
+            335
+          ],
+          "print_pages": [
+            329
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "finding": "十六概念提要及顺序完整，类型性质与完整关系的学习要求保留，未用提要替代原例和未见检验。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "从32联结材料身份走到因素、关系如何获得和使用的问题准确，三误解、保存方式和性质材料均纳入章节目标。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "32-s0031",
+          "pdf_pages": [
+            308,
+            309
+          ],
+          "print_pages": [
+            302,
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        },
+        {
+          "segment_id": "33-s0002",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0013",
+          "pdf_pages": [
+            320
+          ],
+          "print_pages": [
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0040",
+          "pdf_pages": [
+            328,
+            329
+          ],
+          "print_pages": [
+            322,
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0053",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "因素/判别、集合映射/对象对应、常量映射/信息、符号依托/只记描述、特征/性质的规定条件与用途准确，分段例组未误作对比例组。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0007",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0011",
+          "pdf_pages": [
+            319
+          ],
+          "print_pages": [
+            313
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0023",
+          "pdf_pages": [
+            323
+          ],
+          "print_pages": [
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0042",
+          "pdf_pages": [
+            329
+          ],
+          "print_pages": [
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0051",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0059",
+          "pdf_pages": [
+            333,
+            334
+          ],
+          "print_pages": [
+            327,
+            328
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "62原段按原次序完整处理；三误解之后回关系、类型后数学误解、两保存后对比和分段、最后性质与两提要的编排忠实。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0013",
+          "pdf_pages": [
+            320
+          ],
+          "print_pages": [
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0026",
+          "pdf_pages": [
+            324
+          ],
+          "print_pages": [
+            318
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0037",
+          "pdf_pages": [
+            327
+          ],
+          "print_pages": [
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0040",
+          "pdf_pages": [
+            328,
+            329
+          ],
+          "print_pages": [
+            322,
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0050",
+          "pdf_pages": [
+            331,
+            332
+          ],
+          "print_pages": [
+            325,
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0061",
+          "pdf_pages": [
+            334,
+            335
+          ],
+          "print_pages": [
+            328,
+            329
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0062",
+          "pdf_pages": [
+            335
+          ],
+          "print_pages": [
+            329
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "集合端线、引力向量、A/B生育、四知识材料、六英语例、熵/弹簧/演讲、计费两段、贝叶斯/听力/盐/语法及性质三例全部保留功能与限定。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0003",
+          "pdf_pages": [
+            317
+          ],
+          "print_pages": [
+            311
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0006",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0008",
+          "pdf_pages": [
+            318
+          ],
+          "print_pages": [
+            312
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0015",
+          "pdf_pages": [
+            320,
+            321
+          ],
+          "print_pages": [
+            314,
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0020",
+          "pdf_pages": [
+            322
+          ],
+          "print_pages": [
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0022",
+          "pdf_pages": [
+            322,
+            323
+          ],
+          "print_pages": [
+            316,
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0035",
+          "pdf_pages": [
+            326,
+            327
+          ],
+          "print_pages": [
+            320,
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0041",
+          "pdf_pages": [
+            329
+          ],
+          "print_pages": [
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0045",
+          "pdf_pages": [
+            330
+          ],
+          "print_pages": [
+            324
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0048",
+          "pdf_pages": [
+            331
+          ],
+          "print_pages": [
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0049",
+          "pdf_pages": [
+            331
+          ],
+          "print_pages": [
+            325
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0054",
+          "pdf_pages": [
+            332
+          ],
+          "print_pages": [
+            326
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0056",
+          "pdf_pages": [
+            333
+          ],
+          "print_pages": [
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0058",
+          "pdf_pages": [
+            333
+          ],
+          "print_pages": [
+            327
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "独立实际打开PDF317–335的19张扫描及表33-1裁图，四列两行边界、金额、超距单位和关系类型一致，无箭头；总费未明写问题在重构中保留。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0035",
+          "pdf_pages": [
+            326,
+            327
+          ],
+          "print_pages": [
+            320,
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "全输入有唯一输出、弹性限度、固定速、恒温定质量理想、语法概率辅助、演讲往往/可能、类型介绍非教程及两保存适用边界均保留。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0011",
+          "pdf_pages": [
+            319
+          ],
+          "print_pages": [
+            313
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0012",
+          "pdf_pages": [
+            319,
+            320
+          ],
+          "print_pages": [
+            313,
+            314
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0017",
+          "pdf_pages": [
+            321
+          ],
+          "print_pages": [
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0019",
+          "pdf_pages": [
+            321,
+            322
+          ],
+          "print_pages": [
+            315,
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0022",
+          "pdf_pages": [
+            322,
+            323
+          ],
+          "print_pages": [
+            316,
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0032",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0033",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0036",
+          "pdf_pages": [
+            327
+          ],
+          "print_pages": [
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0040",
+          "pdf_pages": [
+            328,
+            329
+          ],
+          "print_pages": [
+            322,
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0044",
+          "pdf_pages": [
+            330
+          ],
+          "print_pages": [
+            324
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "所需17变量/空间/映射、19联结泛化、03信息/记忆/学习、07内外显、32特征/联結身份、29转换以及34目标/诊断已实际补读，联结有据，未冒称整章34已读。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "17-s0033",
+          "pdf_pages": [
+            161
+          ],
+          "print_pages": [
+            155
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        },
+        {
+          "segment_id": "17-s0035",
+          "pdf_pages": [
+            161,
+            162
+          ],
+          "print_pages": [
+            155,
+            156
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        },
+        {
+          "segment_id": "17-s0037",
+          "pdf_pages": [
+            162
+          ],
+          "print_pages": [
+            156
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        },
+        {
+          "segment_id": "19-s0003",
+          "pdf_pages": [
+            177,
+            178
+          ],
+          "print_pages": [
+            171,
+            172
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/19.md"
+        },
+        {
+          "segment_id": "03-s0014",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0016",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "07-s0030",
+          "pdf_pages": [
+            70
+          ],
+          "print_pages": [
+            64
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        },
+        {
+          "segment_id": "32-s0008",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        },
+        {
+          "segment_id": "32-s0031",
+          "pdf_pages": [
+            308,
+            309
+          ],
+          "print_pages": [
+            302,
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        },
+        {
+          "segment_id": "29-s0014",
+          "pdf_pages": [
+            280
+          ],
+          "print_pages": [
+            274
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/29.md"
+        },
+        {
+          "segment_id": "34-s0002",
+          "pdf_pages": [
+            336
+          ],
+          "print_pages": [
+            330
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/34.md"
+        },
+        {
+          "segment_id": "34-s0003",
+          "pdf_pages": [
+            336
+          ],
+          "print_pages": [
+            330
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/34.md"
+        }
+      ]
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "作者正文/扫描、完整前阶段注、本轮带读和候选解释层分明；概率输出、直线截距、RAG和服务计费题保留编者身份，未冒充未取得的33作者右栏。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0015",
+          "pdf_pages": [
+            320,
+            321
+          ],
+          "print_pages": [
+            314,
+            315
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0022",
+          "pdf_pages": [
+            322,
+            323
+          ],
+          "print_pages": [
+            316,
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0030",
+          "pdf_pages": [
+            325,
+            326
+          ],
+          "print_pages": [
+            319,
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0041",
+          "pdf_pages": [
+            329
+          ],
+          "print_pages": [
+            323
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "直线与恒比、超距计费总额未明、熵输入未明、Everyone否定辖域和提要属性字样均明确留疑；原件保留，不把当前有限审查说成全部作者本意认证。",
+      "supported": true,
+      "source_citations": [
+        {
+          "segment_id": "33-s0020",
+          "pdf_pages": [
+            322
+          ],
+          "print_pages": [
+            316
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0022",
+          "pdf_pages": [
+            322,
+            323
+          ],
+          "print_pages": [
+            316,
+            317
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0030",
+          "pdf_pages": [
+            325,
+            326
+          ],
+          "print_pages": [
+            319,
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0031",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0035",
+          "pdf_pages": [
+            326,
+            327
+          ],
+          "print_pages": [
+            320,
+            321
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        },
+        {
+          "segment_id": "33-s0061",
+          "pdf_pages": [
+            334,
+            335
+          ],
+          "print_pages": [
+            328,
+            329
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ]
+    }
+  ],
+  "missing_or_distorted_content": [
+    {
+      "field": "scan_checks[pdf_page=326].observation",
+      "source_path": "skills/read-xuexiguan/references/study-evidence/33.json",
+      "finding": "该扫描观察写“非线性六类”，但33-s0031和原PDF326列的是指数、对数、周期性（括号例三角函数）、平方、反比，共5个顶层类型。括号例子不应多计成第六类型。正文、原转写、study-data带读和九项重构没有此错误；需要修正派生扫描观察的数量措辞。",
+      "source_citations": [
+        {
+          "segment_id": "33-s0031",
+          "pdf_pages": [
+            326
+          ],
+          "print_pages": [
+            320
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/33.md"
+        }
+      ],
+      "severity": "minor",
+      "supported": false,
+      "requires_source_edit": false
+    }
+  ],
+  "result": "changes_required",
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "coverage": {
+    "source_segments_in_order": [
+      "33-s0001",
+      "33-s0002",
+      "33-s0003",
+      "33-s0004",
+      "33-s0005",
+      "33-s0006",
+      "33-s0007",
+      "33-s0008",
+      "33-s0009",
+      "33-s0010",
+      "33-s0011",
+      "33-s0012",
+      "33-s0013",
+      "33-s0014",
+      "33-s0015",
+      "33-s0016",
+      "33-s0017",
+      "33-s0018",
+      "33-s0019",
+      "33-s0020",
+      "33-s0021",
+      "33-s0022",
+      "33-s0023",
+      "33-s0024",
+      "33-s0025",
+      "33-s0026",
+      "33-s0027",
+      "33-s0028",
+      "33-s0029",
+      "33-s0030",
+      "33-s0031",
+      "33-s0032",
+      "33-s0033",
+      "33-s0034",
+      "33-s0035",
+      "33-s0036",
+      "33-s0037",
+      "33-s0038",
+      "33-s0039",
+      "33-s0040",
+      "33-s0041",
+      "33-s0042",
+      "33-s0043",
+      "33-s0044",
+      "33-s0045",
+      "33-s0046",
+      "33-s0047",
+      "33-s0048",
+      "33-s0049",
+      "33-s0050",
+      "33-s0051",
+      "33-s0052",
+      "33-s0053",
+      "33-s0054",
+      "33-s0055",
+      "33-s0056",
+      "33-s0057",
+      "33-s0058",
+      "33-s0059",
+      "33-s0060",
+      "33-s0061",
+      "33-s0062"
+    ],
+    "source_segment_count": 62,
+    "pdf_pages_actually_viewed": [
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335
+    ],
+    "original_figures_actually_viewed": [
+      "figure-page-0327"
+    ],
+    "supplemental_figures_actually_viewed": [
+      "figure-page-0177"
+    ],
+    "annotation_actually_read_complete": true,
+    "study_explanations_actually_read_complete": true
+  },
+  "independent_visual_findings": [
+    {
+      "figure_id": "figure-page-0327",
+      "pdf_page": 327,
+      "finding": "实际查看734×178原图和整页，表头为阶段/条件/对应计费规则/关系类型；起步≤3km、10元固定、常量映射，正常>3km、超出距离×2元/km、距离正比，未明写累计加10总式。",
+      "supported": true
+    },
+    {
+      "scope": "PDF317–324",
+      "finding": "章号和灰/棕/蓝/红材料侧线、跨页推测角色、五关联句、唯一且全覆盖、四知识材料、六英语例及太阳/茶反例逐页实际查看，与原转写一致。",
+      "supported": true
+    },
+    {
+      "scope": "PDF325–327",
+      "finding": "线性恒定比例原措辞、非线性五个顶层类型及反比气体限定实看清楚。表33-1与裁图一致；派生scan_checks把五写六需修正。",
+      "supported": false
+    },
+    {
+      "scope": "PDF328–331",
+      "finding": "四领域输入输出、贝叶斯分式四概率、两保存三优三缺、听力七因素、水/盐/has-have三个选择例逐页可辨，无漏跨页。",
+      "supported": true
+    },
+    {
+      "scope": "PDF332–335",
+      "finding": "关系对比/分段、性质三例与转换、偶数两用、十五主干及十六概念全部实看；335末条原印“特征还是属性”，是原书措辞而非OCR变化。",
+      "supported": true
+    }
+  ],
+  "prior_definition_findings": [
+    {
+      "source_citations": [
+        {
+          "segment_id": "17-s0033",
+          "pdf_pages": [
+            161
+          ],
+          "print_pages": [
+            155
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        }
+      ],
+      "finding": "变量是范围内任意状态，支持本章“点为集合”和一个多维输入而非固定一次值。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "17-s0035",
+          "pdf_pages": [
+            161,
+            162
+          ],
+          "print_pages": [
+            155,
+            156
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        }
+      ],
+      "finding": "输入定义域/输出陪域及实际值域的区分，支持人皆死的会死/不会死输出空间保留。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "17-s0037",
+          "pdf_pages": [
+            162
+          ],
+          "print_pages": [
+            156
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/17.md"
+        }
+      ],
+      "finding": "信息推测每个输入只得唯一输出，支持33关系材料的映射约束。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "19-s0003",
+          "pdf_pages": [
+            177,
+            178
+          ],
+          "print_pages": [
+            171,
+            172
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/19.md"
+        }
+      ],
+      "finding": "已划出概念外延间映射与全输入含未见正确泛化是联结知识定义；图19-1已查看双层空间和a→b方向。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "03-s0014",
+          "pdf_pages": [
+            27
+          ],
+          "print_pages": [
+            21
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "finding": "信息是不具普遍性的单一情况，支持SARS/小明/具体人等特殊事件区分。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "03-s0016",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "finding": "记忆按保存信息目的判别，支持本章符号记忆不自动等同现实模型能力。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "03-s0018",
+          "pdf_pages": [
+            28
+          ],
+          "print_pages": [
+            22
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        }
+      ],
+      "finding": "学习建具有泛化能力的模型、预测未见，支持有限案例不作万能掌握声明。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "07-s0030",
+          "pdf_pages": [
+            70
+          ],
+          "print_pages": [
+            64
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/07.md"
+        }
+      ],
+      "finding": "内隐/外显模型按能否意识控制区分，支持33两保存及任务选择，不能仅按是否能说公式判断正确性。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "32-s0008",
+          "pdf_pages": [
+            300
+          ],
+          "print_pages": [
+            294
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "特征为共有属性中的单个判别依据，所有特征且合回内涵，支持33特征/性质用途区分。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "32-s0031",
+          "pdf_pages": [
+            308,
+            309
+          ],
+          "print_pages": [
+            302,
+            303
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/32.md"
+        }
+      ],
+      "finding": "联结材料和判别材料在提要中已有专门模型身份，支持33承接关系材料。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "29-s0014",
+          "pdf_pages": [
+            280
+          ],
+          "print_pages": [
+            274
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/29.md"
+        }
+      ],
+      "finding": "依概念/语言世界作表述转换还原推测关系，支持性质名称必须展开为类别到结论。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "34-s0002",
+          "pdf_pages": [
+            336
+          ],
+          "print_pages": [
+            330
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/34.md"
+        }
+      ],
+      "finding": "后章含继承学习总结、靶图、笔记及未展开内容，本章材料选择为诊断环节准备。",
+      "supported": true
+    },
+    {
+      "source_citations": [
+        {
+          "segment_id": "34-s0003",
+          "pdf_pages": [
+            336
+          ],
+          "print_pages": [
+            330
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/34.md"
+        }
+      ],
+      "finding": "诊断按当前材料需要、使用和验证反馈循环，支持从本章保存/材料选择转入后章。",
+      "supported": true
+    }
+  ],
+  "reviewed_files": [
+    {
+      "path": "skills/read-xuexiguan/references/units/33.md",
+      "sha256": "00924081410b0e05a7a33533822895292b8e48e89693000a266b316c506a2e15"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/annotations/33.md",
+      "sha256": "2bf85323f566e9874a25f10f614f2a7a3d09b19ede79734301d057366022864a"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study-data/33.json",
+      "sha256": "bd6697a0de0658b222d8809c16f9e1c6149a907edab3223548f966d2128f8487"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study-evidence/33.json",
+      "sha256": "62751106f945bd8c4e8ac8edab6dfab02005790f3ecba3c892a59ceaa0f06706"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study/33.md",
+      "sha256": "c0acfd299590b7187bec39a169dbd2ce7c6015df831c102f606e36522cb718d4"
+    }
+  ],
+  "reviewed_at_utc": "2026-10-11T20:08:45.614842+00:00"
+}
