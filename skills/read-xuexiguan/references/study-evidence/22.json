@@ -123,28 +123,131 @@
   "visual_checks": [],
   "held_out_validation": [
     {
-      "question_id": "22-new-01",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "22-new-01",
+      "unit_id": "22",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "依厂家既有模型重建，创继侧面是继承学习；先从故障规则向下连接未见控制器实例，主要是自上学习，后面用实例反馈再修订可以出现自下环节。实施者是人脑；逐项有意识判断为外显环节，不能仅题面就排除同时有内隐练习。沿用旧状态图为迁移：若旧箭头在新机型导致错判，它承担负迁移；识别差异、删除箭头并合理改造可把复用转成有助加速/降成本的正迁移，但需实际效果证据。删箭头并不使继承必然变创验、也不使人脑变机器或方向自动全反转；四维各问不同侧面，相对独立而未完全独立，应分别对照过程分类。",
+      "answer_response": {
+        "id": "22-new-01",
+        "unit_id": "22",
+        "fullanswer": "依厂家既有模型重建，创继侧面是继承学习；先从故障规则向下连接未见控制器实例，主要是自上学习，后面用实例反馈再修订可以出现自下环节。实施者是人脑；逐项有意识判断为外显环节，不能仅题面就排除同时有内隐练习。沿用旧状态图为迁移：若旧箭头在新机型导致错判，它承担负迁移；识别差异、删除箭头并合理改造可把复用转成有助加速/降成本的正迁移，但需实际效果证据。删箭头并不使继承必然变创验、也不使人脑变机器或方向自动全反转；四维各问不同侧面，相对独立而未完全独立，应分别对照过程分类。",
+        "source_citations": [
+          "22-s0002",
+          "22-s0003",
+          "22-s0004",
+          "22-s0005",
+          "22-s0008",
+          "22-s0009"
+        ],
+        "unseen_before_answer": true,
+        "answer": "依厂家既有模型重建，创继侧面是继承学习；先从故障规则向下连接未见控制器实例，主要是自上学习，后面用实例反馈再修订可以出现自下环节。实施者是人脑；逐项有意识判断为外显环节，不能仅题面就排除同时有内隐练习。沿用旧状态图为迁移：若旧箭头在新机型导致错判，它承担负迁移；识别差异、删除箭头并合理改造可把复用转成有助加速/降成本的正迁移，但需实际效果证据。删箭头并不使继承必然变创验、也不使人脑变机器或方向自动全反转；四维各问不同侧面，相对独立而未完全独立，应分别对照过程分类。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/5",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/22-new-01.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "22-s0002",
+        "22-s0003",
+        "22-s0004",
+        "22-s0005",
+        "22-s0008",
+        "22-s0009",
+        "05-s0013",
+        "07-s0014"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0042"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:03:40.134846+00:00",
+      "feedback": "分别按模型来源、层次方向、实施主体和复用性质判断，厂家模型重建为继承，抽象规则连实例主要自上，维修员逐项意识判断为外显，复用旧图为迁移。正确保留负迁移由错判体现，删箭头后正迁移仍须实际加速/降低难度成本的证据；没有把修改一个模型自动等同创验或改变其余轴。来源明确四维相对独立而非完全独立，回答保留阶段交替与可能内隐练习。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-10/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第22章作者原文、05下上结构原段与原图5-1、07意识处理定义及已读21学习定义，确认第22章无原图，最后对照对应出题标准。评分者非答题者，未改冻结答卷；有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "22-new-02",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "22-new-02",
+      "unit_id": "22",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "推论不成立。图片输入、类别输出描述的是要渐构能判别未见标志的映射任务目标，数学语言也适用于人脑，不能由这些词认定主体已成机器。梯度下降或参数复制是机器实现例，人脑依自身机制，不能把任务描述直接推成同一操作。设计训练应核对学生现有前置判别、目标类别/外延、可用图例及未见图验证，还要依据意识/自主系统的结构特性安排显性拆分说明和实际辨认练习；工作记忆容量和反应要求决定方法。该表达可明确学习目标但不能决定全部技术手段、更不能替学生复制老师的内部模型。",
+      "answer_response": {
+        "id": "22-new-02",
+        "unit_id": "22",
+        "fullanswer": "推论不成立。图片输入、类别输出描述的是要渐构能判别未见标志的映射任务目标，数学语言也适用于人脑，不能由这些词认定主体已成机器。梯度下降或参数复制是机器实现例，人脑依自身机制，不能把任务描述直接推成同一操作。设计训练应核对学生现有前置判别、目标类别/外延、可用图例及未见图验证，还要依据意识/自主系统的结构特性安排显性拆分说明和实际辨认练习；工作记忆容量和反应要求决定方法。该表达可明确学习目标但不能决定全部技术手段、更不能替学生复制老师的内部模型。",
+        "source_citations": [
+          "22-s0004",
+          "22-s0005",
+          "22-s0006",
+          "22-s0011"
+        ],
+        "unseen_before_answer": true,
+        "answer": "推论不成立。图片输入、类别输出描述的是要渐构能判别未见标志的映射任务目标，数学语言也适用于人脑，不能由这些词认定主体已成机器。梯度下降或参数复制是机器实现例，人脑依自身机制，不能把任务描述直接推成同一操作。设计训练应核对学生现有前置判别、目标类别/外延、可用图例及未见图验证，还要依据意识/自主系统的结构特性安排显性拆分说明和实际辨认练习；工作记忆容量和反应要求决定方法。该表达可明确学习目标但不能决定全部技术手段、更不能替学生复制老师的内部模型。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/6",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/22-new-02.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "22-s0005",
+        "22-s0006",
+        "22-s0011"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:03:40.135131+00:00",
+      "feedback": "准确区分共同的任务目标描述与不同主体的技术实现，拒绝从输入/输出措辞推出人脑可直接使用梯度下降或参数复制。依据意识/自主系统的不同特性，补查前置判别、目标外延、图例、反馈、容量及反应要求；未提供书中没有展开的机器技术细节，也未把目标表述误作完整训练方法。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-10/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第22章作者原文、05下上结构原段与原图5-1、07意识处理定义及已读21学习定义，确认第22章无原图，最后对照对应出题标准。评分者非答题者，未改冻结答卷；有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "22-new-03",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "22-new-03",
+      "unit_id": "22",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "不能由没有文字就判全过程只有内隐学习。材料形式与实施主体不是同一分类维度；题中初学者有意识比较动作、归纳可陈述条件，提示意识系统参与外显渐构，而在动作练习中也可能有自主系统渐构。应追踪哪些调整过程可意识到并可拆分重组、哪些表现不能直接由语言控制，以及从具体动作经验向上归纳还是从已有条件向下应用。22章说非语言情境基本由内隐和自下涵盖，是宽泛概括，不是非语言=仅内隐的等价定理。应对每段过程按四侧面检查，并以未见动作条件的表现核定泛化；不把外显口述存在反过来认定全部运动技能只靠意识系统完成。",
+      "answer_response": {
+        "id": "22-new-03",
+        "unit_id": "22",
+        "fullanswer": "不能由没有文字就判全过程只有内隐学习。材料形式与实施主体不是同一分类维度；题中初学者有意识比较动作、归纳可陈述条件，提示意识系统参与外显渐构，而在动作练习中也可能有自主系统渐构。应追踪哪些调整过程可意识到并可拆分重组、哪些表现不能直接由语言控制，以及从具体动作经验向上归纳还是从已有条件向下应用。22章说非语言情境基本由内隐和自下涵盖，是宽泛概括，不是非语言=仅内隐的等价定理。应对每段过程按四侧面检查，并以未见动作条件的表现核定泛化；不把外显口述存在反过来认定全部运动技能只靠意识系统完成。",
+        "source_citations": [
+          "22-s0002",
+          "22-s0004",
+          "22-s0005",
+          "22-s0009",
+          "22-s0010"
+        ],
+        "unseen_before_answer": true,
+        "answer": "不能由没有文字就判全过程只有内隐学习。材料形式与实施主体不是同一分类维度；题中初学者有意识比较动作、归纳可陈述条件，提示意识系统参与外显渐构，而在动作练习中也可能有自主系统渐构。应追踪哪些调整过程可意识到并可拆分重组、哪些表现不能直接由语言控制，以及从具体动作经验向上归纳还是从已有条件向下应用。22章说非语言情境基本由内隐和自下涵盖，是宽泛概括，不是非语言=仅内隐的等价定理。应对每段过程按四侧面检查，并以未见动作条件的表现核定泛化；不把外显口述存在反过来认定全部运动技能只靠意识系统完成。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/7",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/22-new-03.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "22-s0002",
+        "22-s0004",
+        "22-s0005",
+        "22-s0009",
+        "22-s0010",
+        "07-s0014"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:03:40.135348+00:00",
+      "feedback": "抓住原文‘基本上’涵盖的限定，未将非语言材料与仅内隐画等号。题中有意识比较、归纳可说出的条件提供外显参与证据，实际动作练习也可能包含自主渐构；回答按实施过程和层次起点分别追踪，另以未见条件表现检验泛化。不存在由是否口述推定全部运动技能只靠意识的反向过推。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-10/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第22章作者原文、05下上结构原段与原图5-1、07意识处理定义及已读21学习定义，确认第22章无原图，最后对照对应出题标准。评分者非答题者，未改冻结答卷；有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     }
   ],
   "independent_review": {

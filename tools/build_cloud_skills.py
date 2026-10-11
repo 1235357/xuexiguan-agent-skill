@@ -20,7 +20,8 @@ from build_release import atomic_text, committed_checkpoint, tracked, write_arch
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = "skills/read-xuexiguan"
 BUDGET = 29_000_000
-JSON_THRESHOLD = 32_768
+# Keep room for the final raw acceptance/review trail without removing any source.
+JSON_THRESHOLD = 8_192
 
 
 def load(path: Path):

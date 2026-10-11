@@ -1,0 +1,570 @@
+{
+  "schema": "independent-source-review/1",
+  "unit_id": "07",
+  "reviewer_identity": "/root/final_cases_1",
+  "reviewer_is_independent": true,
+  "reviewed_evidence_path": "docs/acceptance/2026-10-10/shard-2/chapter-07-evidence.json",
+  "reviewed_evidence_sha256": "98268a9b47de532e24522b706e152908e8ec722f4b4b2d136083203900031e05",
+  "reviewed_study_path": "skills/read-xuexiguan/references/study-data/07.json",
+  "reviewed_study_sha256": "54cac24ce4535e5a3519ac38cd341ff46b5cf7f7d351a0d90f54c443b252a50f",
+  "source_sha256": "d41dcdf95fbfbec505e761857b43a98dbac6d0967a1590f0b888cf32a6d5f956",
+  "annotation_path": "skills/read-xuexiguan/references/annotations/07.md",
+  "annotation_sha256": "b5abaeb3aa93f83c267351648918e5001ee09abfcd2b3d46aada627f7342e0ea",
+  "complete_original_text_read": true,
+  "complete_previous_editor_annotation_read": true,
+  "exact_original_segment_reconstruction_checked": true,
+  "additional_complete_segments_read": [
+    "02-s0008",
+    "02-s0011",
+    "02-s0022",
+    "02-s0024",
+    "03-s0011",
+    "03-s0012",
+    "03-s0016",
+    "03-s0018",
+    "03-s0023",
+    "05-s0013",
+    "05-s0022",
+    "06-s0002",
+    "06-s0003",
+    "06-s0017",
+    "06-s0020",
+    "06-s0037"
+  ],
+  "additional_complete_pages_read": [
+    57,
+    58
+  ],
+  "method": "独立完整读取原章、旧批注、全部30段新study与证据九项重构，实际view_image本章12扫描和7原图；逐段核对条件、例子、限定和来源身份。原件及他人证据不改，结构与SHA只用于定位。",
+  "source_support_findings": [
+    {
+      "segment_id": "07-s0001",
+      "source_citations": [
+        "07-s0001"
+      ],
+      "finding": "章名正确承接第06章末的如何记忆问题，新增带读区分保存结果与判别关系，没有把学习改成背记。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0002",
+      "source_citations": [
+        "07-s0002"
+      ],
+      "finding": "记忆编码保留先归类、再用概念关系间接保存的次序及任意层概念继续编码的范围；图7-1没有被解释成无损复制。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0003",
+      "source_citations": [
+        "07-s0003"
+      ],
+      "finding": "水／物质、容器／概念、选择／编码三个类比项准确；没有从可盛水推出概念能保存全部属性。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0004",
+      "source_citations": [
+        "07-s0004"
+      ],
+      "finding": "Inception三地区译名及跨页续文完整，作用限定为编码不唯一，没有推出概念必须是文字或译名同样有效。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0005",
+      "source_citations": [
+        "07-s0005"
+      ],
+      "finding": "无编码、具象、抽象、视觉四种说明与拳击图条件完整；实际可見画像已是低层编码，抽象程度不被评作自动更优。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0006",
+      "source_citations": [
+        "07-s0006"
+      ],
+      "finding": "多层加工来自前例，而非把五个示意框规定成固定神经层数，准确衔接粗略阶段划分。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0007",
+      "source_citations": [
+        "07-s0007"
+      ],
+      "finding": "感觉／感知／认知的器官、知觉、思维定位与表7-1四列三行相符，保留无严格界限的限定和感知被当现实的语境。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0008",
+      "source_citations": [
+        "07-s0008"
+      ],
+      "finding": "依赖方向按正文“后序使用前序结果”解释，未因主干提要上一层／下一层称谓而反转输入顺序。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0009",
+      "source_citations": [
+        "07-s0009"
+      ],
+      "finding": "弱视、近视是书中器官环节例，新增解释只辨明依赖位置，未将单一表现当诊断依据。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0010",
+      "source_citations": [
+        "07-s0010"
+      ],
+      "finding": "眼睛正常但视觉辨识困难的对照条件保留，失读／面盲未被扩为本轮已独立证实的临床机制。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0011",
+      "source_citations": [
+        "07-s0011"
+      ],
+      "finding": "自主处理按意识不能直接控制和察觉区分，紧张、颜色、避撞三例的范围完整，未偷换成自愿行动。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0012",
+      "source_citations": [
+        "07-s0012"
+      ],
+      "finding": "图7-4的A／B位置、圆柱投影及遮周围条件已视觉核对；RGB120明确归作者陈述，未冒称扫描像素检验已执行。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0013",
+      "source_citations": [
+        "07-s0013"
+      ],
+      "finding": "潜意识词义污染与改称自主的作者意图准确，内隐没有被神秘潜能话语取代。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0014",
+      "source_citations": [
+        "07-s0014"
+      ],
+      "finding": "意识处理的直接察觉和控制两条件、连加／计数／计划例保留，并区分过程察觉与仅知答案。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0015",
+      "source_citations": [
+        "07-s0015"
+      ],
+      "finding": "123与82两个中间值、最终99及更改运算顺序均核对正确，最终值没有单独被当作意识过程证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0016",
+      "source_citations": [
+        "07-s0016"
+      ],
+      "finding": "指挥与乐手的统筹／细部配合关系准确，类比没有被当脑内独立人格或完全直接控制的机制。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0017",
+      "source_citations": [
+        "07-s0017"
+      ],
+      "finding": "自主编码不需主动意图的说明和图7-5低层／高层倾向保留，使用大致、通常限制而非把两类区域绝对划死。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0018",
+      "source_citations": [
+        "07-s0018"
+      ],
+      "finding": "外显／内隐按编码区别，相对低层只保存一些中间结果；图7-6无效／内隐／外显位置准确，并排除神秘提取说。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0019",
+      "source_citations": [
+        "07-s0019"
+      ],
+      "finding": "苹果从原始状态、神经信号、中间信号到画像及品种概念的次序准确，保存中间结果的有时限定保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0020",
+      "source_citations": [
+        "07-s0020"
+      ],
+      "finding": "概念／表征／记忆的区别、替代、重现侧重与书内自定义内隐外显用法完整，新增解释没有混淆状态记忆与第03章保存行为。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0021",
+      "source_citations": [
+        "07-s0021"
+      ],
+      "finding": "三句苹果例共同说明同一结果的不同用途；真实苹果仍按便于讨论的称谓处理，未宣布直接看到了未加工原貌。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0022",
+      "source_citations": [
+        "07-s0022"
+      ],
+      "finding": "关系模型与状态结果严格分开，记住画像不足以证明对其他输入已能归类，判断有原段支持。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0023",
+      "source_citations": [
+        "07-s0023"
+      ],
+      "finding": "水流流速对应状态，管道对应流速转换关系，未误作容器容量比喻；本书严格用词的尾句亦保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0024",
+      "source_citations": [
+        "07-s0024"
+      ],
+      "finding": "用上层概念编码先有相应下层判别模型的前提保留，背名称或定义没有被当作这项能力。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0025",
+      "source_citations": [
+        "07-s0025"
+      ],
+      "finding": "电影例中的成人寻找高层概念、孩子保存角色与事件关系完整；没有从年龄推出普遍记忆优劣。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0026",
+      "source_citations": [
+        "07-s0026"
+      ],
+      "finding": "上层记忆、下层模型、更低层记忆交替依赖及新建／更新两用途准确，没有用意识解释直接替代内隐训练。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0027",
+      "source_citations": [
+        "07-s0027"
+      ],
+      "finding": "[th]／[s]旧归类与练后分为两类的条件准确，原书符号和“中文没有”保留为作者解释，未假称完成语音学外部核验。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0028",
+      "source_citations": [
+        "07-s0028"
+      ],
+      "finding": "末问保持待第08章回答的身份，未在此章提前声称自主执行处处优越。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0029",
+      "source_citations": [
+        "07-s0029"
+      ],
+      "finding": "九条主干顺序完整；第4条原扫描确印下一层依赖上一层，解释与正文并读并保留疑点，没有静默改字。",
+      "supported": true
+    },
+    {
+      "segment_id": "07-s0030",
+      "source_citations": [
+        "07-s0030"
+      ],
+      "finding": "十四项概念提要全部保留；原印“不能被意识和控制”措辞被标出，察觉／控制含义由正文补足，没有假称提要无疑误。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "第06章PDF57末问与07-s0002相符；从保存形式继续到分层、内隐听辨和08章自主化问题，问题链完整。",
+      "source_citations": [
+        "06-s0036",
+        "07-s0002",
+        "07-s0026",
+        "07-s0028"
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "编码、粗略三阶段、两类处理／编码／记忆、三词状态与关系模型及编码前提均有正文支持，通常和能否直接察觉控制的限定未丢。",
+      "source_citations": [
+        "07-s0002",
+        "07-s0007",
+        "07-s0011",
+        "07-s0014",
+        "07-s0017",
+        "07-s0018",
+        "07-s0020",
+        "07-s0022",
+        "07-s0024"
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "定义→多层→两类处理及合作→两类编码与保存→状态关系→编码前提与内隐更新→末问和提要的次序与30原段一致。",
+      "source_citations": [
+        "07-s0002",
+        "07-s0006",
+        "07-s0011",
+        "07-s0017",
+        "07-s0020",
+        "07-s0024",
+        "07-s0026",
+        "07-s0028",
+        "07-s0029"
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "容器、译名、拳赛、病症、错觉、口算、乐队、水管、儿童电影和英语听辨的对应与界限完整，没有把t段变成练习。",
+      "source_citations": [
+        "07-s0003",
+        "07-s0004",
+        "07-s0005",
+        "07-s0009",
+        "07-s0010",
+        "07-s0012",
+        "07-s0015",
+        "07-s0016",
+        "07-s0023",
+        "07-s0025",
+        "07-s0027"
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "实际打开7原图与12扫描核对：图7-3五框及可选括线、7-5／6分层标注、7-7练前后分组和表7-1四列三行一致；7-7中间箭头方向的原书疑点单独保留。",
+      "source_citations": [
+        "07-s0002",
+        "07-s0005",
+        "07-s0007",
+        "07-s0012",
+        "07-s0017",
+        "07-s0018",
+        "07-s0027"
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "粗分不等于严格神经界限，一些／有时保存、低层更倾向自主和大致通常限制完整，医学、语音、神经论述没有被宣称本轮独立科学证实。",
+      "source_citations": [
+        "07-s0007",
+        "07-s0017",
+        "07-s0018",
+        "07-s0019",
+        "07-s0027"
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "本次实际补读概念／判别、学习／渐构、下上结构及第06章末问；07-s0024／26承接这些定义，07-s0028确交给08章。",
+      "source_citations": [
+        "02-s0008",
+        "02-s0011",
+        "02-s0022",
+        "02-s0024",
+        "03-s0016",
+        "03-s0018",
+        "03-s0023",
+        "05-s0013",
+        "06-s0002",
+        "06-s0003",
+        "07-s0024",
+        "07-s0026",
+        "07-s0028"
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "完整旧批注已独立读；书内原段／扫描、前阶段支持关系新例与本轮解释／盲题保持来源身份，没有冒充未取得的第07章作者官网右栏。",
+      "source_citations": [
+        "07-s0001",
+        "07-s0027"
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "主干4层级措辞、概念提要缺察觉字样、[th]符号及RGB未做像素检验均确在来源或本轮限制内；增加记录图7-7两大框间向上箭头与练前／练后顺序不符的图文疑点。",
+      "source_citations": [
+        "07-s0012",
+        "07-s0027",
+        "07-s0029",
+        "07-s0030"
+      ],
+      "supported": true
+    }
+  ],
+  "scan_checks": [
+    {
+      "pdf_page": 59,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+      "source_sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf",
+      "actually_viewed": true,
+      "observation": "章首页定义从物质归概念，图7-1虚箭头向上；水容器与三个译名跨页开始，色条区分定义／类比。"
+    },
+    {
+      "pdf_page": 60,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0060.png",
+      "source_sha256": "4a2d59b8fe960007c9d7947c29929420ecdcd8cd27859f10fbc0f5f2c867da30",
+      "actually_viewed": true,
+      "observation": "译名续文完整；拳赛图中两拳手与中间裁判，四类编码条目，视觉段在“拳手／比赛”等处续页。"
+    },
+    {
+      "pdf_page": 61,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+      "source_sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8",
+      "actually_viewed": true,
+      "observation": "视觉编码续含狗／苍蝇／老鹰；图7-3物质→视觉→具象→一般→抽象五框和右可选括线；粗略三阶段开头。"
+    },
+    {
+      "pdf_page": 62,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+      "source_sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7",
+      "actually_viewed": true,
+      "observation": "认知阶段续行；表7-1三行四列及物理信号到高层概念链清晰；下层依赖正文写前一个阶段；器官与感知例并列。"
+    },
+    {
+      "pdf_page": 63,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png",
+      "source_sha256": "8d445e5b241dc7eedccf933403905307eba6f688451b1dd3b198e05c0e4e400a",
+      "actually_viewed": true,
+      "observation": "图7-4A在非阴影深格、B在阴影亮格；遮挡说明与RGB120作者断言完整；潜意识污染说明在页底。"
+    },
+    {
+      "pdf_page": 64,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0064.png",
+      "source_sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540",
+      "actually_viewed": true,
+      "observation": "意识处理定义、17+106−24两算序与99相符；乐队指挥／乐手类比完整；自主编码无需意识意图尾句。"
+    },
+    {
+      "pdf_page": 65,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0065.png",
+      "source_sha256": "467c09f49608ac93e90863a32ca6579398f167e616ee11cd42b14afbf13a99c8",
+      "actually_viewed": true,
+      "observation": "图7-5左三阶段右自主／自主／意识，箭头上行；正文写更倾向、大致、通常；内隐记忆段只说保存一些中间结果。"
+    },
+    {
+      "pdf_page": 66,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png",
+      "source_sha256": "fa0b1d62e4db4f2fdc4db73de0562a6d3d188048fd89aea8fca18625a8db7d9f",
+      "actually_viewed": true,
+      "observation": "图7-6物质底无效、感觉／感知内隐、认知外显；排除神秘开发；苹果例四阶段有时保存中间结果。"
+    },
+    {
+      "pdf_page": 67,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+      "source_sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721",
+      "actually_viewed": true,
+      "observation": "三词辨析每项侧重、苹果三例、模型关系／状态和水管流速对应皆可读，水管尾句跨页。"
+    },
+    {
+      "pdf_page": 68,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+      "source_sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d",
+      "actually_viewed": true,
+      "observation": "编码前提明确先渐构判别；电影例保存细节；新感知与更新旧感知两用途；英语听力初例跨页。"
+    },
+    {
+      "pdf_page": 69,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0069.png",
+      "source_sha256": "f78a498798579849e2148512727bd03cf010f5a9c9569cc2e3ec1e509ee668c3",
+      "actually_viewed": true,
+      "observation": "听力续文[th]和[s]原印完整；图7-7上标初听、下标练后，但中间箭头向上，原图文方向疑点需保留；末問跨頁。"
+    },
+    {
+      "pdf_page": 70,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0070.png",
+      "source_sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf",
+      "actually_viewed": true,
+      "observation": "九条主干第4条确印下一层依赖上一层；十四概念条目多处印“不能被意识和控制”，正文察觉含义不能据摘要漏字而删。"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0059",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+      "source_sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+      "actually_viewed": true,
+      "observation": "上下两框由编码虚箭头连接：现象x指某概念，多个点没有逐个一一复制。"
+    },
+    {
+      "figure_id": "figure-page-0060",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0060.png",
+      "source_sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c",
+      "actually_viewed": true,
+      "observation": "两名拳手、居中裁判、栏绳与观众可见，图未规定唯一编码名或真实人物身份。"
+    },
+    {
+      "figure_id": "figure-page-0061",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png",
+      "source_sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+      "actually_viewed": true,
+      "observation": "物质→视觉→具象六项→一般三项→抽象两项五框；右虚括线标可选编码方式不唯一。"
+    },
+    {
+      "figure_id": "figure-page-0063",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0063.png",
+      "source_sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d",
+      "actually_viewed": true,
+      "observation": "圆柱投影横过棋盘，A在上方非阴影深格、B在中央阴影内；视觉错觉与像素数值验证分别记录。"
+    },
+    {
+      "figure_id": "figure-page-0065",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0065.png",
+      "source_sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4",
+      "actually_viewed": true,
+      "observation": "左括三阶段内各有若干层省略号，右认知意识、感知和感觉自主，箭头上行；正文限定为大致通常。"
+    },
+    {
+      "figure_id": "figure-page-0066",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0066.png",
+      "source_sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f",
+      "actually_viewed": true,
+      "observation": "相同分层图右底无效记忆、中间内隐、认知两端外显，图式不保证每个中间结果必保存。"
+    },
+    {
+      "figure_id": "figure-page-0069",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0069.png",
+      "source_sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5",
+      "actually_viewed": true,
+      "observation": "初听上框两信号同一个虚圈到[s]，练后下框各分圈到[s]／[th]；两大框间箭头却向上，和时间叙述有不一致。"
+    }
+  ],
+  "missing_or_distorted_content": [],
+  "source_issues_preserved": [
+    {
+      "source_citations": [
+        "07-s0027"
+      ],
+      "figure_id": "figure-page-0069",
+      "finding": "图7-7的练前在上、练后在下，而两框中间箭头从下向上；正文明确训练导致由单类到两类，原图箭头不作为逆向时间证据。"
+    },
+    {
+      "source_citations": [
+        "07-s0029",
+        "07-s0030"
+      ],
+      "finding": "主干第4条与正文层级称谓需并读，概念提要多项印“意识和控制”缺少察觉字样；原文保留，不静默修订。"
+    }
+  ],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "reviewed_at_utc": "2026-10-11T20:03:29.813380+00:00",
+  "boundary": "有限来源忠实性复核，不证明全部作者可能意图；医学／神经／语音科学解释未外部核验。",
+  "source_review_path": "docs/acceptance/2026-10-10/shard-27/reviews/07.json",
+  "source_review_sha256": "e6ccff5ec83c56f464c0cb1878a148f20cfc7ee6d59dd2c8cb581268e1969a63"
+}

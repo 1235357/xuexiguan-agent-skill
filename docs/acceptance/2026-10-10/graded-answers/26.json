@@ -1,0 +1,179 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "26",
+  "grader_identity": "/root/final_cases_4",
+  "cases": [
+    {
+      "id": "26-Q1",
+      "unit_id": "26",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲的任务是原样保存和重现旁白，应把录像作为记忆材料处理，保留所要求重现的信息，不能以归纳出道理替代逐字重现。乙已经选定磨损部位为输入、异响位置为输出，应围绕这项推测任务提炼相关具体对应，剔除与这项关系无关的信息；此时材料是经验，可以继续比较并挖掘规律，但尚不能仅凭记录称它为展示某个既定诊断规律的例子。丙已给定规律，并演示由这次磨损怎样推到对应异响，提供的是继承学习中的下层材料、某规律的具体推测例子；规律本身的普遍描述属于上层材料。若乙还没有明确从什么信息推测什么信息，就不能先称这些记录为这项任务的经验，而按本章约定叫数据；录像的素材身份仍取决于目的，并不由录像形式固定。",
+      "answer_response": {
+        "id": "26-Q1",
+        "unit_id": "26",
+        "answer": "甲的任务是原样保存和重现旁白，应把录像作为记忆材料处理，保留所要求重现的信息，不能以归纳出道理替代逐字重现。乙已经选定磨损部位为输入、异响位置为输出，应围绕这项推测任务提炼相关具体对应，剔除与这项关系无关的信息；此时材料是经验，可以继续比较并挖掘规律，但尚不能仅凭记录称它为展示某个既定诊断规律的例子。丙已给定规律，并演示由这次磨损怎样推到对应异响，提供的是继承学习中的下层材料、某规律的具体推测例子；规律本身的普遍描述属于上层材料。若乙还没有明确从什么信息推测什么信息，就不能先称这些记录为这项任务的经验，而按本章约定叫数据；录像的素材身份仍取决于目的，并不由录像形式固定。",
+        "source_citations": [
+          {
+            "segment_id": "26-s0002",
+            "pdf_pages": [
+              250
+            ]
+          },
+          {
+            "segment_id": "26-s0003",
+            "pdf_pages": [
+              250,
+              251
+            ]
+          },
+          {
+            "segment_id": "26-s0006",
+            "pdf_pages": [
+              251,
+              252
+            ]
+          },
+          {
+            "segment_id": "26-s0007",
+            "pdf_pages": [
+              252,
+              253
+            ]
+          },
+          {
+            "segment_id": "26-s0024",
+            "pdf_pages": [
+              259
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+      "answer_file_sha256": "59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a",
+      "answer_pointer": "/answers/0",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/26-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "26-s0002",
+        "26-s0003",
+        "26-s0005",
+        "26-s0006",
+        "26-s0007",
+        "26-s0024"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_4",
+      "graded_at_utc": "2026-10-11T20:01:33.651797+00:00",
+      "feedback": "依据PDF250–253的认识材料、表26-1及Vlog，逐一按目的和已明确的推测两端判别甲、乙、丙：甲保留旁白原样，乙提炼磨损部位与异响位置的具体对应而待挖掘规律，丙演示既定规律的具体推测过程。没有把录像媒介固定当作某类材料，也没有将乙的记录提前称为合格例子；乙未明确推测任务时改称数据，保留了本章的专门指代。",
+      "method": "先实际打开冻结回答所指原快照、核对SHA-256及JSON pointer，再完整读取本章37个作者原段、实际查看5幅原图，补读必要前置定义，最后读取独立blind-key并逐案对照作者来源。评分者不是D答题者；有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "26-Q2",
+      "unit_id": "26",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "A指向一群平行四边形的面积与高之间的关系，是上层材料，即使只讲一个侧面也成立；但没有给出底、对应高及如何得到面积的完整规律，单靠A不足以继承目标公式。B有一个具体花坛的底7米、高3米，却没有面积这一输出，尚不能作为该推测任务的合格下层材料，也不是完整例子。C给出具体底、高和面积，具备输入与输出对应，可以提供一条经验性质的下层材料；但没有展示应用目标公式的推测过程，也没有说明3米是不是与7米底相对应的高，不能因此说它是教会该公式的充分、合格例子。应展示底与对应高的识别、用7×3算出21平方米及该个案怎样对应普遍公式。相对于平行四边形这个目标，长方形类别是更具体的中间层；改以长方形面积公式为目标后，长方形类别成为目标的共象层，不再是它之下的特殊子类。不过C所叙述的一个花坛及7、3、21这些常量仍是具体实例，整体仍属下层材料，不会仅因改变目标便变成普遍规述。材料的层级必须相对具体目标知识判断。",
+      "answer_response": {
+        "id": "26-Q2",
+        "unit_id": "26",
+        "answer": "A指向一群平行四边形的面积与高之间的关系，是上层材料，即使只讲一个侧面也成立；但没有给出底、对应高及如何得到面积的完整规律，单靠A不足以继承目标公式。B有一个具体花坛的底7米、高3米，却没有面积这一输出，尚不能作为该推测任务的合格下层材料，也不是完整例子。C给出具体底、高和面积，具备输入与输出对应，可以提供一条经验性质的下层材料；但没有展示应用目标公式的推测过程，也没有说明3米是不是与7米底相对应的高，不能因此说它是教会该公式的充分、合格例子。应展示底与对应高的识别、用7×3算出21平方米及该个案怎样对应普遍公式。相对于平行四边形这个目标，长方形类别是更具体的中间层；改以长方形面积公式为目标后，长方形类别成为目标的共象层，不再是它之下的特殊子类。不过C所叙述的一个花坛及7、3、21这些常量仍是具体实例，整体仍属下层材料，不会仅因改变目标便变成普遍规述。材料的层级必须相对具体目标知识判断。",
+        "source_citations": [
+          {
+            "segment_id": "26-s0005",
+            "pdf_pages": [
+              251
+            ]
+          },
+          {
+            "segment_id": "26-s0018",
+            "pdf_pages": [
+              258
+            ]
+          },
+          {
+            "segment_id": "26-s0020",
+            "pdf_pages": [
+              258
+            ]
+          },
+          {
+            "segment_id": "26-s0024",
+            "pdf_pages": [
+              259
+            ]
+          },
+          {
+            "segment_id": "26-s0025",
+            "pdf_pages": [
+              259
+            ]
+          },
+          {
+            "segment_id": "26-s0027",
+            "pdf_pages": [
+              259,
+              260
+            ]
+          },
+          {
+            "segment_id": "26-s0029",
+            "pdf_pages": [
+              260
+            ]
+          },
+          {
+            "segment_id": "26-s0031",
+            "pdf_pages": [
+              261
+            ]
+          },
+          {
+            "segment_id": "26-s0033",
+            "pdf_pages": [
+              261
+            ]
+          }
+        ],
+        "unseen_before_answer": true
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+      "answer_file_sha256": "59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a",
+      "answer_pointer": "/answers/1",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/59033e90d54ed304d1491eedf721c38eea9384824ab7bd72d97d292b8d51966a.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/26-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json",
+      "source_citations": [
+        "26-s0005",
+        "26-s0018",
+        "26-s0019",
+        "26-s0020",
+        "26-s0023",
+        "26-s0024",
+        "26-s0025",
+        "26-s0027",
+        "26-s0029",
+        "26-s0031",
+        "26-s0033",
+        "05-s0003",
+        "05-s0013"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0255",
+        "figure-page-0256",
+        "figure-page-0257",
+        "figure-page-0260-part-1",
+        "figure-page-0260-part-2"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_4",
+      "graded_at_utc": "2026-10-11T20:01:33.651928+00:00",
+      "feedback": "A虽不全面仍针对一群现象，按PDF258的不必全面属上料，但不足继承底×对应高公式；B缺少面积输出，不满足交代输入与输出的下料要求；C的7、3、21构成具体对应，却没有展示目标知识的推测过程，按PDF259展现规律只支持经验而非合格例子。回答补入底与对应高的识别及7×3→21，并正确区分长方形类别由中间层到目标共象层的变化与这一个花坛及常量仍为下层的事实。实际核对图26-4/26-5的共象层括界，未因材料含有“长方形”一词便把整份具体实例改称上料。",
+      "method": "先实际打开冻结回答所指原快照、核对SHA-256及JSON pointer，再完整读取本章37个作者原段、实际查看5幅原图，补读必要前置定义，最后读取独立blind-key并逐案对照作者来源。评分者不是D答题者；有限应用验收，不代表全部作者意图。",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}
