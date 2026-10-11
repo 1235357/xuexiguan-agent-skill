@@ -914,7 +914,7 @@
     },
     {
       "field": "figures_and_tables",
-      "finding": "图3-1已独立打开，旧四果从左至右圆/圆/波/圆+3/+5/−2/+1、新浪纹果实际+3。重构说前三个圆圈果分别+3/+5/+1存在与02相同的位置歧义，应明确旧第1、2、4三个圆圈果。",
+      "finding": "实际读完整corrections/03.json及编译后的新字段，现明确旧上排第1、2、4圆圈果+3/+5/+1，第3波纹果−2，下排原未见波纹由蓝改粉+3，和我独立打开3-1/PDF26一致；新规则仍未担保真理的限定保留。",
       "source_citations": [
         {
           "segment_id": "03-s0006",
@@ -924,6 +924,17 @@
           ],
           "print_pages": [
             19,
+            20
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0007",
+          "pdf_pages": [
+            26
+          ],
+          "print_pages": [
             20
           ],
           "source_layer": "prior_page_transcription",
@@ -941,7 +952,7 @@
           "source_path": "skills/read-xuexiguan/references/units/03.md"
         }
       ],
-      "supported": false
+      "supported": true
     },
     {
       "field": "conditions_and_limits",
@@ -1239,19 +1250,8 @@
       "supported": true
     }
   ],
-  "missing_or_distorted_content": [
-    {
-      "target": "skills/read-xuexiguan/references/study-evidence/03.json#source_reconstruction.figures_and_tables",
-      "kind": "ambiguous_figure_order",
-      "source_citations": [
-        "03-s0006",
-        "figure-page-0026"
-      ],
-      "finding": "前三个圆圈果的措辞未明确在旧四果中的位置；旧第3果实际是波纹−2。",
-      "required_change": "独立修订层明确写旧第1、2、4三个圆圈果+3/+5/+1，第3波纹果−2，新浪纹果+3。"
-    }
-  ],
-  "result": "changes_required",
+  "missing_or_distorted_content": [],
+  "result": "supported",
   "semantic_truth_certified": false,
   "mastery_claim": false,
   "coverage": {
@@ -1328,7 +1328,7 @@
     },
     {
       "path": "skills/read-xuexiguan/references/study-evidence/03.json",
-      "sha256": "2791fe36fe94675f26c3a955b4d4669d7913efdd8bac89dfdd6ecec4c89b0e79"
+      "sha256": "37d3f4d889fc9f0173df22222700ade63553ebdde817e1e961c6007898916d79"
     },
     {
       "path": "skills/read-xuexiguan/references/annotations/03.md",
@@ -1340,5 +1340,23 @@
     }
   ],
   "answer_checkpoint": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
-  "answer_content_was_frozen_before_study_review": true
+  "answer_content_was_frozen_before_study_review": true,
+  "resolved_content_issues": [
+    {
+      "original_finding": {
+        "target": "skills/read-xuexiguan/references/study-evidence/03.json#source_reconstruction.figures_and_tables",
+        "kind": "ambiguous_figure_order",
+        "source_citations": [
+          "03-s0006",
+          "figure-page-0026"
+        ],
+        "finding": "前三个圆圈果的措辞未明确在旧四果中的位置；旧第3果实际是波纹−2。",
+        "required_change": "独立修订层明确写旧第1、2、4三个圆圈果+3/+5/+1，第3波纹果−2，新浪纹果+3。"
+      },
+      "correction_path": "docs/acceptance/2026-10-10/corrections/03.json",
+      "initial_review_path": "docs/acceptance/2026-10-10/review-history/03-first-changes-required.json",
+      "re_review_method": "实际读完整新修订及当前重构字段，逐项对照独立观察3-1/PDF26；确认位置、分值与由未知到已见的颜色变化，无原件修改。",
+      "result": "supported"
+    }
+  ]
 }

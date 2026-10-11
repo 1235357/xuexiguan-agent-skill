@@ -1152,8 +1152,19 @@
     },
     {
       "field": "figures_and_tables",
-      "finding": "六图的对应大致准确，但重构写图2-2前三个圆圈果对应正分，容易误读为图中前三个果子都是圆圈正分；实际第1、2、4为圆圈+3/+5/+1，第3为波纹−2。须明确位置，visual_checks本身写得准确。",
+      "finding": "独立实际读取corrections/02.json及编译后的修订字段，已明确2-2上排第1、2、4圆圈果+3/+5/+1、第3波纹果−2，下排蓝色未知波纹问号，与我此前实际打开的原图和PDF15一致；六图其余关系与原来源支持。",
       "source_citations": [
+        {
+          "segment_id": "02-s0002",
+          "pdf_pages": [
+            13
+          ],
+          "print_pages": [
+            7
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
         {
           "segment_id": "02-s0006",
           "pdf_pages": [
@@ -1168,12 +1179,40 @@
           "source_path": "skills/read-xuexiguan/references/units/02.md"
         },
         {
-          "segment_id": "02-s0009",
+          "segment_id": "02-s0008",
           "pdf_pages": [
+            15,
             16
           ],
           "print_pages": [
+            9,
             10
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0011",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "print_pages": [
+            10,
+            11
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0027",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "print_pages": [
+            14,
+            15
           ],
           "source_layer": "prior_page_transcription",
           "source_path": "skills/read-xuexiguan/references/units/02.md"
@@ -1190,7 +1229,7 @@
           "source_path": "skills/read-xuexiguan/references/units/02.md"
         }
       ],
-      "supported": false
+      "supported": true
     },
     {
       "field": "conditions_and_limits",
@@ -1469,19 +1508,8 @@
       "supported": true
     }
   ],
-  "missing_or_distorted_content": [
-    {
-      "target": "skills/read-xuexiguan/references/study-evidence/02.json#source_reconstruction.figures_and_tables",
-      "kind": "ambiguous_figure_order",
-      "source_citations": [
-        "02-s0006",
-        "figure-page-0015"
-      ],
-      "finding": "图2-2前三个圆圈果对应正分可误导顺序。原图第1、2、4圆圈果依次+3、+5、+1；第3波纹果−2。",
-      "required_change": "在独立修订层明确写第1、2、4三个圆圈果，保留原件及原字段历史。"
-    }
-  ],
-  "result": "changes_required",
+  "missing_or_distorted_content": [],
+  "result": "supported",
   "semantic_truth_certified": false,
   "mastery_claim": false,
   "coverage": {
@@ -1582,7 +1610,7 @@
     },
     {
       "path": "skills/read-xuexiguan/references/study-evidence/02.json",
-      "sha256": "571ba433a34204048800de5c94cc6e627575b068214352232cbd98c62651dba2"
+      "sha256": "fa1170b4bfcc41a0dd48cdaee2b15f24bdbb505de68946d203547827588d603b"
     },
     {
       "path": "skills/read-xuexiguan/references/annotations/02.md",
@@ -1595,6 +1623,24 @@
   ],
   "answer_checkpoint": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
   "answer_content_was_frozen_before_study_review": true,
+  "resolved_content_issues": [
+    {
+      "original_finding": {
+        "target": "skills/read-xuexiguan/references/study-evidence/02.json#source_reconstruction.figures_and_tables",
+        "kind": "ambiguous_figure_order",
+        "source_citations": [
+          "02-s0006",
+          "figure-page-0015"
+        ],
+        "finding": "图2-2前三个圆圈果对应正分可误导顺序。原图第1、2、4圆圈果依次+3、+5、+1；第3波纹果−2。",
+        "required_change": "在独立修订层明确写第1、2、4三个圆圈果，保留原件及原字段历史。"
+      },
+      "correction_path": "docs/acceptance/2026-10-10/corrections/02.json",
+      "initial_review_path": "docs/acceptance/2026-10-10/review-history/02-first-changes-required.json",
+      "re_review_method": "实际读完整新修订文件和当前source_reconstruction.figures_and_tables，与独立观察的figure-page-0015及PDF15核对，修订仅明确位置，不改原书。",
+      "result": "supported"
+    }
+  ],
   "source_review_path": "docs/acceptance/2026-10-10/shard-21/reviews/02.json",
-  "source_review_sha256": "c38434b16bde624cafc70a45438b3bd67f6a88cb36040cd75dde06fee3ee5732"
+  "source_review_sha256": "bf054923bf489ecce648f255fcd52a625876eaaf0346b067b4732e43c55a901b"
 }

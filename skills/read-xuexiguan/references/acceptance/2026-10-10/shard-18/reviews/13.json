@@ -1,0 +1,417 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "13",
+  "reviewer_identity": "accept_final_a",
+  "reviewer_is_independent": true,
+  "method": "实际读取本单元全部完整原段、前阶段批注、本轮每段解释和九项重构，按原段顺序逐项对照；实际打开列示原图和疑点扫描；未读源reading agent验证判据及上一轮他人答案/reviews。自己的对应盲答已先落盘，复核是有限来源忠实性审查，不声称独立证明科学论述。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/13.json",
+  "source_evidence_sha256": "67f3daa9343d9d55132540c48046adf8049068670d199bd87dadc9f2bf7137f1",
+  "source_support_findings": [
+    {
+      "segment_id": "13-s0001",
+      "source_citations": [
+        "13-s0001"
+      ],
+      "finding": "标题确实把概念世界转向代理线索，解释不把代理当概念重新定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0002",
+      "source_citations": [
+        "13-s0002"
+      ],
+      "finding": "三挑战逐一日常例引入，解释要求区别缺席/容量/经验，不只背名字。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0003",
+      "source_citations": [
+        "13-s0003"
+      ],
+      "finding": "拿东西念头存在但提取失败、回想/重做动作提供线索，解释未当内容已经消失或重走必然成功。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0004",
+      "source_citations": [
+        "13-s0004"
+      ],
+      "finding": "L前K典型需顺链回想，原有大概；解释保留典型路径而不说所有人必须按同链。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0005",
+      "source_citations": [
+        "13-s0005"
+      ],
+      "finding": "信息链式回忆和模型感官线索两条跨117–118完整，解释只归书内机制，没有独立神经证实。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0006",
+      "source_citations": [
+        "13-s0006"
+      ],
+      "finding": "不能同时触发概念的缺席挑战与容量不同，解释概念互动条件准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0007",
+      "source_citations": [
+        "13-s0007"
+      ],
+      "finding": "老子/牛顿/聊天/宫保鸡丁组合示共同在场问题，解释不写成真实历史。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0008",
+      "source_citations": [
+        "13-s0008"
+      ],
+      "finding": "概念量超过工作记忆条件准确，解释不编固定容量数并区别线索在场仍超量。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0009",
+      "source_citations": [
+        "13-s0009"
+      ],
+      "finding": "仅概念世界每模型需经验而不可承受，解释将其作未解挑战而不误作只要外存便完成。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0010",
+      "source_citations": [
+        "13-s0010"
+      ],
+      "finding": "何以破局承接三类不足，解释未将其统称记性差。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0011",
+      "source_citations": [
+        "13-s0011"
+      ],
+      "finding": "代理线索代替不能共现的真实线索唤起概念，解释保留对应有效性条件而不保证展示就触发。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0012",
+      "source_citations": [
+        "13-s0012"
+      ],
+      "finding": "跨时空整合的语义解释准确，但本轮句子写跨117–119；该原段实际从PDF118底认知空到119顶间跨页，页码应改118–119。此为定位错误而非原件疑误。",
+      "supported": false
+    },
+    {
+      "segment_id": "13-s0013",
+      "source_citations": [
+        "13-s0013"
+      ],
+      "finding": "鱼/老子、苹果/牛顿、网/聊天、花生/菜肴四对应完整，解释不当天然含义且明确先假定映射。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0014",
+      "source_citations": [
+        "13-s0014"
+      ],
+      "finding": "声音作为特定空气振动可随时发出，解释仅说明比携实物便利，不宣称最优载体。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0015",
+      "source_citations": [
+        "13-s0015"
+      ],
+      "finding": "反常树与鱼在树顶组合是可思考未经历的例子，解释不当现实事实。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0016",
+      "source_citations": [
+        "13-s0016"
+      ],
+      "finding": "鲸鱼煮微笑和大肠杆菌吃微积分表组合甚至违常理，解释分清可说可想与现实执行。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0017",
+      "source_citations": [
+        "13-s0017"
+      ],
+      "finding": "无录音技术时声音转瞬、文字可长存的限定完整，解释未断声音永不可保存。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0018",
+      "source_citations": [
+        "13-s0018"
+      ],
+      "finding": "亲见PDF120汇成体系独行但在读书红栏内；解释保留本原段排版未擅造新增原段。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0019",
+      "source_citations": [
+        "13-s0019"
+      ],
+      "finding": "外部符号存储随用随取的变相扩展工作记忆准确，解释不声称永久脑内容量增加。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0020",
+      "source_citations": [
+        "13-s0020"
+      ],
+      "finding": "23×47中间步骤用前结果需外存，解释聚焦步骤依赖而不依赖两个数字本身。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0021",
+      "source_citations": [
+        "13-s0021"
+      ],
+      "finding": "算式书写保存中间思考推动数学，解释把历史作用归作者，没说纸笔自动产正确知识。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0022",
+      "source_citations": [
+        "13-s0022"
+      ],
+      "finding": "内部/外部复读持续刷新语音环，解释区别文字外存且保持刷新条件。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0023",
+      "source_citations": [
+        "13-s0023"
+      ],
+      "finding": "流程/韦恩/思维图只举工具类别，重要原因限定保留，解释未凭名称伪造本章图。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0024",
+      "source_citations": [
+        "13-s0024"
+      ],
+      "finding": "写作同时有跨时整合/扩展工作记忆、纸笔计算功能类比，解释不保证正确推论或唯一写法。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0025",
+      "source_citations": [
+        "13-s0025"
+      ],
+      "finding": "视频可含文字视听任意密度且能回放，作者优势是所需信息可整合检索成本；解释没改成视频绝对无回顾。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0026",
+      "source_citations": [
+        "13-s0026"
+      ],
+      "finding": "过渡转经验稀缺解法，解释准确指出前保存整合尚未答造新概念。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0027",
+      "source_citations": [
+        "13-s0027"
+      ],
+      "finding": "符号组织规则零经验造新概念关系，解释把新组合未亲历与组成概念规则先有理解分开，避免凭空全知。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0028",
+      "source_citations": [
+        "13-s0028"
+      ],
+      "finding": "飞加马例可造未见飞马概念，解释不把组合当存在或全属性知识。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0029",
+      "source_citations": [
+        "13-s0029"
+      ],
+      "finding": "亲见122动词＋する与从名词性造动词性同时出现，解释作为原书措辞疑点保留而不暗改名词。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0030",
+      "source_citations": [
+        "13-s0030"
+      ],
+      "finding": "book到books即使仅见一本亦可组合复数，解释不推全部多书事实都已知。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0031",
+      "source_citations": [
+        "13-s0031"
+      ],
+      "finding": "亲见英名变动标题与动词到动名词正文方向不同，解释明确待核而不替作者改标题。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0032",
+      "source_citations": [
+        "13-s0032"
+      ],
+      "finding": "结尾问代理资格/建立机制，解释没有在尚未给步骤处提前假称任物一摆即可代理。",
+      "supported": true
+    },
+    {
+      "segment_id": "13-s0033",
+      "source_citations": [
+        "13-s0033"
+      ],
+      "finding": "五提要顺序正确，解释回指条件和载体而未用压缩替代正文。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "source_citations": [
+        "12-s0021",
+        "13-s0002",
+        "13-s0011",
+        "13-s0012",
+        "13-s0019",
+        "13-s0027",
+        "13-s0032"
+      ],
+      "finding": "三挑战→代理三优势→建立条件的完整任务清楚，符合前章引入和结尾新问。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "source_citations": [
+        "13-s0005",
+        "13-s0006",
+        "13-s0008",
+        "13-s0009",
+        "13-s0011",
+        "13-s0012",
+        "13-s0019"
+      ],
+      "finding": "触发、缺席、容量、经验及共同整合与维持处理的区别有来源，未混为记忆能力单一不足。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "source_citations": [
+        "13-s0003",
+        "13-s0005",
+        "13-s0011",
+        "13-s0014",
+        "13-s0017",
+        "13-s0019",
+        "13-s0025",
+        "13-s0027",
+        "13-s0033"
+      ],
+      "finding": "论证按原段先例体会→挑战→代理载体→工作记忆→规则组合→提问/提要；33原段没有漏支线。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "source_citations": [
+        "13-s0003",
+        "13-s0004",
+        "13-s0013",
+        "13-s0015",
+        "13-s0016",
+        "13-s0020",
+        "13-s0022",
+        "13-s0024",
+        "13-s0028",
+        "13-s0030"
+      ],
+      "finding": "场景/字母/四代理/荒诞句/计算/语音环/写作/语言组合功能分别核对，未把组合当真实知识。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "source_citations": [
+        "13-s0018",
+        "13-s0023",
+        "13-s0029",
+        "13-s0031"
+      ],
+      "finding": "本章图表数确为零，图与表只举工具；所读扫描栏色和汇成体系行未虚构为图或新索引段。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "source_citations": [
+        "13-s0004",
+        "13-s0005",
+        "13-s0017",
+        "13-s0023",
+        "13-s0025",
+        "13-s0027"
+      ],
+      "finding": "大概/更多地/无录音/重要原因/视频可回放和规则已有理解均保留；不把外存当永久容量。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "source_citations": [
+        "02-s0011",
+        "02-s0022",
+        "02-s0024",
+        "03-s0016",
+        "03-s0018",
+        "06-s0002",
+        "12-s0021",
+        "13-s0032",
+        "14-s0011"
+      ],
+      "finding": "已补读记忆/学习及判别原段，外存与可泛化学习区别正确，代理建立问题由14章两个判模接续。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "source_citations": [
+        "13-s0025",
+        "13-s0027"
+      ],
+      "finding": "原书、旧编者字幕/暂停扩展和本轮载体分析清晰区分，官网仅章框架。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "source_citations": [
+        "13-s0018",
+        "13-s0029",
+        "13-s0031"
+      ],
+      "finding": "亲见PDF120/122支持汇成体系排版及日/英题词方向疑点，原件不改；另发现本轮0012页码定位需修订。",
+      "supported": true
+    }
+  ],
+  "visual_findings": [],
+  "scan_pages_actually_viewed": [
+    118,
+    119,
+    120,
+    122
+  ],
+  "missing_or_distorted_content": [
+    {
+      "segment_id": "13-s0012",
+      "source_citations": [
+        "13-s0012"
+      ],
+      "finding": "本轮解释写跨117–119，原段实际PDF118–119；118底认知空接119顶间。",
+      "revision_suggestion": "仅在独立修订层将跨117–119改为跨PDF118–119，保留完整原段及语义解释。",
+      "severity": "source_locator"
+    }
+  ],
+  "result": "changes_required",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,1371 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "04",
+  "reviewer_identity": "accept_final_e",
+  "reviewer_is_independent": true,
+  "method": "独立实例先读题面、完整技能协议、01–08完整作者原段及02–08全部27原图，在未读study、评分键、他人答案或review时保存盲答。随后逐段按原顺序对照完整来源、本轮study-data、study-evidence仅source_reconstruction/visual_checks/scan_checks/annotation_read/meaning_limit字段，读本章完整前阶段批注并审查九项重构。没有读取held_out_validation、independent_review等他人验收内容。扫描以逐页四页接触图检查布局、跨页连接、文字与图对应，原图以原始裁图分别打开；疑点另读具体原页。此记录不评价本人的盲答。",
+  "source_support_findings": [
+    {
+      "segment_id": "04-s0001",
+      "source_citations": [
+        {
+          "segment_id": "04-s0001",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "章名承接03末经验预测仍有何用的悬问，下一论证转向抽象层有据。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0002",
+      "source_citations": [
+        {
+          "segment_id": "04-s0002",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "原始对象不同而类化结果同类可重复的区别准确，未声称物质原态相同。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0003",
+      "source_citations": [
+        {
+          "segment_id": "04-s0003",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "整数可映为偶/非偶示同类重复，原无限集合记号与抽取机制未交代的缺口保留，未扩大成所有随机抽数。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0004",
+      "source_citations": [
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "把概念视作对象进行记忆回忆，类有属性和应对法；带读没有以提要窄定义强制再类化。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0005",
+      "source_citations": [
+        {
+          "segment_id": "04-s0005",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "国籍商家例先判个体后记类应对的作用准确，未发明民族/国籍判据或接待规则。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0006",
+      "source_citations": [
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "先建判模并形成抽象层才能类对象化，抽象层变新具象层的必要顺序保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0007",
+      "source_citations": [
+        {
+          "segment_id": "04-s0007",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "4-1正整数经判模映偶/非偶，再把上层视新具象；解释未以换层代替判别能力或撤销旧映射。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0008",
+      "source_citations": [
+        {
+          "segment_id": "04-s0008",
+          "pdf_pages": [
+            33,
+            34
+          ],
+          "print_pages": [
+            27,
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "对象强调认识目标、现象强调归类前状态，均为对象层元素，两种视角未硬分为物质/精神实体。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0009",
+      "source_citations": [
+        {
+          "segment_id": "04-s0009",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "能否对新的具象层再类化的设问及后段论证连接正确，未单名词跳跃替群体抽象。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0010",
+      "source_citations": [
+        {
+          "segment_id": "04-s0010",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "4-2六类、低层负概念省略和共有内涵产生水果/非水果关系准确；原图核桃杏仁在内圆外实际核对。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0011",
+      "source_citations": [
+        {
+          "segment_id": "04-s0011",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "print_pages": [
+            28,
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "抽象类化须面向不同对象群而不能单个对象/概念，关键限定完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0012",
+      "source_citations": [
+        {
+          "segment_id": "04-s0012",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "香蕉单个不可一路抽成水果食物，须比较群体；杏仁列在比较群而不等于正类成员的图文边界保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0013",
+      "source_citations": [
+        {
+          "segment_id": "04-s0013",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "嵌文件夹类比多次群体对象化再划分，层级结构作用有据，没代替每层判据。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0014",
+      "source_citations": [
+        {
+          "segment_id": "04-s0014",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "概念金字塔重复加层与图4-3第一次类化/以后类对象化+类化准确，没把单纯对象化算新层。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0015",
+      "source_citations": [
+        {
+          "segment_id": "04-s0015",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "嬴政可代表多年龄状态导致几乎一切抽象的参照困扰准确，非否定具体人作为目标。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0016",
+      "source_citations": [
+        {
+          "segment_id": "04-s0016",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "绝对层级以物质为第一层、抽象适用一切而具象无使用空间的第一缺陷保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0017",
+      "source_citations": [
+        {
+          "segment_id": "04-s0017",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "任意忽略差异幅度导致无唯一绝对下一层及层数的论证准确，不简化为调查困难。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0018",
+      "source_citations": [
+        {
+          "segment_id": "04-s0018",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "女人/非女人与170cm女人等插层例、单位和正负面完整，未外推概念全为一条全序链。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0019",
+      "source_citations": [
+        {
+          "segment_id": "04-s0019",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "print_pages": [
+            30,
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "相对层级仅服务当前涉及层级、最具象为第一层而非全局，定义边界正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0020",
+      "source_citations": [
+        {
+          "segment_id": "04-s0020",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "人动物生物1/2/3及新增哺乳动物有机体后重排，基于关系而非任意编号，例作用保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0021",
+      "source_citations": [
+        {
+          "segment_id": "04-s0021",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "未学A者经语言切入只能把A当无已建外延的单一对象、回忆应对，学习者视角限定有据。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0022",
+      "source_citations": [
+        {
+          "segment_id": "04-s0022",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "10嘉宾通知直接从词名回忆应对而非自己判10人，例外入口准确；改条件新判别标为本轮推問。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0023",
+      "source_citations": [
+        {
+          "segment_id": "04-s0023",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "未有1判模孩子背式子只重现符号不能映生活数量，具体水牛歌例作用完整，未据所有会答2者推同结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0024",
+      "source_citations": [
+        {
+          "segment_id": "04-s0024",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "预测浆果先归人仍模型，临时换工具层导致经模混淆的章末悬问保留，与05对象层回答相连。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0025",
+      "source_citations": [
+        {
+          "segment_id": "04-s0025",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "八条主干概念重复/对象化前提/层级/高层切入均覆盖；判模前提与未学者符号入口没有混为同一操作。",
+      "supported": true
+    },
+    {
+      "segment_id": "04-s0026",
+      "source_citations": [
+        {
+          "segment_id": "04-s0026",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "finding": "四提要与正文类对象化宽窄差异明确保留，金字塔需再类化、绝对相对起点不混。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "03未解悬问以同类重复/类对象化回应，再研究高层与层级参照，最终把经模类型混淆交给05，来源支持。",
+      "source_citations": [
+        {
+          "segment_id": "03-s0025",
+          "pdf_pages": [
+            30
+          ],
+          "print_pages": [
+            24
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "04-s0002",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0009",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0015",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0024",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "05-s0002",
+          "pdf_pages": [
+            39
+          ],
+          "print_pages": [
+            33
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "类对象化正文记忆/回忆与提要再类化宽窄差、对象现象视角、群体高层及绝对相对层起点都正确保留。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0008",
+          "pdf_pages": [
+            33,
+            34
+          ],
+          "print_pages": [
+            27,
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0011",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "print_pages": [
+            28,
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0014",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0016",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0019",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "print_pages": [
+            30,
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0026",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "26原段依同类重复、判模前提、群体再类化、绝对缺陷、相对排序、语言入口、混淆悬问和两提要完整审查。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0002",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0009",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0011",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "print_pages": [
+            28,
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0015",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0017",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0019",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "print_pages": [
+            30,
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0021",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0024",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0025",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "整数/商家、水果/夹嵌套、嬴政多状态与插层170cm、人动物生物、嘉宾与背式子作用和关键条件均有据。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0003",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0005",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0007",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0010",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0012",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0013",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0015",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0018",
+          "pdf_pages": [
+            36
+          ],
+          "print_pages": [
+            30
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0020",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0022",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0023",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "独立打开三图核对4-1两类变新具象、4-2三层群和水果内圆外杏仁核桃、4-3第一次类化后类对象化+类化。无数据表，低层负类省略和图文范围区别准确。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0007",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0010",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0012",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0014",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "先有判模、抽象需群体、抽数机制未明、没外延为未学者视角、相对层仅本次用途，所有关键边界保留；水果内涵未擅补。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0003",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0006",
+          "pdf_pages": [
+            33
+          ],
+          "print_pages": [
+            27
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0011",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "print_pages": [
+            28,
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0019",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "print_pages": [
+            30,
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0021",
+          "pdf_pages": [
+            37
+          ],
+          "print_pages": [
+            31
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "01原始状态不复现、02概念/内涵及两层、03预测/渐构定义完整读并确认两端；05实际已读，固定对象层回答确承接04末问。",
+      "source_citations": [
+        {
+          "segment_id": "01-s0012",
+          "pdf_pages": [
+            10
+          ],
+          "print_pages": [
+            4
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/01.md"
+        },
+        {
+          "segment_id": "01-s0015",
+          "pdf_pages": [
+            11
+          ],
+          "print_pages": [
+            5
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/01.md"
+        },
+        {
+          "segment_id": "02-s0008",
+          "pdf_pages": [
+            15,
+            16
+          ],
+          "print_pages": [
+            9,
+            10
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0011",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "print_pages": [
+            10,
+            11
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0030",
+          "pdf_pages": [
+            21,
+            22
+          ],
+          "print_pages": [
+            15,
+            16
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0032",
+          "pdf_pages": [
+            22
+          ],
+          "print_pages": [
+            16
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "02-s0033",
+          "pdf_pages": [
+            22
+          ],
+          "print_pages": [
+            16
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/02.md"
+        },
+        {
+          "segment_id": "03-s0005",
+          "pdf_pages": [
+            25
+          ],
+          "print_pages": [
+            19
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "03-s0023",
+          "pdf_pages": [
+            29,
+            30
+          ],
+          "print_pages": [
+            23,
+            24
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/03.md"
+        },
+        {
+          "segment_id": "04-s0024",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "05-s0002",
+          "pdf_pages": [
+            39
+          ],
+          "print_pages": [
+            33
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        },
+        {
+          "segment_id": "05-s0003",
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "print_pages": [
+            33,
+            34
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/05.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书26段、原图和扫描与前阶段批注、本轮边界提示分开；幂等接口确属批注新增，不归第四章作者右栏。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0001",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0024",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "不放回条件未给、比较群有杏仁不等于水果正类、正文/提要类对象化表述差均有准确源定位；保留而非暗改。",
+      "source_citations": [
+        {
+          "segment_id": "04-s0003",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0010",
+          "pdf_pages": [
+            34
+          ],
+          "print_pages": [
+            28
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0012",
+          "pdf_pages": [
+            35
+          ],
+          "print_pages": [
+            29
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0004",
+          "pdf_pages": [
+            32
+          ],
+          "print_pages": [
+            26
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        },
+        {
+          "segment_id": "04-s0026",
+          "pdf_pages": [
+            38
+          ],
+          "print_pages": [
+            32
+          ],
+          "source_layer": "prior_page_transcription",
+          "source_path": "skills/read-xuexiguan/references/units/04.md"
+        }
+      ],
+      "supported": true
+    }
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "mastery_claim": false,
+  "coverage": {
+    "source_segments_in_order": [
+      "04-s0001",
+      "04-s0002",
+      "04-s0003",
+      "04-s0004",
+      "04-s0005",
+      "04-s0006",
+      "04-s0007",
+      "04-s0008",
+      "04-s0009",
+      "04-s0010",
+      "04-s0011",
+      "04-s0012",
+      "04-s0013",
+      "04-s0014",
+      "04-s0015",
+      "04-s0016",
+      "04-s0017",
+      "04-s0018",
+      "04-s0019",
+      "04-s0020",
+      "04-s0021",
+      "04-s0022",
+      "04-s0023",
+      "04-s0024",
+      "04-s0025",
+      "04-s0026"
+    ],
+    "source_segment_count": 26,
+    "pdf_pages_actually_viewed": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "original_figures_actually_viewed": [
+      "figure-page-0033",
+      "figure-page-0034",
+      "figure-page-0035"
+    ],
+    "annotation_actually_read_complete": true
+  },
+  "independent_visual_findings": [
+    {
+      "scope": "figures4-1/4-2/4-3",
+      "finding": "三原图独立打开；4-1新具象层弯箭，4-2中层兼原抽象新具象，内圆外核桃/杏仁映非水果，4-3后两箭头类对象化+类化全部支持。"
+    },
+    {
+      "scope": "PDF32–38",
+      "finding": "7扫描接触图逐页实际查看，整数抽取原句、群体不可单个、170cm及改相对第一层、10嘉宾、1+1符号和正文/提要类对象化宽窄核对。"
+    }
+  ],
+  "prior_definition_findings": [
+    {
+      "source_citations": [
+        "01-s0012",
+        "01-s0015",
+        "02-s0011",
+        "02-s0030",
+        "02-s0032",
+        "02-s0033",
+        "03-s0005",
+        "03-s0023"
+      ],
+      "finding": "前01–03完整原文已独立读，概念有内涵可作对象、两层相对位置和迭代渐构支持本章，未将物质处处不同泛化为类别也不能重复。"
+    }
+  ],
+  "reviewed_files": [
+    {
+      "path": "skills/read-xuexiguan/references/study-data/04.json",
+      "sha256": "b7d75a2bd1ff12e36f2c0b5dc2ebb2a3d2e8b326358d262878b49324677d1920"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/study-evidence/04.json",
+      "sha256": "6cefbec7907873d1806d8d61896eca23d59ce5549607bbfc95f0c31972a90315"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/annotations/04.md",
+      "sha256": "333d4831aca3ad6dac47500984c55793b2aa396c8549a574a4b36a08cd4442f8"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/units/04.md",
+      "sha256": "a70243e8ac99b8e80b84cc2b2899f619b61f4e38cc347fdf8c34d6de15aae8b4"
+    }
+  ],
+  "answer_checkpoint": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+  "answer_content_was_frozen_before_study_review": true
+}

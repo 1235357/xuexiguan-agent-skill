@@ -1,0 +1,317 @@
+{
+  "schema": "xuexiguan-independent-review/1",
+  "unit_id": "12",
+  "reviewer_identity": "accept_final_a",
+  "reviewer_is_independent": true,
+  "method": "实际读取本单元全部完整原段、前阶段批注、本轮每段解释和九项重构，按原段顺序逐项对照；实际打开列示原图和疑点扫描；未读源reading agent验证判据及上一轮他人答案/reviews。自己的对应盲答已先落盘，复核是有限来源忠实性审查，不声称独立证明科学论述。",
+  "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/12.json",
+  "source_evidence_sha256": "915f19c2d938cff013f602be58070a7ce374e8c80309bb46260e2c5d293acd4b",
+  "source_support_findings": [
+    {
+      "segment_id": "12-s0001",
+      "source_citations": [
+        "12-s0001"
+      ],
+      "finding": "标题承接理论不唯一后知识更新问题，解释明确追踪客体和主体两侧而非只看世界变化。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0002",
+      "source_citations": [
+        "12-s0002"
+      ],
+      "finding": "有限已见/无限未见及未见角落、已见改造两种地图风险均保留；尚未泛化失败和现实静止例外没有被改成一切理论立即无效。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0003",
+      "source_citations": [
+        "12-s0003"
+      ],
+      "finding": "三体故事和科学家发论文形成修辞对照，解释把知内容与知生成区别开，未声称逐个人心理证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0004",
+      "source_citations": [
+        "12-s0004"
+      ],
+      "finding": "何时更新的问句起承转合作用准确，解释没有只回外界变化而漏主体。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0005",
+      "source_citations": [
+        "12-s0005"
+      ],
+      "finding": "主体依目标/感知习惯划分，客体关系约束规律构造，双因素完整；解释不把主观参与变愿望决定现实。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0006",
+      "source_citations": [
+        "12-s0006"
+      ],
+      "finding": "宏微/建筑交通/汽车飞机三组目的对照保留，地图仍遵实路；解释没有由多地图合理化编造。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0007",
+      "source_citations": [
+        "12-s0007"
+      ],
+      "finding": "物质世界和规律两套定义逐项展开，单对象/单关系不满足共性规律；解释明确同词范围不同且一次论证不准隐蔽换定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0008",
+      "source_citations": [
+        "12-s0008"
+      ],
+      "finding": "内隐外显按意识感知界限而非脑空间分块，解释正确限定到分类方法，未否认全部生理基础。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0009",
+      "source_citations": [
+        "12-s0009"
+      ],
+      "finding": "古代中西医学及电脑模式/组件类比受后文举例目的约束，解释未作治疗优劣或完整医学史核验结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0010",
+      "source_citations": [
+        "12-s0010"
+      ],
+      "finding": "五职业具体目的及保留属性分别出现，跨页销售/演化未遗漏；解释将人的抽象放在特定社会关系而非永久本质。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0011",
+      "source_citations": [
+        "12-s0011"
+      ],
+      "finding": "异化的本书定义、演化和资本两误迁例完整，解释保留原研究可能合理与其他关系未必合理的关键分界。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0012",
+      "source_citations": [
+        "12-s0012"
+      ],
+      "finding": "马克思第六七论纲作为引文承接社会形式，解释承认节引及省略号，未等同原著全文和统计证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0013",
+      "source_citations": [
+        "12-s0013"
+      ],
+      "finding": "两种推动由双因素而来，允许现实同时发生；解释未强制主体/客体互斥归因。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0014",
+      "source_citations": [
+        "12-s0014"
+      ],
+      "finding": "客体相对被认识任务，蔬菜不因算盘电脑换而变；本轮进一步说工具也可另成为客体，未错把本任务客体改为工具。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0015",
+      "source_citations": [
+        "12-s0015"
+      ],
+      "finding": "已见变化与初见新增区分准确，量子/病毒首次认识不用断为物本来不存在；解释不一律抛弃全部旧模型。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0016",
+      "source_citations": [
+        "12-s0016"
+      ],
+      "finding": "主体划分方式变更形成革新，目标/习惯/生理/信仰与成长因素及模具蓝图类比保留；改词不等改划分的补充合理。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0017",
+      "source_citations": [
+        "12-s0017"
+      ],
+      "finding": "长例自下游戏到语言自上、学思习行/记诵、听记缩减、AI与终身和新挑战次序全保留；动机/成绩/游戏三问没有扩大为每人单因定律。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0018",
+      "source_citations": [
+        "12-s0018"
+      ],
+      "finding": "作者明确所有例不讨论哪种理论更好，解释反向约束中西医、人的抽象和长学习例，未凭差异排优劣。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0019",
+      "source_citations": [
+        "12-s0019"
+      ],
+      "finding": "科研剪辑师突出主体选择，共享理论/验证筛选/核心概念形成范式；解释没有借比喻授权剪掉不利证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0020",
+      "source_citations": [
+        "12-s0020"
+      ],
+      "finding": "原文有时不合范式导致拒绝，新框架被接受又成规范，库恩革命跃迁有归属；解释不以反主流作为有效性证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0021",
+      "source_citations": [
+        "12-s0021"
+      ],
+      "finding": "回收最近四章维护概念世界后转三挑战，解释没有将概念网络当全部生存条件。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0022",
+      "source_citations": [
+        "12-s0022"
+      ],
+      "finding": "七点主干与原文对应，解释仍提醒两地图风险及举例目的，未用提要掩盖边界。",
+      "supported": true
+    },
+    {
+      "segment_id": "12-s0023",
+      "source_citations": [
+        "12-s0023"
+      ],
+      "finding": "七定义按本书语境固定，规律是多个关系共性，异化为错置关系；解释避免搬同词大众义。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "source_citations": [
+        "12-s0002",
+        "12-s0004",
+        "11-s0016"
+      ],
+      "finding": "为什么及何时更新的两问完整，承接11章永远正确问题，不只提外界变化。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "source_citations": [
+        "12-s0005",
+        "12-s0007",
+        "12-s0011",
+        "12-s0013",
+        "12-s0014",
+        "12-s0015",
+        "12-s0016",
+        "12-s0019",
+        "12-s0020"
+      ],
+      "finding": "主体/客体、两推动、两类客体新增、主体框架与群体范式定义及关系依存区别均保留。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "source_citations": [
+        "12-s0002",
+        "12-s0005",
+        "12-s0006",
+        "12-s0013",
+        "12-s0017",
+        "12-s0018",
+        "12-s0019",
+        "12-s0021"
+      ],
+      "finding": "原序模型风险→双因素/实例→推动→长例→举例限制→范式→下一章正确，无跳过长例后限制。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "source_citations": [
+        "12-s0002",
+        "12-s0006",
+        "12-s0007",
+        "12-s0008",
+        "12-s0009",
+        "12-s0010",
+        "12-s0011",
+        "12-s0014",
+        "12-s0017"
+      ],
+      "finding": "地图风险、定义套娃、五职业、异化、计算工具及学习史各有任务与条件，未混成理论效果证明。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "source_citations": [
+        "12-s0010",
+        "12-s0017",
+        "12-s0020"
+      ],
+      "finding": "本章实际无嵌入原图/表；重构指明跨页长段而没有捏造图，阅读活动声明不被本次语义审查当作独立理解证明。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "source_citations": [
+        "12-s0002",
+        "12-s0011",
+        "12-s0014",
+        "12-s0018",
+        "12-s0020"
+      ],
+      "finding": "静止例外、原关系抽象合理、相对客体、诸例不排名及有时/库恩归属关键限定齐全。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "source_citations": [
+        "01-s0015",
+        "03-s0011",
+        "03-s0012",
+        "10-s0004",
+        "11-s0013",
+        "12-s0005",
+        "12-s0021",
+        "13-s0002"
+      ],
+      "finding": "已实读相关定义/前后章，主体构造和对象约束合并成立，末段给13三挑战设题。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "source_citations": [
+        "12-s0012",
+        "12-s0019",
+        "12-s0020"
+      ],
+      "finding": "思想引文/库恩观点归书中陈述，旧编者实例及本轮解说独立，官网框架没有冒充本章右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "source_citations": [
+        "01-s0015",
+        "03-s0012",
+        "12-s0002",
+        "12-s0007"
+      ],
+      "finding": "物质世界措辞范围差异及尚未失败与可接受成功率张力真实存在，重构记录而未暗改定义为零失败标准。",
+      "supported": true
+    }
+  ],
+  "visual_findings": [],
+  "scan_pages_actually_viewed": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false
+}

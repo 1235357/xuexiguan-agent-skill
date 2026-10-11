@@ -3,13 +3,15 @@
   "complete_required": false,
   "source_units": 37,
   "source_paragraphs": 1055,
-  "independently_reviewed_units": 2,
-  "independently_reviewed_paragraphs": 55,
-  "accepted_unseen_cases": 5,
+  "independently_reviewed_units": 9,
+  "independently_reviewed_paragraphs": 208,
+  "accepted_unseen_cases": 8,
   "scan_pages_actually_viewed": 350,
   "original_figures_actually_viewed": 83,
-  "errors": [],
-  "passed": true,
+  "errors": [
+    "Reviewer identity missing 26"
+  ],
+  "passed": false,
   "semantic_truth_certified": false,
   "boundary": "Finite documented reading, independent review and held-out applications. No unconditional author-intent or future-performance guarantee."
 }

@@ -47,12 +47,102 @@
   "visual_checks": [],
   "held_out_validation": [],
   "independent_review": {
-    "reviewer_identity": "",
-    "reviewer_is_independent": false,
-    "method": "",
-    "source_support_findings": [],
+    "schema": "xuexiguan-independent-review/1",
+    "unit_id": "part-1",
+    "reviewer_identity": "accept_final_c",
+    "reviewer_is_independent": true,
+    "writer_identity": "2026-10-10 /root/book_read_1 actual-reading round",
+    "evidence_file": "docs/acceptance/2026-10-10/shard-1/chapter-part-1-evidence.json",
+    "evidence_sha256": "b4269f29a7515f096b5ca1e7c283c68cea59e5420b49b78a2c61de9a68b630ba",
+    "source_sha256": "33f652c618adc9e576d2e399fbff9fb74227ddd5bc380da5d41980fd96fa4b13",
+    "method": "Independently read every complete original block before answering unseen questions; saved answers before reading any key or peer answer. Then read complete previous editor annotations and each current explanation and all nine reconstruction fields, compared every paragraph with full source and actually opened indicated original scan PNGs/figures. Checks cover definitions, examples, conditions, source attribution and figures; no self-grading of own unseen answers.",
+    "source_support_findings": [
+      {
+        "segment_id": "part-1-s0001",
+        "source_citations": [
+          "part-1-s0001"
+        ],
+        "finding": "原第一部分大标题与扫描PDF7一致，是独立扉页导航，不被改作知识条目。",
+        "supported": true
+      },
+      {
+        "segment_id": "part-1-s0002",
+        "source_citations": [
+          "part-1-s0002"
+        ],
+        "finding": "对症需按现况选材料，认识过程和知识特性是分析前提，四色在页末全部列明；带读保留先试红黄归蓝及方式后讲，未删除灰说明或把蓝视为必须背/事实认证。",
+        "supported": true
+      }
+    ],
+    "chapter_reconstruction_findings": [
+      {
+        "field": "chapter_question",
+        "finding": "为何先认识而后选材料的问题由part-1-s0002明确提出，重构对应。",
+        "supported": true
+      },
+      {
+        "field": "definitions_and_distinctions",
+        "finding": "本页确只规定颜色角色及对症含义，知识和目标具体定义尚未给，重构未补造。",
+        "supported": true
+      },
+      {
+        "field": "argument_in_source_order",
+        "finding": "从无万能、对症、认识/知识诊断、概念语言到阅读提示顺序无遗漏。",
+        "supported": true
+      },
+      {
+        "field": "examples_and_analogies",
+        "finding": "药与医生类比只是结构，实际扫描宇宙/读书者装饰没有编号模型关系，解释未外推。",
+        "supported": true
+      },
+      {
+        "field": "figures_and_tables",
+        "finding": "实际PDF7大彩画、下半正文和四色手写风注均核对；未出现正文编号图或表。",
+        "supported": true
+      },
+      {
+        "field": "conditions_and_limits",
+        "finding": "只需试着及后续会讲是初读限定，蓝背熟≠掌握提醒由原目标限定得到。",
+        "supported": true
+      },
+      {
+        "field": "links_to_previous_and_next",
+        "finding": "核front-s0004及01-s0002原段，确承序言诊断并接生命必要能力的下一章问题。",
+        "supported": true
+      },
+      {
+        "field": "author_editor_new_separation",
+        "finding": "作者扉页与旧注、本轮分开；实际补读官网pre2，需办到什么/实现机制分开属官网额外说明，未回写原书。",
+        "supported": true
+      },
+      {
+        "field": "unresolved_questions",
+        "finding": "本页科学分析是作者任务表达，无理论独立正确证明；颜色不能代替逐段内容的边界清楚。",
+        "supported": true
+      }
+    ],
     "missing_or_distorted_content": [],
-    "result": "not_assessed"
+    "scan_checks": [
+      {
+        "pdf_page": 7,
+        "actually_viewed": true,
+        "scan_sha256": "188330b3710150b85a01ac1dfabaa2dd7523b29f5d2e17553a24c2a9e3d6000d",
+        "observation": "读书者、宇宙星球火箭大插画；正文在下部，末尾注完整蓝/红/黄/灰及红黄归蓝。"
+      }
+    ],
+    "visual_checks": [],
+    "source_layers_compared": [
+      "original_scan",
+      "complete_prior_page_transcription",
+      "previous_editor_annotation",
+      "current_new_explanations"
+    ],
+    "unseen_answers_saved_first": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+    "result": "supported",
+    "semantic_truth_certified": false,
+    "reviewed_at": "2026-10-11T05:46:12.909554+00:00",
+    "source_review_path": "docs/acceptance/2026-10-10/shard-19/reviews/part-1.json",
+    "source_review_sha256": "ea9fd2196859201e3c79164915f2eff69192e20c774b4926f03ea49b0bce60af"
   },
   "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
   "semantic_truth_certified": false,

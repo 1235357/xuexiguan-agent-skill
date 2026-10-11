@@ -16,6 +16,7 @@ import mimetypes
 from pathlib import Path
 import re
 import time
+import zipfile
 from urllib.error import HTTPError
 from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
@@ -96,6 +97,10 @@ def publish(args):
   name=row['file'];p=source/name
   if p.parent!=source or p.is_symlink() or not p.is_file():raise ValueError('Asset path is unsafe or missing')
   if p.stat().st_size!=row['size'] or sha_file(p)!=row['sha256']:raise ValueError('Local asset differs from verified manifest: '+name)
+  if p.suffix=='.zip':
+   with zipfile.ZipFile(p) as archive:
+    manifests=[n for n in archive.namelist() if n.endswith('/release-manifest.json')]
+    if len(manifests)!=1 or json.loads(archive.read(manifests[0])).get('source_commit')!=args.commit:raise ValueError('Packaged source commit differs from proposed tag: '+name)
   paths.append((p,row))
  for name in ['release-assets.json','SHA256SUMS.txt']:
   p=source/name

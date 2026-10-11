@@ -1,0 +1,22 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "18-Q3",
+  "unit_id": "18",
+  "answer": {
+    "id": "18-Q3",
+    "unit_id": "18",
+    "fullanswer": "两表现不矛盾。遇到未见具体诗句能判断是否含比喻，是从给定现象到类别的判别能力；仅听概念名时构想实例需要从标签联想具体对象的具象能力，判别模型本身不保证这一能力。更不能据此说能列出全部比喻实例：完整外延可能含未见甚至无限对象，理论上要给所有对象判别才能收集完整外延，实际不可能收齐；已有证据只支持所验新诗句范围内判别。",
+    "source_citations": [
+      "18-s0003",
+      "18-s0025",
+      "18-s0026",
+      "18-s0029"
+    ],
+    "unseen_before_answer": true,
+    "answer": "两表现不矛盾。遇到未见具体诗句能判断是否含比喻，是从给定现象到类别的判别能力；仅听概念名时构想实例需要从标签联想具体对象的具象能力，判别模型本身不保证这一能力。更不能据此说能列出全部比喻实例：完整外延可能含未见甚至无限对象，理论上要给所有对象判别才能收集完整外延，实际不可能收齐；已有证据只支持所验新诗句范围内判别。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+  "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+  "answer_pointer": "/answers/10",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json"
+}
