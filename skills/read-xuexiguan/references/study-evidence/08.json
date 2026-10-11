@@ -8,7 +8,7 @@
     "definitions_and_distinctions": "自主化/内隐化是只能意识到可以自主的任务转变，非所有任务（0002）；知识诅咒是不觉已有编码/模型而难理解他人（0013）；现象还原/编码回撤是降归类前抽象层，并非物质原貌，重新归类/转换另择码（0018）；编码繁重是不佳自主码浪费过多概念单元（0023），组块是优化码减少单元（0024）。",
     "argument_in_source_order": "0002–0004以任务条件、打字和新乐手说明转变；0005–0012快答数量/字序陷阱及三误判例展开局部模式范围；0013–0014转知识诅咒及漏判别入口；0015–0021遮蔽、回撤/重码及应用；0022–0030串编码、容量、组块与成本，最后模型训练；0031问新概念科学依据，0032–0033提要。",
     "examples_and_analogies": "打字四步骤内隐化/培养新乐手（0003–0004）；11总10差的两价格及倒字双陷阱（0006），误扔手机、吃墨故事、魔术反模式（0010–0012）。消元缺未知数/方程判别（0014）。员工加班关系、母语低层替述、资本论及本书学习回撤（0016–0021）。字符串五法、水果箱、汉语成长、专业概念及相机手动对焦各说明编码收益与成本（0022–0030）。",
-    "figures_and_tables": "四原图及PDF71–80实际看。8-1意识组合A/B/…G经自主化为新内隐Z，上功能等价。8-2实为有X者自动下→上编码，无X者只下层且不理解为何对方不懂，未画编码回撤。8-3左不当概念向下现象x标复原关键细节，右x向适当概念标非关键细节剔除。8-4字符43DC65FE87HG逐字一致（0002、0018、0022）。正文0018指8-2的图文邻接疑点保留，无数表。",
+    "figures_and_tables": "四原图及PDF71–80实际看。8-1意识组合A/B/…G经自主化为新内隐Z，上功能等价。8-2实为有X者自动下→上编码，无X者只停留在下层；有X者因自动编码到上层而难理解无X者为什么不理解，未画编码回撤。8-3左不当概念向下现象x标复原关键细节，右x向适当概念标非关键细节剔除。8-4字符43DC65FE87HG逐字一致（0002、0018、0022）。正文0018指8-2的图文邻接疑点保留，无数表。",
     "conditions_and_limits": "th感知本不可意识执行，强复合须意识，非自主化（0002）。自主快但内隐局部模式超范围会错，非快即必错（0007–0009）。还原可逼近未必完全且可直接留低层不再码（0018）。约4单元为通常概括（0023）；组块先训练判别，越整合成本越大，直接用途有时（0027、0030）。例子与故事不独立证实真实个体机制。",
     "links_to_previous_and_next": "实际补读07全文，尤其07-s0011/0014意识可控可觉区分，0017–0018编码/记忆，0024–0027上层编码先下层模型、内隐记忆支持模型；07-s0028是本章引问。06-s0017遮蔽按关键属性，0021扩世界是建判别，支撑本章。08-s0031问新概念依据，交下一章09而不在本段伪造已答。",
     "author_editor_new_separation": "33原段、十扫描与四图为原书。完整references/annotations/08.md为前阶段编者，日志重启新情境和解释者入口提醒属于编者。这里逐段带读、数量推导展开、图8-2实际图文疑点以及新盲题为本轮带读；本章作者官网逐段解说未取得。",
@@ -418,31 +418,904 @@
   ],
   "held_out_validation": [
     {
-      "question_id": "08-A-Q1",
-      "result": "pending",
-      "review_result": "pending",
-      "answer_before_feedback": null
+      "id": "08-A-Q1",
+      "unit_id": "08",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "需检查工程师是否漏讲了从具体日志、状态和条件到故障类别/指令适用类别的判别模型。熟练者的判别可能已自主化，因知识的诅咒而把自己的编码结果当成现象本身，于是只讲上层修复步骤，却不察觉新人缺少下层归类能力。先回到具体事故日志，恢复他自动忽略的条件、现象与差异，让他示范并明确为何某日志适用某条指令、相近日志为何不适用，再让新人在未见日志上先判断类别与适用指令，保存结果后核对。照抄旧事故成功只支持已见步骤操作，不能据此归因新人不认真，也不能仅凭本题认定唯一缺陷；还需检查修复关系本身。",
+      "answer_response": {
+        "id": "08-A-Q1",
+        "unit_id": "08",
+        "source_question_id": "08-A-Q1",
+        "fullanswer": "需检查工程师是否漏讲了从具体日志、状态和条件到故障类别/指令适用类别的判别模型。熟练者的判别可能已自主化，因知识的诅咒而把自己的编码结果当成现象本身，于是只讲上层修复步骤，却不察觉新人缺少下层归类能力。先回到具体事故日志，恢复他自动忽略的条件、现象与差异，让他示范并明确为何某日志适用某条指令、相近日志为何不适用，再让新人在未见日志上先判断类别与适用指令，保存结果后核对。照抄旧事故成功只支持已见步骤操作，不能据此归因新人不认真，也不能仅凭本题认定唯一缺陷；还需检查修复关系本身。",
+        "source_citations": [
+          {
+            "segment_id": "08-s0013",
+            "pdf_pages": [
+              73
+            ],
+            "print_pages": [
+              67
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0014",
+            "pdf_pages": [
+              74
+            ],
+            "print_pages": [
+              68
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0018",
+            "pdf_pages": [
+              75,
+              76
+            ],
+            "print_pages": [
+              69,
+              70
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "07-s0024",
+            "pdf_pages": [
+              68
+            ],
+            "print_pages": [
+              62
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/07.md"
+          },
+          {
+            "segment_id": "05-s0022",
+            "pdf_pages": [
+              44
+            ],
+            "print_pages": [
+              38
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/05.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "需检查工程师是否漏讲了从具体日志、状态和条件到故障类别/指令适用类别的判别模型。熟练者的判别可能已自主化，因知识的诅咒而把自己的编码结果当成现象本身，于是只讲上层修复步骤，却不察觉新人缺少下层归类能力。先回到具体事故日志，恢复他自动忽略的条件、现象与差异，让他示范并明确为何某日志适用某条指令、相近日志为何不适用，再让新人在未见日志上先判断类别与适用指令，保存结果后核对。照抄旧事故成功只支持已见步骤操作，不能据此归因新人不认真，也不能仅凭本题认定唯一缺陷；还需检查修复关系本身。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/17",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/08-A-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "08-s0013",
+        "08-s0014",
+        "08-s0018",
+        "07-s0024",
+        "05-s0022"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0075",
+        "figure-page-0076"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:06:57.281301+00:00",
+      "feedback": "识别的是具体日志到故障类别／指令适用类的判别入口遗漏，和数学例缺未知数／方程判别相对应。答复没有只重讲三个修复步骤，也没有把失败归不认真；提出展开日志条件、正反相近例与未见先判后反馈。另保留检查修复联结本身的可能，与05两个必须相符，未认定知识诅咒是唯一病因。",
+      "method": "先读冻结真实回答核对快照SHA与pointer，再完整读作者原章与相应前章定义／原图，最后对照对应blind-key独立评分；未作答这些案例。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "08-A-Q2",
-      "result": "pending",
-      "review_result": "pending",
-      "answer_before_feedback": null
+      "id": "08-A-Q2",
+      "unit_id": "08",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "画方框并给二十个陌生符号命名整组，不会自动使每个符号及顺序可从一个记忆单元完整重现。组块化是把原来多个概念编码的部分真正以一个可用概念编码，前提是经过训练渐构相应判别模型，而不是知道组块化有益或给集合贴标签。训练前各符号仍陌生，整组这个名称至多指一个整体对象，尚无证据能把它的内部结构有效整合、保留和恢复。整合内容越多，所需训练越大，最大组块并非普遍可用方法；工作记忆约4个单元也是约数，不是绝对容量承诺。可从能实际判别并重现的小组及规则练起，再用未见排列检查编码与回忆效果，不能保证一次命名即记住全部。",
+      "answer_response": {
+        "id": "08-A-Q2",
+        "unit_id": "08",
+        "source_question_id": "08-A-Q2",
+        "fullanswer": "画方框并给二十个陌生符号命名整组，不会自动使每个符号及顺序可从一个记忆单元完整重现。组块化是把原来多个概念编码的部分真正以一个可用概念编码，前提是经过训练渐构相应判别模型，而不是知道组块化有益或给集合贴标签。训练前各符号仍陌生，整组这个名称至多指一个整体对象，尚无证据能把它的内部结构有效整合、保留和恢复。整合内容越多，所需训练越大，最大组块并非普遍可用方法；工作记忆约4个单元也是约数，不是绝对容量承诺。可从能实际判别并重现的小组及规则练起，再用未见排列检查编码与回忆效果，不能保证一次命名即记住全部。",
+        "source_citations": [
+          {
+            "segment_id": "08-s0022",
+            "pdf_pages": [
+              77,
+              78
+            ],
+            "print_pages": [
+              71,
+              72
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0023",
+            "pdf_pages": [
+              78
+            ],
+            "print_pages": [
+              72
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0024",
+            "pdf_pages": [
+              78
+            ],
+            "print_pages": [
+              72
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0027",
+            "pdf_pages": [
+              78,
+              79
+            ],
+            "print_pages": [
+              72,
+              73
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0028",
+            "pdf_pages": [
+              79
+            ],
+            "print_pages": [
+              73
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0030",
+            "pdf_pages": [
+              79,
+              80
+            ],
+            "print_pages": [
+              73,
+              74
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "07-s0024",
+            "pdf_pages": [
+              68
+            ],
+            "print_pages": [
+              62
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/07.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "画方框并给二十个陌生符号命名整组，不会自动使每个符号及顺序可从一个记忆单元完整重现。组块化是把原来多个概念编码的部分真正以一个可用概念编码，前提是经过训练渐构相应判别模型，而不是知道组块化有益或给集合贴标签。训练前各符号仍陌生，整组这个名称至多指一个整体对象，尚无证据能把它的内部结构有效整合、保留和恢复。整合内容越多，所需训练越大，最大组块并非普遍可用方法；工作记忆约4个单元也是约数，不是绝对容量承诺。可从能实际判别并重现的小组及规则练起，再用未见排列检查编码与回忆效果，不能保证一次命名即记住全部。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/18",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/08-A-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "08-s0022",
+        "08-s0023",
+        "08-s0024",
+        "08-s0027",
+        "08-s0028",
+        "08-s0030",
+        "07-s0024"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0077"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:06:57.281301+00:00",
+      "feedback": "框和“整组”名称至多指整体，不能使陌生20符号及顺序自动成为可恢复的一单元。答复明确先训练组合的判别模型、整合越多代价越大，且通常约4不是绝对承诺；以小组／规则和未见排列检查给出具体用途。没有把外观括号当认知组块，也未将一名称转成必能完整回忆的保证。",
+      "method": "先读冻结真实回答核对快照SHA与pointer，再完整读作者原章与相应前章定义／原图，最后对照对应blind-key独立评分；未作答这些案例。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "08-A-Q3",
-      "result": "pending",
-      "review_result": "pending",
-      "answer_before_feedback": null
+      "id": "08-A-Q3",
+      "unit_id": "08",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "把每个特殊要求都自动归为难缠，可能让团队只在安抚难缠者的命题网络内思考，遮蔽要求内容、约定和具体约束，这与本章自主编码导致概念遮蔽的例子相似。但回撤不等于获得完全未加工的物质真相：本章明确它是降低到归类前的抽象层级，可能不能完全复原，只能尽量逼近。可先写下客户实际提出什么、在何条件下、双方原约定是什么、哪些部分需额外资源，暂缓难缠标签；比较多个请求是否确有共性及关键不同，恢复先前抽掉的信息。再围绕所需预测与处理目标，检查能否更合理归为需求变更、约束澄清等类别，检验相应判据和后继关系；也可在还原后的较低层直接处理具体个案。新类别是本次应用，不是作者原例，更不能换一个标签就宣布真实或正确。",
+      "answer_response": {
+        "id": "08-A-Q3",
+        "unit_id": "08",
+        "source_question_id": "08-A-Q3",
+        "fullanswer": "把每个特殊要求都自动归为难缠，可能让团队只在安抚难缠者的命题网络内思考，遮蔽要求内容、约定和具体约束，这与本章自主编码导致概念遮蔽的例子相似。但回撤不等于获得完全未加工的物质真相：本章明确它是降低到归类前的抽象层级，可能不能完全复原，只能尽量逼近。可先写下客户实际提出什么、在何条件下、双方原约定是什么、哪些部分需额外资源，暂缓难缠标签；比较多个请求是否确有共性及关键不同，恢复先前抽掉的信息。再围绕所需预测与处理目标，检查能否更合理归为需求变更、约束澄清等类别，检验相应判据和后继关系；也可在还原后的较低层直接处理具体个案。新类别是本次应用，不是作者原例，更不能换一个标签就宣布真实或正确。",
+        "source_citations": [
+          {
+            "segment_id": "08-s0015",
+            "pdf_pages": [
+              74
+            ],
+            "print_pages": [
+              68
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0016",
+            "pdf_pages": [
+              74,
+              75
+            ],
+            "print_pages": [
+              68,
+              69
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0018",
+            "pdf_pages": [
+              75,
+              76
+            ],
+            "print_pages": [
+              69,
+              70
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "08-s0019",
+            "pdf_pages": [
+              76,
+              77
+            ],
+            "print_pages": [
+              70,
+              71
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/08.md"
+          },
+          {
+            "segment_id": "06-s0003",
+            "pdf_pages": [
+              48
+            ],
+            "print_pages": [
+              42
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/06.md"
+          },
+          {
+            "segment_id": "06-s0017",
+            "pdf_pages": [
+              53
+            ],
+            "print_pages": [
+              47
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/06.md"
+          },
+          {
+            "segment_id": "06-s0020",
+            "pdf_pages": [
+              54
+            ],
+            "print_pages": [
+              48
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/06.md"
+          }
+        ],
+        "unseen_before_answer": true,
+        "reviewer_identity": "accept_final_e",
+        "answer_phase": "independent_before_study_and_before_feedback",
+        "answer": "把每个特殊要求都自动归为难缠，可能让团队只在安抚难缠者的命题网络内思考，遮蔽要求内容、约定和具体约束，这与本章自主编码导致概念遮蔽的例子相似。但回撤不等于获得完全未加工的物质真相：本章明确它是降低到归类前的抽象层级，可能不能完全复原，只能尽量逼近。可先写下客户实际提出什么、在何条件下、双方原约定是什么、哪些部分需额外资源，暂缓难缠标签；比较多个请求是否确有共性及关键不同，恢复先前抽掉的信息。再围绕所需预测与处理目标，检查能否更合理归为需求变更、约束澄清等类别，检验相应判据和后继关系；也可在还原后的较低层直接处理具体个案。新类别是本次应用，不是作者原例，更不能换一个标签就宣布真实或正确。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+      "answer_pointer": "/answers/19",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/08-A-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json",
+      "source_citations": [
+        "08-s0015",
+        "08-s0016",
+        "08-s0018",
+        "08-s0019",
+        "06-s0003",
+        "06-s0017",
+        "06-s0020"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0076"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_1",
+      "grader_is_independent": true,
+      "graded_at_utc": "2026-10-11T20:06:57.281301+00:00",
+      "feedback": "指出“难缠”统一编码可能遮掉请求和约定的关键差异，再明确回撤只降低到归类前抽象层、逼近未必完全。可执行步骤保留实际要求／条件／原约定／资源，再检验需求变更或约束澄清的判据和后继，也准许低层直接处理；这些类别诚实标本次应用，不把换名或回撤说成自动得到真实。",
+      "method": "先读冻结真实回答核对快照SHA与pointer，再完整读作者原章与相应前章定义／原图，最后对照对应blind-key独立评分；未作答这些案例。",
+      "semantic_truth_certified": false
     }
   ],
   "independent_review": {
-    "reviewer_identity": "",
-    "reviewer_is_independent": false,
-    "method": "待其他复核者实际对照完整原文、扫描和原图；结构检查不替代语义复核。",
-    "source_support_findings": [],
-    "missing_or_distorted_content": [],
-    "result": "pending"
+    "schema": "independent-source-review/1",
+    "unit_id": "08",
+    "reviewer_identity": "/root/final_cases_1",
+    "reviewer_is_independent": true,
+    "reviewed_evidence_path": "docs/acceptance/2026-10-10/shard-12/chapter-08-evidence.json",
+    "reviewed_evidence_sha256": "020504ed1454f3e937dc91f20918ba4861d1a70f1d384dc56d85b443b65a660a",
+    "reviewed_study_path": "skills/read-xuexiguan/references/study-data/08.json",
+    "reviewed_study_sha256": "60783135e0ea550b17093c17739de1ac6fa1d55ffcdca2e2758c686b4e0ba8ab",
+    "source_sha256": "85e2c8d27f8b051cecc008f7fc06b14cc258483b8ab0558d5f45308c04f0d406",
+    "annotation_path": "skills/read-xuexiguan/references/annotations/08.md",
+    "annotation_sha256": "c975ea9de55c50a3212eac9347f5a47eb600b2a53681ea9428df74e990f40d07",
+    "complete_original_text_read": true,
+    "complete_previous_editor_annotation_read": true,
+    "exact_original_segment_reconstruction_checked": true,
+    "additional_complete_units_read": [
+      "07"
+    ],
+    "additional_complete_segments_read": [
+      "05-s0022",
+      "06-s0003",
+      "06-s0017",
+      "06-s0020",
+      "06-s0021"
+    ],
+    "method": "独立完整读取原章、旧批注、全部33段新study及九项证据重构，实际view_image十扫描和四原图，按原段分别判断条件、例子、概率词、图文和来源；实际缺陷保留为changes_required，不修改他人证据。",
+    "source_support_findings": [
+      {
+        "segment_id": "08-s0001",
+        "source_citations": [
+          "08-s0001"
+        ],
+        "finding": "章题接第07章末自主化及优劣的任务问题，没有把自主执行预设为普遍终点。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0002",
+        "source_citations": [
+          "08-s0002"
+        ],
+        "finding": "自主化从只能意识到可以自主的过程与任务性质条件完整；听力感知本不能意识直接做、复合任务仍需意识两个排除项保留。图8-1功能等价未被扩为万能升级。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0003",
+        "source_citations": [
+          "08-s0003"
+        ],
+        "finding": "打字四步骤与持续实操留下内隐记忆、建对应模型的次序正确；未以听讲或看键位代替训练。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0004",
+        "source_citations": [
+          "08-s0004"
+        ],
+        "finding": "新任务／新乐器、新能力／新乐手及意识调遣的类比准确，未宣布指挥无用或所有任务都能自主化。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0005",
+        "source_citations": [
+          "08-s0005"
+        ],
+        "finding": "优劣引问保持问题身份，轻松快捷收益与后文缺点一起呈现，未推导自主全有害。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0006",
+        "source_citations": [
+          "08-s0006"
+        ],
+        "finding": "原书11总价、10差价、0.5与10.5及“加来起／少多钱”两处倒序完整；新增推导为本轮说明，并明确未执行未见快答。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0007",
+        "source_citations": [
+          "08-s0007"
+        ],
+        "finding": "内隐模式局部适用和新情境超范围条件保留，四种缺点列全，没有将快速处理等同必错。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0008",
+        "source_citations": [
+          "08-s0008"
+        ],
+        "finding": "一侧符合旧模式而整体非典型会错选概念体系和应对法，准确辨明模型选择错误与计算执行错误。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0009",
+        "source_citations": [
+          "08-s0009"
+        ],
+        "finding": "时间紧迫、往往绕过意识的原解释保留；没有从一次减法误判断言不聪明或意识必然正确。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0010",
+        "source_citations": [
+          "08-s0010"
+        ],
+        "finding": "聊天、手机／饮料两手、手机误当空杯的条件完整，机制只作原例说明而非所有误扔的唯一原因。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0011",
+        "source_citations": [
+          "08-s0011"
+        ],
+        "finding": "吃墨故事的写字占意识与墨汁／蒜泥对应准确，并保留故事身份，没有捏造历史核验。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0012",
+        "source_citations": [
+          "08-s0012"
+        ],
+        "finding": "魔术制造似日常却实际反模式的条件保留；例子没有被扩为所有魔术唯一本质。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0013",
+        "source_citations": [
+          "08-s0013"
+        ],
+        "finding": "熟练者自主归类后忽视自己的模型、把编码结果当現象，以及新人无模型或另编码的两可能准确，未声称所有专家不能教。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0014",
+        "source_citations": [
+          "08-s0014"
+        ],
+        "finding": "方程x+y=11、x−y=10、2y=1、y=.5完整且算术正确；具体例中缺未知数／方程判别不等于不懂消元，应用时仍需实际检查。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0015",
+        "source_citations": [
+          "08-s0015"
+        ],
+        "finding": "遮蔽被限定为剔除预测关键细节，新增解释联系06-s0017，不把全部抽象或自主编码一概当坏。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0016",
+        "source_citations": [
+          "08-s0016"
+        ],
+        "finding": "员工索加班费→被称自私→困在自私不好命题网络的链条完整；归类合理性未因标签已提供而跳过。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0017",
+        "source_citations": [
+          "08-s0017"
+        ],
+        "finding": "勤俭节约可用较低层英语表达相近意思，两个例句和“相近”限定完整，未泛化成外语所有意图都无需新词。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0018",
+        "source_citations": [
+          "08-s0018"
+        ],
+        "finding": "回撤／还原和重新归类／转码名称、降低抽象层级、逼近未必完全、可不再归类四点完整。实际图8-2／8-3邻接疑点被说明，没有假写8-2有回撤箭头。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0019",
+        "source_citations": [
+          "08-s0019"
+        ],
+        "finding": "时间换回报、额外时间换额外回报、回撤多种标签及可选不同低层的条件完整；交换／交易／剥削归作者在题设关系中的评价。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0020",
+        "source_citations": [
+          "08-s0020"
+        ],
+        "finding": "资本论材料忠实标作者的阅读评价，保留“全都”语气但没有冒称本轮读完并独立验证资本论。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0021",
+        "source_citations": [
+          "08-s0021"
+        ],
+        "finding": "作者对社会学习用法还原再归类的自我应用完整，未强制取消日常所有学习词义。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0022",
+        "source_citations": [
+          "08-s0022"
+        ],
+        "finding": "原图字符串43DC65FE87HG及五种分组／映射法逐一正确；已经预读后未虚报无预告首看或10秒回忆实验结果。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0023",
+        "source_citations": [
+          "08-s0023"
+        ],
+        "finding": "通常约4个记忆单位、单位是概念及不佳自主拆分浪费单元的定义完整；没有将约数当所有人任务严格容量。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0024",
+        "source_citations": [
+          "08-s0024"
+        ],
+        "finding": "组块化减少当前所需概念数而非扩大固定脑容量；一个概念编码多个旧部分的定义准确。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0025",
+        "source_citations": [
+          "08-s0025"
+        ],
+        "finding": "一个概念编码一／二／六字符与原例对应；加括号不足的说明有后文判别模型前提支持。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0026",
+        "source_citations": [
+          "08-s0026"
+        ],
+        "finding": "水果／箱子和一箱多果减少箱总数的对应准确，未据类比宣称任意无限材料可立刻合并。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0027",
+        "source_citations": [
+          "08-s0027"
+        ],
+        "finding": "名称、收益知晓不够，先经训练渐构判别模型且整合越多训练越大，核心前提和最大组块的现实代价完整。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0028",
+        "source_citations": [
+          "08-s0028"
+        ],
+        "finding": "部件→汉字→词／短语／句的成长过程和多数人止于短句的训练范围条件保留，未断言所有段落永不能组块。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0029",
+        "source_citations": [
+          "08-s0029"
+        ],
+        "finding": "专业概念也是组块的作者反问完整，保留很多人范围，未把现实中厌术语全归单一心理动机。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0030",
+        "source_citations": [
+          "08-s0030"
+        ],
+        "finding": "直接用途有时改善自主拆分过多，自动／手动对焦只说明可换方式；长期靠训练更多判别模型的结尾完整。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0031",
+        "source_citations": [
+          "08-s0031"
+        ],
+        "finding": "末问新概念凭何科学保持未答问题身份，衔接09章，未偷将后章标准插成此段已述。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0032",
+        "source_citations": [
+          "08-s0032"
+        ],
+        "finding": "五条主干顺序完整，方法用途中的克服与正文有时／可能／先训练并读，未包装成保证成功。",
+        "supported": true
+      },
+      {
+        "segment_id": "08-s0033",
+        "source_citations": [
+          "08-s0033"
+        ],
+        "finding": "五概念提要齐全；原现象短语按正文较低抽象层解释，组块定义未取消对应判别训练和成本。",
+        "supported": true
+      }
+    ],
+    "chapter_reconstruction_findings": [
+      {
+        "field": "chapter_question",
+        "finding": "由07末问到任务条件、自主收益和四缺点，再到两种改进方法的章问题完整，有所限定。",
+        "source_citations": [
+          "07-s0028",
+          "08-s0002",
+          "08-s0005",
+          "08-s0007",
+          "08-s0018",
+          "08-s0030"
+        ],
+        "supported": true
+      },
+      {
+        "field": "definitions_and_distinctions",
+        "finding": "自主化、知识诅咒、回撤／还原、转码／再类、繁重、组块定义和排除物质原貌及普遍自主化的限定完整。",
+        "source_citations": [
+          "08-s0002",
+          "08-s0013",
+          "08-s0018",
+          "08-s0023",
+          "08-s0024"
+        ],
+        "supported": true
+      },
+      {
+        "field": "argument_in_source_order",
+        "finding": "任务和打字→快速误判→知识诅咒→遮蔽和回撤→字符串组块与训练代价→新概念依据末问，顺序与33原段一致。",
+        "source_citations": [
+          "08-s0002",
+          "08-s0006",
+          "08-s0013",
+          "08-s0015",
+          "08-s0018",
+          "08-s0022",
+          "08-s0027",
+          "08-s0031"
+        ],
+        "supported": true
+      },
+      {
+        "field": "examples_and_analogies",
+        "finding": "打字、乐手、数量和字序陷阱、扔手机、吃墨、魔术、数学漏入口、员工、外语、资本论、本书自例、箱子与相机作用和界限完整。",
+        "source_citations": [
+          "08-s0003",
+          "08-s0004",
+          "08-s0006",
+          "08-s0010",
+          "08-s0011",
+          "08-s0012",
+          "08-s0014",
+          "08-s0016",
+          "08-s0017",
+          "08-s0020",
+          "08-s0021",
+          "08-s0022",
+          "08-s0026",
+          "08-s0030"
+        ],
+        "supported": true
+      },
+      {
+        "field": "figures_and_tables",
+        "finding": "需修正图8-2角色归属：重构句“无X者只下层且不理解为何对方不懂”把不理解对方的角色接在无X者后。图8-2及08-s0013明确有X／熟练者难理解无X／初学者为何不懂；应写无X者停留在下层，有X者难理解对方不懂。其余8-1功能等价、8-3方向、8-4字符串和图号疑点均准确。",
+        "source_citations": [
+          "08-s0013",
+          "08-s0018",
+          "08-s0002",
+          "08-s0022"
+        ],
+        "supported": false
+      },
+      {
+        "field": "conditions_and_limits",
+        "finding": "两种不适合自主化任务、局部适用、回撤逼近可不重码、通常约4、先训练和有时改善都保留，未将故事当外证机制。",
+        "source_citations": [
+          "08-s0002",
+          "08-s0007",
+          "08-s0018",
+          "08-s0023",
+          "08-s0027",
+          "08-s0030"
+        ],
+        "supported": true
+      },
+      {
+        "field": "links_to_previous_and_next",
+        "finding": "07章完整原文实际读及06-s0017／0021、05-s0022实际补读支持依赖与遮蔽，08-s0031确留下概念依据问题。",
+        "source_citations": [
+          "07-s0011",
+          "07-s0014",
+          "07-s0017",
+          "07-s0018",
+          "07-s0024",
+          "07-s0026",
+          "07-s0028",
+          "06-s0017",
+          "06-s0021",
+          "05-s0022",
+          "08-s0031"
+        ],
+        "supported": true
+      },
+      {
+        "field": "author_editor_new_separation",
+        "finding": "33原段／十扫描／四原图、旧编者日志例、当前推导／盲题等身份正确；没有宣称取得作者第08章官网右栏。",
+        "source_citations": [
+          "08-s0014",
+          "08-s0022"
+        ],
+        "supported": true
+      },
+      {
+        "field": "unresolved_questions",
+        "finding": "图8-2原书邻接不符的疑点有实际扫描／裁图支持；约4与资本论评价限定及非盲观看都诚实，pending反映原证据生成阶段，不能当本轮独立审查已完成声明。",
+        "source_citations": [
+          "08-s0018",
+          "08-s0020",
+          "08-s0022",
+          "08-s0023"
+        ],
+        "supported": true
+      }
+    ],
+    "scan_checks": [
+      {
+        "pdf_page": 71,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0071.png",
+        "source_sha256": "f5849fffe90c6884570d0bbae48867f8e66753e5aa249ebf6450b6e1e05e8f8c",
+        "actually_viewed": true,
+        "observation": "自主化定义及两排除任务完整；图8-1意识组合A/B/…G到新Z，上标功能等价，非普遍任务消除意识。"
+      },
+      {
+        "pdf_page": 72,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0072.png",
+        "source_sha256": "14338f05259e62d6e464106871eed4e72c0f9c13c9cb93b59b1d48fb16738b00",
+        "actually_viewed": true,
+        "observation": "打字四步骤、培养新乐手类比；数量题原印加来起／少多钱，正确价格0.5与10.5，局部模式四缺点；误判段续页。"
+      },
+      {
+        "pdf_page": 73,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0073.png",
+        "source_sha256": "bba03bf1e6650aa362b3c896167166aae51bae8a4b66bf8502cd577cea953664",
+        "actually_viewed": true,
+        "observation": "典型减法、扔手机、王羲之吃墨、魔术反模式四例；知识诅咒明确熟练者不觉已有模型而漏讲。"
+      },
+      {
+        "pdf_page": 74,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0074.png",
+        "source_sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604",
+        "actually_viewed": true,
+        "observation": "数学例设x/y、两方程及2y=1完整；缺未知数／方程判别；遮蔽定义和加班报酬情境开始。"
+      },
+      {
+        "pdf_page": 75,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0075.png",
+        "source_sha256": "07bb769b036f81408dfc54ffc74446d770d815d70af29b43ba6be5eb3bb17861",
+        "actually_viewed": true,
+        "observation": "员工在自私不好网络内受困及母语较低表达两句；回撤段指8-2，但下图实际画有X与无X两者编码差异。"
+      },
+      {
+        "pdf_page": 76,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0076.png",
+        "source_sha256": "17a6319b88957eeef7475bfb8485315069fd81b21f01a7e6b81dbb1fa0e7956a",
+        "actually_viewed": true,
+        "observation": "图8-3左不当概念向下还原、右现象向上适当概念；正文否认物质层复原且可能不完全；关系回撤到时间／报酬。"
+      },
+      {
+        "pdf_page": 77,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0077.png",
+        "source_sha256": "d7a4ef79f31ca248e8d3b2103c2c08e541f743f20eb3ecced7ea03798b9be2b3",
+        "actually_viewed": true,
+        "observation": "交易／剥削作者评价续；资本论与社会学习自例；字符43DC65FE87HG可读，五种编码法逐项列全。"
+      },
+      {
+        "pdf_page": 78,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0078.png",
+        "source_sha256": "18428dadecead7cb510b4891658bce023f46920a3e41992c5d58b565e204b282",
+        "actually_viewed": true,
+        "observation": "编码效果续，通常约4单元及3～4电话号码例；概念单元／箱子类比、组块定义、一／二／六字符及一箱多果，代价段跨页。"
+      },
+      {
+        "pdf_page": 79,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0079.png",
+        "source_sha256": "5ecf070ef1e4c5be2531d7ff796e4ca829141a66c09a96c9186e76bf6d026a0e",
+        "actually_viewed": true,
+        "observation": "须大量训练先建判别模型、整合内容越多成本越大；部件字词句和任意段落代价；专业化反问及有时改善编码。"
+      },
+      {
+        "pdf_page": 80,
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0080.png",
+        "source_sha256": "6c5cf55d83d86d5c87222230bcbb562689ae1a4057b0dc6c02b6907849974ece",
+        "actually_viewed": true,
+        "observation": "手动对焦类比、更多判别训练、凭何造概念末问；五主干与五概念提要完整，回撤原现象短句须正文限定。"
+      }
+    ],
+    "visual_checks": [
+      {
+        "figure_id": "figure-page-0071",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0071.png",
+        "source_sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8",
+        "actually_viewed": true,
+        "observation": "左意识组合调用内隐A/B/…G，右新内隐Z，中间自主化箭头和上功能等价，图没有说所有任务均如此。"
+      },
+      {
+        "figure_id": "figure-page-0075",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0075.png",
+        "source_sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06",
+        "actually_viewed": true,
+        "observation": "左有X者自动由下层概念到上层当前编码，右无X者只有下层、缺内隐X；中间“不理解对方为何不理解”应归有X者对无X者，符合知识诅咒正文。"
+      },
+      {
+        "figure_id": "figure-page-0076",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0076.png",
+        "source_sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb",
+        "actually_viewed": true,
+        "observation": "左从不当概念向下到现象x标编码回撤／复原关键细节，右由x向上到适当概念标重新编码／非关键细节剔除；两幅各有模型括线。"
+      },
+      {
+        "figure_id": "figure-page-0077",
+        "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0077.png",
+        "source_sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545",
+        "actually_viewed": true,
+        "observation": "逐字读到43DC65FE87HG，数字与逆字序英文字母组和正文五法一致，未执行未见记忆测验。"
+      }
+    ],
+    "missing_or_distorted_content": [
+      {
+        "field": "figures_and_tables",
+        "path": "source_reconstruction.figures_and_tables",
+        "source_citations": [
+          "08-s0013",
+          "08-s0018"
+        ],
+        "figure_id": "figure-page-0075",
+        "finding": "图8-2“不理解对方为何不理解”的主语应为有X模型者，现句的且连接误将该状态接到无X者。",
+        "required_change": "将“无X者只下层且不理解为何对方不懂”改为“无X者停留在下层；有X者难理解无X者为何不懂”，保留原图号邻接疑点。"
+      }
+    ],
+    "source_issues_preserved": [
+      {
+        "source_citations": [
+          "08-s0018"
+        ],
+        "figure_id": "figure-page-0075",
+        "finding": "原书PDF75正文回撤恢复关键属性指图8-2，而图8-2为有无X模型的编码差异；实际回撤向下箭头见PDF76图8-3，原图号不修改。"
+      }
+    ],
+    "result": "changes_required",
+    "semantic_truth_certified": false,
+    "reviewed_at_utc": "2026-10-11T20:06:57.281301+00:00",
+    "boundary": "33段解释来源支持；一项重构角色归属需修。此记录保存修前缺陷，有限验收不代表全部作者意图。",
+    "source_review_path": "docs/acceptance/2026-10-10/shard-27/reviews/08.json",
+    "source_review_sha256": "ce6e47d111b964c7296c46b3ace2f67463730d78c2a169f31ff6883b5187d13f"
   },
   "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
   "scan_checks": [
@@ -663,5 +1536,6 @@
       "reading_scope": "完整单元原文已文本读取；不据此声明扫描或全部原图已看"
     }
   ],
+  "correction_layer": "docs/acceptance/2026-10-10/corrections/08.json",
   "source_reading_evidence_sha256": "020504ed1454f3e937dc91f20918ba4861d1a70f1d384dc56d85b443b65a660a"
 }

@@ -33,7 +33,14 @@ def compile(require_complete=False):
    fixes=load(corrections)
    for r in e['segment_checks']:
     if r['segment_id'] in fixes.get('segments',{}):r.update(fixes['segments'][r['segment_id']])
-   e['source_reconstruction'].update(fixes.get('source_reconstruction',{}));e['correction_layer']=str(corrections.relative_to(ROOT))
+   e['source_reconstruction'].update(fixes.get('source_reconstruction',{}))
+   scan_fixes=fixes.get('scan_checks',{})
+   if set(scan_fixes)-{str(s['pdf_page']) for s in e.get('scan_checks',[])}:raise ValueError('Scan correction has no actual source page: '+uid)
+   for scan in e.get('scan_checks',[]):
+    patch=scan_fixes.get(str(scan['pdf_page']),{})
+    if set(patch)-{'observation','uncertainties'}:raise ValueError('Scan correction cannot alter viewing or source identity: '+uid)
+    scan.update(patch)
+   e['correction_layer']=str(corrections.relative_to(ROOT))
   chunks=[original[s['start_char']:s['end_char']] for s in segments]
   if ''.join(chunks)!=original:raise ValueError('Source span gap: '+uid)
   note=f'# {u["title"]}：完整原文与逐段带读\n\n来源：《学习观》，PDF {u["pdf_start"]}–{u["pdf_end"]}。以下原段文字及顺序完整保留；本轮解释明确标识，扫描优先，疑点不改原件。\n\n';data=[]

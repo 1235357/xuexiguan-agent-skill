@@ -295,28 +295,145 @@
   ],
   "held_out_validation": [
     {
-      "question_id": "25-new-01",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "25-new-01",
+      "unit_id": "25",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "甲从三次具体温度/结果事件出发，自己向上抽象目标关系，是基于间接经验的自下学习；他人只告知事件不意味着自上，也不保证继承了他人关系。沿用已知配方做演绎可服务目标关系归纳，不把过程改归“仅演绎/自上”，自下不限思维方式。乙从成熟抽象关系出发向不同烤箱具体条件连接，是自上学习；后来动手是建立/验证下层的一环，不足以把方向倒换。需要跟踪每轮目标知识是从现象到规律还是规律到现象，而不是按谁告知、某一思维步骤或是否实践贴标签；实际可能交替两方向。",
+      "answer_response": {
+        "id": "25-new-01",
+        "unit_id": "25",
+        "fullanswer": "甲从三次具体温度/结果事件出发，自己向上抽象目标关系，是基于间接经验的自下学习；他人只告知事件不意味着自上，也不保证继承了他人关系。沿用已知配方做演绎可服务目标关系归纳，不把过程改归“仅演绎/自上”，自下不限思维方式。乙从成熟抽象关系出发向不同烤箱具体条件连接，是自上学习；后来动手是建立/验证下层的一环，不足以把方向倒换。需要跟踪每轮目标知识是从现象到规律还是规律到现象，而不是按谁告知、某一思维步骤或是否实践贴标签；实际可能交替两方向。",
+        "source_citations": [
+          "25-s0003",
+          "25-s0004",
+          "25-s0005",
+          "25-s0006",
+          "25-s0007",
+          "25-s0008",
+          "25-s0009"
+        ],
+        "unseen_before_answer": true,
+        "answer": "甲从三次具体温度/结果事件出发，自己向上抽象目标关系，是基于间接经验的自下学习；他人只告知事件不意味着自上，也不保证继承了他人关系。沿用已知配方做演绎可服务目标关系归纳，不把过程改归“仅演绎/自上”，自下不限思维方式。乙从成熟抽象关系出发向不同烤箱具体条件连接，是自上学习；后来动手是建立/验证下层的一环，不足以把方向倒换。需要跟踪每轮目标知识是从现象到规律还是规律到现象，而不是按谁告知、某一思维步骤或是否实践贴标签；实际可能交替两方向。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/14",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/25-new-01.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "25-s0003",
+        "25-s0004",
+        "25-s0005",
+        "25-s0006",
+        "25-s0007",
+        "25-s0008",
+        "25-s0009"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:05:59.933463+00:00",
+      "feedback": "按目标知识连接的起点和方向区分：甲从他人告知的具体事件向上提关系属间接经验自下；局部演绎可服务目标归纳，不能决定整条路径。乙从成熟关系向下辨具体条件属自上，后来实际操作不会自动倒换起始方向。保留每轮可能两向交替，以及他人告知事件并非必然继承他人的关系，未混用经验来源、推理方式、实践动作和方向。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-15/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第25章作者原文、原图25-1及PDF246扫描，必要前置05下上结构、16知识坍缩、20判联关系、23创继定义此前已实际读取，最后对照对应出题标准。评分者非答题者，未改冻结答卷；本记录仅评分真实新题，未重做原有章节review或25来源修订复核。有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "25-new-02",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "25-new-02",
+      "unit_id": "25",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "先对齐“新知识”定义：若指此前未显性的概念关系，依本书采用的A口径，利用既有定义/运算律推出关系可属自上创验；若指超出既有前提所含一切结论的扩展，B口径可说逻辑只显性化旧知识。不能未对齐就断言只有大量数字归纳才可创造，书中明确自上可创验并认可演绎显性化的事实。学生此前不知道的关系是否已由他人直接给出也要核对，不能把照抄推导当创造。无论关系在上层推出来，都仍需下层：不能辨认具体表达式是否符合关系，提示抽象概念到具体对象的判别未成、下层丢失，不等于逻辑推导本身必错，也不能称已掌握完整知识。应补条件与具体表达式对齐，用未见表达式判断验证。",
+      "answer_response": {
+        "id": "25-new-02",
+        "unit_id": "25",
+        "fullanswer": "先对齐“新知识”定义：若指此前未显性的概念关系，依本书采用的A口径，利用既有定义/运算律推出关系可属自上创验；若指超出既有前提所含一切结论的扩展，B口径可说逻辑只显性化旧知识。不能未对齐就断言只有大量数字归纳才可创造，书中明确自上可创验并认可演绎显性化的事实。学生此前不知道的关系是否已由他人直接给出也要核对，不能把照抄推导当创造。无论关系在上层推出来，都仍需下层：不能辨认具体表达式是否符合关系，提示抽象概念到具体对象的判别未成、下层丢失，不等于逻辑推导本身必错，也不能称已掌握完整知识。应补条件与具体表达式对齐，用未见表达式判断验证。",
+        "source_citations": [
+          "25-s0010",
+          "25-s0011",
+          "25-s0012",
+          "25-s0013",
+          "25-s0016",
+          "25-s0023",
+          "25-s0029"
+        ],
+        "unseen_before_answer": true,
+        "answer": "先对齐“新知识”定义：若指此前未显性的概念关系，依本书采用的A口径，利用既有定义/运算律推出关系可属自上创验；若指超出既有前提所含一切结论的扩展，B口径可说逻辑只显性化旧知识。不能未对齐就断言只有大量数字归纳才可创造，书中明确自上可创验并认可演绎显性化的事实。学生此前不知道的关系是否已由他人直接给出也要核对，不能把照抄推导当创造。无论关系在上层推出来，都仍需下层：不能辨认具体表达式是否符合关系，提示抽象概念到具体对象的判别未成、下层丢失，不等于逻辑推导本身必错，也不能称已掌握完整知识。应补条件与具体表达式对齐，用未见表达式判断验证。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/15",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/25-new-02.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "25-s0010",
+        "25-s0011",
+        "25-s0012",
+        "25-s0013",
+        "25-s0016",
+        "25-s0023",
+        "25-s0029"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0242"
+      ],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:05:59.933762+00:00",
+      "feedback": "明确先对齐新知识A/B口径，作者认可演绎显性化事实却采用新概念关系A口径，故允许自上创验；回答未把不同定义的否定者一律判错，也核查是否仅照抄他人推导。原图25-1以两个外观不同的具体龙说明抽象概念也必须有下层判别；不能辨具体表达式提示下层连接未成，未据此认定上层推导必错或完整知识已掌握。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-15/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第25章作者原文、原图25-1及PDF246扫描，必要前置05下上结构、16知识坍缩、20判联关系、23创继定义此前已实际读取，最后对照对应出题标准。评分者非答题者，未改冻结答卷；本记录仅评分真实新题，未重做原有章节review或25来源修订复核。有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "25-new-03",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "source_citations": [],
-      "review_result": "pending"
+      "id": "25-new-03",
+      "unit_id": "25",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "第一位可能只保存完整案例、没提取可泛化共性，检查自下中的上层丢失：让他把案例条件变换，说明哪些结构仍适用，并用新广告任务检验。若他已试图泛化却只概括该例局部特征，则更像以偏概全，二者需区分且题面不能仅凭写不出就唯一断定。第二位有抽象规则句但新界面不能识别概念现象，是自上的下层丢失；以原句否认实践失败显示丧失验证、抽象空转。应恢复具体界面到规则概念的判别对应，再按结果修订与新情境验证。增加同内容背诵能加强已见词句/案例重现，不能代替提炼上层、连接下层、未见泛化或实际结果反馈。",
+      "answer_response": {
+        "id": "25-new-03",
+        "unit_id": "25",
+        "fullanswer": "第一位可能只保存完整案例、没提取可泛化共性，检查自下中的上层丢失：让他把案例条件变换，说明哪些结构仍适用，并用新广告任务检验。若他已试图泛化却只概括该例局部特征，则更像以偏概全，二者需区分且题面不能仅凭写不出就唯一断定。第二位有抽象规则句但新界面不能识别概念现象，是自上的下层丢失；以原句否认实践失败显示丧失验证、抽象空转。应恢复具体界面到规则概念的判别对应，再按结果修订与新情境验证。增加同内容背诵能加强已见词句/案例重现，不能代替提炼上层、连接下层、未见泛化或实际结果反馈。",
+        "source_citations": [
+          "25-s0002",
+          "25-s0019",
+          "25-s0020",
+          "25-s0023",
+          "25-s0024",
+          "25-s0026",
+          "25-s0027",
+          "25-s0029",
+          "25-s0030"
+        ],
+        "unseen_before_answer": true,
+        "answer": "第一位可能只保存完整案例、没提取可泛化共性，检查自下中的上层丢失：让他把案例条件变换，说明哪些结构仍适用，并用新广告任务检验。若他已试图泛化却只概括该例局部特征，则更像以偏概全，二者需区分且题面不能仅凭写不出就唯一断定。第二位有抽象规则句但新界面不能识别概念现象，是自上的下层丢失；以原句否认实践失败显示丧失验证、抽象空转。应恢复具体界面到规则概念的判别对应，再按结果修订与新情境验证。增加同内容背诵能加强已见词句/案例重现，不能代替提炼上层、连接下层、未见泛化或实际结果反馈。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/16",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/25-new-03.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "25-s0002",
+        "25-s0019",
+        "25-s0020",
+        "25-s0023",
+        "25-s0024",
+        "25-s0026",
+        "25-s0027",
+        "25-s0029",
+        "25-s0030"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:05:59.933986+00:00",
+      "feedback": "以‘可能’保留第一人证据的诊断边界，区分只保存案例不进行泛化的上层丢失与已尝试泛化却局部概括的以偏概全。第二人规则有词而无现场概念判别为下层丢失，否认失败结果符合原文丧失验证/抽象空转；训练补共性、下层对应和实际结果反馈。增加背诵仅加强语言/案例重现，不能替代这些连接和未见验证。原章竖式表述有原词疑点，本题回答未引用或改写该句，评分不据未经说明的数学校正。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-15/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取第25章作者原文、原图25-1及PDF246扫描，必要前置05下上结构、16知识坍缩、20判联关系、23创继定义此前已实际读取，最后对照对应出题标准。评分者非答题者，未改冻结答卷；本记录仅评分真实新题，未重做原有章节review或25来源修订复核。有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
     }
   ],
   "independent_review": {

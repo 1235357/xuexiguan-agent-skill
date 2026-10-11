@@ -1,0 +1,82 @@
+{
+  "schema": "held-out-answers-graded/1",
+  "unit_id": "front",
+  "grader_identity": "/root/final_cases_3",
+  "cases": [
+    {
+      "id": "front-q1",
+      "unit_id": "front",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "投入次数、逐字复述只说明做过仪式并有已见讲解的重现能力，不保证真正能用讲解判定未见映射。序言用函数材料揭示感觉懂和记住讲解不是明确可检验目标；改为每天抄十遍只是换仪式，未对症。下一步把目标具体成给定新映射能逐项检查自变量每取值是否有唯一对应并分类、说明条件，先看他在若干未见条件改变处哪里错，再选择补充讲解/实例/验证，而不以次数宣告学会。序言本身预告目标和诊断框架，具体函数/模型理论需要后续原章，不把这里简单定义片段当完整数学论域。",
+      "answer_response": {
+        "id": "front-q1",
+        "unit_id": "front",
+        "fullanswer": "投入次数、逐字复述只说明做过仪式并有已见讲解的重现能力，不保证真正能用讲解判定未见映射。序言用函数材料揭示感觉懂和记住讲解不是明确可检验目标；改为每天抄十遍只是换仪式，未对症。下一步把目标具体成给定新映射能逐项检查自变量每取值是否有唯一对应并分类、说明条件，先看他在若干未见条件改变处哪里错，再选择补充讲解/实例/验证，而不以次数宣告学会。序言本身预告目标和诊断框架，具体函数/模型理论需要后续原章，不把这里简单定义片段当完整数学论域。",
+        "source_citations": [
+          "front-s0004",
+          "part-1-s0002"
+        ],
+        "unseen_before_answer": true,
+        "answer": "投入次数、逐字复述只说明做过仪式并有已见讲解的重现能力，不保证真正能用讲解判定未见映射。序言用函数材料揭示感觉懂和记住讲解不是明确可检验目标；改为每天抄十遍只是换仪式，未对症。下一步把目标具体成给定新映射能逐项检查自变量每取值是否有唯一对应并分类、说明条件，先看他在若干未见条件改变处哪里错，再选择补充讲解/实例/验证，而不以次数宣告学会。序言本身预告目标和诊断框架，具体函数/模型理论需要后续原章，不把这里简单定义片段当完整数学论域。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/17",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/front-q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "front-s0004",
+        "part-1-s0002",
+        "21-s0010",
+        "21-s0022"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:07:38.303125+00:00",
+      "feedback": "依据序言区分已见讲解的重现、投入次数和新映射可检验判别目标，换成抄十遍仍是更换仪式，不能补足目标缺口。新增检查自变量各取值是否有唯一对应的可观察任务，再据未见条件错误选择材料，符合序言目标驱动/诊断框架。回答未全盘否定录讲或抄写手段，也明确序言函数片段不是完整数学论域。",
+      "blind_key_file": "docs/acceptance/2026-10-10/prelim-questions/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取前置PDF1–6原文及part-1原文，实际查看PDF1封面、3序言、7扉页原扫描，原图索引确认这两单元无独立图号，最后对照prelim-questions对应出题标准。评分者非答题者，未改冻结答卷；有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
+    },
+    {
+      "id": "front-q2",
+      "unit_id": "front",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "两项都不能从序言推出。增肌类比用于说明手段必须由正确、可验证目标驱动，运动形式相似可能目标不同；并未把学习目标规定为明显疲劳，更没提供疲劳与学会的对应验证。医学/医生诊断类比说明需认识结构和机理才能对症，不是对本书方法的独立科学证明。忠实解释应保存作者增肌表述与类比角色，再将学习目标留给后文渐构理论、通过未见任务检验；不将身体微损伤或疲劳属性转移成学习操作要求。",
+      "answer_response": {
+        "id": "front-q2",
+        "unit_id": "front",
+        "fullanswer": "两项都不能从序言推出。增肌类比用于说明手段必须由正确、可验证目标驱动，运动形式相似可能目标不同；并未把学习目标规定为明显疲劳，更没提供疲劳与学会的对应验证。医学/医生诊断类比说明需认识结构和机理才能对症，不是对本书方法的独立科学证明。忠实解释应保存作者增肌表述与类比角色，再将学习目标留给后文渐构理论、通过未见任务检验；不将身体微损伤或疲劳属性转移成学习操作要求。",
+        "source_citations": [
+          "front-s0002",
+          "front-s0004",
+          "part-1-s0002"
+        ],
+        "unseen_before_answer": true,
+        "answer": "两项都不能从序言推出。增肌类比用于说明手段必须由正确、可验证目标驱动，运动形式相似可能目标不同；并未把学习目标规定为明显疲劳，更没提供疲劳与学会的对应验证。医学/医生诊断类比说明需认识结构和机理才能对症，不是对本书方法的独立科学证明。忠实解释应保存作者增肌表述与类比角色，再将学习目标留给后文渐构理论、通过未见任务检验；不将身体微损伤或疲劳属性转移成学习操作要求。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "answer_file_sha256": "9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6",
+      "answer_pointer": "/answers/18",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/9f648c2bd22fef218e2ace0cb3dba5d77dd96cffd9528310517b4ec0fca327a6.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/front-q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-19/answers/by-c.json",
+      "source_citations": [
+        "front-s0002",
+        "front-s0004",
+        "part-1-s0002"
+      ],
+      "figures_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/final_cases_3",
+      "graded_at_utc": "2026-10-11T20:07:38.303548+00:00",
+      "feedback": "原扫描PDF3确有作者‘肌纤维微损伤’增肌表述，其类比角色是手段必须由目标驱动；来源没有将明显疲劳规定为学习目标，也没有提供疲劳到学会的验证。医学类比说明描述结构/机理和对症诊断的方法需求，不能充当本书或疲劳方法的独立科学验证。回答保留作者类比身份，不迁移身体属性为学习操作要求。",
+      "blind_key_file": "docs/acceptance/2026-10-10/prelim-questions/blind-key.json",
+      "method": "逐案打开原作答快照核SHA-256并解析JSON pointer，先读真实回答，再完整读取前置PDF1–6原文及part-1原文，实际查看PDF1封面、3序言、7扉页原扫描，原图索引确认这两单元无独立图号，最后对照prelim-questions对应出题标准。评分者非答题者，未改冻结答卷；有限应用验收，不认证全部作者意图。",
+      "semantic_truth_certified": false
+    }
+  ],
+  "semantic_truth_certified": false
+}
