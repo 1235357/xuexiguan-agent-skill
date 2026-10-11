@@ -1,0 +1,89 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "05-A-Q1",
+  "unit_id": "05",
+  "answer": {
+    "id": "05-A-Q1",
+    "unit_id": "05",
+    "source_question_id": "05-A-Q1",
+    "fullanswer": "应先固定这次预测对象所属的对象层：当前庭院里的这株植物及其浇水后继，而不是把对象层临时换到灌木类别。园丁第一次见到它，先归入怕涝灌木类，再用该类的通用关系指导具体浇水，这个整体涉及上层指导下层，属于模型预测。其过程可以有回忆类关系的经验预测环节，但不能因为第二步是回忆就把整体叫作经验预测，而且并非所有模型预测都可拆出经验预测。若任务改为仅复述那类灌木的浇水关系，并将该类视作不展开外延的对象，直接回忆已有关系而不再引入更上层工具，就是该对象层上的经验预测。不同单次预测可以选择不同对象层。",
+    "source_citations": [
+      {
+        "segment_id": "05-s0002",
+        "pdf_pages": [
+          39
+        ],
+        "print_pages": [
+          33
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      },
+      {
+        "segment_id": "05-s0003",
+        "pdf_pages": [
+          39,
+          40
+        ],
+        "print_pages": [
+          33,
+          34
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      },
+      {
+        "segment_id": "05-s0007",
+        "pdf_pages": [
+          40
+        ],
+        "print_pages": [
+          34
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      },
+      {
+        "segment_id": "05-s0010",
+        "pdf_pages": [
+          41
+        ],
+        "print_pages": [
+          35
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      },
+      {
+        "segment_id": "05-s0011",
+        "pdf_pages": [
+          41
+        ],
+        "print_pages": [
+          35
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      },
+      {
+        "segment_id": "05-s0016",
+        "pdf_pages": [
+          43
+        ],
+        "print_pages": [
+          37
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/05.md"
+      }
+    ],
+    "unseen_before_answer": true,
+    "reviewer_identity": "accept_final_e",
+    "answer_phase": "independent_before_study_and_before_feedback",
+    "answer": "应先固定这次预测对象所属的对象层：当前庭院里的这株植物及其浇水后继，而不是把对象层临时换到灌木类别。园丁第一次见到它，先归入怕涝灌木类，再用该类的通用关系指导具体浇水，这个整体涉及上层指导下层，属于模型预测。其过程可以有回忆类关系的经验预测环节，但不能因为第二步是回忆就把整体叫作经验预测，而且并非所有模型预测都可拆出经验预测。若任务改为仅复述那类灌木的浇水关系，并将该类视作不展开外延的对象，直接回忆已有关系而不再引入更上层工具，就是该对象层上的经验预测。不同单次预测可以选择不同对象层。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+  "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+  "answer_pointer": "/answers/9",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json"
+}

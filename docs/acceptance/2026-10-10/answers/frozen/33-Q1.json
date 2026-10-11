@@ -1,0 +1,55 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "33-Q1",
+  "unit_id": "33",
+  "answer": {
+    "id": "33-Q1",
+    "unit_id": "33",
+    "answer": "甲是因素材料：指出等待时间与队列长度存在关系，尚未交代两个概念的判别内涵、方向及怎样变化。乙是判别材料：给出队列长度的内涵，用来识别哪些请求被计入及具体数量，不负责给出长度到等待的映射。丙是带明确条件的关系材料：单台服务器、每请求2秒、先到先服务，且以规定的服务起算点与第n个位置为输入时，输出开始等待为2(n−1)秒，给出了集合间的映射，可以对新的n进行推测。只读甲不能预测新请求等待多久，还要能判别现场的队列和位置、明确输入输出及相关条件，并掌握相应映射规律；服务速率、是否已有任务正在服务及起算时刻等若未纳入定义，就不能把丙的规则无条件套到所有队列现场。知道因素有关不等于知道关系本身，知道名词定义也不等于知道映射。",
+    "source_citations": [
+      {
+        "segment_id": "33-s0004",
+        "pdf_pages": [
+          317
+        ]
+      },
+      {
+        "segment_id": "33-s0007",
+        "pdf_pages": [
+          318
+        ]
+      },
+      {
+        "segment_id": "33-s0008",
+        "pdf_pages": [
+          318
+        ]
+      },
+      {
+        "segment_id": "33-s0009",
+        "pdf_pages": [
+          318,
+          319
+        ]
+      },
+      {
+        "segment_id": "33-s0011",
+        "pdf_pages": [
+          319
+        ]
+      },
+      {
+        "segment_id": "33-s0012",
+        "pdf_pages": [
+          319,
+          320
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+  "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+  "answer_pointer": "/answers/12",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

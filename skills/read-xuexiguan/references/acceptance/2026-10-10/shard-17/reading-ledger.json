@@ -1,0 +1,71 @@
+{
+  "schema": "xuexiguan-reading-ledger/1",
+  "pages": {
+    "336": {
+      "text_read_sha256": "418f4c79d7eb73c4113ef643bddd1cc34fedb5388b5b01e7186302779a3cacec",
+      "scan_viewed_sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d"
+    },
+    "337": {
+      "text_read_sha256": "e9b2142f59fb15c04cbc8fa375fc74ad3d41e3f1656d62dcc07e54a79a7a31a0",
+      "scan_viewed_sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661"
+    },
+    "338": {
+      "text_read_sha256": "2107eaad6a382204eeae16799dd5e78a1476f7f8bcec9e9ff7a7517926fae4ae",
+      "scan_viewed_sha256": "093a75c1e2a49cb3b336810dfc851e8dbf8813b53c1e0e3d5ad7937a2b34618a"
+    },
+    "339": {
+      "text_read_sha256": "f4d856d8d3434933f9f77560a5a4673f96f8f28b4dcd21ebc878051d18d2786e",
+      "scan_viewed_sha256": "5364df49c0f777639ba3ab7c313a72820fa096e81debb3374246903484ba5faf"
+    },
+    "340": {
+      "text_read_sha256": "652e0ebc3ee5db3cfd727a90b5135dd2be53a877393cd3f854da292762e879fa",
+      "scan_viewed_sha256": "c1b85573e06c940d21a3ef359fb3808184167ba3830fbc8b962bd9b7bb530ba0"
+    },
+    "341": {
+      "text_read_sha256": "c32d64db545690cae1befc444a7432375983097a77b8689c3cc77a6ff562718d",
+      "scan_viewed_sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae"
+    },
+    "342": {
+      "text_read_sha256": "c75caddd4145135c2e3d3813ff0c8e5b15fe3f119c17b0af464dd7366b65af84",
+      "scan_viewed_sha256": "00d16e5ada267b4cec44dedfc386c870081ca5053304d25bb19a9e0b893dca50"
+    },
+    "343": {
+      "text_read_sha256": "6a8e24c87694612a156b2e4a4da4cf20edd067d7bfb8c69b9d9133eb112ed73b",
+      "scan_viewed_sha256": "4902cc58fb098ff160706c6d1c65a274d13bb9db78f7093cfaf7759079416c4f"
+    },
+    "344": {
+      "text_read_sha256": "989b3d6272691f8ae9de99a18c341abe71cbc020505df28dc5632787db88d1ab",
+      "scan_viewed_sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86"
+    },
+    "345": {
+      "text_read_sha256": "c4383dbd8bf9cbdd60416982a87f0cf62b412729f861b4524a00e4839163c463",
+      "scan_viewed_sha256": "ccb7000cc9ca349a29da44e69b8bc66b6f97cf39788636d26f46d79b86b2a315"
+    },
+    "346": {
+      "text_read_sha256": "3278e6e0ca72797483ef1faa74ca392fa43c5765bb9d0411a2527401760b8a7a",
+      "scan_viewed_sha256": "def15d5b83e07a66491f3215651a7b8cb8c4ba7dd92c55a98a4f228058d38e96"
+    },
+    "347": {
+      "text_read_sha256": "8972c7ffd042cdd8dfbcbd6db2ffa3636e47502edd4ef7da853fdd5e1de9561f",
+      "scan_viewed_sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444"
+    },
+    "348": {
+      "text_read_sha256": "603f71be42b2f1de9b8caca8696ee7b32c764205b8e73ccdf37bcdf9bfa3bf1f",
+      "scan_viewed_sha256": "528a0f2004dd6a2489fc2644fbca2b7e65b35a7bc97b07af75b4aa4c331008cd"
+    },
+    "349": {
+      "text_read_sha256": "102ba6453d9adcf5aa06d9b4a4ee57cae8aaa2f5bfdea50fddd262a5d993e103",
+      "scan_viewed_sha256": "9cb449c541c8c9d52febee12e6f0dc87c37064a76fd54fbf067dfa5a2a63f82f"
+    },
+    "350": {
+      "text_read_sha256": "c0e760c580840b06fcc7f6dc47aaaed00be1147cb51923fb135fad661a3604db",
+      "scan_viewed_sha256": "586059d8db2e0e07ddaf4932762742d915de554bc00b2f960670cb278c8ab0bc"
+    }
+  },
+  "notes": [
+    {
+      "pages": "336-350",
+      "note": "/root/accept_final_b实际读完34全部24原段、完整旧编者注，view_image全部15扫描与10原图；逐页具体观察在chapter-34-evidence.json。独立复核/未见作答评分pending。"
+    }
+  ]
+}

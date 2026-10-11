@@ -536,12 +536,401 @@
     }
   ],
   "independent_review": {
-    "reviewer_identity": "",
-    "reviewer_is_independent": false,
-    "method": "待跨组复核；本文件只有本轮读取者的来源支持判断，不构成独立评审。",
-    "source_support_findings": [],
+    "schema": "xuexiguan-independent-review/1",
+    "unit_id": "09",
+    "reviewer_identity": "accept_final_a",
+    "reviewer_is_independent": true,
+    "method": "实际读取本单元全部完整原段、前阶段批注、本轮每段解释和九项重构，按原段顺序逐项对照；实际打开列示原图和疑点扫描；未读源reading agent验证判据及上一轮他人答案/reviews。自己的对应盲答已先落盘，复核是有限来源忠实性审查，不声称独立证明科学论述。",
+    "source_evidence_file": "skills/read-xuexiguan/references/study-evidence/09.json",
+    "source_evidence_sha256": "ee20116979e74b4415ddb2ee6ec013d35ff1bbb068014b772e766e1ad656c8da",
+    "source_support_findings": [
+      {
+        "segment_id": "09-s0001",
+        "source_citations": [
+          "09-s0001"
+        ],
+        "finding": "章标题确实从前章概念构造转向类固有观；解释锁定分类方式而非物质存在，没有误置问题。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0002",
+        "source_citations": [
+          "09-s0002"
+        ],
+        "finding": "开头确实暂不揭晓答案，先矫正常见误解；读者先判断同群不同目标的提示是本轮带读操作而非原书新增命题。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0003",
+        "source_citations": [
+          "09-s0003"
+        ],
+        "finding": "苹果实例所指是天然类别观而非果实不存在；解释回收澄清误解、深远影响、高中生产生原因这三项任务。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0004",
+        "source_citations": [
+          "09-s0004"
+        ],
+        "finding": "原文把难解归因于缺少概念及创造过程的前置认识；解释保持先说清问题再反驳的次序。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0005",
+        "source_citations": [
+          "09-s0005"
+        ],
+        "finding": "三元素为现象群、归类、概念，图将A/非A画成概念世界两个点；解释保留全域两类划分而未当两物质实体。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0006",
+        "source_citations": [
+          "09-s0006"
+        ],
+        "finding": "文件、文件夹与归档的映射对应原例，余下文件自动组成补类；解释未把物理目录操作误当概念唯一分法。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0007",
+        "source_citations": [
+          "09-s0007"
+        ],
+        "finding": "本段只是将新概念是否科学转换成文件夹判准问题；解释未提前宣布所有划分都科学。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0008",
+        "source_citations": [
+          "09-s0008"
+        ],
+        "finding": "类固有观翻译为文件自身决定怎样分夹且与处理者无关，解释准确指出主体被省略。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0009",
+        "source_citations": [
+          "09-s0009"
+        ],
+        "finding": "剪辑、进度、腾空间三种目的下的类别均保留；固定文件群并不推出同一分类适合一切目标。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0010",
+        "source_citations": [
+          "09-s0010"
+        ],
+        "finding": "抽象的差异/共性选择由应对目标确定，解释和已读02章抽象定义相符，也未把主观目标说成可改变现实结果。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0011",
+        "source_citations": [
+          "09-s0011"
+        ],
+        "finding": "三个正数例及其预测目标被区分；解释将顾客心理当例示而非普遍实验，并把原书未交代的整份条件列为疑点。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0012",
+        "source_citations": [
+          "09-s0012"
+        ],
+        "finding": "三个别名统一指固有类别先于人的观念；丢掉主观目的、将划分权交给想象世界的机制完整保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0013",
+        "source_citations": [
+          "09-s0013"
+        ],
+        "finding": "跨84–85的句子确实把现象与划分方式分开，解释正确否定划分天然存在而不否定现象存在。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0014",
+        "source_citations": [
+          "09-s0014"
+        ],
+        "finding": "沙漠/沙砾/区域类比保持不同生存目标与领地规则；补充不能任意侵占是解释界限，未假称作者政治判决。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0015",
+        "source_citations": [
+          "09-s0015"
+        ],
+        "finding": "四项是受批评观念的衍生认识，解释未将永恒、独立、唯一天然体系当作者科学观。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0016",
+        "source_citations": [
+          "09-s0016"
+        ],
+        "finding": "四种影响和倾向/常常措辞保留；解释避免用一次背定义就全套诊断个人，符合原文的机制说明范围。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0017",
+        "source_citations": [
+          "09-s0017"
+        ],
+        "finding": "剥离自身划分权实质转给他人的机制准确；解释区分采用他人框架与把其奉作天然真理。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0018",
+        "source_citations": [
+          "09-s0018"
+        ],
+        "finding": "原文明示不说传统概念全合理，且末句承接权威；解释保留双标拒绝理由与有效性证明的区别。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0019",
+        "source_citations": [
+          "09-s0019"
+        ],
+        "finding": "借真袒权的关键是选定的人被装扮为自然/真理化身；解释未把一般认可专家泛化成此类情况。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0020",
+        "source_citations": [
+          "09-s0020"
+        ],
+        "finding": "作者文化分析带有进一步持类固有观的条件，解释没有扩大为学习西方知识必然让渡话语权。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0021",
+        "source_citations": [
+          "09-s0021"
+        ],
+        "finding": "全盘拒西方与全盘拒传统的共同机制是只容纳一个框架；解释准确指出换权威不自动恢复检验。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0022",
+        "source_citations": [
+          "09-s0022"
+        ],
+        "finding": "MBTI16型在这里示范分类天然化，临时、有条件、简化被转成宿命；选择支持细节及回避活动的后果均保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0023",
+        "source_citations": [
+          "09-s0023"
+        ],
+        "finding": "神化古类的部分原因与后半想象故事明确区分，解释没有把千年后学神误读写成已发生历史。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0024",
+        "source_citations": [
+          "09-s0024"
+        ],
+        "finding": "熵增和量子词汇仅作为神秘化误读例，解释保留特定条件和未完整讲述/外部核验边界。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0025",
+        "source_citations": [
+          "09-s0025"
+        ],
+        "finding": "旧唯物主义等名称限定为教材语境，解释保持与其他领域形而上学不同的明确警告。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0026",
+        "source_citations": [
+          "09-s0026"
+        ],
+        "finding": "反问提出教材已批判而学生可能仍学成类固有观，解释没有把待解释现象变成所有学生事实。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0027",
+        "source_citations": [
+          "09-s0027"
+        ],
+        "finding": "定义背景缺失造成多重解读，是原文列出的第一因素；解释以同词不同概念说明而未声称给词就信息对齐。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0028",
+        "source_citations": [
+          "09-s0028"
+        ],
+        "finding": "四项阅历不足误读逐条对应原文，尤其关系语境被换成好坏两面、能动性被換积极性均没有漏掉。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0029",
+        "source_citations": [
+          "09-s0029"
+        ],
+        "finding": "某些地区、主要目标与容易等范围限定保留，应试奖励机制没有扩大到所有考试/学校。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0030",
+        "source_citations": [
+          "09-s0030"
+        ],
+        "finding": "本段从原因分析转到作者个人评价，解释保留破迷信、术语占用、辩证误读、毕业如有条件及无创新仍能生存的保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0031",
+        "source_citations": [
+          "09-s0031"
+        ],
+        "finding": "积极问题是构造概念客观性和接受/拒绝依据，解释将关系囊括留给下一章，不以反固有观代替判准。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0032",
+        "source_citations": [
+          "09-s0032"
+        ],
+        "finding": "八点提要及6点a–c、跨页教育环境总结均被作为回想压缩而非全文替代。",
+        "supported": true
+      },
+      {
+        "segment_id": "09-s0033",
+        "source_citations": [
+          "09-s0033"
+        ],
+        "finding": "两项概念提要正确回到类固有命题和偏袒权威，解释没有把新术语天然化。",
+        "supported": true
+      }
+    ],
+    "chapter_reconstruction_findings": [
+      {
+        "field": "chapter_question",
+        "source_citations": [
+          "09-s0002",
+          "09-s0003",
+          "09-s0031"
+        ],
+        "finding": "本章问题与收尾开放问题均有原段依据：先排除天然类别误解，才追问构造的客观性。",
+        "supported": true
+      },
+      {
+        "field": "definitions_and_distinctions",
+        "source_citations": [
+          "09-s0005",
+          "09-s0010",
+          "09-s0012",
+          "09-s0013",
+          "09-s0019"
+        ],
+        "finding": "现象/划分/概念三项、目的参与抽象与借真袒权的定义区别准确，未把概念和现象合一。",
+        "supported": true
+      },
+      {
+        "field": "argument_in_source_order",
+        "source_citations": [
+          "09-s0004",
+          "09-s0009",
+          "09-s0015",
+          "09-s0025",
+          "09-s0030",
+          "09-s0032"
+        ],
+        "finding": "重构保留补前置问题→类比→目的→影响→教材/环境→个人评价→积极判准的来源次序。",
+        "supported": true
+      },
+      {
+        "field": "examples_and_analogies",
+        "source_citations": [
+          "09-s0006",
+          "09-s0011",
+          "09-s0014",
+          "09-s0018",
+          "09-s0022",
+          "09-s0023",
+          "09-s0024"
+        ],
+        "finding": "文件夹、数字、沙漠、双标、性格标签、想象神化和物理误读的作用分别明确，反例与保留没有消失。",
+        "supported": true
+      },
+      {
+        "field": "figures_and_tables",
+        "source_citations": [
+          "09-s0005"
+        ],
+        "finding": "亲见9-1圆中现象群对应右侧A/非A与外延图例，重构未把示意结构当经验全验证；无数据表。",
+        "supported": true
+      },
+      {
+        "field": "conditions_and_limits",
+        "source_citations": [
+          "09-s0018",
+          "09-s0022",
+          "09-s0023",
+          "09-s0024",
+          "09-s0025",
+          "09-s0029",
+          "09-s0030"
+        ],
+        "finding": "传统概念未获整体背书、临时条件化、部分原因、教材/地区语境及作者个人意见的限定保持。",
+        "supported": true
+      },
+      {
+        "field": "links_to_previous_and_next",
+        "source_citations": [
+          "02-s0008",
+          "02-s0011",
+          "06-s0002",
+          "06-s0003",
+          "09-s0010",
+          "09-s0031",
+          "10-s0002"
+        ],
+        "finding": "实际补读前置抽象/概念/概念世界原段，确认应对目标连接和通向10章关系囊括的过渡。",
+        "supported": true
+      },
+      {
+        "field": "author_editor_new_separation",
+        "source_citations": [
+          "09-s0030"
+        ],
+        "finding": "本轮与旧编者、作者书中评价区分清楚；官网仅框架未冒称取得第9章右栏。",
+        "supported": true
+      },
+      {
+        "field": "unresolved_questions",
+        "source_citations": [
+          "09-s0011",
+          "09-s0024"
+        ],
+        "finding": "亲见PDF84仍写所有正数与均分两份，确实未明写整数份；物理完整适用域未提供，疑点保留而未暗改原件。",
+        "supported": true
+      }
+    ],
+    "visual_findings": [
+      {
+        "figure_id": "figure-page-0082",
+        "source_citations": [
+          "09-s0005"
+        ],
+        "finding": "亲见9-1紫色外圆内有两外延，虚线指向蓝圆A/非A，黑色归类箭头向右；图例区分A外延、非A外延与边界。",
+        "supported": true
+      }
+    ],
+    "scan_pages_actually_viewed": [
+      84
+    ],
     "missing_or_distorted_content": [],
-    "result": "pending"
+    "result": "supported",
+    "semantic_truth_certified": false,
+    "source_review_path": "docs/acceptance/2026-10-10/shard-18/reviews/09.json",
+    "source_review_sha256": "b802259773dd9d11d09a7bdab4bbbe9acf7bf7969b9a42632b7ef395be8667c6"
   },
   "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
   "scan_checks": [

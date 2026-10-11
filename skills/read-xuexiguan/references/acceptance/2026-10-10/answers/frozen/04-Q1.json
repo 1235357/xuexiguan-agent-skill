@@ -1,0 +1,87 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "04-Q1",
+  "unit_id": "04",
+  "answer": {
+    "id": "04-Q1",
+    "unit_id": "04",
+    "source_question_id": "04-Q1",
+    "fullanswer": "会复述紧急工单的处理关系，只说明能在听到这一词名时回忆应对方式，不能据此认定已建好从具体工单到紧急/非紧急的判别模型。对尚未学过该概念者，从他人语言直接听到词名时，它只是一个没有可操作外延的单一对象，只能从该层回忆已有关系，属于高层切入下的经验预测。从具体工单开始，则先要有判别模型，把各份不同工单映射到概念，再调用类对象化后保存的应对法。应让实习生对未见工单先判别并给出依据，检查哪些关键条件界定紧急以及非紧急；不能把记住名称和流程代替这一步。",
+    "source_citations": [
+      {
+        "segment_id": "04-s0004",
+        "pdf_pages": [
+          32
+        ],
+        "print_pages": [
+          26
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/04.md"
+      },
+      {
+        "segment_id": "04-s0006",
+        "pdf_pages": [
+          33
+        ],
+        "print_pages": [
+          27
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/04.md"
+      },
+      {
+        "segment_id": "04-s0021",
+        "pdf_pages": [
+          37
+        ],
+        "print_pages": [
+          31
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/04.md"
+      },
+      {
+        "segment_id": "04-s0022",
+        "pdf_pages": [
+          37
+        ],
+        "print_pages": [
+          31
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/04.md"
+      },
+      {
+        "segment_id": "04-s0023",
+        "pdf_pages": [
+          37
+        ],
+        "print_pages": [
+          31
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/04.md"
+      },
+      {
+        "segment_id": "02-s0025",
+        "pdf_pages": [
+          20
+        ],
+        "print_pages": [
+          14
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/02.md"
+      }
+    ],
+    "unseen_before_answer": true,
+    "reviewer_identity": "accept_final_e",
+    "answer_phase": "independent_before_study_and_before_feedback",
+    "answer": "会复述紧急工单的处理关系，只说明能在听到这一词名时回忆应对方式，不能据此认定已建好从具体工单到紧急/非紧急的判别模型。对尚未学过该概念者，从他人语言直接听到词名时，它只是一个没有可操作外延的单一对象，只能从该层回忆已有关系，属于高层切入下的经验预测。从具体工单开始，则先要有判别模型，把各份不同工单映射到概念，再调用类对象化后保存的应对法。应让实习生对未见工单先判别并给出依据，检查哪些关键条件界定紧急以及非紧急；不能把记住名称和流程代替这一步。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+  "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+  "answer_pointer": "/answers/6",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json"
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "07-q2",
+  "unit_id": "07",
+  "answer": {
+    "id": "07-q2",
+    "unit_id": "07",
+    "source_question_id": "07-q2",
+    "fullanswer": "生产设备是较高层的编码，转轮、连杆及运动方向是保留更多细节的较具象编码；两者都经过概念判别，并非原始物质样貌。高层并不自动更优，细节多也不等于未经加工，需按日后任务所需信息判断哪些保留、哪些抽掉。即使看到机械画面本身，也已含视觉编码。想把它编码为某种故障类型，前提是先渐构能把此机械与其他情况判别到该故障/非该故障的模型；需有足够相关下层材料和关键条件，并核查此故障归类是否适用、是否遮蔽决定后继判断的细节。仅记住故障名称或笼统设备标签没有建立这个模型；上层记忆以前面的下层模型为条件，模型又须利用更下层记忆建构。",
+    "source_citations": [
+      {
+        "segment_id": "07-s0005",
+        "pdf_pages": [
+          60,
+          61
+        ],
+        "print_pages": [
+          54,
+          55
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0006",
+        "pdf_pages": [
+          61
+        ],
+        "print_pages": [
+          55
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0020",
+        "pdf_pages": [
+          67
+        ],
+        "print_pages": [
+          61
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0022",
+        "pdf_pages": [
+          67
+        ],
+        "print_pages": [
+          61
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0024",
+        "pdf_pages": [
+          68
+        ],
+        "print_pages": [
+          62
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0026",
+        "pdf_pages": [
+          68
+        ],
+        "print_pages": [
+          62
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "06-s0017",
+        "pdf_pages": [
+          53
+        ],
+        "print_pages": [
+          47
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/06.md"
+      }
+    ],
+    "unseen_before_answer": true,
+    "reviewer_identity": "accept_final_e",
+    "answer_phase": "independent_before_study_and_before_feedback",
+    "answer": "生产设备是较高层的编码，转轮、连杆及运动方向是保留更多细节的较具象编码；两者都经过概念判别，并非原始物质样貌。高层并不自动更优，细节多也不等于未经加工，需按日后任务所需信息判断哪些保留、哪些抽掉。即使看到机械画面本身，也已含视觉编码。想把它编码为某种故障类型，前提是先渐构能把此机械与其他情况判别到该故障/非该故障的模型；需有足够相关下层材料和关键条件，并核查此故障归类是否适用、是否遮蔽决定后继判断的细节。仅记住故障名称或笼统设备标签没有建立这个模型；上层记忆以前面的下层模型为条件，模型又须利用更下层记忆建构。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+  "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+  "answer_pointer": "/answers/16",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json"
+}

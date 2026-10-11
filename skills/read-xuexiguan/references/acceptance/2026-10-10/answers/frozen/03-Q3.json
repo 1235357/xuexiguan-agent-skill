@@ -1,0 +1,89 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "03-Q3",
+  "unit_id": "03",
+  "answer": {
+    "id": "03-Q3",
+    "unit_id": "03",
+    "source_question_id": "03-Q3",
+    "fullanswer": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。",
+    "source_citations": [
+      {
+        "segment_id": "03-s0014",
+        "pdf_pages": [
+          27
+        ],
+        "print_pages": [
+          21
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0016",
+        "pdf_pages": [
+          28
+        ],
+        "print_pages": [
+          22
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0018",
+        "pdf_pages": [
+          28
+        ],
+        "print_pages": [
+          22
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0020",
+        "pdf_pages": [
+          28
+        ],
+        "print_pages": [
+          22
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0022",
+        "pdf_pages": [
+          28,
+          29
+        ],
+        "print_pages": [
+          22,
+          23
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0024",
+        "pdf_pages": [
+          30
+        ],
+        "print_pages": [
+          24
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      }
+    ],
+    "unseen_before_answer": true,
+    "reviewer_identity": "accept_final_e",
+    "answer_phase": "independent_before_study_and_before_feedback",
+    "answer": "如果他在游戏中建构规则以推测陌生地图如何通行，就是在塑造应对未见的能力，按本书属于学习/渐构。把五位人物出生日期原样保存以备复述，针对的是单一信息，属于记忆。材料被叫作游戏、考试科目，或者社会上是否重视它，不改变这项认知过程的划分；同一游戏纳入考试也不会突然改变原来的过程。必须按行为目的区分，而不能依据家长给活动起的名称。若游戏中只背已见地图步骤而不求泛化，才应另判为记忆。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+  "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+  "answer_pointer": "/answers/5",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json"
+}

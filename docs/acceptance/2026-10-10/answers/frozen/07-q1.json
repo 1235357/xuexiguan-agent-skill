@@ -1,0 +1,115 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "07-q1",
+  "unit_id": "07",
+  "answer": {
+    "id": "07-q1",
+    "unit_id": "07",
+    "source_question_id": "07-q1",
+    "fullanswer": "能解释两种气味为何不同，表明意识层面能够回忆或运用相关说明；尚不能证明感知层面的判别模型已能对未见样本区分。未见气味仍总给同名，提示所需的内隐判别能力未达到任务要求。重复闻辨后能在新样本中稳定区分，可作为内隐模型渐构或更新的行为证据；没记住新句子只描述外显记忆体验，并不证明没有留下更下层的内隐记忆，也不否定发生学习。应在反馈前随机、遮蔽来源地呈现未见样本，含两类及接近边界的样本，先保存其分类结果，再核对来源/条件，并比较训练前后区分表现；同时另测说明复述，区分解释能力与感知判别能力。不能只重闻训练时的同一组样本就宣布泛化，也不能直接声称测到了具体脑中痕迹。",
+    "source_citations": [
+      {
+        "segment_id": "07-s0011",
+        "pdf_pages": [
+          62
+        ],
+        "print_pages": [
+          56
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0017",
+        "pdf_pages": [
+          64,
+          65
+        ],
+        "print_pages": [
+          58,
+          59
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0018",
+        "pdf_pages": [
+          65,
+          66
+        ],
+        "print_pages": [
+          59,
+          60
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0024",
+        "pdf_pages": [
+          68
+        ],
+        "print_pages": [
+          62
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0026",
+        "pdf_pages": [
+          68
+        ],
+        "print_pages": [
+          62
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "07-s0027",
+        "pdf_pages": [
+          68,
+          69
+        ],
+        "print_pages": [
+          62,
+          63
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/07.md"
+      },
+      {
+        "segment_id": "03-s0011",
+        "pdf_pages": [
+          27
+        ],
+        "print_pages": [
+          21
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      },
+      {
+        "segment_id": "03-s0012",
+        "pdf_pages": [
+          27
+        ],
+        "print_pages": [
+          21
+        ],
+        "source_layer": "prior_page_transcription",
+        "source_path": "skills/read-xuexiguan/references/units/03.md"
+      }
+    ],
+    "unseen_before_answer": true,
+    "reviewer_identity": "accept_final_e",
+    "answer_phase": "independent_before_study_and_before_feedback",
+    "answer": "能解释两种气味为何不同，表明意识层面能够回忆或运用相关说明；尚不能证明感知层面的判别模型已能对未见样本区分。未见气味仍总给同名，提示所需的内隐判别能力未达到任务要求。重复闻辨后能在新样本中稳定区分，可作为内隐模型渐构或更新的行为证据；没记住新句子只描述外显记忆体验，并不证明没有留下更下层的内隐记忆，也不否定发生学习。应在反馈前随机、遮蔽来源地呈现未见样本，含两类及接近边界的样本，先保存其分类结果，再核对来源/条件，并比较训练前后区分表现；同时另测说明复述，区分解释能力与感知判别能力。不能只重闻训练时的同一组样本就宣布泛化，也不能直接声称测到了具体脑中痕迹。"
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1.json",
+  "answer_file_sha256": "a5eb93b1c1622cea0ce1da3bcff9e9585931f58537f9a7e8e8cd65ec1028a4e1",
+  "answer_pointer": "/answers/15",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-21/answers/by-e-new.json"
+}

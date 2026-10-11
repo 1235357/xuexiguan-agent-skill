@@ -1,0 +1,68 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "33-Q3",
+  "unit_id": "33",
+  "answer": {
+    "id": "33-Q3",
+    "unit_id": "33",
+    "answer": "甲能把新现场归类为公式所涉及变量，再回忆公式准确计算，符合依托语言符号保存映射关系：已有相应概念判别与下上连接，保存的是这些概念之间的关系表述，运用较慢。乙只会默写公式而不清楚现场数字指哪些变量，是只记描述，保存了符号但缺相应判别/连接，不能据此算会。丙在大量变化场景中能迅速反应而说不出公式，符合不依托语言符号的直接渐构表现；无法表达不等于无模型，但训练数量与快反应本身仍须用真实未见任务检查正确性。书中将两种方式的速度、精度、成本、保存与因素容量列为取舍：毫秒判断倾向提供大量不同实例和即时反馈，训练直接映射并实际检查时限内的正确性；仅靠临时回忆公式可能不够。精确审计倾向用明确的因素定义、可追溯的公式表述与分步骤计算，检查变量归类和精度，不能只凭熟练直觉。乙首先需补概念判别，丙若要审计也需补能显性表达的关系与计算材料；已有直接模型与显性模型可以根据任务并用。选择取决于实际速度、精度、建模成本及知识是否高度依赖符号推理，不是凡直接渐构必精确、凡符号保存必不懂。",
+    "source_citations": [
+      {
+        "segment_id": "33-s0040",
+        "pdf_pages": [
+          328,
+          329
+        ]
+      },
+      {
+        "segment_id": "33-s0041",
+        "pdf_pages": [
+          329
+        ]
+      },
+      {
+        "segment_id": "33-s0042",
+        "pdf_pages": [
+          329,
+          330
+        ]
+      },
+      {
+        "segment_id": "33-s0043",
+        "pdf_pages": [
+          330
+        ]
+      },
+      {
+        "segment_id": "33-s0044",
+        "pdf_pages": [
+          330
+        ]
+      },
+      {
+        "segment_id": "33-s0046",
+        "pdf_pages": [
+          330,
+          331
+        ]
+      },
+      {
+        "segment_id": "33-s0048",
+        "pdf_pages": [
+          331
+        ]
+      },
+      {
+        "segment_id": "33-s0049",
+        "pdf_pages": [
+          331
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+  "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+  "answer_pointer": "/answers/14",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}

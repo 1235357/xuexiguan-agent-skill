@@ -1,0 +1,69 @@
+{
+  "schema": "actual-answer-before-feedback/1",
+  "id": "33-Q4",
+  "unit_id": "33",
+  "answer": {
+    "id": "33-Q4",
+    "unit_id": "33",
+    "answer": "甲把双环标记和边长恰为20厘米作为共同的判别条件，对新箱子判断是否属于该类，双环在此是特征；单独有双环还不充分，必须同时满足边长条件。乙已确认属于此类，再推出必有双环，双环在此是性质，即从类别到必然结论的联结。属性成分相同，角色由用途决定，不能把乙的推测方向倒过来当作单特征足够的定义。所有这种货箱都对应8元基本处理费，是输入空间中各该类箱子共同对应8元这一输出的常量映射，描述一类普遍情况，属于本书意义的知识描述；编号K17今天付了8元只陈述某次具体对象与费用的对应，是信息。前者不因输出只有8元便变成单一信息，后者也不因金额恰好与规律相同就自动证明该类别的普遍规律或K17必属于该类。",
+    "source_citations": [
+      {
+        "segment_id": "33-s0023",
+        "pdf_pages": [
+          323
+        ]
+      },
+      {
+        "segment_id": "33-s0024",
+        "pdf_pages": [
+          323,
+          324
+        ]
+      },
+      {
+        "segment_id": "33-s0053",
+        "pdf_pages": [
+          332
+        ]
+      },
+      {
+        "segment_id": "33-s0055",
+        "pdf_pages": [
+          332,
+          333
+        ]
+      },
+      {
+        "segment_id": "33-s0059",
+        "pdf_pages": [
+          333,
+          334
+        ]
+      },
+      {
+        "segment_id": "33-s0060",
+        "pdf_pages": [
+          334
+        ]
+      },
+      {
+        "segment_id": "33-s0014",
+        "pdf_pages": [
+          320
+        ]
+      },
+      {
+        "segment_id": "33-s0015",
+        "pdf_pages": [
+          320,
+          321
+        ]
+      }
+    ],
+    "unseen_before_answer": true
+  },
+  "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b.json",
+  "answer_file_sha256": "ca350dcab4e1dae90b9d347a7a1afd8443848a44c85c69a6d1a155a98219cd9b",
+  "answer_pointer": "/answers/15",
+  "source_submission_file": "docs/acceptance/2026-10-10/shard-20/answers/by-d.json"
+}
