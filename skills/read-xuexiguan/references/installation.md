@@ -81,9 +81,14 @@ Claude CLI在线`plugin validate`在本次环境被自动批准审核拒绝：�
 ```bash
 python tools/validate_distribution.py
 node --test tools/test_installer.mjs
+python -m unittest discover -s tools -p 'test_cloud_release.py'
 python tools/build_release.py --output /absolute/path/outside-repository --kind all
+python tools/build_cloud_skills.py --output /absolute/path/outside-repository
+python tools/verify_cloud_release.py --assets /absolute/path/outside-repository --report /absolute/path/outside-repository/cloud-execution.json
 ```
 
-构建器仅取Git已跟踪文件，构建前必须提交或暂存新增发布文件。每份ZIP附逐文件大小、源路径和SHA-256；构建完成后流式重新读取每个ZIP条目并对比原字节。输出保存在仓库外，不将ZIP反复嵌入Skill。 `python tools/build_cloud_skills.py --output /absolute/path/outside-repository` 要求37单元、1055段本轮带读全部实际编译完成，再验证350/83的图像集合覆盖。
+构建器仅取Git已跟踪文件，构建前必须提交全部新增或修改的发布文件并保持工作区干净；构建前后核对同一个提交。每份ZIP附逐文件大小、源路径和SHA-256，`source_commit`记录构建源的确切提交；构建完成后流式重新读取每个ZIP条目并对比原字节。输出和执行报告保存在仓库外，不将ZIP反复嵌入Skill。Cloud构建要求37单元、1055段本轮带读及独立复核、每单元至少两项不同题目的真实未见应用通过严格来源与原答案核验，再验证350/83的图像集合覆盖；失败尝试仍完整保留。
+
+Cloud执行核验器实际解压37份ZIP，在每一包中运行全37单元原文、逐段带读、旧批注、前章定义packet和证据结构读取，核对所有原答案SHA；另实跑书籍导航、页／段／原图、原笔记、4场景，以及官网两版本完整带读、读前说明、原段和全书atlas。证据结构里的声明状态按实际结果记录：保留失败尝试可能使旧结构检查器的`held_out_validation_declared`为false，严格来源验收另按不同题目的已接受案例计数。结构与字节验证均不宣称无条件掌握作者所有本意。
 
 来源与限制记录见仓库`docs/ecosystem/sources.json`；原始内容保留基线见`docs/distribution-baseline.json`。所有引用、阅读活动、视觉校对、结构验证和理解验收分别记录，发布机制不会替代实际理解。

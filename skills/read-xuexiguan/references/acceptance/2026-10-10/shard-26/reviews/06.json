@@ -1,0 +1,593 @@
+{
+  "schema": "independent-source-review/1",
+  "unit_id": "06",
+  "reviewer_identity": "/root/complete_e",
+  "reviewer_is_independent": true,
+  "reviewed_evidence_path": "docs/acceptance/2026-10-10/shard-12/chapter-06-evidence.json",
+  "reviewed_evidence_sha256": "1553fa335f8145b92a9063f97147f050117cb7a71d212b21f989fd2863516872",
+  "reviewed_study_path": "skills/read-xuexiguan/references/study-data/06.json",
+  "reviewed_study_sha256": "dfefec844b2aba73da73623667daa8736d7fd80dda5f88527d15d664bd5f59e0",
+  "source_sha256": "bc7a3bb20f32c8d6dc3cbd7d78ee3a9aa278f863830d71933d056c22e572cfb0",
+  "annotation_path": "skills/read-xuexiguan/references/annotations/06.md",
+  "annotation_sha256": "cfa0fe12abfd0db89c46366939d6024de9e28c96f4997211ca40647879fe0cad",
+  "complete_original_text_read": true,
+  "complete_previous_editor_annotation_read": true,
+  "exact_original_segment_reconstruction_checked": true,
+  "additional_complete_segments_read": [
+    "05-s0013",
+    "05-s0025",
+    "05-s0029"
+  ],
+  "method": "独立读取完整原章、完整前阶段编者批注和本轮逐段study，实际打开本章全部扫描与全部原图，按原段顺序逐一判断条件、例子、范围、图文和来源身份，并逐项核对九项重构。解释和审查为新增派生层，不修改原件；结构/哈希核验只证明记录定位，不能代替语义判断。",
+  "source_support_findings": [
+    {
+      "segment_id": "06-s0001",
+      "source_citations": [
+        "06-s0001"
+      ],
+      "finding": "章名与全章概念集合、间接认识及其代价的主题一致，问题没有被替换成泛泛记词技巧。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0002",
+      "source_citations": [
+        "06-s0002"
+      ],
+      "finding": "有限点扩为类别外延之面的原因、图6-1九点和同时形成未画出的六负类均完整；十二概念计数准确，未保证任何类别都预测可靠。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0003",
+      "source_citations": [
+        "06-s0003"
+      ],
+      "finding": "原始物质的未分类/处处不同/无法言说及微观粒子只能近似描述均保留，图中粒子、时间、空间确列在上层。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0004",
+      "source_citations": [
+        "06-s0004"
+      ],
+      "finding": "看到/听到/闻到也属于判别加工的作者概念用法准确，未拿日常直接感知词义覆盖或冒称外部科学实证。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0005",
+      "source_citations": [
+        "06-s0005"
+      ],
+      "finding": "图标/按钮/参数与颜色/声音/气味/触感及桌树猫的类比范围都交代；认识中介不被扩为外界不存在。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0006",
+      "source_citations": [
+        "06-s0006"
+      ],
+      "finding": "只能经概念认识导致通常误以为原貌的链条正确，保留“通常”而非每个人必然如此。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0007",
+      "source_citations": [
+        "06-s0007"
+      ],
+      "finding": "长期只用图形界面而误认电脑本身的类比准确，不由此宣称操作无效或电脑结构就是脑结构。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0008",
+      "source_citations": [
+        "06-s0008"
+      ],
+      "finding": "不安与趋利避害疑问被标作引问，未当作作者否认认识效用的结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0009",
+      "source_citations": [
+        "06-s0009"
+      ],
+      "finding": "关系维持不变是形式转换后仍可行动的必要语境；解释没有把任意外形替换当作关系已保存。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0010",
+      "source_citations": [
+        "06-s0010"
+      ],
+      "finding": "卡车/人/被撞与霸王龙/小动物/被吃三个对应项及关系相似完整，情境没有被当物理变形。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0011",
+      "source_citations": [
+        "06-s0011"
+      ],
+      "finding": "像素/精细画面及外星人/蜥蜴换皮都保留，所服务的知识点是角色敌人关系同一，不是画质越好预测越好。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0012",
+      "source_citations": [
+        "06-s0012"
+      ],
+      "finding": "感知既取决于物质现象又取决于模型，模型受经验/偏好影响；图6-3同一x到A/B描述与原图吻合。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0013",
+      "source_citations": [
+        "06-s0013"
+      ],
+      "finding": "海豚/情侣/陌生瓶子的条件和最可能/往往/可能保留；九头和仅尾一头归作者文字，没假报逐个数图，修女故事保留据说。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0014",
+      "source_citations": [
+        "06-s0014"
+      ],
+      "finding": "独立看原图可转换少女与巫婆，耳→眼、脸→鼻、链→嘴的三个对应准确；线条色块第三视角保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0015",
+      "source_citations": [
+        "06-s0015"
+      ],
+      "finding": "丈夫危险驾驶/关心着急保护与妻子新手错误/不耐烦两套预测完整，未借范畴差异裁定两人行动都合理。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0016",
+      "source_citations": [
+        "06-s0016"
+      ],
+      "finding": "三种社会报道及动物肉搏仍是生物归类完整，保留引述故事和作者后续补充；未把范畴构造变成任意编造事实。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0017",
+      "source_citations": [
+        "06-s0017"
+      ],
+      "finding": "有益省略与错误归类丢当前后继预测关键属性的界线完整，遮蔽没有被泛化为所有抽象。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0018",
+      "source_citations": [
+        "06-s0018"
+      ],
+      "finding": "欠薪一年、恶意讨薪横幅、角色倒置和原目标可能被忘的机制完整，未据书中情境给真实案件法律结论。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0019",
+      "source_citations": [
+        "06-s0019"
+      ],
+      "finding": "拒绝归类只能依一模一样已见经验的限制、陌生病人的类别用途和锤子/钉子警示完整，未否定一切个体差异。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0020",
+      "source_citations": [
+        "06-s0020"
+      ],
+      "finding": "多个领域体系与多角度照片的策略及很难预先确认归类的原因保留；未保证标签堆叠就正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0021",
+      "source_citations": [
+        "06-s0021"
+      ],
+      "finding": "扩展概念是渐构判别模型而非增词名，大/小类依相对外延定义清楚且无褒贬。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0022",
+      "source_citations": [
+        "06-s0022"
+      ],
+      "finding": "“哪个好”作为生活中比较偏好的引问定位正确，没有让作者提前单边选大或小。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0023",
+      "source_citations": [
+        "06-s0023"
+      ],
+      "finding": "大类优越、广义全面及狭义误解被明确归为待检观点；作者改名避免褒贬的用意完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0024",
+      "source_citations": [
+        "06-s0024"
+      ],
+      "finding": "小类精细和指代清楚的理由保留且仍是待检单边观点，未据此抛弃大类。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0025",
+      "source_citations": [
+        "06-s0025"
+      ],
+      "finding": "概念好用的使用者/需求问题准确，箱子大小不作为一切任务的固定优劣表。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0026",
+      "source_citations": [
+        "06-s0026"
+      ],
+      "finding": "两种装载不便与快递同时备大小箱完整，对应任务与类别粒度；未把外延量化等同物理容积。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0027",
+      "source_citations": [
+        "06-s0027"
+      ],
+      "finding": "需同时具大小类以应广泛需求及两种失衡倾向完整，并未要求每次同时动用所有类。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0028",
+      "source_citations": [
+        "06-s0028"
+      ],
+      "finding": "仅大类无小类将不该同类者混同，解说回到所需区分的任务，不由存在一个大词就推出全部认知遮蔽。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0029",
+      "source_citations": [
+        "06-s0029"
+      ],
+      "finding": "红/粉粗分与常买者细分的经验条件完整，保留性别例但未泛化为每个男女的固定能力。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0030",
+      "source_citations": [
+        "06-s0030"
+      ],
+      "finding": "好听/难听与长期训练细分音乐的对比完整，职业名称没有替代实际判别能力。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0031",
+      "source_citations": [
+        "06-s0031"
+      ],
+      "finding": "五种醋与厨师十多种细分完整，指出实际尝味能力不同于记五名，有本章模型定义支撑。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0032",
+      "source_citations": [
+        "06-s0032"
+      ],
+      "finding": "难受、四种具体感受及身体部位遗漏完整，未将词不会说扩为具体医学诊断。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0033",
+      "source_citations": [
+        "06-s0033"
+      ],
+      "finding": "仅小类或无概念的极端及每现象最微类说法原样保留，并与本章无法直达物质原貌的限制连读。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0034",
+      "source_citations": [
+        "06-s0034"
+      ],
+      "finding": "两天、幼儿眼前/妈妈眼前的不同碗和未完全形成概念条件完整，背碗音节不被当作概念已成。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0035",
+      "source_citations": [
+        "06-s0035"
+      ],
+      "finding": "狼烟2/4/16、骰子6/36/216与两个对数基底准确，4/3为展开计算，且组合关系的题设限制保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0036",
+      "source_citations": [
+        "06-s0036"
+      ],
+      "finding": "末问如何记忆物质世界发生什么确实只开启下一章，没有在本章伪造完整编码机制。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0037",
+      "source_citations": [
+        "06-s0037"
+      ],
+      "finding": "十项主干均回收；“一个办法”与两极“倾向”按正文限定，没有把提要短句绝对化。",
+      "supported": true
+    },
+    {
+      "segment_id": "06-s0038",
+      "source_citations": [
+        "06-s0038"
+      ],
+      "finding": "五项提要尤其“某个预测中”的遮蔽目标条件和相对外延完整，仍引回实例检验。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "概念必要性、非原貌仍可行动、模型影响与遮蔽、大小类用途的四组问题完整并由05末问承接。",
+      "source_citations": [
+        "05-s0029",
+        "06-s0002",
+        "06-s0008",
+        "06-s0012",
+        "06-s0017",
+        "06-s0021"
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "概念世界、物质、感知结果、遮蔽与有益省略、大/小类的相对无褒贬定义均正确，保留当前预测目标条件。",
+      "source_citations": [
+        "06-s0002",
+        "06-s0003",
+        "06-s0004",
+        "06-s0012",
+        "06-s0017",
+        "06-s0021",
+        "06-s0023",
+        "06-s0038"
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "点到面和界面→关系保留→同图/认知分歧→遮蔽及多维策略→大小使用问题及过粗/过细实例→记忆末问，顺序忠实且没有省掉引问。",
+      "source_citations": [
+        "06-s0002",
+        "06-s0005",
+        "06-s0009",
+        "06-s0012",
+        "06-s0015",
+        "06-s0017",
+        "06-s0020",
+        "06-s0025",
+        "06-s0028",
+        "06-s0033",
+        "06-s0036"
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "界面、卡车、换皮、两错觉、夫妻、记者、欠薪、诊断、大小箱、四细分与碗/对数例全部列出其材料作用，没有仅挑定义。",
+      "source_citations": [
+        "06-s0005",
+        "06-s0007",
+        "06-s0010",
+        "06-s0011",
+        "06-s0013",
+        "06-s0014",
+        "06-s0015",
+        "06-s0016",
+        "06-s0018",
+        "06-s0019",
+        "06-s0026",
+        "06-s0029",
+        "06-s0030",
+        "06-s0031",
+        "06-s0032",
+        "06-s0034",
+        "06-s0035"
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "五原图与所在扫描实际核对，点/外延与上层箭头、同x双判别和两错觉的图文对应准确；图6-4九海豚未逐一确认的限度如实保留，无数据表。",
+      "source_citations": [
+        "06-s0002",
+        "06-s0003",
+        "06-s0012",
+        "06-s0013",
+        "06-s0014",
+        "figure-page-0047",
+        "figure-page-0048",
+        "figure-page-0050-part-1",
+        "figure-page-0050-part-2",
+        "figure-page-0051"
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "关系保存条件、现象与模型双因素、简化非遮蔽、多个体系非保证以及群体例概率/修女传闻措辞均保留。",
+      "source_citations": [
+        "06-s0009",
+        "06-s0012",
+        "06-s0013",
+        "06-s0017",
+        "06-s0020",
+        "06-s0029",
+        "06-s0030",
+        "06-s0031",
+        "06-s0032",
+        "06-s0037"
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "05的问题/工具、实用精度及概念必要性均已完整读；06末问直接引出07编码，不用下一章机制替换本章论证。",
+      "source_citations": [
+        "05-s0013",
+        "05-s0025",
+        "05-s0029",
+        "06-s0036"
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "原书38段、旧注和本轮解释身份清楚，搜索失败三分类归旧编者，本轮视觉限度/盲题独立标记；没有冒充未取得作者右栏。",
+      "source_citations": [
+        "references/annotations/06.md",
+        "06-s0013",
+        "06-s0035"
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "九头未数清、引用物理事件后生物描述仍是归类、无概念与原貌张力和据说传闻都明确留下，不静默删除作者句子或用常识补证。",
+      "source_citations": [
+        "06-s0013",
+        "06-s0016",
+        "06-s0033"
+      ],
+      "supported": true
+    }
+  ],
+  "scan_checks": [
+    {
+      "pdf_page": 47,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0047.png",
+      "source_sha256": "3d993212566dda5d52a3e21a07f5d67c0fb52f904f4d43235ea69b1caf58ece0",
+      "actually_viewed": true,
+      "observation": "章名、蓝概念世界，图6-1九已见点→共性→未见及A–F六点映射；概念基本单位原句。"
+    },
+    {
+      "pdf_page": 48,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0048.png",
+      "source_sha256": "a3f1860272c9cf98eaddc1320d83f96bf8aa90d487b9e9042139701447bdc06b",
+      "actually_viewed": true,
+      "observation": "共12概念说明、蓝物质与图6-2底粉物质/中绿粒子时间空间/上蓝更上层，蓝非原貌。"
+    },
+    {
+      "pdf_page": 49,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0049.png",
+      "source_sha256": "40e12b97bd928dec48723371851490cb75fd9c32631bf4e40172afba916bd718",
+      "actually_viewed": true,
+      "observation": "图形界面/以为原貌/就是电脑、怎么避害与把握结构，车撞人三项对应，换皮跨页续。"
+    },
+    {
+      "pdf_page": 50,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0050.png",
+      "source_sha256": "eba9b10de020fa6fbf5d9fee8e8c15f17f0c4a0f12ff5fd6d0092e644ef3c015",
+      "actually_viewed": true,
+      "observation": "换皮续、蓝模型相关图6-3同x映A/B，海豚情侣及瓶图6-4原著署名和标签清晰。"
+    },
+    {
+      "pdf_page": 51,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0051.png",
+      "source_sha256": "86098a6132257bfb326a19b7975f31d35f3aa0be6f4628e67d735656ce3a1bf0",
+      "actually_viewed": true,
+      "observation": "九头含一尾巴、据说修女故事；少女巫婆图及耳眼/脸鼻/链嘴映射，跨服争吵引入。"
+    },
+    {
+      "pdf_page": 52,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0052.png",
+      "source_sha256": "eea45ffd3c70a8ffa5daec67f42c017daf6daee41aeb1f19fe1cda669f470e49",
+      "actually_viewed": true,
+      "observation": "夫妻两套概念与后继完整；王德峰故事框含三社会报道和物理事件引语，未缺行。"
+    },
+    {
+      "pdf_page": 53,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0053.png",
+      "source_sha256": "c9e104f961a8110f8ed40960ad60e801016abf0f13116b1e5d527e9eb22d2fe9",
+      "actually_viewed": true,
+      "observation": "作者指出动物肉搏仍属归类；蓝遮蔽区分有益省略和预测关键属性；欠薪/横幅/角色倒置。"
+    },
+    {
+      "pdf_page": 54,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0054.png",
+      "source_sha256": "f9a071a38207fb397b833488b9e444943cdbeb3dfd755df659085a3cf0312884",
+      "actually_viewed": true,
+      "observation": "自证忘目的续、原貌才好与陌生病人例、蓝多维视角照片类比，蓝大类小类渐构模型。"
+    },
+    {
+      "pdf_page": 55,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0055.png",
+      "source_sha256": "770ae303ebaae6caa43b467ba67a1f5407db51c0a7b746d3ce21fbf3b0a4f465",
+      "actually_viewed": true,
+      "observation": "大小类相对外延续、哪个好/大类更好/小类更好两观点、使用问题与大小箱前半。"
+    },
+    {
+      "pdf_page": 56,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0056.png",
+      "source_sha256": "3decf10f5055ab757eab092edb5fb72b5d947667d94a811ffcb53b05db77b973",
+      "actually_viewed": true,
+      "observation": "快递需备大小箱、失衡后果与莫不相同；色号、乐理、五种醋、四症状和部位细分齐。"
+    },
+    {
+      "pdf_page": 57,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0057.png",
+      "source_sha256": "6b2beb4bcf90a2e3b9ee271ee9ec1fdda1326ee4a0261c1c3cec7f851bf720c4",
+      "actually_viewed": true,
+      "observation": "莫不相异和无概念原貌说法原印存在；碗两天不同位置、狼烟/骰子两个对数、如何记忆末问。"
+    },
+    {
+      "pdf_page": 58,
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0058.png",
+      "source_sha256": "ea47dc75af81aa34f91ea45cdf52e17b90a8d33f378cbf670c54d89711f6d031",
+      "actually_viewed": true,
+      "observation": "十项主干及五项概念提要完整，遮蔽短定义含“在某个预测中”，第7项为一个方法。"
+    }
+  ],
+  "visual_checks": [
+    {
+      "figure_id": "figure-page-0047",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0047.png",
+      "source_sha256": "b9c04fee01c6d7da2d70a4a6d8d9f26482774120db670ca2d294f4b3add9bbd6",
+      "actually_viewed": true,
+      "observation": "左粉物质外延有包含/相交，虚线映右蓝A–F；上放大A外延九实点已见→抽象共性→未见，非A–F未绘但正文补六负类。"
+    },
+    {
+      "figure_id": "figure-page-0048",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0048.png",
+      "source_sha256": "42b8ed6cd97a860ae1fa1b6f860b778ca8837483c03c070f64e192e2655bc392",
+      "actually_viewed": true,
+      "observation": "下粉物质世界点群题处处不同/未分类/无法言说，中绿上层含微观粒子、时间、空间，上蓝更上层；两竖虚箭头向上。"
+    },
+    {
+      "figure_id": "figure-page-0050-part-1",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-1.png",
+      "source_sha256": "9088073e933119e1505ca6a5e9d5a1743d92c437509636c0e36d347a62ae5b1b",
+      "actually_viewed": true,
+      "observation": "同一物质x位于小红A与小明B外延交集，左右虚判别箭头分别到绿A与蓝B；A–F两世界布局不同。"
+    },
+    {
+      "figure_id": "figure-page-0050-part-2",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-2.png",
+      "source_sha256": "bf7321934ae9798ae3872205a5c08cfcfc1f8a84aff43c2e4d7e150ec95a2ba8",
+      "actually_viewed": true,
+      "observation": "瓶塞、吊牌和瓶内白拥抱人物、深灰海豚曲线可以切换观察；本次未清晰逐一数九头，数量与仅尾一头保留作者文本身份。"
+    },
+    {
+      "figure_id": "figure-page-0051",
+      "absolute_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0051.png",
+      "source_sha256": "a79224f4552bfaeed91259deed01a69325d3f12ce4c233b9d383bbb21564cc23",
+      "actually_viewed": true,
+      "observation": "少女侧后脸可换老妇长鼻，少女耳为老妇眼，黑项链为老妇嘴，羽饰/衣领同线块，图文三个对应一致。"
+    }
+  ],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "reviewed_at_utc": "2026-10-11T14:22:22.087887+00:00",
+  "boundary": "仅支持这些完整来源与本次解释的有限忠实性；不宣称已吸收全书全部可能作者意图。"
+}

@@ -498,25 +498,179 @@
   ],
   "held_out_validation": [
     {
-      "question_id": "17-Q1",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "review_result": "pending"
+      "id": "17-Q1",
+      "unit_id": "17",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "原样重寄回忆过去某包裹的邮费是经验推测：输入为那一具体包裹及当次条件的常量，输出为旧邮费常量，依据已见两常量对应关系；其目标仍是未知邮费。按重量、区域、档位估算未寄包裹则使用模型推测：输入是含这些维度的一个多维变量，输出是邮费变量，运用适用输入空间到邮费输出空间的映射来应对未见情况。这并不要求每个常量是数字。只有“很重”既没有明确目标邮费的可能范围，也没有给重量、区域、档位等关键输入取值及适用范围/映射，不能宣称知识或任务描述完整；需明确输入空间、输出空间和从何变量到何变量的规则。",
+      "answer_response": {
+        "id": "17-Q1",
+        "unit_id": "17",
+        "fullanswer": "原样重寄回忆过去某包裹的邮费是经验推测：输入为那一具体包裹及当次条件的常量，输出为旧邮费常量，依据已见两常量对应关系；其目标仍是未知邮费。按重量、区域、档位估算未寄包裹则使用模型推测：输入是含这些维度的一个多维变量，输出是邮费变量，运用适用输入空间到邮费输出空间的映射来应对未见情况。这并不要求每个常量是数字。只有“很重”既没有明确目标邮费的可能范围，也没有给重量、区域、档位等关键输入取值及适用范围/映射，不能宣称知识或任务描述完整；需明确输入空间、输出空间和从何变量到何变量的规则。",
+        "source_citations": [
+          "17-s0009",
+          "17-s0017",
+          "17-s0023",
+          "17-s0026",
+          "17-s0027",
+          "17-s0029",
+          "17-s0032",
+          "17-s0042",
+          "17-s0046"
+        ],
+        "unseen_before_answer": true,
+        "answer": "原样重寄回忆过去某包裹的邮费是经验推测：输入为那一具体包裹及当次条件的常量，输出为旧邮费常量，依据已见两常量对应关系；其目标仍是未知邮费。按重量、区域、档位估算未寄包裹则使用模型推测：输入是含这些维度的一个多维变量，输出是邮费变量，运用适用输入空间到邮费输出空间的映射来应对未见情况。这并不要求每个常量是数字。只有“很重”既没有明确目标邮费的可能范围，也没有给重量、区域、档位等关键输入取值及适用范围/映射，不能宣称知识或任务描述完整；需明确输入空间、输出空间和从何变量到何变量的规则。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/5",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/17-Q1.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "17-s0009",
+        "17-s0017",
+        "17-s0023",
+        "17-s0026",
+        "17-s0027",
+        "17-s0029",
+        "17-s0032",
+        "17-s0042",
+        "17-s0046"
+      ],
+      "answer_source_citations_preserved": [
+        "17-s0009",
+        "17-s0017",
+        "17-s0023",
+        "17-s0026",
+        "17-s0027",
+        "17-s0029",
+        "17-s0032",
+        "17-s0042",
+        "17-s0046"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0154",
+        "figure-page-0157",
+        "figure-page-0159",
+        "figure-page-0161"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:22:38.388279+00:00",
+      "feedback": "两种邮费任务准确拆成原样具体包裹→旧邮费的常量对应与含重量/区域/档位输入变量→邮费变量的模型映射，目标保持邮费。只有很重缺其他必要维度、范围及计价规则，回答要求两空间和映射；常量不必为数值和多维统一输入也准确。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "17-Q2",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "review_result": "pending"
+      "id": "17-Q2",
+      "unit_id": "17",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "没有保留原来完整研究问题。原目标是材料到“是否导电”，可能输出至少导电与不导电；二十个已验对象都导电只是已见结果及当前实际命中范围，不能把输出空间/陪域改写成导电一个结论。第17章以人到寿命是否有限说明探究目标的可能范围不等于探究结果的值域，材料到导电会把问题变成已给答案。应明确研究适用的材料输入空间、输出“是否导电”的可能状态和现实符合的映射，再用未见材料检验；二十例并不穷尽所有输入。",
+      "answer_response": {
+        "id": "17-Q2",
+        "unit_id": "17",
+        "fullanswer": "没有保留原来完整研究问题。原目标是材料到“是否导电”，可能输出至少导电与不导电；二十个已验对象都导电只是已见结果及当前实际命中范围，不能把输出空间/陪域改写成导电一个结论。第17章以人到寿命是否有限说明探究目标的可能范围不等于探究结果的值域，材料到导电会把问题变成已给答案。应明确研究适用的材料输入空间、输出“是否导电”的可能状态和现实符合的映射，再用未见材料检验；二十例并不穷尽所有输入。",
+        "source_citations": [
+          "17-s0035",
+          "17-s0036",
+          "17-s0037",
+          "17-s0042"
+        ],
+        "unseen_before_answer": true,
+        "answer": "没有保留原来完整研究问题。原目标是材料到“是否导电”，可能输出至少导电与不导电；二十个已验对象都导电只是已见结果及当前实际命中范围，不能把输出空间/陪域改写成导电一个结论。第17章以人到寿命是否有限说明探究目标的可能范围不等于探究结果的值域，材料到导电会把问题变成已给答案。应明确研究适用的材料输入空间、输出“是否导电”的可能状态和现实符合的映射，再用未见材料检验；二十例并不穷尽所有输入。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/6",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/17-Q2.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "17-s0035",
+        "17-s0036",
+        "17-s0037",
+        "17-s0042"
+      ],
+      "answer_source_citations_preserved": [
+        "17-s0035",
+        "17-s0036",
+        "17-s0037",
+        "17-s0042"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0154",
+        "figure-page-0157",
+        "figure-page-0159",
+        "figure-page-0161"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:22:38.388983+00:00",
+      "feedback": "正确区分探究是否导电的陪域与20已测材料均导电的局部实际结果，未把已得答案替原问题，也未认为20例穷尽材料输入。回指寿命是否有限原例准确；新增未见材料检验是适用范围内的当前应用。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa",
+      "semantic_truth_certified": false
     },
     {
-      "question_id": "17-Q3",
-      "status": "pending",
-      "unseen_before_answer": null,
-      "answer_before_feedback": "",
-      "review_result": "pending"
+      "id": "17-Q3",
+      "unit_id": "17",
+      "unseen_before_answer": true,
+      "answer_before_feedback": "前一任务中规则是文本输入到句子数输出的关系；后一任务把这条规则的定义/结构作为推测依据，输出是能否适用于含缩写文本。它在第二任务被按输入形式、某一具体规则的状态来处理，原内容仍是文本到句数的关系，没有因此变成别的内容。输入/输出的“状态”与关系的“变化”是形式约束，不是内容本体；书的光传播关系可作为另一推测判断可导/连续的输入及函数传给函数的例子正说明这一点。还须明确第二任务所检查的适用条件，而不能仅说任何规则都适用。",
+      "answer_response": {
+        "id": "17-Q3",
+        "unit_id": "17",
+        "fullanswer": "前一任务中规则是文本输入到句子数输出的关系；后一任务把这条规则的定义/结构作为推测依据，输出是能否适用于含缩写文本。它在第二任务被按输入形式、某一具体规则的状态来处理，原内容仍是文本到句数的关系，没有因此变成别的内容。输入/输出的“状态”与关系的“变化”是形式约束，不是内容本体；书的光传播关系可作为另一推测判断可导/连续的输入及函数传给函数的例子正说明这一点。还须明确第二任务所检查的适用条件，而不能仅说任何规则都适用。",
+        "source_citations": [
+          "17-s0018",
+          "17-s0020",
+          "17-s0021"
+        ],
+        "unseen_before_answer": true,
+        "answer": "前一任务中规则是文本输入到句子数输出的关系；后一任务把这条规则的定义/结构作为推测依据，输出是能否适用于含缩写文本。它在第二任务被按输入形式、某一具体规则的状态来处理，原内容仍是文本到句数的关系，没有因此变成别的内容。输入/输出的“状态”与关系的“变化”是形式约束，不是内容本体；书的光传播关系可作为另一推测判断可导/连续的输入及函数传给函数的例子正说明这一点。还须明确第二任务所检查的适用条件，而不能仅说任何规则都适用。"
+      },
+      "answer_file": "docs/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "answer_file_sha256": "87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c",
+      "answer_pointer": "/answers/7",
+      "answer_skill_path": "references/acceptance/2026-10-10/answer-snapshots/87ce41c458400906a84d09cc6151e2336414708a0a19dfe33e90c3e5d220ae2c.json",
+      "frozen_answer_record": "docs/acceptance/2026-10-10/answers/frozen/17-Q3.json",
+      "source_submission_file": "docs/acceptance/2026-10-10/shard-17/answers/by-b.json",
+      "source_citations": [
+        "17-s0018",
+        "17-s0019",
+        "17-s0020",
+        "17-s0021"
+      ],
+      "answer_source_citations_preserved": [
+        "17-s0018",
+        "17-s0020",
+        "17-s0021"
+      ],
+      "figures_actually_checked": [
+        "figure-page-0154",
+        "figure-page-0157",
+        "figure-page-0159",
+        "figure-page-0161"
+      ],
+      "scan_pages_actually_checked": [],
+      "review_result": "supported",
+      "grader_identity": "/root/complete_a",
+      "grader_is_independent_of_answerer": true,
+      "graded_at_utc": "2026-10-11T14:22:38.389448+00:00",
+      "feedback": "前规则在第二任务成为推测依据/输入，输出为含缩写文本适用性；形式按状态处理不改变原规则仍为文本到句数关系的内容。和光传播关系改为输入判断可导/连续以及函数输入类比一致，适用条件需另定的边界保留。",
+      "method": "先从frozen指定快照读取真实原回答，核SHA-256并解析JSON pointer；随后实际读完整相关作者原章并查看列示原图/扫描，再读对应blind-key独立逐案判断。保留原答案与失败结果；所验是该新情境中的有限来源一致应用，不代表全部作者本意。",
+      "blind_key_file": "docs/acceptance/2026-10-10/shard-14/blind-key.json",
+      "blind_key_file_sha256": "8a1e02636b24265a718cbc1e800e16e620a07bba04a0494fb2f388c1a57d85c7",
+      "source_unit_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa",
+      "semantic_truth_certified": false
     }
   ],
   "independent_review": {

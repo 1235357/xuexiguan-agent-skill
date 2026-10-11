@@ -13,8 +13,9 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 
-from build_release import tracked, write_archive
+from build_release import atomic_text, committed_checkpoint, tracked, write_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = "skills/read-xuexiguan"
@@ -29,7 +30,7 @@ def load(path: Path):
 def acceptance_gate(skill: Path) -> dict:
     """Require actual complete compiled activity plus recorded peer/application checks."""
     source_repository = skill.parents[1]
-    comprehensive = subprocess.run(["python", str(source_repository / "tools/verify_acceptance.py"), "--require-complete"],
+    comprehensive = subprocess.run([sys.executable, str(source_repository / "tools/verify_acceptance.py"), "--require-complete"],
         capture_output=True, text=True, check=False)
     if comprehensive.returncode:
         raise ValueError("Full original-byte, per-segment peer review and saved-answer provenance gate failed:\n" + comprehensive.stdout + comprehensive.stderr)
@@ -328,11 +329,11 @@ def entries_for_unit(root: Path, unit: dict, acceptance: dict) -> tuple[list[dic
 
 
 def build(root: Path, output: Path) -> dict:
+    commit = committed_checkpoint(root)
     skill = root / SKILL_REL
     acceptance = acceptance_gate(skill)
     catalog = load(skill / "references/catalog.json")
     version = load(root / "package.json")["version"]
-    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
     result, page_ids, figure_ids = [], [], []
     for unit in catalog["units"]:
         entries, metadata = entries_for_unit(root, unit, acceptance)
@@ -353,6 +354,8 @@ def build(root: Path, output: Path) -> dict:
                           "uncompressed_bytes": row["uncompressed_bytes"]}, ensure_ascii=False), flush=True)
     if sorted(page_ids) != list(range(1, 351)) or set(figure_ids) != {f["id"] for f in catalog["figures"]} or len(figure_ids) != 83:
         raise ValueError("Cloud collection does not cover every original scan and figure exactly once")
+    if committed_checkpoint(root) != commit:
+        raise ValueError("The committed source changed during cloud release construction")
     report = {"schema": "cloud-skill-collection/1", "version": version,
               "source_commit": commit, "packages": result, "package_count": 37,
               "every_package_contains_complete_book_text": True,
@@ -363,8 +366,8 @@ def build(root: Path, output: Path) -> dict:
               "maximum_actual_uncompressed_bytes": max(r["uncompressed_bytes"] for r in result),
               "acceptance_evidence": acceptance, "hosted_import_tested": False,
               "semantic_truth_certified": False}
-    (output / "cloud-release-assets.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (output / "CLOUD-SHA256SUMS.txt").write_text("".join(f"{r['sha256']}  {r['file']}\n" for r in result), encoding="utf-8")
+    atomic_text(output / "cloud-release-assets.json", json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    atomic_text(output / "CLOUD-SHA256SUMS.txt", "".join(f"{r['sha256']}  {r['file']}\n" for r in result))
     return report
 
 

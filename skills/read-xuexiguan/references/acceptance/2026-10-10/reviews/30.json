@@ -1,0 +1,335 @@
+{
+  "schema": "xuexiguan-independent-source-review/1",
+  "unit_id": "30",
+  "reviewer_identity": "/root/complete_d",
+  "reviewer_is_independent": true,
+  "independent": true,
+  "reviewed_at_utc": "2026-10-11T14:22:56.815166+00:00",
+  "method": "实际完整读取全部原段及对应本轮带读、全部前阶段编者批注和九项重构；逐段独立判定，实际打开所列原图及扫描。相关前置定义另行实读。原段拼接核验仅用于来源完整性，不代替阅读或正确性判断；未将原作者的题材断言认证为科学、法律或历史事实。",
+  "reviewed_files": [
+    "skills/read-xuexiguan/references/study-data/30.json",
+    "skills/read-xuexiguan/references/study-evidence/30.json",
+    "skills/read-xuexiguan/references/annotations/30.md"
+  ],
+  "reviewed_file_sha256": "64d0d2c3f530e61c797cfb876d7afa9bf73b6da3568a447ca3ed2b09ee101281",
+  "reviewed_evidence_sha256": "b5dc4ad971fe50ffc4d4af70e31f2eac90cb0e61719ed7d939ca0919633c865e",
+  "source_unit_sha256": "f4c4758c837d3a357adede79db59bd2fdd804e7005ea76c8a0cbf37cf2c8937a",
+  "source_support_findings": [
+    {
+      "segment_id": "30-s0001",
+      "source_citations": [
+        "30-s0001"
+      ],
+      "finding": "章名聚焦两方向互补、再落对齐的结构，承前关系正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0002",
+      "source_citations": [
+        "30-s0002"
+      ],
+      "finding": "自下落实/方向多/偏概全/试错与自上聚焦/前置/解释限/悬空/负适配都完整，未宣称自上必正确。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0003",
+      "source_citations": [
+        "30-s0003"
+      ],
+      "finding": "互补不足的目的准确，未把上下材料邻排当成实质结合。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0004",
+      "source_citations": [
+        "30-s0004"
+      ],
+      "finding": "例规与规例名称及先后准确，轴是呈现顺序和观感。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0005",
+      "source_citations": [
+        "30-s0005"
+      ],
+      "finding": "熟悉→疑惑→明朗完整且运用得当限定保留，顿悟未替代泛化证明。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0006",
+      "source_citations": [
+        "30-s0006"
+      ],
+      "finding": "演讲/文章悬念、新视角、正确废话、错配困惑几种效果与低泛化要求场景准确，好评不等知识验证。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0007",
+      "source_citations": [
+        "30-s0007"
+      ],
+      "finding": "TED书内投资故事完整，准确只说明故事开篇，未假称全文演讲已核验或普遍投资规律。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0008",
+      "source_citations": [
+        "30-s0008"
+      ],
+      "finding": "定向→空泛→印证的规例观感及变量范围导致缺对象准确，确认感不认证模型。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0009",
+      "source_citations": [
+        "30-s0009"
+      ],
+      "finding": "色与轮廓两种先后类比完整，未把渐构写成一次固定线性作画。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0010",
+      "source_citations": [
+        "30-s0010"
+      ],
+      "finding": "教材一类现象为目标与反复翻阅两理由，懂/不懂用法两后果均准确。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0011",
+      "source_citations": [
+        "30-s0011"
+      ],
+      "finding": "17/5/3/2四角色及最大余数目标准确，实际余数2未误当最大余数4。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0012",
+      "source_citations": [
+        "30-s0012"
+      ],
+      "finding": "汇报效率优先、相对统一术语语境与常常限定完整，没有推广到全部受众。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0013",
+      "source_citations": [
+        "30-s0013"
+      ],
+      "finding": "学习例规不断循环使开篇先后重要性减弱的限定准确，不否定短篇的顺序作用。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0014",
+      "source_citations": [
+        "30-s0014"
+      ],
+      "finding": "上料每概念在下料对应现象的定义准确，位置相邻及数量不替代对齐。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0015",
+      "source_citations": [
+        "30-s0015"
+      ],
+      "finding": "正外部性三条件与三名称例的缺口完整，数量不能抵对应关系的错误被准确指出。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0016",
+      "source_citations": [
+        "30-s0016"
+      ],
+      "finding": "个人付费、降低第三方风险、第三方未付费三项一一对齐，题材效果未独立认证或外推。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0017",
+      "source_citations": [
+        "30-s0017"
+      ],
+      "finding": "概念完整例含是/非分类输出，正负例和简称两种表达完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0018",
+      "source_citations": [
+        "30-s0018"
+      ],
+      "finding": "特性是正外部性的原表达保留，用途在补分类输出，不擅改经济学定义。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0019",
+      "source_citations": [
+        "30-s0019"
+      ],
+      "finding": "内容基本、需要时排版辅助与结构/次序/位置对应的条件完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0020",
+      "source_citations": [
+        "30-s0020"
+      ],
+      "finding": "290扫描确认短改写未明写经济活动/付款；当前带读准确指出依上文才完整，内容/排版区别未消除源内遗漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0021",
+      "source_citations": [
+        "30-s0021"
+      ],
+      "finding": "上缺下更普遍的作者解释、短语法表与厚教材对照完整，短便利未当完备学习。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0022",
+      "source_citations": [
+        "30-s0022"
+      ],
+      "finding": "有上缺下怎么办的待解问句正确交给31，并未在本段编方案。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0023",
+      "source_citations": [
+        "30-s0023"
+      ],
+      "finding": "八主干完整，多为及学习循环省略需回正文的提醒恰当。",
+      "supported": true
+    },
+    {
+      "segment_id": "30-s0024",
+      "source_citations": [
+        "30-s0024"
+      ],
+      "finding": "五概念完整，下上内容基本与排版辅助区分正确。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "从各有利弊走材料呈现，再以对齐构造同一模型并提出缺下问题，章问题忠实。",
+      "source_citations": [
+        "30-s0002",
+        "30-s0004",
+        "30-s0014",
+        "30-s0022"
+      ],
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "两方向结合、两编排、变量/现象对齐、完整正负概例与排版对齐区别完整。",
+      "source_citations": [
+        "30-s0003",
+        "30-s0004",
+        "30-s0014",
+        "30-s0017",
+        "30-s0019"
+      ],
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "利弊到例规/规例观感与场景、循环限定、内容对齐、完整例、排版及缺下的原序完整。",
+      "source_citations": [
+        "30-s0002",
+        "30-s0005",
+        "30-s0008",
+        "30-s0013",
+        "30-s0014",
+        "30-s0017",
+        "30-s0019",
+        "30-s0021"
+      ],
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "TED只示故事先行；作画两角色、最大余数一类目标、三名称与疫苗逐项、完整分类例及一纸语法各用途准确。",
+      "source_citations": [
+        "30-s0007",
+        "30-s0009",
+        "30-s0011",
+        "30-s0015",
+        "30-s0016",
+        "30-s0018",
+        "30-s0021"
+      ],
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "无独立图表；实际打开290扫描核完整例、结构对齐和短改写付款遗漏。原六扫描活动声明未当本评审六页独立完成。",
+      "source_citations": [
+        "30-s0017",
+        "30-s0018",
+        "30-s0019",
+        "30-s0020"
+      ],
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "运用得当/多为/常常、共享术语、渐构循环、内容优先与需要时排版条件完整，短改写上下文依赖留存。",
+      "source_citations": [
+        "30-s0005",
+        "30-s0008",
+        "30-s0012",
+        "30-s0013",
+        "30-s0019",
+        "30-s0020"
+      ],
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "承已完整读27/28/29的方向多、旧义前提和语言有限；本评审亦读完整31，验证可供反馈与新下料的后续联系准确。",
+      "source_citations": [
+        "27-s0012",
+        "28-s0007",
+        "29-s0002",
+        "29-s0021",
+        "31-s0002",
+        "31-s0003",
+        "31-s0022",
+        "31-s0023"
+      ],
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "完整旧注与本轮疑点分立，TED仅原书片段及官网仅框架的界限清楚。",
+      "source_citations": [
+        "references/annotations/30.md",
+        "30-s0007",
+        "30-s0020"
+      ],
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "短改写三条件却缺付款、特性/现象措辞不同及缺下普遍程度都保留原书待核，未静默统一。",
+      "source_citations": [
+        "30-s0016",
+        "30-s0018",
+        "30-s0020",
+        "30-s0021"
+      ],
+      "supported": true
+    }
+  ],
+  "figures_actually_checked": [],
+  "scan_pages_actually_checked": [
+    290
+  ],
+  "correction_layers_reviewed": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "source_review_path": "docs/acceptance/2026-10-10/shard-25/reviews/30.json",
+  "source_review_sha256": "f9f290b325dbf2bbe383f9b5f8a52a284154f44ed46aad9cb00c34837a7d4f45"
+}

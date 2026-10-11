@@ -372,12 +372,861 @@
     }
   ],
   "independent_review": {
-    "reviewer_identity": "",
-    "reviewer_is_independent": false,
-    "method": "待不同 Agent 独立对照完整原段、扫描和原图",
-    "source_support_findings": [],
+    "schema": "xuexiguan-independent-source-review/1",
+    "unit_id": "19",
+    "reviewer_identity": "/root/complete_b",
+    "reviewer_is_independent": true,
+    "method": "独立实例先核实冻结回答快照，阅读回答后再读来源；本章全文按原段顺序实际读取，旧注全体叙述和其链接目标已读（长obsidian地址仅投影成原段ID）。逐段对照study-data完整解释和study-evidence九项重构；实际打开本章扫描接触图及每张原始PNG核对文字位置、图文、续句与限定。没有评价本人的回答，也不把哈希或结构检查当理解证明。",
+    "source_support_findings": [
+      {
+        "segment_id": "19-s0001",
+        "source_citations": [
+          {
+            "segment_id": "19-s0001",
+            "pdf_pages": [
+              177
+            ],
+            "print_pages": [
+              171
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "标题承接划类后的状态推测问题，未把联结混同给全集贴标签。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0002",
+        "source_citations": [
+          {
+            "segment_id": "19-s0002",
+            "pdf_pages": [
+              177
+            ],
+            "print_pages": [
+              171
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "硬盘/文件夹/文件群类比两层与代表关系准确，不以目录包含关系当联结。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0003",
+        "source_citations": [
+          {
+            "segment_id": "19-s0003",
+            "pdf_pages": [
+              177,
+              178
+            ],
+            "print_pages": [
+              171,
+              172
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "两已划变量外延单向映射、a非a已捆绑和全输入含未见唯一正确的知识条件保留；17两定义实读。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0004",
+        "source_citations": [
+          {
+            "segment_id": "19-s0004",
+            "pdf_pages": [
+              178,
+              179
+            ],
+            "print_pages": [
+              172,
+              173
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "所有人10指失效后细分的原例与倒向不唯一完整，非残疾/正常词差别及现实不必10指明确留疑。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0005",
+        "source_citations": [
+          {
+            "segment_id": "19-s0005",
+            "pdf_pages": [
+              179
+            ],
+            "print_pages": [
+              173
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "两概念须当变量才联结，整体当常量仅对象关系的条件清楚。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0006",
+        "source_citations": [
+          {
+            "segment_id": "19-s0006",
+            "pdf_pages": [
+              179
+            ],
+            "print_pages": [
+              173
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "人包含男人是类对象包含、非逐人映到具体男人的例完整，未否定包含关系存在。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0007",
+        "source_citations": [
+          {
+            "segment_id": "19-s0007",
+            "pdf_pages": [
+              180
+            ],
+            "print_pages": [
+              174
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "男人都是人是判别批量运用，{人,非人}类标签与具体人外延的区别正确。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0008",
+        "source_citations": [
+          {
+            "segment_id": "19-s0008",
+            "pdf_pages": [
+              180
+            ],
+            "print_pages": [
+              174
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "归纳取多项常量对应的共享关系而非仅输入共性，图19-4下标对应独立核对。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0009",
+        "source_citations": [
+          {
+            "segment_id": "19-s0009",
+            "pdf_pages": [
+              180,
+              181
+            ],
+            "print_pages": [
+              174,
+              175
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "表征由输入计算、目标任务内完全替代及换目标不同的限定完整，存储便利不等充分。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0010",
+        "source_citations": [
+          {
+            "segment_id": "19-s0010",
+            "pdf_pages": [
+              181
+            ],
+            "print_pages": [
+              175
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "四种C/T取值、阴阳无效输出与任务相依性完整；核酸字样按扫描保留，不作医学背书。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0011",
+        "source_citations": [
+          {
+            "segment_id": "19-s0011",
+            "pdf_pages": [
+              181
+            ],
+            "print_pages": [
+              175
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "低烧单特征不能完全代人体输入的反例完整，往往多特征组合未外推必然充分。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0012",
+        "source_citations": [
+          {
+            "segment_id": "19-s0012",
+            "pdf_pages": [
+              181,
+              182
+            ],
+            "print_pages": [
+              175,
+              176
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "已知输入具体取值后推输出具体取值用途准确，公式是关系表达非限数字。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0013",
+        "source_citations": [
+          {
+            "segment_id": "19-s0013",
+            "pdf_pages": [
+              182
+            ],
+            "print_pages": [
+              176
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "苏格拉底状态→不能永生的两变量应用准确，未混同实例—类归类。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0014",
+        "source_citations": [
+          {
+            "segment_id": "19-s0014",
+            "pdf_pages": [
+              182
+            ],
+            "print_pages": [
+              176
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "三段论小前提判别、大前提联结、二者合用结论完整。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0015",
+        "source_citations": [
+          {
+            "segment_id": "19-s0015",
+            "pdf_pages": [
+              182,
+              183
+            ],
+            "print_pages": [
+              176,
+              177
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "应用面对对象非概念本身、字母代表值的两端类比准确，19-6下层对象对应独立核对。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0016",
+        "source_citations": [
+          {
+            "segment_id": "19-s0016",
+            "pdf_pages": [
+              183
+            ],
+            "print_pages": [
+              177
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "具体人的名单只为示例，非限定外延只为嬴政孔子苏格拉底。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0017",
+        "source_citations": [
+          {
+            "segment_id": "19-s0017",
+            "pdf_pages": [
+              183
+            ],
+            "print_pages": [
+              177
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "任意两概念不必有关、独立限制保留，未将任意分类推出必有可预测联系。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0018",
+        "source_citations": [
+          {
+            "segment_id": "19-s0018",
+            "pdf_pages": [
+              183
+            ],
+            "print_pages": [
+              177
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "硬币例按独立抛掷理解，没有由硬币名称推成任何装置条件必定无关。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0019",
+        "source_citations": [
+          {
+            "segment_id": "19-s0019",
+            "pdf_pages": [
+              183,
+              184
+            ],
+            "print_pages": [
+              177,
+              178
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "用途非成分、全集未划分不为联结端、判别有实例—类而联结无均保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0020",
+        "source_citations": [
+          {
+            "segment_id": "19-s0020",
+            "pdf_pages": [
+              184
+            ],
+            "print_pages": [
+              178
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "浓度二选一输出非饮酒动作实例的区分正确，200毫摩尔/升原单位保留，未作现实判断建议。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0021",
+        "source_citations": [
+          {
+            "segment_id": "19-s0021",
+            "pdf_pages": [
+              184
+            ],
+            "print_pages": [
+              178
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "本书概念是相对对象层的覆盖声明范围准确，不扩大为所有日常相等包含相交关系。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0022",
+        "source_citations": [
+          {
+            "segment_id": "19-s0022",
+            "pdf_pages": [
+              184,
+              185
+            ],
+            "print_pages": [
+              178,
+              179
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "19-1用途首行及185五项续表完整核对，条件和实例—类/非实例—类对照未漏。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0023",
+        "source_citations": [
+          {
+            "segment_id": "19-s0023",
+            "pdf_pages": [
+              185
+            ],
+            "print_pages": [
+              179
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "至少两判别一联结及多维加判别的基本构成忠实，未机械总限定三个模型。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0024",
+        "source_citations": [
+          {
+            "segment_id": "19-s0024",
+            "pdf_pages": [
+              185,
+              186
+            ],
+            "print_pages": [
+              179,
+              180
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "软件数据/图标与图标状态联动的类比准确；19-7 A→B、B→C方向独立核对。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0025",
+        "source_citations": [
+          {
+            "segment_id": "19-s0025",
+            "pdf_pages": [
+              186,
+              187
+            ],
+            "print_pages": [
+              180,
+              181
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "两端判别和联结三套空间完整，非正常人为全集补集含非人；略写语言条件非不存在；19-8文字位置疑点留存。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0026",
+        "source_citations": [
+          {
+            "segment_id": "19-s0026",
+            "pdf_pages": [
+              187,
+              188
+            ],
+            "print_pages": [
+              181,
+              182
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "定义只是材料、内隐可会不可言及判别正负两类的三理由完整，对数/悲伤/偶数/自由四例均有据。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0027",
+        "source_citations": [
+          {
+            "segment_id": "19-s0027",
+            "pdf_pages": [
+              188
+            ],
+            "print_pages": [
+              182
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "两模型更清晰描述并向后章分析过渡准确，没有倒装未给的后章诊断结论。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0028",
+        "source_citations": [
+          {
+            "segment_id": "19-s0028",
+            "pdf_pages": [
+              188,
+              189
+            ],
+            "print_pages": [
+              182,
+              183
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "8项提要覆盖顺序及归纳方式之一的非唯一限定保留。",
+        "supported": true
+      },
+      {
+        "segment_id": "19-s0029",
+        "source_citations": [
+          {
+            "segment_id": "19-s0029",
+            "pdf_pages": [
+              189
+            ],
+            "print_pages": [
+              183
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/19.md"
+          }
+        ],
+        "finding": "5概念的表征特定输出/完全代表与独立取值不影响定义完整，不偷换为泛称信息压缩。",
+        "supported": true
+      }
+    ],
+    "chapter_reconstruction_findings": [
+      {
+        "field": "chapter_question",
+        "finding": "由文件夹代表外延到一类状态推另一类并落到具体对象的核心问题准确，应用须两判一联。",
+        "supported": true
+      },
+      {
+        "field": "definitions_and_distinctions",
+        "finding": "联结变量映射/类对象关系、归纳/输入共性、表征/特征、用途判别/联结、定义/实际判别的区别有源。",
+        "supported": true
+      },
+      {
+        "field": "argument_in_source_order",
+        "finding": "29段逐段实审，例子修范围、排除常量关系、归纳表征、用途独立、续表与结合、定义三区别依序完整。",
+        "supported": true
+      },
+      {
+        "field": "examples_and_analogies",
+        "finding": "各例和类比具体条件保留；非残疾/正常人和医疗原例不被外推为普遍生物医学事实。",
+        "supported": true
+      },
+      {
+        "field": "figures_and_tables",
+        "finding": "13扫描及8原图实际打开，下标交叉线、表征两箭头、19-6汇同c和软件A→B→C均准确；184/185续表6对照项齐。",
+        "supported": true
+      },
+      {
+        "field": "conditions_and_limits",
+        "finding": "全输入含未见唯一正确、变量条件、表征限定任务、独立限制、相对概念定义、多维判别与内隐材料局限齐全。",
+        "supported": true
+      },
+      {
+        "field": "links_to_previous_and_next",
+        "finding": "18实例—类与17空间映射实际已读，05下上/应用和12规律定义补读完整，0027向后章分析出口准确。",
+        "supported": true
+      },
+      {
+        "field": "author_editor_new_separation",
+        "finding": "原图原段与完整旧注分开，文档编号情绪例归前阶段编者，本轮新释义不冒充作者右栏。",
+        "supported": true
+      },
+      {
+        "field": "unresolved_questions",
+        "finding": "正常/非残疾范围、19-8大圈标签位置、核酸C/T和酒精原单位均留疑，未悄悄改变来源。",
+        "supported": true
+      }
+    ],
     "missing_or_distorted_content": [],
-    "result": "pending"
+    "result": "supported",
+    "semantic_truth_certified": false,
+    "mastery_claim": false,
+    "coverage": {
+      "source_segments_in_order": [
+        "19-s0001",
+        "19-s0002",
+        "19-s0003",
+        "19-s0004",
+        "19-s0005",
+        "19-s0006",
+        "19-s0007",
+        "19-s0008",
+        "19-s0009",
+        "19-s0010",
+        "19-s0011",
+        "19-s0012",
+        "19-s0013",
+        "19-s0014",
+        "19-s0015",
+        "19-s0016",
+        "19-s0017",
+        "19-s0018",
+        "19-s0019",
+        "19-s0020",
+        "19-s0021",
+        "19-s0022",
+        "19-s0023",
+        "19-s0024",
+        "19-s0025",
+        "19-s0026",
+        "19-s0027",
+        "19-s0028",
+        "19-s0029"
+      ],
+      "source_segment_count": 29,
+      "pdf_pages_actually_viewed": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "original_figures_actually_viewed": [
+        "figure-page-0177",
+        "figure-page-0178",
+        "figure-page-0179",
+        "figure-page-0180",
+        "figure-page-0181",
+        "figure-page-0183",
+        "figure-page-0186",
+        "figure-page-0187"
+      ],
+      "annotation_actually_read_complete": true
+    },
+    "independent_visual_findings": [
+      {
+        "figure_id": "figure-page-0177",
+        "finding": "上层a→b变量映射，下层各自外延含实空常量点，上下虚线。"
+      },
+      {
+        "figure_id": "figure-page-0178",
+        "finding": "左人群与手指数群，两群具体对应指10；右人→手指数变量，实/空为已见/未见。"
+      },
+      {
+        "figure_id": "figure-page-0179",
+        "finding": "加非残疾子圈及变量，非残疾人→手指数联结，原人映射仍示失败修范围。"
+      },
+      {
+        "figure_id": "figure-page-0180",
+        "finding": "右b₂、b₃、b₄、b₁不是视觉同序，但a₁→b₁、a₂→b₂、a₃→b₃、a₄→b₄，带读正确沿线。"
+      },
+      {
+        "figure_id": "figure-page-0181",
+        "finding": "a→r→b两映射，r为中间表征，回弧明确r可完全代表a，限定推b任务。"
+      },
+      {
+        "figure_id": "figure-page-0183",
+        "finding": "上两变量映射指导下1→a、2→b、3/4→c，处理对象而非抽象字母。"
+      },
+      {
+        "figure_id": "figure-page-0186",
+        "finding": "现实群判别至A–F，右A→B和B→C联结；重叠/包含现实群仍可有分类关系。"
+      },
+      {
+        "figure_id": "figure-page-0187",
+        "finding": "正常人小圈到手指10、两变量联结；所有具体正常人字样在含手指数群的大圈内上方，文字位置疑点如study留存。"
+      },
+      {
+        "scope": "PDF177–189",
+        "finding": "4接触图实际打开13扫描，CT组合核酸字样、200毫摩尔/升、184首行及185续表、定义判别三理由和提要完整核对。"
+      }
+    ],
+    "prior_definition_findings": [
+      {
+        "source_citations": [
+          {
+            "segment_id": "17-s0035",
+            "pdf_pages": [
+              161,
+              162
+            ],
+            "print_pages": [
+              155,
+              156
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/17.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "17-s0037",
+            "pdf_pages": [
+              162
+            ],
+            "print_pages": [
+              156
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/17.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "17-s0042",
+            "pdf_pages": [
+              163,
+              164
+            ],
+            "print_pages": [
+              157,
+              158
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/17.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "18-s0022",
+            "pdf_pages": [
+              174
+            ],
+            "print_pages": [
+              168
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/18.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "05-s0012",
+            "pdf_pages": [
+              41
+            ],
+            "print_pages": [
+              35
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/05.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "05-s0013",
+            "pdf_pages": [
+              42
+            ],
+            "print_pages": [
+              36
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/05.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "05-s0014",
+            "pdf_pages": [
+              43
+            ],
+            "print_pages": [
+              37
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/05.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      },
+      {
+        "source_citations": [
+          {
+            "segment_id": "12-s0023",
+            "pdf_pages": [
+              116
+            ],
+            "print_pages": [
+              110
+            ],
+            "source_layer": "prior_page_transcription",
+            "source_path": "skills/read-xuexiguan/references/units/12.md"
+          }
+        ],
+        "finding": "已实际读取完整原段，核实对应定义及关联前提；这些联系只是本章所需范围。"
+      }
+    ],
+    "reviewed_files": [
+      {
+        "path": "skills/read-xuexiguan/references/units/19.md",
+        "sha256": "0afb8ecd781bb161b5bff42bdced1954ea2e96fae212d7c0ba369df9bc0b6f42"
+      },
+      {
+        "path": "skills/read-xuexiguan/references/annotations/19.md",
+        "sha256": "c708978991a8d7548f006806a5ec158e6970bbd023edf0e0c7f72d0e647f5d2e"
+      },
+      {
+        "path": "skills/read-xuexiguan/references/study-data/19.json",
+        "sha256": "565575721d5526049009d1eb6aae5177ccd110dc814cd74a0a919323ef0c344d"
+      },
+      {
+        "path": "skills/read-xuexiguan/references/study-evidence/19.json",
+        "sha256": "eb4e20ac106d021169aa2b958b41982d8916aad2b8ca9357010b4828838d39c9"
+      }
+    ],
+    "reviewed_at_utc": "2026-10-11T14:22:49.288066+00:00",
+    "source_review_path": "docs/acceptance/2026-10-10/shard-23/reviews/19.json",
+    "source_review_sha256": "b13f88c8a2f3d569e4013cfe89c84166176f6c6032a179bcc9d1cf4fddf3d771"
   },
   "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
   "scan_checks": [

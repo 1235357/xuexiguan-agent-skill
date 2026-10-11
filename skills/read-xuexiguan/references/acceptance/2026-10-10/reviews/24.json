@@ -1,0 +1,215 @@
+{
+  "unit_id": "24",
+  "reviewer_identity": "/root/complete_c",
+  "reviewer_is_independent": true,
+  "reviewed_evidence_path": "skills/read-xuexiguan/references/study-evidence/24.json",
+  "reviewed_evidence_sha256": "694f9b666aae0219d2d882ab787d5ebde1bf926d7198fd21c7e4812f5c09edef",
+  "reviewed_study_path": "skills/read-xuexiguan/references/study-data/24.json",
+  "reviewed_study_sha256": "7c7e4ed62021781e0f47dd06b27aa087e8a22d0345034cf4462e4dcc30d56101",
+  "source_sha256": "afe733394ef761c64ef50a8a94f5e4fa98a41226bff83576729a920b2a6348af",
+  "annotation_sha256": "a14e92dc27af830f6fed769409b018259fd21ff25ac17635bce8db04b6086197",
+  "method": "独立实际读取完整作者原段、全部前阶段编者批注、本轮逐段解释与九项重构；按原段逐项核对定义、条件、例子、论证顺序、来源身份，实际打开所列相关原图与扫描，并补读被重构引用的前章原段。原文连续拼接字节核对用于来源身份，不能替代阅读与语义审查。仅声明本次列出的视觉检查，不重复代称此前350页阅读台账。",
+  "source_support_findings": [
+    {
+      "segment_id": "24-s0001",
+      "source_citations": [
+        "24-s0001"
+      ],
+      "finding": "章题诊断教育安排所致低效感，未重定义继承。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0002",
+      "source_citations": [
+        "24-s0002"
+      ],
+      "finding": "低效感与继承本身分开、先天好奇归纳/后天主要语言能力和保留增强的理想均完整，很多主要范围保留。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0003",
+      "source_citations": [
+        "24-s0003"
+      ],
+      "finding": "六方面的展开路线明确，未归一为不努力。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0004",
+      "source_citations": [
+        "24-s0004"
+      ],
+      "finding": "婴儿碰摸观察及疼痛/烫嘴抽象例完整，演化论述归作者而非本轮核证。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0005",
+      "source_citations": [
+        "24-s0005"
+      ],
+      "finding": "约5—8岁、有的辅导、不少孩子把听讲看书归学习与家长应试归类的条件完整。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0006",
+      "source_citations": [
+        "24-s0006"
+      ],
+      "finding": "背诗九九获赞扬→方法等于背记→能力提升等于记忆的链条正确，未否定有重现目标的背诵。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0007",
+      "source_citations": [
+        "24-s0007"
+      ],
+      "finding": "先天动机与后天社会动机、缺工作经验言存义空、讨好/怕罚自强迫过程完整，直到工作前强概括未被作个体定诊。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0008",
+      "source_citations": [
+        "24-s0008"
+      ],
+      "finding": "两小部分/一大部分反应、毕业后习惯和实验句、代际循环全部覆盖，未虚造比例测量。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0009",
+      "source_citations": [
+        "24-s0009"
+      ],
+      "finding": "认识方法动机社会改造及一些孩子两头失的限定正确，未推需求与认知必不兼容。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0010",
+      "source_citations": [
+        "24-s0010"
+      ],
+      "finding": "猫头鹰/宠物猫类比对应新未成旧失，未作人脑生物证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0011",
+      "source_citations": [
+        "24-s0011"
+      ],
+      "finding": "四组角色混淆完整列出，未以换词等同已纠正行动。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0012",
+      "source_citations": [
+        "24-s0012"
+      ],
+      "finding": "仅指代不同可以无妨、实际按学字单选教材才为混淆的区别忠实；语言有限、更新非即时及直接经验作用未漏。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0013",
+      "source_citations": [
+        "24-s0013"
+      ],
+      "finding": "选拔裁判权威与科学质疑验证的方法角色区分正确，若/可能保留，不把所有权威源判无效。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0014",
+      "source_citations": [
+        "24-s0014"
+      ],
+      "finding": "考试评价及验证两用途、对错均可反馈、有时错更有利、怕错避题与游戏投币对照完整，未保证任意错即学会。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0015",
+      "source_citations": [
+        "24-s0015"
+      ],
+      "finding": "知识名称描述为符号材料，概念关系需渐构，保存材料非知识全部；未用此原则删除原文或禁止必要记忆。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0016",
+      "source_citations": [
+        "24-s0016"
+      ],
+      "finding": "以继承为主下上及作者最核心的判断保持，未换成唯一学习维度。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0017",
+      "source_citations": [
+        "24-s0017"
+      ],
+      "finding": "五条主干完整对应本章论证，未当群体统计的新证据。",
+      "supported": true
+    },
+    {
+      "segment_id": "24-s0018",
+      "source_citations": [
+        "24-s0018"
+      ],
+      "finding": "两能力提要的等、为主范围保留，未造非语言=先天/继承=后天等式。",
+      "supported": true
+    }
+  ],
+  "chapter_reconstruction_findings": [
+    {
+      "field": "chapter_question",
+      "finding": "从23末问到教育认识方法动机及四角色混淆的章节问题重构准确。",
+      "supported": true
+    },
+    {
+      "field": "definitions_and_distinctions",
+      "finding": "两能力、三错位及四组角色的定义区分源文支持，指代与实际错选行为区分未漏。",
+      "supported": true
+    },
+    {
+      "field": "argument_in_source_order",
+      "finding": "六方面弱化描述、动物类比、四组展开和下上过渡依原顺序完整。",
+      "supported": true
+    },
+    {
+      "field": "examples_and_analogies",
+      "finding": "婴儿、背诗九九、好工作、实验、猫头鹰、游泳/游戏及运动员裁判各例功能条件忠实。",
+      "supported": true
+    },
+    {
+      "field": "figures_and_tables",
+      "finding": "确无独立原图表；六页扫描和跨页核对属于既有活动声明，本次没有冒充另外查看全六页。",
+      "supported": true
+    },
+    {
+      "field": "conditions_and_limits",
+      "finding": "很多主要约有的不少一些若可能有时与未外验比例/本能机制的界限均保留，评价验证可以同发。",
+      "supported": true
+    },
+    {
+      "field": "links_to_previous_and_next",
+      "finding": "引用的23创继目的及效率协议实践、22多维与下上原段本次已读，向25过渡由0016直接支持。",
+      "supported": true
+    },
+    {
+      "field": "author_editor_new_separation",
+      "finding": "作者群体论述、官网框架、完整旧编者调试例和本轮诊断新题身份分开，未冒充本章右栏。",
+      "supported": true
+    },
+    {
+      "field": "unresolved_questions",
+      "finding": "未外证的比例/动机/本能覆盖及最核心比较依据清楚保留，未凭成绩替诊断或模板替理解。",
+      "supported": true
+    }
+  ],
+  "scan_checks": [],
+  "visual_checks": [],
+  "missing_or_distorted_content": [],
+  "result": "supported",
+  "semantic_truth_certified": false,
+  "complete_original_text_read": true,
+  "complete_previous_editor_annotation_read": true,
+  "reviewed_at_utc": "2026-10-11T14:21:20.673852+00:00",
+  "source_review_path": "docs/acceptance/2026-10-10/shard-24/reviews/24.json",
+  "source_review_sha256": "494dc8a2c440a03b647bae0ba1cdb0fb11cf0727927b6c6bb1f3dfec6f2e0de3"
+}

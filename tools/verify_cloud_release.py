@@ -79,6 +79,8 @@ def check(root: Path, assets: Path) -> dict:
         if archive.stat().st_size != row["size"] or digest(archive) != row["sha256"]:
             raise ValueError("Cloud asset differs from its release checksum")
         archive_check = verify_archive(archive, root=root)
+        if archive_check["source_commit"] != collection["source_commit"]:
+            raise ValueError("Cloud archive and collection source checkpoints differ")
         with tempfile.TemporaryDirectory(prefix="cloud skill verification ") as temporary:
             with zipfile.ZipFile(archive) as z:
                 z.extractall(temporary)
@@ -210,6 +212,7 @@ def check(root: Path, assets: Path) -> dict:
                 "uncompressed_bytes": integrity["uncompressed_bytes"]})
             print(json.dumps({"unit_id": unit["id"], "actual_shipped_cli_execution": "passed"}), flush=True)
     return {"schema": "cloud-release-executed/1", "passed": True,
+            "source_commit": collection["source_commit"],
             "packages_actually_extracted_and_executed": len(results),
             "original_text_pages_in_each_package": 350,
             "original_segments_in_each_package": 1055,

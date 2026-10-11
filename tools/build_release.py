@@ -32,6 +32,20 @@ def tracked(root: Path) -> list[str]:
             raise ValueError("Git internals cannot enter a release")
     return names
 
+def committed_checkpoint(root: Path) -> str:
+    """A recorded source commit must identify the bytes actually being packaged."""
+    status = subprocess.check_output(["git", "status", "--porcelain=v1", "-z", "--untracked-files=all"], cwd=root)
+    if status:
+        raise ValueError("Release construction requires a clean committed source checkpoint; commit all final files before building")
+    return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+
+def atomic_text(path: Path, value: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".partial")
+    with temporary.open("x", encoding="utf-8") as stream:
+        stream.write(value)
+    temporary.replace(path)
+
 def zip_info(name: str, mode: int = 0o644, stored: bool = False) -> zipfile.ZipInfo:
     info = zipfile.ZipInfo(name, date_time=STAMP)
     info.create_system = 3
@@ -152,9 +166,10 @@ def verify_archive(archive: Path, root: Path | None = None, source_entries: list
         budget = manifest.get("max_uncompressed_bytes")
         if budget and total >= budget:
             raise ValueError("ZIP exceeds cloud uncompressed budget")
-    return {"root": top, "kind": manifest["kind"], "files_verified": len(manifest["files"]), "all_entries_sha256_verified": True, "zip_crc_verified_by_full_read": True}
+    return {"root": top, "kind": manifest["kind"], "source_commit": manifest.get("source_commit"), "files_verified": len(manifest["files"]), "all_entries_sha256_verified": True, "zip_crc_verified_by_full_read": True}
 
 def build(root: Path, output: Path, kind: str, skill_name: str | None = None) -> list[dict]:
+    commit = committed_checkpoint(root)
     package = json.loads((root / "package.json").read_text())
     names = tracked(root)
     skill_names = [p.parent.name for p in (root / "skills").glob("*/SKILL.md")]
@@ -170,16 +185,18 @@ def build(root: Path, output: Path, kind: str, skill_name: str | None = None) ->
             if prefix + "SKILL.md" not in selected or prefix + "references/installation.md" not in selected:
                 raise ValueError("Skill entry/installation file is untracked; stage all release files before building")
             entries = [{"path": n[len(prefix):], "source": root / n, "source_relative": n} for n in selected]
-            result.append(write_archive(output / f"{name}-v{package['version']}-skill-full.zip", name, entries, {"kind": "skill", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()}))
+            result.append(write_archive(output / f"{name}-v{package['version']}-skill-full.zip", name, entries, {"kind": "skill", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit}))
     if kind in ("plugin", "all"):
         required = {"plugin.json", ".claude-plugin/plugin.json", ".agents/plugins/marketplace.json", ".claude-plugin/marketplace.json", "package.json", "bin/install.mjs"}
         if not required.issubset(names):
             raise ValueError(f"Required distribution files are untracked: {sorted(required - set(names))}")
         entries = [{"path": n, "source": root / n, "source_relative": n} for n in names]
-        result.append(write_archive(output / f"{package['name']}-v{package['version']}-plugin.zip", package["name"], entries, {"kind": "plugin", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()}))
+        result.append(write_archive(output / f"{package['name']}-v{package['version']}-plugin.zip", package["name"], entries, {"kind": "plugin", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit}))
+    if committed_checkpoint(root) != commit:
+        raise ValueError("The committed source changed during release construction")
     output.mkdir(parents=True, exist_ok=True)
-    (output / "release-assets.json").write_text(json.dumps({"schema": "release-assets/1", "assets": result}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (output / "SHA256SUMS.txt").write_text("".join(f"{r['sha256']}  {r['file']}\n" for r in result), encoding="utf-8")
+    atomic_text(output / "release-assets.json", json.dumps({"schema": "release-assets/1", "source_commit": commit, "assets": result}, ensure_ascii=False, indent=2) + "\n")
+    atomic_text(output / "SHA256SUMS.txt", "".join(f"{r['sha256']}  {r['file']}\n" for r in result))
     return result
 
 def main() -> None:
