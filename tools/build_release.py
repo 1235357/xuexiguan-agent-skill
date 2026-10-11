@@ -2,6 +2,7 @@
 """Build single-root Skill/plugin ZIPs and verify every entry against source bytes."""
 from __future__ import annotations
 import argparse
+import gzip
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -128,6 +129,17 @@ def verify_archive(archive: Path, root: Path | None = None, source_entries: list
                     h.update(block)
             if info.file_size != row["size"] or h.hexdigest() != row["sha256"]:
                 raise ValueError(f"ZIP byte mismatch: {row['path']}")
+            if row.get("encoding"):
+                if row["encoding"] != "gzip":
+                    raise ValueError("Unsupported reversible source encoding")
+                raw = gzip.decompress(z.read(f"{top}/{row['path']}"))
+                decoded_sha = hashlib.sha256(raw).hexdigest()
+                if len(raw) != row["decoded_size"] or decoded_sha != row["decoded_sha256"]:
+                    raise ValueError(f"Decoded original bytes differ: {row['path']}")
+                if root is not None and row.get("source_relative"):
+                    original = (root / row["source_relative"]).resolve()
+                    if root.resolve() not in original.parents or digest(original) != decoded_sha:
+                        raise ValueError(f"Decoded source mismatch: {row['source_relative']}")
             source = sources.get(row["path"])
             if source and "source" in source:
                 if digest(Path(source["source"])) != row["sha256"]:

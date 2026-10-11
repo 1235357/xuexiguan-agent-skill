@@ -1,5 +1,51 @@
 {
   "schema": "xuexiguan-reading-ledger/1",
-  "pages": {},
-  "notes": []
+  "pages": {
+    "222": {
+      "text_read_sha256": "bc9043fff2003c1c6b884e14bdfd7084dbd7a61dab5f41f4fc41008a4010054a",
+      "scan_viewed_sha256": "cbf98b3dfb8cc63e37a42f8ea6e318d03351995b9c44369f211d5c720e402822"
+    },
+    "223": {
+      "text_read_sha256": "04a331798f7b949de98e93d76dcd6b0d358f1e7fb1a4d1658a978a81ed16309b",
+      "scan_viewed_sha256": "ccc580eb879c2294bf6a1dfdd590ad34a98e8ecc771b672c773de15422074555"
+    },
+    "224": {
+      "text_read_sha256": "0e86e54f68372181b969437a8b714f3151e64da3bb89d1dc7ae9c7754751d702",
+      "scan_viewed_sha256": "1e53ae0a008d761a07c0220742135ec37fdaceee5df18007203250e68513e238"
+    },
+    "225": {
+      "text_read_sha256": "e0a90fc4ebdc9a56304747c5b36df5be89bea8002de1ebb0f153aacff5089c70",
+      "scan_viewed_sha256": "00752d3beb65a83b31a7592c3444d22c9d81473a1072032f97307329b0d1785c"
+    },
+    "226": {
+      "text_read_sha256": "7e6cc1105848937e0c9dd1230618d207e9856ed00f21d5cd76780eb48b4cba0e",
+      "scan_viewed_sha256": "7ef17e308928cfdce6afdfcd8ed8acfc50f6eea9f146f9402d5d395371337367"
+    },
+    "227": {
+      "text_read_sha256": "66bcb4109ac5d871c761282f683e6bbc6d4756f8d5786554ff3bc465210b3429",
+      "scan_viewed_sha256": "6ea24fd4c78576130d76fedd677c6b606d24ff6896ae6be68981e22db5e4b18c"
+    },
+    "228": {
+      "text_read_sha256": "968a7689b4002e2e09f490d1edf9bf8ccc42c41b511082a10efecfea8b904c9c",
+      "scan_viewed_sha256": "6eb7103176ba1843a9a51bab4160b22eb0794c65dee29404e726eeeb2646ee81"
+    },
+    "229": {
+      "text_read_sha256": "08a42cf9c96c4ab4713c880de815771702ba0dcb8e5c48f8978f98ff4385ec4c",
+      "scan_viewed_sha256": "6a1d02805d3258a5a65ad6e15d584523822f3e99508427ecb3c43e27514acebc"
+    },
+    "230": {
+      "text_read_sha256": "992251767d4c0fa615f08dd11e472027f549a0df7ea891b34e9d626bef41cb19",
+      "scan_viewed_sha256": "3c42928aa0fd537a554a2e2d11282f9064cf79a640d0c0492737c9105528d164"
+    },
+    "231": {
+      "text_read_sha256": "964d14925d1dd4158446afdc4770091ec24420b6539b3c26c0144ff3945823ca",
+      "scan_viewed_sha256": "41d31433c1b1568a53ef70cf5280bb3a6dfddcbef4a57692fff1316366a2a26e"
+    }
+  },
+  "notes": [
+    {
+      "pages": "222-231",
+      "note": "/root/read_finish_d实际读全文和逐张view_image original；见chapter-23-evidence.json"
+    }
+  ]
 }

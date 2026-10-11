@@ -12,10 +12,9 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
-import re
 import subprocess
 
-from build_release import digest, tracked, write_archive
+from build_release import tracked, write_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = "skills/read-xuexiguan"
@@ -146,10 +145,12 @@ def sha(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("command", nargs="?", choices=["status", "expand-json"], default="status")
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     scope = json.loads((ROOT / "platform-package.json").read_bytes())
-    if not args.verify:
+    if not args.verify and args.command != "expand-json":
         print(json.dumps(scope, ensure_ascii=False, indent=2))
         return
     manifest = json.loads((ROOT / "release-manifest.json").read_bytes())
@@ -171,9 +172,36 @@ def main():
     total += (ROOT / "release-manifest.json").stat().st_size
     if total >= 29_000_000:
         raise ValueError("Cloud upload exceeds conservative uncompressed byte budget")
+    expanded = None
+    if args.command == "expand-json":
+        if not args.output:
+            parser.error("expand-json requires --output outside the uploaded Skill")
+        target = args.output.resolve()
+        if target == ROOT or ROOT in target.parents or target in ROOT.parents:
+            raise ValueError("Expansion output must not contain or be inside the uploaded Skill")
+        current = target
+        while True:
+            if current.is_symlink():
+                raise ValueError("Symlink expansion output refused")
+            if current == current.parent:
+                break
+            current = current.parent
+        for row in manifest["files"]:
+            if row.get("encoding") != "gzip":
+                continue
+            destination = target / row["path"][:-3]
+            raw = gzip.decompress((ROOT / row["path"]).read_bytes())
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            if destination.is_symlink() or (destination.exists() and destination.read_bytes() != raw):
+                raise ValueError("Existing different expansion output is preserved")
+            if not destination.exists():
+                with destination.open("xb") as stream:
+                    stream.write(raw)
+        expanded = str(target)
     print(json.dumps({"passed": True, "files_verified": count,
           "reversible_sources_verified": decoded, "uncompressed_bytes": total,
           "unit_id": scope["unit_id"], "full_original_canonical_release": False,
+          "expanded_json_output": expanded,
           "semantic_truth_certified": False}, ensure_ascii=False, indent=2))
 
 if __name__ == "__main__":

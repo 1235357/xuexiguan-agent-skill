@@ -1,0 +1,494 @@
+{
+  "schema": "xuexiguan-understanding-evidence/1",
+  "unit_id": "12",
+  "source_sha256": "91c1252d3505566b77fa12cfc33eeafc85d9a36557f436e7cc5887a5f0e1c5ff",
+  "attempt_identity": "read_finish_b / 2026-10-11 / full source, prior annotation and all assigned scans actually read",
+  "source_reconstruction": {
+    "chapter_question": "12-s0002–0004：既然知识是面对无限未见的模型，为什么要更新、什么条件推动更新？承接11-s0003理论不一，不能只说外界变了。",
+    "definitions_and_distinctions": "12-s0005、0013–0016、0023区分主体/客体、主体与客体推动、已见变化/未见新增、主体框架；0007在规定语境区分单一对象、单一关系与多个关系共性；0011异化是跨关系强加类别，0019–0020区分个体框架与群体范式。",
+    "argument_in_source_order": "12-s0002模型风险；0003真理执念；0004问更新条件；0005双因素；0006–0012地图、定义、社会关系展示主体参与；0013–0016两类推动及相对客体；0017长例；0018限制例子用途；0019–0020群体范式；0021交下一章，0022–0023回收。",
+    "examples_and_analogies": "12-s0002地图照片表现未见与未来变化；0006道路/地图目的对应客体/主体；0007两套定义改变结论；0008意识界限；0009电脑模式/组件；0010五职业目的属性；0011演化与资本抽象误迁；0014蔬菜/计算工具；0017六阶段学习划分及三种学生家长问题；0019科研剪辑师。每例都须保留应用关系。",
+    "figures_and_tables": "本章没有原图或表格；PDF107–116所有原扫描已逐页实际查看。PDF110–111五职业例跨页，113–115学习理论长例跨三页，115–116范式尾句跨页；材料色栏分隔定义、说明、例子和类比，不误把t绘制地图作练习。",
+    "conditions_and_limits": "12-s0002保留现实静止不变例外；0003心理对照为作者修辞概括；0011演化抽象在其研究关系合理、他处未必；0014客体相对当前任务；0018明确诸例不评优劣；0020有时与库恩认为限定保留。历史、医学、生理概括本轮未作外部事实核验。",
+    "links_to_previous_and_next": "实际补读01-s0014–0016物质世界、03-s0010–0014泛化与知识、10-s0003–0005关系囊括、11-s0002–0004理论不一及11-s0012–0014多联约束。12-s0005将主体划分与对象关系检验合并，0019连群体约束；0021给13章三大挑战设题，未将其未读内容当已掌握。",
+    "author_editor_new_separation": "原作者层为references/units/12.md及PDF107–116扫描。完整references/annotations/12.md已读，是前阶段编者；其中新情境与答案不能冒充原书。官网仅章节框架。本文件逐段解释、新题与判据为本轮新增，未取得全章作者右栏。",
+    "unresolved_questions": "12-s0007物质世界表述为无人类参与纯自然世界，01-s0015为未经大脑加工的自然现象集合；扫描支持各自原词，应记录措辞范围差异而不暗改。12-s0002尚未泛化失败与03-s0012允许成功率可接受的知识标准也须结合语境，不能偷换成零失败要求。独立复核与未见验证pending，semantic_truth_certified=false。"
+  },
+  "segment_checks": [
+    {
+      "segment_id": "12-s0001",
+      "explanation": "【本轮带读】章名把理论不唯一之后的任务转为知识为何及如何更新。读下文时分别追踪变化发生在被认识物还是认识者的划分方式。",
+      "source_citations": [
+        "12-s0001"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 107,
+        "pdf_end": 107,
+        "book_start": 101,
+        "book_end": 101,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0002",
+      "explanation": "【本轮带读】有限已见要处理无限未见，地图照片例区分未覆盖角落与已见街道后来改变两项风险。作者据此把科学理论称为尚未泛化失败的模型，并保留现实静止不变的例外；这是本书的科学观，有限材料本身不独立证明任何具体理论必会失败。",
+      "source_citations": [
+        "12-s0002"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 107,
+        "pdf_end": 107,
+        "book_start": 101,
+        "book_end": 101,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0003",
+      "explanation": "【本轮带读】从《三体》情节转到真理执念：了解知识内容与了解知识生成、失败后更新是不同任务。跨页读完才能看见科学家可发论文的修辞对照；它引导态度调整，不提供公众或科学家必然心理反应的逐人证据。",
+      "source_citations": [
+        "12-s0003"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 107,
+        "pdf_end": 108,
+        "book_start": 101,
+        "book_end": 102,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0004",
+      "explanation": "【本轮带读】提出什么情况下更新，承接模型可修订观点，并将后文组织成知识产生的因素与相应更新入口。先保留这个问句，勿仅凭术语直接答世界变化。",
+      "source_citations": [
+        "12-s0004"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 108,
+        "pdf_end": 108,
+        "book_start": 102,
+        "book_end": 102,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0005",
+      "explanation": "【本轮带读】客体影响来自被认识事物，主体影响来自认识者。主体按目标或习惯划分概念，再检验概念关系能否反映实际对象关系；因此主观构造与客观关系共同进入知识，不能把参与构造理解为愿望决定现实。",
+      "source_citations": [
+        "12-s0005"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 108,
+        "pdf_end": 108,
+        "book_start": 102,
+        "book_end": 102,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0006",
+      "explanation": "【本轮带读】地图类比以宏微视角、建筑或交通用途、汽车或飞机导航改变信息选择。道路对应客体，地图目的与组织规则对应主体；同一道路可画不同地图，但仍须遵照实际道路，类比不能替任意编造背书。",
+      "source_citations": [
+        "12-s0006"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 108,
+        "pdf_end": 109,
+        "book_start": 102,
+        "book_end": 103,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0007",
+      "explanation": "【本轮带读】先逐项展开物质世界与规律的两套定义：不含认识者的纯自然集合没有自划分，世界是世界缺多个对象关系的共性；将人的认识行为纳入世界后，人的划分成为世界内部行为，得到另一说法。两结论所指不同而不矛盾，不能在一次论证中隐蔽换定义。",
+      "source_citations": [
+        "12-s0007"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 109,
+        "pdf_end": 109,
+        "book_start": 103,
+        "book_end": 103,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0008",
+      "explanation": "【本轮带读】内隐与外显按意识能否感知划分，不是把解剖大脑简单切为两块。例子用于显示主体选择边界影响理论，不支持两类记忆不存在生理基础的推断。",
+      "source_citations": [
+        "12-s0008"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 110,
+        "pdf_end": 110,
+        "book_start": 104,
+        "book_end": 104,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0009",
+      "explanation": "【本轮带读】以古代中西医学的整体状态与组件视角为两种划分，再用电脑模式与CPU等部件类比。其论证用途须受12-s0018约束，只展示划分如何影响体系；医学史概括与疗效比较在此未获独立验证。",
+      "source_citations": [
+        "12-s0009"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 110,
+        "pdf_end": 110,
+        "book_start": 104,
+        "book_end": 104,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0010",
+      "explanation": "【本轮带读】同一具体人作为客体，HR、外科、心理治疗、销售、演化研究各因任务保留费用服从性、骨骼血液、情绪经历、购买偏好、基因繁衍等不同属性。五例逐一说明抽象属于处理关系，社会关系改变可使定义改变，不是列出五个永久本质。",
+      "source_citations": [
+        "12-s0010"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 110,
+        "pdf_end": 111,
+        "book_start": 104,
+        "book_end": 105,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0011",
+      "explanation": "【本轮带读】异化在本书特指让对象按不属于当前关系的类别转变。演化抽象移用到文化道德情感，经济抽象移用到家庭民族，都把局部研究角色当所有人的本性；原文保留演化研究中该抽象合理，不能从误用反推原定义全错。",
+      "source_citations": [
+        "12-s0011"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 111,
+        "pdf_end": 112,
+        "book_start": 105,
+        "book_end": 106,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0012",
+      "explanation": "【本轮带读】马克思第六、七条论纲引文承接孤立个人抽象与社会形式关系，提供思想联系。注意引文中省略号，不把这里的节引当成原著全文或现实行为的统计证据。",
+      "source_citations": [
+        "12-s0012"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 112,
+        "pdf_end": 112,
+        "book_start": 106,
+        "book_end": 106,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0013",
+      "explanation": "【本轮带读】将前面的双因素转成两种革新推动：主体方面改变、客体方面变化。实际案例可同时出现二者，应说明各自怎样影响旧理论，而非强制只能选一个。",
+      "source_citations": [
+        "12-s0013"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 112,
+        "pdf_end": 112,
+        "book_start": 106,
+        "book_end": 106,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0014",
+      "explanation": "【本轮带读】客体变化相对于当前认识任务确定；认识蔬菜时算盘换电脑是工具改变，蔬菜未变。若另把工具当研究对象，它才在那个任务中成客体；对象身份不能永久贴在某件物上。",
+      "source_citations": [
+        "12-s0014"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 112,
+        "pdf_end": 112,
+        "book_start": 106,
+        "book_end": 106,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0015",
+      "explanation": "【本轮带读】客体推动进一步分已见改变与未见新增，地图道路变化说明前者，量子初见与新冠初见说明后者。新材料要求检查原关系的覆盖，不意味着所有旧模型一律作废。",
+      "source_citations": [
+        "12-s0015"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 112,
+        "pdf_end": 112,
+        "book_start": 106,
+        "book_end": 106,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0016",
+      "explanation": "【本轮带读】主体推动是概念划分方式变化导致更新。主观目标、感知习惯、生理基础、信仰及经历汇成主体框架；泥土砖瓦对应客体材料，模具蓝图对应构造方式，改词却未改变划分不自动成为这种革新。",
+      "source_citations": [
+        "12-s0016"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 112,
+        "pdf_end": 113,
+        "book_start": 106,
+        "book_end": 107,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0017",
+      "explanation": "【本轮带读】长例按自然交互与游戏、自下而上、语言引导师徒、自上而下、学思习行并入记诵、学校缩减听讲记忆、新技术与终身学习的顺序追踪学习边界。动机、低成绩、远离游戏三问被重新放回被删掉的习行与反馈环节，说明概念缩减如何制造理论问题。AI讲解增加后还需真假与海量筛选、人与AI双主体知识管理。此为作者的历史和生理概括，不能扩成每个低成绩只由一个原因、一切游戏都有效学习的定律。",
+      "source_citations": [
+        "12-s0017"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 113,
+        "pdf_end": 115,
+        "book_start": 107,
+        "book_end": 109,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0018",
+      "explanation": "【本轮带读】作者明确医学、人的抽象、学习理论诸例都在说明主体划分差异如何带来理论更新，未比较哪个理论更好。该限定反向约束前面长例，勿借电脑类比推出实际治疗优劣。",
+      "source_citations": [
+        "12-s0018"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 115,
+        "pdf_end": 115,
+        "book_start": 109,
+        "book_end": 109,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0019",
+      "explanation": "【本轮带读】科学范式从个人风格推进到群体规范：被接受理论隐含的框架、验证筛选方式、核心概念形成后续约束。剪辑师类比突出构造选择，不授权剪掉不利材料；库恩称谓是书中概述。",
+      "source_citations": [
+        "12-s0019"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 115,
+        "pdf_end": 115,
+        "book_start": 109,
+        "book_end": 109,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0020",
+      "explanation": "【本轮带读】范式有时使能解释预测的结论仍未被接受；旧体系被放弃，同一研究对象按新框架重组，群体接受后又产生新规范。跨页尾句把革命性跃迁归为库恩观点；不合主流并非自身有效性证据。",
+      "source_citations": [
+        "12-s0020"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 115,
+        "pdf_end": 116,
+        "book_start": 109,
+        "book_end": 110,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0021",
+      "explanation": "【本轮带读】回收最近四章的合理性、不唯一和革新，用于维护概念世界；随后指出它仍不能独自应对生存挑战，交给下一章三大挑战，不能把概念网络完备当全部行动条件齐备。",
+      "source_citations": [
+        "12-s0021"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 116,
+        "pdf_end": 116,
+        "book_start": 110,
+        "book_end": 110,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0022",
+      "explanation": "【本轮带读】七点主干依次回收可泛化模型、双因素、社会关系中的人、两类推动、群体规范和库恩转换观点。提要帮助按段名回想，须同时回想地图的两种风险和举例目的的限定。",
+      "source_citations": [
+        "12-s0022"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 116,
+        "pdf_end": 116,
+        "book_start": 110,
+        "book_end": 110,
+        "path": "references/units/12.md"
+      }
+    },
+    {
+      "segment_id": "12-s0023",
+      "explanation": "【本轮带读】七项概念提要固定本书主体、客体、规律、异化、主体框架、科学范式、范式转换的用语。规律在此是多个对象间关系共享的关系；异化须按书内关系错置解释，勿把日常同词含义默默搬入。",
+      "source_citations": [
+        "12-s0023"
+      ],
+      "status": "supported",
+      "source_location": {
+        "pdf_start": 116,
+        "pdf_end": 116,
+        "book_start": 110,
+        "book_end": 110,
+        "path": "references/units/12.md"
+      }
+    }
+  ],
+  "visual_checks": [],
+  "held_out_validation": [
+    {
+      "question_id": "12-b-q1",
+      "status": "pending",
+      "answer_before_feedback": null,
+      "result": "pending"
+    },
+    {
+      "question_id": "12-b-q2",
+      "status": "pending",
+      "answer_before_feedback": null,
+      "result": "pending"
+    }
+  ],
+  "independent_review": {
+    "reviewer_identity": "",
+    "reviewer_is_independent": false,
+    "method": "待根代理安排跨组实际来源复核；本文件作者不能代替独立评审。",
+    "source_support_findings": [],
+    "missing_or_distorted_content": [],
+    "result": "pending"
+  },
+  "meaning_limit": "Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent.",
+  "scan_checks": [
+    {
+      "pdf_page": 107,
+      "book_page": 101,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0107.png",
+      "sha256": "439d1b63fcc7fbccde2dec086c01169eec9aa1b767b3dfc03fb69ca5f35e8f45",
+      "observation": "大号12与知识革新章名；蓝色仅模型栏完整到尚未泛化失败，灰色真理执念开头末句断在将科，续108，无图脚注。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 108,
+      "book_page": 102,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+      "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5",
+      "observation": "顶续学理论视为真理支柱；真理执念后为受何影响、蓝色双因素、金色绘制地图。地图目的包含宏微、建筑交通、车飞机，结尾续109。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 109,
+      "book_page": 103,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0109.png",
+      "sha256": "5d3b40fb9742eda747ebb4198b777fdbc154cb7c5f63dbaf18af673939ef2f93",
+      "observation": "顶续道路/地图目标；红色世界规律栏完整两套物质世界定义和规律条件，单个关系不构成共有有下线，无图表。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 110,
+      "book_page": 104,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0110.png",
+      "sha256": "14c50f8bd1f40d86933c25773f56b85aa91970099b902d6db40a93268de3ccef",
+      "observation": "记忆划分、中西差异、人的定义三红栏；电脑模式与CPU/GPU例可见，五职业前三条HR/外科/心理在本页，后两条跨111。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 111,
+      "book_page": 105,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0111.png",
+      "sha256": "34e815050fc9ebcbb8b96a36eefbc2628fbdf9f184e6bd1cc429f37f33f6f16c",
+      "observation": "顶两圆点为销售与演化；人的社会关系限定后接异化的人灰栏，演化抽象在研究中合理与未必适合他处有下线，末句断在人的。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 112,
+      "book_page": 106,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+      "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad",
+      "observation": "顶续抽象属于资本关系；费的批判引文有省略号，两种推动、客体含义、客体推动、主体推动五栏；蔬菜与算盘电脑例清楚。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 113,
+      "book_page": 107,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0113.png",
+      "sha256": "52df3e4d47e6c05b38028eb4a465f3229e78586efd8be1b330dfdfacb87821eb",
+      "observation": "顶续主体框架，模具蓝图对泥土砖瓦；学习理论长例开始，先具象后抽象、自上而下、学思习行和记诵均有下线。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 114,
+      "book_page": 108,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0114.png",
+      "sha256": "ff06aa4be8f197ec847a1320e0d34648d83e22ba76bea5e66b7c7fffa9360bf7",
+      "observation": "学习理论续页：工业阶段听讲加记忆，动机/成绩/游戏三问逐段齐全，AI授课资源与终身学习在页底，末句断在知。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 115,
+      "book_page": 109,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0115.png",
+      "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd",
+      "observation": "顶续知识消费诱导与虚假消息，双主体学习有下线；举例目的灰栏明确不比理论优劣，科学范式与范式转换蓝栏，转换最后观点接116。",
+      "uncertainties": []
+    },
+    {
+      "pdf_page": 116,
+      "book_page": 110,
+      "actually_viewed": true,
+      "source_path": "/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill/skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+      "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494",
+      "observation": "顶续库恩跃迁观点；新的挑战后主干七条、概念七条逐项清楚，规律提要用多个对象间关系共享的关系，无图表脚注。",
+      "uncertainties": []
+    }
+  ],
+  "semantic_truth_certified": false,
+  "annotation_read": {
+    "source": "references/annotations/12.md",
+    "sha256": "44cddfbda19fe672ff40ab55d4915d3146870518c8839a94995abb58845c46ba",
+    "full_text_read": true,
+    "note": "完整旧批注所有段落及最后新情境/答案已分两批读完；它保留例子用途、特定关系、历史生理概括边界及模型验证，均归前阶段编者。"
+  },
+  "prior_definition_reads": [
+    "01-s0014–0016",
+    "03-s0010–0014",
+    "10-s0003–0005",
+    "11-s0002–0004",
+    "11-s0012–0014"
+  ]
+}
