@@ -79,3 +79,10 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 本轮全37单元、1055原段已完成带读与独立复核，350扫描页和83原图已实际查看，93个不同新情境完成先作答后反馈的独立评分；[严格验收](docs/acceptance-final.json)实际通过。早期“未执行／未成功”的说明保留历史身份；本轮[官网浏览器观察](docs/author-site-visual-study.md)和[完整验收过程](docs/acceptance/2026-10-10/FINAL.md)给出当前范围。
 
 `python scripts/study.py chapter 01`按“完整原段 → 明确标签 → 新增带读”读取。37章/前置单元的完整解释、旧批注、真实答案与初次复核缺陷均可追溯，有限验收不承诺所有可能作者意图。正式发布提供完整Skill、完整插件和37份Cloud包；平台入口与实际容量见[安装说明](docs/INSTALLATION.md)。
+
+
+## 正式发行验收（2026-10-12 UTC）
+
+[v2.0.0 Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0)已正式发布，42个明确附件全部实际下载校验通过；37个Cloud包已逐包完整实跑，4次最终完整安装均逐字节通过。当前27个自有仓库完整核对，只有本书和论文指南两个Skill，均已升级并发布。查看[最终证据](docs/RELEASE-VERIFICATION-2.0.0.md)与[下载/安装选择](docs/INSTALLATION.md)。
+
+完整原文件、初次未通过复核、冻结回答、旧构建及中途进度全部保留；早期“待执行”和draft状态有历史身份，当前状态见正式发布证明。发行tag固定9eb6ea3，main后续添加验收报告。

@@ -1,0 +1,260 @@
+{
+  "schema": "owned-skill-repositories-final/1",
+  "checked_at_utc": "2026-10-12T02:10:36.400285+00:00",
+  "authenticated_owner": "1235357",
+  "owned_repositories": 27,
+  "complete_repository_trees_checked": 12,
+  "complete": false,
+  "skill_repositories": [],
+  "skill_file_count": 0,
+  "all_default_branches_checked": false,
+  "repositories": [
+    {
+      "repository": "1235357/0",
+      "private": true,
+      "default_branch": "main",
+      "default_branch_commit": "47979eb6485ae6fb8a7e5f2517d61aacbd8f69b2",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "0e42891f1fdb04c45ec8c609beea8faefc7e759f",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_count": 1,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/1",
+      "private": true,
+      "default_branch": "main",
+      "default_branch_commit": "b80e6b4c4947a240ca9a1fad5268ad16b961dcb9",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "db56969e9c2eb80d14eedfac4dacc447d41bdd6a",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_count": 1,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/1235357.github.io",
+      "private": false,
+      "default_branch": "main",
+      "default_branch_commit": "e86c50d63ffd80c935e41d56391dece306f92971",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "3abc5f36ce97030bdf6b95079b23ea273d6eb482",
+      "tree_truncated": false,
+      "tree_entries": 369,
+      "blob_count": 356,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/2",
+      "private": true,
+      "default_branch": "main",
+      "default_branch_commit": "ae0b77072c3f439aef2e8ab9a5abc41afc80e771",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "73a71093b5467b0349503de3bdb04a4eef1edea5",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_count": 1,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/3",
+      "private": true,
+      "default_branch": "main",
+      "default_branch_commit": "c9f002c994770fb44c01431c2a8473c23839b876",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "c50ab911b9bacab7388c345011b9e4e775947fb8",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_count": 1,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/4",
+      "private": true,
+      "default_branch": "main",
+      "default_branch_commit": "c70ac1cb8fb27ee5e9fad8e06a7ce8066ed68851",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "378300dbae002e54013bc3c7c77987a69879f0c6",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_count": 1,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/berkeley-stat-157",
+      "private": false,
+      "default_branch": "master",
+      "default_branch_commit": "cfc1b921fe5825015c50a663e01a57c9a4a04a5b",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "19d3ff59b3a8a78aca8da8c0282393ef6c75d041",
+      "tree_truncated": false,
+      "tree_entries": 358,
+      "blob_count": 323,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/cam-notes",
+      "private": false,
+      "default_branch": "master",
+      "default_branch_commit": "29b4c5922faf845b5e63dff4dbdb2027690fea98",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "ac93bc3500f916412dce830dc43fb278e3ab98b4",
+      "tree_truncated": false,
+      "tree_entries": 118,
+      "blob_count": 100,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/cambridge-maths-notes",
+      "private": false,
+      "default_branch": "main",
+      "default_branch_commit": "9e24978b9d2ab80d0b26137e5be6517bafe54006",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "f931e35ed0be321f338d52b1a2455c8fcee961fb",
+      "tree_truncated": false,
+      "tree_entries": 499,
+      "blob_count": 439,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/debate-engine",
+      "private": false,
+      "default_branch": "main",
+      "default_branch_commit": "6c3122fc5341af21d05b61772ae4acedbb8bdcf2",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "e77abea0a71ef999a3cde81897fb92d7f95dcd50",
+      "tree_truncated": false,
+      "tree_entries": 145,
+      "blob_count": 114,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/DeepLearningSystem",
+      "private": false,
+      "default_branch": "main",
+      "default_branch_commit": "c39ddedfd716b56024c0a1bef47bc0abeaa85a3d",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "8217943cb56b0a06b9024b9f7bc4c4edc2bf4e68",
+      "tree_truncated": false,
+      "tree_entries": 2410,
+      "blob_count": 2249,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    },
+    {
+      "repository": "1235357/Feather-Light-Fourier-Domain-Adaptation",
+      "private": false,
+      "default_branch": "master",
+      "default_branch_commit": "5e9aa16fbb8dff5fb756ec3aa5a3c5f7fa58e7a3",
+      "tree_sha256_algorithm": "Git tree SHA-1 identity",
+      "tree_sha": "db4a69ead5757eb6a33da5112c0773af30a03d1a",
+      "tree_truncated": false,
+      "tree_entries": 406,
+      "blob_count": 324,
+      "skill_files": [],
+      "case_variant_skill_paths": [],
+      "checked_complete": true
+    }
+  ],
+  "errors": [
+    {
+      "repository": "1235357/nvidia-financial-rag",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Obsidian",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Interactive-Visual-Scheduler-Simulator",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Linear-Algebra-Left-Undone",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/obsidian-xuexiguan-reader",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/PyFigureEditor",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Python-Basics-File-Handling-Lecture",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Segment-Anything-CSharp",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/research-english-academic-paper-writing-guide",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/tmp",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/sqlib",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/StatProofBookTools",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/UML-Diagram-Development-Assistant",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/xuexiguan-agent-skill",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    },
+    {
+      "repository": "1235357/Wine-Quality-Evaluation-Statistical-Analysis-and-Modeling",
+      "error": "GitHub response incomplete after three read attempts",
+      "complete": false
+    }
+  ],
+  "read_only": true,
+  "source_repository_unchanged": true
+}
