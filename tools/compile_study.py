@@ -12,6 +12,29 @@ def save(p,s):
 def actual(e,u,segments,figures,sha):
  scans={r['pdf_page'] for r in e.get('scan_checks',[]) if r.get('actually_viewed') is True}
  return e['source_sha256']==sha and [r['segment_id'] for r in e['segment_checks']]==[s['id'] for s in segments] and all(r.get('explanation','').strip() and r.get('source_citations') for r in e['segment_checks']) and all(e['source_reconstruction'].get(k,'').strip() for k in FIELDS) and scans==set(range(u['pdf_start'],u['pdf_end']+1)) and len(e['visual_checks'])==len(figures) and all(r.get('actually_viewed') and r.get('observation','').strip() for r in e['visual_checks'])
+def derive_reviewed_segment_status(evidence,segment_ids,review_file,review_sha256):
+ """Overlay the latest complete peer findings; preserve the initial raw status."""
+ review=evidence.get('independent_review',{});findings=review.get('source_support_findings',[])
+ rows=evidence.get('segment_checks',[])
+ reader=evidence.get('attempt_identity','').split(';',1)[0].strip()
+ reviewer=review.get('reviewer_identity','').split(';',1)[0].strip()
+ if (review.get('result')!='supported' or review.get('reviewer_is_independent') is not True or
+     not reader or not reviewer or reader==reviewer or review.get('missing_or_distorted_content')):return 0
+ if (len(findings)!=len(segment_ids) or not all(isinstance(f,dict) for f in findings) or
+     {f.get('segment_id') for f in findings}!=set(segment_ids) or
+     [r.get('segment_id') for r in rows]!=segment_ids):return 0
+ if any(f.get('supported') is not True or not f.get('finding','').strip() or
+        not isinstance(f.get('source_citations'),list) or f['segment_id'] not in f['source_citations'] for f in findings):return 0
+ if review.get('source_unit_sha256')!=evidence['source_sha256']:return 0
+ provenance={'review_file':review_file,'review_file_sha256':review_sha256,'reviewer_identity':review['reviewer_identity']}
+ for field in ('source_review_path','source_review_sha256'):
+  if field in review:provenance[field]=review[field]
+ changed=0
+ for row in rows:
+  if row.get('status')=='supported':continue
+  row['initial_reading_status']=row['status'];row['status']='supported'
+  row['status_derived_from_independent_review']=dict(provenance);changed+=1
+ return changed
 def compile(require_complete=False):
  from sync_acceptance import sync
  sync()
@@ -41,6 +64,8 @@ def compile(require_complete=False):
     if set(patch)-{'observation','uncertainties'}:raise ValueError('Scan correction cannot alter viewing or source identity: '+uid)
     scan.update(patch)
    e['correction_layer']=str(corrections.relative_to(ROOT))
+  if review.exists():
+   derive_reviewed_segment_status(e,[s['id'] for s in segments],str(review.relative_to(ROOT)),hashlib.sha256(review.read_bytes()).hexdigest())
   chunks=[original[s['start_char']:s['end_char']] for s in segments]
   if ''.join(chunks)!=original:raise ValueError('Source span gap: '+uid)
   note=f'# {u["title"]}：完整原文与逐段带读\n\n来源：《学习观》，PDF {u["pdf_start"]}–{u["pdf_end"]}。以下原段文字及顺序完整保留；本轮解释明确标识，扫描优先，疑点不改原件。\n\n';data=[]

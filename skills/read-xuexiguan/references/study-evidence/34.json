@@ -21,7 +21,15 @@
       "source_citations": [
         "34-s0001"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0002",
@@ -29,7 +37,15 @@
       "source_citations": [
         "34-s0002"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0003",
@@ -37,7 +53,15 @@
       "source_citations": [
         "34-s0003"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0004",
@@ -45,7 +69,15 @@
       "source_citations": [
         "34-s0004"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0005",
@@ -53,7 +85,15 @@
       "source_citations": [
         "34-s0005"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0006",
@@ -61,7 +101,15 @@
       "source_citations": [
         "34-s0006"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0007",
@@ -69,7 +117,15 @@
       "source_citations": [
         "34-s0007"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0008",
@@ -77,7 +133,15 @@
       "source_citations": [
         "34-s0008"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0009",
@@ -85,7 +149,15 @@
       "source_citations": [
         "34-s0009"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0010",
@@ -93,7 +165,15 @@
       "source_citations": [
         "34-s0010"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0011",
@@ -101,7 +181,15 @@
       "source_citations": [
         "34-s0011"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0012",
@@ -109,7 +197,15 @@
       "source_citations": [
         "34-s0012"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0013",
@@ -117,7 +213,15 @@
       "source_citations": [
         "34-s0013"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0014",
@@ -125,7 +229,15 @@
       "source_citations": [
         "34-s0014"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0015",
@@ -133,7 +245,15 @@
       "source_citations": [
         "34-s0015"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0016",
@@ -141,7 +261,15 @@
       "source_citations": [
         "34-s0016"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0017",
@@ -149,7 +277,15 @@
       "source_citations": [
         "34-s0017"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0018",
@@ -157,7 +293,15 @@
       "source_citations": [
         "34-s0018"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0019",
@@ -165,7 +309,15 @@
       "source_citations": [
         "34-s0019"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0020",
@@ -173,7 +325,15 @@
       "source_citations": [
         "34-s0020"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0021",
@@ -181,7 +341,15 @@
       "source_citations": [
         "34-s0021"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0022",
@@ -189,7 +357,15 @@
       "source_citations": [
         "34-s0022"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0023",
@@ -197,7 +373,15 @@
       "source_citations": [
         "34-s0023"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     },
     {
       "segment_id": "34-s0024",
@@ -205,7 +389,15 @@
       "source_citations": [
         "34-s0024"
       ],
-      "status": "needs_review"
+      "status": "supported",
+      "initial_reading_status": "needs_review",
+      "status_derived_from_independent_review": {
+        "review_file": "docs/acceptance/2026-10-10/reviews/34.json",
+        "review_file_sha256": "93430f2afd6f9f0fb5d93a80c2124fc5cb05dc075a5a9ef2da8570fe59d5327b",
+        "reviewer_identity": "/root/complete_a",
+        "source_review_path": "docs/acceptance/2026-10-10/shard-22/reviews/34.json",
+        "source_review_sha256": "956798765887464f1662007774a0075ea484956bad91f9ed678650c04c991779"
+      }
     }
   ],
   "visual_checks": [

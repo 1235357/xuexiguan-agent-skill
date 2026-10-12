@@ -49,3 +49,6 @@ Claude Custom Skills有专门的ZIP导入入口；Codex使用技能目录或插�
 有限完整来源验收不能担保任何agent永远不误解任何作者意图；所有证据保留semantic_truth_certified=false。原书疑误与转写/扫描差异仍按来源保留，不用修改原件隐藏它们。
 
 先前Claude在线plugin validate被自动审批拒绝，原因是进程尝试向api.anthropic.com发送私有书籍；未重试或绕过，使用官方schema离线检查及实际本地安装。
+
+
+最终Cloud运行检查还定位到第34章初读状态遗留为needs_review，虽然后续24段独立复核已完整支持。发行编译现在按完整独立findings、明确源SHA、不同复核身份和无缺陷记录派生当前状态；每段保留initial_reading_status、当前review路径和SHA，原raw审计文件不改。实际24段正例、幂等及12种不完整/非独立/错误SHA等负例通过回归，修复后的发行包重新构建和实跑核验。
