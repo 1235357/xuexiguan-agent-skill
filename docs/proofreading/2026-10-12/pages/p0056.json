@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 56,
+  "print_page": 50,
+  "unit_id": "06",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0056.md",
+  "source_text_sha256": "75c22a2ca142ccac7b0c1022333255a07bd028ac92b06c8cedf7c945e218a6a8",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0056.png",
+  "scan_sha256": "3decf10f5055ab757eab092edb5fb72b5d947667d94a811ffcb53b05db77b973",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "快递箱子续段与六材料块全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无公式外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "不该同类/同一类、粉红色、好听难听、醋分类与症状下画线均核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首快递箱子续55类比，末症状例完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上50和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "50 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "失衡后果与莫不相同定义完整；口红、乐理、五种醋和孩子四种症状例逐字核对。",
+    "相同倾向是不该同类归同类的定向条件，不泛化为所有大类都不好。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

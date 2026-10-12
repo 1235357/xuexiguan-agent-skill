@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 49,
+  "print_page": 43,
+  "unit_id": "06",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0049.md",
+  "source_text_sha256": "5956a79734e2040ea9b31516fb208a1f9aa8fcb365dd2356bfaf4cf69403bee4",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0049.png",
+  "scan_sha256": "40e12b97bd928dec48723371851490cb75fd9c32631bf4e40172afba916bd718",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "七个材料块全文比对，游戏例末句跨50。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无外文数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "原始样貌（类比现实）与其他形式（类比概念）的括号也包含在连续下画线内。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图形，电脑界面为文字类比。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末同一续50游戏人物与景物。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上06概念世界43。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "06 概念世界 | 43"
+    }
+  ],
+  "observations": [
+    "图形界面、以为原貌、就是电脑、怎么避害、把握结构、车撞人和游戏换皮逐字核对。",
+    "3倍局部确认桌子树猫下画线止于猫；把握结构两括注与主短语应连续下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>原始样貌</u>（<u>类比现实</u>）",
+      "after": "<u>原始样貌（类比现实）</u>",
+      "category": "markup",
+      "location": "把握结构第二段",
+      "rationale": "扫描下画线覆盖括号，旧标记分割范围。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>其他形式</u>（<u>类比概念</u>）",
+      "after": "<u>其他形式（类比概念）</u>",
+      "category": "markup",
+      "location": "把握结构第二段",
+      "rationale": "扫描括注和主短语同属连续下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}
