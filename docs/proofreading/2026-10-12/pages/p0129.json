@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 129,
+  "print_page": 123,
+  "unit_id": "14",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0129.md",
+  "source_text_sha256": "12cff0721f6d91fc9a36a9bfd6250881157ca521f3dc7a55bce09f24170b9d90",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+  "scan_sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部标题、正文与标点已逐段对扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "AI和はちみ已实际看清。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "语义变迁、偷换概念蓝色定义，哈基咪和饭桌下玩红色例段；以获胜为目的等下画线准确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首“种”接上页“两”，本页饭桌母子问答的解释延至PDF130首段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码独立记录，无底部页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "14 能指所指 | 123"
+    }
+  ],
+  "observations": [
+    "重新打开完整页，将上页两种科学含义续段、语义变迁、哈基咪、偷换概念及饭桌下玩问答逐字比较，无转写差异。",
+    "日语はちみ按原印逐假名核对，AI及列举争论后的省略号完整；作者对偷换用途的观点保持原句。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "“はちみ”的音译，本义是“蜂蜜”",
+      "location": "哈基咪例段",
+      "note": "扫描确为はちみ，词源/假名完整性可能有原印疑点，不能暗补字。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

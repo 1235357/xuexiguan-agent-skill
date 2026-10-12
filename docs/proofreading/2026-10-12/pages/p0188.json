@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 188,
+  "print_page": 182,
+  "unit_id": "19",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0188.md",
+  "source_text_sha256": "1f814e881fa827f373da33d731ec2fe6c47732d69b8b057ef3e4839f71e818d3",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0188.png",
+  "scan_sha256": "78f73c9efe4de320ef7faaf0490c14f737eb9771be85daf6f8319a907a75d8d7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对定义判别其次至自由例、分析应用段、主干提要1–5全部文字。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "所有整数、正/负概念和至少两个概念限定、提要编号对应。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "说明后蓝色分析应用及主干提要；内隐/外显、自由判别依据、具体状态下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段续PDF187定义判别；提要1–5接PDF189的6–8。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "182 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "偶数判别涵盖正概念和负概念，文字没有漏负概念。",
+    "提要第3条方式之一原样保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

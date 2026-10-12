@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 310,
+  "print_page": 304,
+  "unit_id": "32",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0310.md",
+  "source_text_sha256": "a4b3963f0ee06a7318c49d913f4c682c347dff69f8e228d15926b7aef985e58b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0310.png",
+  "scan_sha256": "d0d3d844640fca7fcd497db7be5f49a8f2900143e0d3344a503315d6c62a9686",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；斯金纳引文续文、第五段长引用、明确目标与第一段解释全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学或外语符号；句式中六点省略号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "浅色引用框与灰说明栏；概念学习目的、负强化判别属性、负强化/强化、判别模型、共有属性下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图号、图形或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首动物接309人或，页末判接311别条件。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "304 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "斯金纳引文续文、第五段长引用、明确目标与第一段解释全文核对。",
+    "撤销批评/处分/降级/恢复奖金顺序、两处重复强化定义和末尾断字均保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
