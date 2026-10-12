@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile only actual, independently confirmed visual corrections; preserve originals."""
 from pathlib import Path
-import argparse, collections, copy, difflib, hashlib, json, shutil
+import argparse, collections, copy, difflib, hashlib, json
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / 'skills/read-xuexiguan'
@@ -173,11 +173,19 @@ def compile_layer(catalog, records, all_edits, corrections, report):
             start, end = mapped_boundary(old['start_char'], edits), mapped_boundary(old['end_char'], edits)
             new.update(prior_unit_text_path=old['unit_text_path'], prior_start_char=old['start_char'],
                        prior_end_char=old['end_char'], unit_text_path=unit['text_path'], start_char=start, end_char=end)
+            new['prior_page_start_char'] = old['page_start_char']
+            new['page_start_char'] = mapped_boundary(old['page_start_char'], all_edits[old['pdf_page']])
             raw_chunk = source[old['start_char']:old['end_char']]; chunk = text[start:end]
             if row['segment_id'] != old['id'] or row['original_text'] != raw_chunk:
                 raise ValueError('Study source/segment differs: '+old['id'])
             row.update(prior_source_sha256=row['source_sha256'], original_text=chunk,
                        source_sha256=sha(chunk.encode()), content_layer='visually_proofread_transcription')
+            row['source_navigation'] = {
+                'unit_text_path': unit['text_path'], 'start_char': start, 'end_char': end,
+                'pdf_page': old['pdf_page'], 'pdf_end': old['pdf_end'], 'material_role': old['type'],
+                'scan_pages': [{'pdf_page': p['pdf_page'], 'path': p['scan_path'], 'sha256': p['scan_sha256']}
+                               for p in catalog['pages'] if old['pdf_page'] <= p['pdf_page'] <= old['pdf_end']],
+                'original_figures': [f for f in catalog['figures'] if old['pdf_page'] <= f['pdf_page'] <= old['pdf_end']]}
             if raw_chunk != chunk:
                 changed_segments.append(old['id'])
                 anchor='【书籍原文 · 完整原段】\n\n'+raw_chunk
@@ -188,6 +196,11 @@ def compile_layer(catalog, records, all_edits, corrections, report):
             raise ValueError('Corrected study lost unit content: '+uid)
         study.update(schema='proofread-source-study/1', original_unit_sha256=sha(text.encode()),
                      prior_original_unit_sha256=sha(source.encode()), proofreading_report='references/proofread/report.json')
+        evidence = load(SKILL/f'references/study-evidence/{uid}.json')
+        study['chapter_reconstruction'] = {'content_layer': 'new_source_based_interpretation',
+                                           'fields': evidence['source_reconstruction']}
+        study['previous_editor_annotation'] = {'content_layer': 'prior_editor_annotation',
+            'path': unit['annotation_path'], 'text': (SKILL/unit['annotation_path']).read_bytes().decode('utf-8')}
         save_json(OUT/f'study-data/{uid}.json',study)
         save(OUT/f'study/{uid}.md', old_rendered)
         entry=next(r for r in study_index['units'] if r['unit_id']==uid)

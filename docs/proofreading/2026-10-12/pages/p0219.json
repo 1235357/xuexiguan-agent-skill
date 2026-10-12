@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 219,
+  "print_page": 213,
+  "unit_id": "22",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0219.md",
+  "source_text_sha256": "9b87e82b1cc8e8a624fa5a24a2d324826c6c212509080e6ab7219eba6c0741a9",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0219.png",
+  "scan_sha256": "f931faaf61239eaad240c34dbb0a25912728a64281d91d4291eec10636665b0a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对机学-人学六段续文、AI早教标题及三段全部文字。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "输入/输出斜线、AI大写；两套自然/数学描述及微积分、线性代数、概率统计、编程清单核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰机学-人学续、蓝AI早教；任务目标/技术实现及两处机器学习限定下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首承PDF218目标相同；AI早教末段完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "22 四维框架 | 213"
+    }
+  ],
+  "observations": [
+    "任务目标完全一致/技术实现完全不一致两原印强表述均保留。",
+    "本书不涉及机器学习技术实现的原句完整，没有泛化成新的外部课程建议。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

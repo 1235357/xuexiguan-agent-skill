@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 258,
+  "print_page": 252,
+  "unit_id": "26",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0258.md",
+  "source_text_sha256": "0480780eca06a52dd25f0fe91fbcc72edc2e7ced19ad5e3b0377c70930394511",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0258.png",
+  "scan_sha256": "34595cd4a391b0ec3412f850b59e88f308335952666dd7fd6da8487e48bc416c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "跨页评判句、更多说明、不必全面、浮力、交代因果、头孢配酒和为何不同逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "無表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学/外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝色定义、红色例、灰说明及所有指定短语下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句续257去字；为何不同问题接259作用不同回答。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上252和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "252 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "下料必须说明一个输入常量与对应输出常量，起因结果并不等价的限定完整。",
+    "头孢配酒两段均只承担材料结构例；三个结果与后补中毒送医句逐字相符，末目标短语下画线经局部核对。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "matches_scan"
+}

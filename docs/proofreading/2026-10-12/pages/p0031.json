@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 31,
+  "print_page": 25,
+  "unit_id": "03",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0031.md",
+  "source_text_sha256": "e9e35852d24ad20da2a2e4d6b83a29b08a05fb629c2644756b98157e248f2964",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0031.png",
+  "scan_sha256": "042b31232c47054d20a5e27a74768f887e242190fd34f81298939fa8d4b4aeb5",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "第03章末页概念提要5项全字核对；同时检查剩余大面积空白。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有数学公式、外语字母或希腊符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰线续概念提要，Markdown项目符保留5项结构；无词下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "承p0030概念提要，开始直接是知识，没有标题重印；清单本页结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "03 模型预测 | 25"
+    }
+  ],
+  "observations": [
+    "5项为知识、信息、记忆、学习、渐构，接p0030前4项构成9项概念提要，定义逐字匹配。",
+    "正文仅页上部灰色5条，余页确为空白，没有漏续文/图/脚注。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

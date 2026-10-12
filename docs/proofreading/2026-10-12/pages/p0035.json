@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 35,
+  "print_page": 29,
+  "unit_id": "04",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0035.md",
+  "source_text_sha256": "fb3cdb7e25ef810ca12628d97a6d481eed886f1ef4b653c6bdfd0553b15e4233",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+  "scan_sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "高层类化续半句、水果来源、嵌文件夹、类金字塔及图4-3全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "三级/四级文件夹、两处+号、图4-3核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "高层类化蓝续、水果来源红#e、文件夹黄#t、类金字塔蓝#d；两范围多划已提，其余层次词匹配。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图4-3页下半蓝块内，四级名称与三个向上箭头/两类对象化+类化、顶省略点逐字核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首化后的单个概念接p0034类对象，正文意义未改；末本章继续下页新块。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "04 抽象层级 | 29"
+    }
+  ],
+  "observations": [
+    "图4-3具象层→抽象层→高抽象层→更高抽象层与类化/类对象化+类化标注，所有向上箭头与省略点保存。",
+    "放大水果来源，水果与非水果分列下画线，和字未划；类金字塔只划既有的结构，之上无划线，两个范围提案。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>水果和非水果</u>",
+      "after": "<u>水果</u>和<u>非水果</u>",
+      "category": "markup",
+      "location": "水果来源第二段",
+      "rationale": "原印水果/非水果两词分别划线，和不在划线内。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>既有的结构之上</u>",
+      "after": "<u>既有的结构</u>之上",
+      "category": "markup",
+      "location": "类金字塔首段",
+      "rationale": "原印下画线只覆盖既有的结构，不包含之上。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}
