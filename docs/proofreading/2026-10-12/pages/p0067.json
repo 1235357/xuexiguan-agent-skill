@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 67,
+  "print_page": 61,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0067.md",
+  "source_text_sha256": "1ffa59bdb1c99a2387671459552d1b579644e03d48cde7d43c7c6500344554ff",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+  "scan_sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "概念/表征/记忆斜线顺序核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "三词辨析/状态关系蓝定义，三词例句红例，水管金类比；各重复苹果词组及判别句和水管术语下画线已核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图；正文图号引用已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页水管类比到PDF68首术语规范声明继续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "07 记忆编码 | 61"
+    }
+  ],
+  "observations": [
+    "三词辨析三条属性、三词例句三句及全部引号逐字核对；状态关系的关系/状态顺序保留。",
+    "水管类比的入管前或出管后水流流速、转换关系文字与下画线均一致。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

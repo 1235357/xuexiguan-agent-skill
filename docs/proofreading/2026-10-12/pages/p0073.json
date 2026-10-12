@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 73,
+  "print_page": 67,
+  "unit_id": "08",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0073.md",
+  "source_text_sha256": "eac0686a12422a15d033a7b4c3b64bdbd8f61298674c907108999444e4974831",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0073.png",
+  "scan_sha256": "bba03bf1e6650aa362b3c896167166aae51bae8a4b66bf8502cd577cea953664",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学式及外文字母，数字引用逐项检查。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "首蓝定义续栏，四个红例与知识诅咒蓝定义；经验内隐判别模型、典型减法、反模式长句及诅咒六处术语划线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图；正文图号引用已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首续PDF72应对误判；本页知识诅咒完整结束，PDF74辅导数学例承接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "08 自主优劣 | 67"
+    }
+  ],
+  "observations": [
+    "页首内隐模型续应对误判句；减法误判、扔垃圾、吃墨、魔术引导四例和知识诅咒定义全部比对。",
+    "王羲之吃墨、蒜泥蘸着吃原文保留；知识诅咒末句对方的不理解/自己漏讲知识归因文字无遗漏。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

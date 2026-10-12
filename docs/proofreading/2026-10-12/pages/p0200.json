@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 200,
+  "print_page": 194,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0200.md",
+  "source_text_sha256": "8681a050d75323a00eaf872662dda1329b988954dd16ffaf41b96bb86f5b2023",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0200.png",
+  "scan_sha256": "b05f773e674df322832ac38c907ae6bb3569a1969dcbac3e793f3c8da8abc2c6",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对本书乱猜两段、知晓原因段、划分学习段、主干提要1–8和概念提要唯一项。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无公式、外文字母或数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红例、蓝知晓原因、灰说明与灰提要；输入输出空间和内外行为下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页段落首尾完整，没有跨页句子。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "194 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "输入/输出定义与听课看书/讲课写书的同名误用对比完整。",
+    "八条主干提要后概念提要为判联错配，没有遗漏页面最下方定义。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

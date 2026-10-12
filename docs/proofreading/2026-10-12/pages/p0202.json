@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 202,
+  "print_page": 196,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0202.md",
+  "source_text_sha256": "95b7a981ade6fb5f619fb3b8ecb3ddf6a41a11ed284496f2fb9f47c406de8bdd",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0202.png",
+  "scan_sha256": "2725b79ddcf4bb4759c3f051b997c85e3f295e7a4055e9b4c3cdb08ae2f7fd88",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对缺乏目标续两段、版本落后全部五段、范围狭隘两段，确认末段转笔例用字差异。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "AI大写和软/硬件斜线相符；信息量下画线核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰色说明条及信息量下画线；范围狭隘标题与角色一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段承PDF201手机例；范围狭隘续至PDF203刷题例。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "196 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "末段原印为划为，转写为归为，属于用字转写差异。",
+    "电脑和学生存诗、围棋AI对比完整；未改作者的科技史措辞。"
+  ],
+  "corrections": [
+    {
+      "before": "该行为基本不会被归为日常语境下的“学习”。",
+      "after": "该行为基本不会被划为日常语境下的“学习”。",
+      "category": "transcription",
+      "location": "范围狭隘第二段转笔例",
+      "rationale": "完整扫描末段清楚印“划为”，而非“归为”。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 198,
+  "print_page": 192,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0198.md",
+  "source_text_sha256": "9f57693277f5bb5d96306edca22f40aaeb17d6b908f52da9b2502826cc3f6444",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0198.png",
+  "scan_sha256": "c56f76ff2c6a85c9f076d1ef9e07e5393c63e75c76bc70525bc17ad3dc1dc537",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对无产出工续两段、乱猜概念三段、不接受引两段、实际物理学标题与自建体系两段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无公式、外文字母或数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红例续、蓝乱猜概念、红不接受；对象群规律、科学概念定义、主体框架下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句接PDF197科普文章；页末个人自接PDF199建体系。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "192 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "科学定义括注判别模型的渐构材料完整。",
+    "个人自建体系并不意味着错误的限定保留，不能反向读成必然错误。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

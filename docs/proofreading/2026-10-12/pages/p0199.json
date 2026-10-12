@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 199,
+  "print_page": 193,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0199.md",
+  "source_text_sha256": "fb3fa166313bf2ac93b95396eb3a8c46846684139d73ff7dc9453e2e9679780b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0199.png",
+  "scan_sha256": "425ec09c9e94e7e7ec40cb1f1353817a3f94089f322eab63f6c242c8b11f7d7e",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对自建体系续句、群体自建体系两段、被误解的物理学标题及四段解释全部字句。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无公式、外文字母或数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红色不接受例继续，人为规定、质点、可泛化性（普适性）、融洽性、做功与位移、继承对错下画线范围一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首建体系接PDF198个人自；本页最后继承的对错段完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "20 坍缩原因 | 193"
+    }
+  ],
+  "observations": [
+    "做功原句作用力与作用力方向的位移的乘积，未改为别的定义。",
+    "结尾明确自悟概念可配新联结，不能套用已有物理定律；全部限定句与扫描相符。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

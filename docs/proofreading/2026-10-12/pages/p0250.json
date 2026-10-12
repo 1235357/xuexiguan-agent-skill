@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 250,
+  "print_page": 244,
+  "unit_id": "26",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0250.md",
+  "source_text_sha256": "05050aa17769925d5847a0c9fabe14ecf1eb055f3304a1a085260e71ecf975ee",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0250.png",
+  "scan_sha256": "69fd2afef543a6435d9a2b931841156a659d9aee5b3b1cb371725a86c3e06a47",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "标题、认识材料两类/树叶三用途及甲午战争全引文逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "圆圈列表与战争引文框，无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "1894年份及26章号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "认识材料蓝色块、甲午战争红色例及所有下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图，左上淡色26为章号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "甲午材料的记忆目的在页末完句；学习目的解释在251续段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "章首未印运行页眉/页码，catalog的244不当作印刷文字。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "1894年、朝鲜半岛/黄海/辽东、李鸿章与伊藤博文、北洋舰队及马关条约均与扫描相符。",
+    "材料分类依主观目的的段落与树叶碟子/乐器/纸张三用途没有遗漏。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "matches_scan"
+}

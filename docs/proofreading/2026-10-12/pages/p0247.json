@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 247,
+  "print_page": 241,
+  "unit_id": "25",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0247.md",
+  "source_text_sha256": "abc445380e3d4f8e00d7056e51d8046f2dd76f5f5cdec8eb189ffc99ab462749",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0247.png",
+  "scan_sha256": "21f1f12f7eca16c032c4b2b4f5bdb583c8844c32d0442c2cd646292f0330a1e7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "完整核对直角视频五段引语、随例跑偏、仅懂范例、丢－概与知识没用首行。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "直角故事为引文框。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "旋转90°数字和角度符号准确。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红色例子/灰色说明角色准确；丝毫范围与底部自上学习丢失下层下画线两项。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段接246一个直角；末抽字续248象概念。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上25章及241。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "25 下上视角 | 241"
+    }
+  ],
+  "observations": [
+    "直角五段引语、左上角各次指向及旋转90°均逐字一致。",
+    "原PDF三倍局部显示只丝毫二字下画线，页末整段起首自上学习丢失下层有下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>丝毫不进行泛化</u>",
+      "after": "<u>丝毫</u>不进行泛化",
+      "category": "markup",
+      "location": "丢－概说明",
+      "rationale": "原印只下画线丝毫二字。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "自上学习丢失下层的一个典型例子",
+      "after": "<u>自上学习丢失下层</u>的一个典型例子",
+      "category": "markup",
+      "location": "知识没用首句",
+      "rationale": "原印该八字下画线，转写遗漏。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "confirmed_differences"
+}

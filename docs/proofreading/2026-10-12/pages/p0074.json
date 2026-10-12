@@ -1,0 +1,88 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 74,
+  "print_page": 68,
+  "unit_id": "08",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0074.md",
+  "source_text_sha256": "deaeb36e4c36bd41a04fce56ae39ece7c172a08073154d6e92462fed33d9593a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0074.png",
+  "scan_sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "x、y斜体数学投影及x+y=11、x-y=10、2y=1、y=0.5逐符号比对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "辅导数学红例、概念遮蔽蓝定义、老板指责红例；确认未知数/方程/模型/题四处漏u，其余术语划线匹配。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图；正文图号引用已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "老板指责例在PDF75继续分析自主编码遮蔽，本页引句已完整结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "68 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "辅导数学多段连续引号按原印保留，金额与x/y消元步骤全核对，题目此处是正常加起来/多少钱。",
+    "放大原PDF确认孩子缺少未知数、方程、判别模型中的模型三处划线漏转；末句从题中的题亦有划线漏转。",
+    "概念遮蔽定义与老板加班费指责引句全文、两处问号核对。"
+  ],
+  "corrections": [
+    {
+      "before": "也就是缺少未知数和方程的判别模型。",
+      "after": "也就是缺少<u>未知数</u>和<u>方程</u>的判别<u>模型</u>。",
+      "category": "markup",
+      "location": "辅导数学中孩子不懂的原因段末",
+      "rationale": "扫描未知数和方程各有下画线，跨行判别模型中模型两字有线，转写未标。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "孩子无法从题中找出",
+      "after": "孩子无法从<u>题</u>中找出",
+      "category": "markup",
+      "location": "辅导数学最后段末句",
+      "rationale": "扫描题字有独立下画线，转写未标。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

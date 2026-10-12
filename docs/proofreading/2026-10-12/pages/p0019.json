@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 19,
+  "print_page": 13,
+  "unit_id": "02",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0019.md",
+  "source_text_sha256": "ba2e6118f065b4a6e7acf185b2db59b515ed58f76818922751a7a099a919b506",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+  "scan_sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "正负概念续句、真正的X、两类比、判别模型定义及好果判模正分支全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "X大写、非A与引号内两个省略号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝续/红真正的X/黄两类比/蓝判别模型/红好果判模均匹配；仅最后加分果多划线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首接p0018便是；好果判模负分支续p0020，红色角色不断。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "02 类化应对 | 13"
+    }
+  ],
+  "observations": [
+    "页首“是负概念”接上页“便”，真正的X说明完整；一刀两块/俩文件夹为黄色而不是红色，#t匹配。",
+    "放大原页底部确认正分支末“加分果”无下画线，当前<u>为额外强调，已提markup。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>加分果</u>概念",
+      "after": "加分果概念",
+      "category": "markup",
+      "location": "好果判模正分支末",
+      "rationale": "放大扫描底部，当前现象有下画线而归类结果加分果无下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

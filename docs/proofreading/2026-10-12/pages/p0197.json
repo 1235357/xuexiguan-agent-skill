@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 197,
+  "print_page": 191,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0197.md",
+  "source_text_sha256": "70e0788a3af9071c1eeff1745f67266bfc43ef160f53ce3e41fdf8a091543c66",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0197.png",
+  "scan_sha256": "d025866da255d6f6606cbf23b652fb2d86d67c78ac698343cd362ef01d949333",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对错误判别三列项、于是段、图20-4引段、问句及企业变官僚/生活变糟末段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图两个输入变量外延和自发变化趋势（变量）标签核对；趋于不变、趋于最大、趋于最小三取值可读。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红色无产出工续例；企业/生活、用功/做功和原印圈色描述等下画线完整。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图20-4正确输入蓝实线圈标咖啡粒子分散/冰块与房间能量分散；红虚线圈含生活糟糕度、企业官僚度；箭头误送至趋于最大，右标学偏的熵增定律（错误模型）。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首列项接PDF196错误判别引句；末尾科普文章逗号接PDF198还容易。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "20 坍缩原因 | 191"
+    }
+  ],
+  "observations": [
+    "正文实线红圈与实际图蓝实线圈不一致，属于原书图文疑点。",
+    "末段宿命论属性及宇宙真理引号未漏。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "图中的实线红圈代表正确的“孤立系统的熵”的外延",
+      "location": "图20-4前说明段",
+      "note": "扫描正文确为实线红圈，图中正确输入范围却为蓝色实线圈；不将文字或图色改成一致。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
