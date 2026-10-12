@@ -1,0 +1,30 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 211,
+  "reviewer_identity": "/root/visual_d",
+  "primary_reviewer_identity": "/root/proof_pages_4",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "6588f6826320548b5465f37c63c94f08d7149d662a975f4dec5ad5cad7595382",
+  "source_text_sha256": "4169d98bb15d96b6616d79bf96f75990974e0ab99bf63aa68ea6636bb4ab1d1b",
+  "checks": [
+    {
+      "correction_id": "p0211-c01",
+      "correction_sha256": "cca38f6966acac6740f7e156911d9ecb2b35e3e4c340475984362a7ae22815c4",
+      "result": "confirmed",
+      "rationale": "两类学生第三段印学生认知；后一段层面列表另印认识，确认此处不是统一替换。"
+    }
+  ],
+  "explanation_update_proposals": [
+    {
+      "path": "skills/read-xuexiguan/references/study-data/21.json",
+      "segment_id": "21-s0033",
+      "field": "explanation",
+      "before": "【本轮带读】E/T被引入作为经历、认识、习惯、效率四层分析标签，以解释外表努力和成绩不一致。原文“更可能”把习惯认识作为解释方向，不能把所有成绩差归天赋或反过来否认任何个体差异。扫描与转录“认知/认识”候选差别另列待复核。",
+      "after": "【本轮带读】E/T被引入作为经历、认识、习惯、效率四层分析标签，以解释外表努力和成绩不一致。原文“更可能”把学生认知和习惯作为解释方向，不能把所有成绩差归天赋或反过来否认任何个体差异。本段原印“学生认知”，下一段的四层列表原印“认识”，应分别忠实保留。",
+      "rationale": "扫描独立确认后删除旧候选待复核表述，并保留认知与认识各自的上下文。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

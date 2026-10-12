@@ -1,0 +1,21 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 205,
+  "reviewer_identity": "/root/visual_d",
+  "primary_reviewer_identity": "/root/proof_pages_4",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "053346dbdd8b1d993231d1cd55191066016ea0b01372f740175b22d9c2a638e1",
+  "source_text_sha256": "894fd4abd69b84124c148199cab25d186c9234faafc211d707f3c5d3725e9752",
+  "checks": [
+    {
+      "correction_id": "p0205-c01",
+      "correction_sha256": "9cc6cf11de4250a57aeffd106e5788b2d37b42809da1ac8fe20939f270c2777f",
+      "result": "confirmed",
+      "rationale": "记住学会第三段引文印即使没有被嘱咐时，时在逗号前，确认补时。"
+    }
+  ],
+  "explanation_update_proposals": [],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

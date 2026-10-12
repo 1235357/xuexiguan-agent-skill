@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 82,
+  "print_page": 76,
+  "unit_id": "09",
+  "reviewer_identity": "/root/visual_b",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0082.md",
+  "source_text_sha256": "6e1bef04bec08258ae7318541971f7458fe368904f934d3420f9c2c1a73a05e5",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0082.png",
+  "scan_sha256": "5a0b2d2d5a9b23c3933329102c30e6c3d893cbc13fd053a75e7179da0051ba9a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已逐字比较本页全文及角色标题。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对图中A/非A或数字与部落A。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐处核对下画线和说明/概念/类比/实例角色。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图9-1完整扫描嵌入位置、图号、归类箭头、A/非A及三项图例已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无截断续句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉实际印字另列，正文不混入。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "页眉左",
+      "text": "76 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "图9-1左物质世界点群映到右概念世界A/非A；两虚线分别指向对应点。",
+    "建文件夹类比与问题翻译全文齐；图例非A外延、A外延、划分边界由整页图保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 40,
+  "print_page": 34,
+  "unit_id": "05",
+  "reviewer_identity": "/root/visual_a",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0040.md",
+  "source_text_sha256": "0517852b0894df3f3bcef153c800a0f1647e44b838a35686ea6cfe7e4fd6b1ee",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0040.png",
+  "scan_sha256": "d31860de0eb9ab069cc9ffce7ed08bf55a593d259d5ec6a021eca70e7e061272",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐句核对本页全部印刷正文及提要。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照有色边栏、标题和下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对本页开头结尾与相邻页衔接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉及印刷页码已核对。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top",
+      "text": "34 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "对象层续段、笔者、人、参考系、多次预测、现象概念首段全部已对照。末字万接次页物是概念；高倍局部确认永生问句中的下画线只画在浆果或人名词上。"
+  ],
+  "corrections": [
+    {
+      "before": "“<u>浆果能否永生</u>”",
+      "after": "“<u>浆果</u>能否永生”",
+      "category": "markup",
+      "location": "笔者首段",
+      "rationale": "扫描仅浆果二字下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>人能否永生</u>”",
+      "after": "“<u>人</u>能否永生”",
+      "category": "markup",
+      "location": "人段落",
+      "rationale": "扫描仅人字下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}
