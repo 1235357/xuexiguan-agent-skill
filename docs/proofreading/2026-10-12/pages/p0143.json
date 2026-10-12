@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 143,
+  "print_page": 137,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0143.md",
+  "source_text_sha256": "d2db97e3e63365b0ce38499b7ed029a58db7a4661f84f43c467d4178e05aeb56",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0143.png",
+  "scan_sha256": "7abc2469b510b54b40da4b35d833941b52ff2f4b41b7a527ffdb022741ffa199",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文与标题、引文、标点逐字对照。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "两处brown-throated thrush拼写及连字符核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "记言代学续段、只记名称蓝色；只记熵名与鸟故事红色；不认识人橄榄色类比。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首字“中”续PDF142意义世界；末行“仅知道某人的名字，”接PDF144“却不认识这个人”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已单独记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "16 脱离现实 | 137"
+    }
+  ],
+  "observations": [
+    "续记言代学两段、只记名称、只记熵名、那鸟叫啥完整故事及不认识人首句已全文校对。两处brown-throated thrush与棕喉鸫逐字核对；放大确认跨行熵增定律下画线。",
+    "记言代学续段、只记名称蓝色；只记熵名与鸟故事红色；不认识人橄榄色类比。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

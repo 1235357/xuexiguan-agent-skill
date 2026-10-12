@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 322,
+  "print_page": 316,
+  "unit_id": "33",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0322.md",
+  "source_text_sha256": "3af86d259f11fb07de07b688b0d9bd7562072a042ef1ebadaf788e4720275d20",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0322.png",
+  "scan_sha256": "e74908c42ebd230239bece63b0695b790386d5bb54faa7e5c456b2eec8566138",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；指称区分概率两条及100%、六个英语例句和中文解释逐字比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "100%、六英语句含The/This及from the east、F/x/k与F=-kx逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝指称续/不会描述、红人非永生/谁是输入；任意一天与说话者想要一杯茶下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图号、图形或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首两条续321；页末表述A/B接323表述C/D。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "316 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "指称区分概率两条及100%、六个英语例句和中文解释逐字比对。",
+    "不会描述两段与谁是输入A/B完整，F=-kx负号和k劲度系数保留；Everyone句未凭英文常识修正。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "Everyone is not immortal",
+      "location": "人非永生第三个英文例句",
+      "note": "原印以此对应每个人非永生，否定辖域可能有歧义；完整照原印，不改成另一英文句。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

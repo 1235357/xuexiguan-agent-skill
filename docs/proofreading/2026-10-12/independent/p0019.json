@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 19,
+  "reviewer_identity": "/root",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8",
+  "source_text_sha256": "ba2e6118f065b4a6e7acf185b2db59b515ed58f76818922751a7a099a919b506",
+  "checks": [
+    {
+      "correction_id": "p0019-c01",
+      "correction_sha256": "3ce35b3b8385d3d37d5afe29fbe3490952c32b8a88ea0e34963e4f3428f48f0b",
+      "result": "confirmed",
+      "rationale": "重新独立查看整页及底部正分支：当前现象有下画线，归为后的加分果概念均无下画线，仅移除末段加分果的u。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

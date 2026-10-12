@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 141,
+  "print_page": 135,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0141.md",
+  "source_text_sha256": "257e25bd417ace689802ce3b31076ca96efaf9f273b0b4eaa0473bc1383c9e8a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0141.png",
+  "scan_sha256": "c2890b925728404e3287f3e4afcd5da01ff362fe8e143c3358d4b71833b975bf",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文与标题、引文、标点逐字对照。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学外语符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页唯一用言来学为蓝色定义，四步骤、学习材料、判别/联结模型等下画线相应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页所有句子完整，下一页开始熵增材料例段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "章节首页无页眉页码。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首页16脱离现实与用言来学六段全文比较。四步列表含“建立指代（可选）”，后文“最后一步”及额外第四步均忠实保留；对象到概念和概念间映射的下画线范围逐项查看。",
+    "本页唯一用言来学为蓝色定义，四步骤、学习材料、判别/联结模型等下画线相应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
