@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 90,
+  "print_page": 84,
+  "unit_id": "09",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0090.md",
+  "source_text_sha256": "ef5fcba9a780b59a9bcadaf3c2bf8b1eb8af315eadb10c0b68b8f31decc0a13f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0090.png",
+  "scan_sha256": "d469ce51b0ab4dc978f069df93defbb6835fe556aec46ceacdb4f30ce7df790c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对应试环境四条和浆果看法；有神论加空想、无神论加实证两个短语下画线与扫描一致；末句在多字后跨页。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查两处加号，扫描无公式。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末句强调一种“多”在91页以元模型思维续接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "84 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "核对应试环境四条和浆果看法；有神论加空想、无神论加实证两个短语下画线与扫描一致；末句在多字后跨页。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

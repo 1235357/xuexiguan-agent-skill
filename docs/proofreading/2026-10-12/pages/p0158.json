@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -59,15 +59,16 @@
     }
   ],
   "observations": [
-    "词性形式、关系A可作为输入与维度说明均逐句核对；维度段有两处下画线范围差异。"
+    "词性形式、关系A可作为输入与维度说明均逐句核对；维度段有两处下画线范围差异。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
   ],
   "corrections": [
     {
       "before": "有<u>多少</u>个“输入”",
-      "after": "有<u>多少个</u>“输入”",
+      "after": "有多少个“输入”",
       "category": "markup",
       "location": "维度段",
-      "rationale": "放大图显示多少个三个字都有下画线。",
+      "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
       "confidence": "confirmed_visual"
     },
     {
@@ -82,5 +83,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_remaining",
+    "history_path": "docs/proofreading/2026-10-12/history/p0158-rejected-review.json"
+  }
 }

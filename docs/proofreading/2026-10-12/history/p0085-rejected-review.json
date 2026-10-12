@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 85,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_b",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "b4dbc531dfc19b746be842a9ad7710db1ceab107d198ae03ee69773238bc6ed5",
+  "source_text_sha256": "58f26ebfb1950c7bdc26e7028470680ba127b7ee2a1c3e11bb67b723f5317fd9",
+  "checks": [
+    {
+      "correction_id": "p0085-c01",
+      "correction_sha256": "b6364ede0c0b8278318740c205fa004204cf7595463ee8fa444f49c936f4ed46",
+      "result": "confirmed",
+      "rationale": "沙漠固有段的区域、高温区和低温区各有细下画线。"
+    },
+    {
+      "correction_id": "p0085-c02",
+      "correction_sha256": "638b35d6663455d22c44a07b5c3f3a58e1d07cef8bcd6ce51ba76385f249936c",
+      "result": "confirmed",
+      "rationale": "自然不会划分出的两个区域名有细下画线。"
+    },
+    {
+      "correction_id": "p0085-c03",
+      "correction_sha256": "82f239fe18091875414928e2b1b142b6969b5cc6cdb35523f07b159e05db23bf",
+      "result": "rejected",
+      "rationale": "放大扫描只会停留在一堆沙砾这个层面，未见一堆沙砾下画线，拒绝添加。"
+    },
+    {
+      "correction_id": "p0085-c04",
+      "correction_sha256": "028430462cdd6055e79e43fbfaa5c1d8cf8235e5a6a57ad945d82845916bfb66",
+      "result": "confirmed",
+      "rationale": "危险区有细下画线，部落A的领地没有。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

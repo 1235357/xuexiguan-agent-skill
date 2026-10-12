@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "逐处核对下画线和说明/概念/类比/实例角色。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -60,7 +60,8 @@
   ],
   "observations": [
     "否天然存在承接PDF84；物质现象存在与划分非天然的区分齐全。",
-    "沙漠居民、生存目的、领土争端和四条衍生观念全文齐；沙漠类比若干关键词漏下画线。"
+    "沙漠居民、生存目的、领土争端和四条衍生观念全文齐；沙漠类比若干关键词漏下画线。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
   ],
   "corrections": [
     {
@@ -80,14 +81,6 @@
       "confidence": "confirmed_visual"
     },
     {
-      "before": "只会停留在一堆沙砾这个层面",
-      "after": "只会停留在<u>一堆沙砾</u>这个层面",
-      "category": "markup",
-      "location": "正文对应下画线",
-      "rationale": "扫描一堆沙砾有下画线。",
-      "confidence": "confirmed_visual"
-    },
-    {
       "before": "而不可被划分到危险区或部落A的领地",
       "after": "而不可被划分到<u>危险区</u>或部落A的领地",
       "category": "markup",
@@ -99,5 +92,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_remaining",
+    "history_path": "docs/proofreading/2026-10-12/history/p0085-rejected-review.json"
+  }
 }

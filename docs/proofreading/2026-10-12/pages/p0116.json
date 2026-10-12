@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 116,
+  "print_page": 110,
+  "unit_id": "12",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0116.md",
+  "source_text_sha256": "372af3ada359bccba11c15e1fcc041c3c1b072795672c1e8c4c00eaccb4091a2",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+  "scan_sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对范式转换续句、新的挑战、主干提要1–7与概念提要七项；主体客体、规律、异化、主体框架、科学范式和范式转换定义齐全。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首库恩认为续115页范式转换；章节结尾完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "110 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "核对范式转换续句、新的挑战、主干提要1–7与概念提要七项；主体客体、规律、异化、主体框架、科学范式和范式转换定义齐全。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

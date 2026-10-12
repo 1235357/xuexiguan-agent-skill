@@ -1,0 +1,31 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 74,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_2",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "e57886838cf5ade7adfd56f53be296bb3eed36a9afbdf51c3f50b5f9a2e81604",
+  "source_text_sha256": "deaeb36e4c36bd41a04fce56ae39ece7c172a08073154d6e92462fed33d9593a",
+  "checks": [
+    {
+      "correction_id": "p0074-c01",
+      "correction_sha256": "b1cbfc490ec5927f02cf96f372e8e9b865a9c5b674360a545668b3f40deeb0ad",
+      "result": "confirmed",
+      "rationale": "再次实际打开原PDF300dpi局部确认：未知数、方程有独立下画线；模型无额外下画线，型底横是自身土部笔画。修订after仅补前两词准确。"
+    },
+    {
+      "correction_id": "p0074-c02",
+      "correction_sha256": "176a3e73b3f5e6c2918208ed32fa1dc379920ee7efce4e687bd8239a954c2cdb",
+      "result": "confirmed",
+      "rationale": "末段从题中题字下单独有线。",
+      "prior_correction_id": "p0074-c02"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false,
+  "adapted_to_current_proposal_set": {
+    "history_path": "docs/proofreading/2026-10-12/history/p0074-rejected-review.json",
+    "method": "Exact unchanged correction SHA-256 carries an existing confirmation; revised corrections remain pending."
+  }
+}

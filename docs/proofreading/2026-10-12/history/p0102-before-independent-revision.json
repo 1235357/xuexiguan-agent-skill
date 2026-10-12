@@ -1,0 +1,73 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 102,
+  "print_page": 96,
+  "unit_id": "11",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0102.md",
+  "source_text_sha256": "17b6a124e1071a40199b3706ed847427b6d6bf2c91b330bf0bb63e695a0f2055",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0102.png",
+  "scan_sha256": "a32cc67624e4b013a978dd34fb0b26d12e1e072d253d62749c31c6919779aa12",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对理论不一章题、文件体系、建模不一和进程划分；8个事件、方式Ⅰ/Ⅱ、概念A/B/C/D与对应关系均相符；建模不一首句三处漏下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查罗马数字Ⅰ/Ⅱ和A/B/C/D及8、4。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末说明方式Ⅱ，103页图11-1续展示三种方式。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "章首页只有章题11理论不一，无页眉或印刷页码。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "核对理论不一章题、文件体系、建模不一和进程划分；8个事件、方式Ⅰ/Ⅱ、概念A/B/C/D与对应关系均相符；建模不一首句三处漏下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "根据概念划分方式的不同，概念所代表的对象群就不同",
+      "after": "根据<u>概念划分方式</u>的不同，<u>概念</u>所代表的<u>对象群</u>就不同",
+      "category": "markup",
+      "location": "建模不一首句",
+      "rationale": "扫描这三个短语均有下画线，转写未标。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 93,
+  "reviewer_identity": "/root/remaining_227_240",
+  "primary_reviewer_identity": "remaining_86_120",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "720f2cef79302158ece92392c89b6c6f292fde43f00d838c4fceceee68804f9d",
+  "source_text_sha256": "f4b6fbce103f9437d785bf9a1c0771f49072ee3deb7328ae6967be494be7373f",
+  "checks": [
+    {
+      "correction_id": "p0093-c01",
+      "correction_sha256": "39877607cfce74f8e34270b211414fc498c544c6e2d2e8d4657feb88de224e29",
+      "result": "confirmed",
+      "rationale": "原PNG完整页图10-1后段这里的B下有清晰独立短线；补B下画线准确。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

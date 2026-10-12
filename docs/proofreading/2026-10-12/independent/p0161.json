@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 161,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_c",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39",
+  "source_text_sha256": "f5cb80ff07e78a4f33e864ee55a989e5210dcbb7d4343124e35604ad015d177e",
+  "checks": [
+    {
+      "correction_id": "p0161-c01",
+      "correction_sha256": "c9ea3c4106abaa225934465c2fc9392aeb03589bc73826d9f221be07adcc11a1",
+      "result": "confirmed",
+      "rationale": "空间末段而空间的空间二字有下画线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

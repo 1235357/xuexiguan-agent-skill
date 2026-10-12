@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 275,
+  "print_page": 269,
+  "unit_id": "28",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0275.md",
+  "source_text_sha256": "70268a3ee58e300a29e2e840ac8f1665440e4cbaec784794e8c29c168facabaf",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0275.png",
+  "scan_sha256": "410f25d6fae0c7221fb19408a77078482023959c80fdef2cc05d9e0373b9f9fe",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "学习语料后两项、社会与认知视角段、语料两段、第一老师两段、非先天及初生儿开头逐字相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "3、5及生／熟、上层材料／规述斜线核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "学习材料/家长老师的话、包含待学词语言用法材料、家长第一老师/语料/认知结构、学习/未来职业/不好好学习不良后果及识别生熟面孔下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开头续274学习概念条目；结尾5接276个月，不补删月龄。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "28 上料用法 | 269"
+    }
+  ],
+  "observations": [
+    "学习语料后两项、社会与认知视角段、语料两段、第一老师两段、非先天及初生儿开头逐字相符。",
+    "学习材料/家长老师的话、包含待学词语言用法材料、家长第一老师/语料/认知结构、学习/未来职业/不好好学习不良后果及识别生熟面孔下画线核对。",
+    "开头续274学习概念条目；结尾5接276个月，不补删月龄。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

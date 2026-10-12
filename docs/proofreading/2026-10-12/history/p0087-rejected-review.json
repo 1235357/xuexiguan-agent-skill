@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 87,
+  "reviewer_identity": "/root/remaining_227_240",
+  "primary_reviewer_identity": "remaining_86_120",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "ffd885fbf478f96c8a766eef735d47b20655af73f2a74ec0c9f4c81082a1a24f",
+  "source_text_sha256": "716f42dd0fc1215869b7f651f4981890eb4e66bc17f56f2a2b642528d2156f3f",
+  "checks": [
+    {
+      "correction_id": "p0087-c01",
+      "correction_sha256": "b847f1392b6aba7d52a5314a97e9aa2b91f28af854ab9c1ad79f738ee8080b88",
+      "result": "rejected",
+      "rationale": "完整原PNG及原PDF300dpi末句均无借维护“真理”的名义下画线；该页上一句被自己选中的人的权威有线，不能挪到末句。拒绝新增u。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

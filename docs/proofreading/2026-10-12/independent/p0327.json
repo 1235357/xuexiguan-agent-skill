@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 327,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_6",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "049941a0c4055ed334e28098ab683950121cf9d3a765d7b2ee0a541efb9ebd8d",
+  "source_text_sha256": "6d0cf457e1efcf8500317fff49313721518068994affa34a2e5cf16c6c375adc",
+  "checks": [
+    {
+      "correction_id": "p0327-c01",
+      "correction_sha256": "9f552eb97ce282e4826d6d35370cfc37db376bde78082b56b90d41cb3dd538e0",
+      "result": "confirmed",
+      "rationale": "无用误解第三段描述世界的语言连续下画线，一门没有。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

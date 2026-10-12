@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 172,
+  "print_page": 166,
+  "unit_id": "18",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0172.md",
+  "source_text_sha256": "11308f3c369aaa5c665fd663355cd12c84ed919f9a796cef2b0b42c244ddf58f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0172.png",
+  "scan_sha256": "321687fc71e7003045d095d0682f72e4ca8075c9c0a76072424f8000f069ccb3",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "偶数和正外部性输出例、概率向量两组取值、直接写出三项及两条映射条件核对一致。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对本页字母、集合或图中数字、变量和下标；无增添或修正原印数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "直接写出段下画线从判别模型起不含其；高倍确认后提案收窄。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "直接写出所指图18-5移至173页，文本和图连续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "166 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "偶数和正外部性输出例、概率向量两组取值、直接写出三项及两条映射条件核对一致。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>其判别模型的输入、输出</u>",
+      "after": "其<u>判别模型的输入、输出</u>",
+      "category": "markup",
+      "location": "直接写出首段",
+      "rationale": "高倍图下画线起于判字，其字未画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

@@ -14,7 +14,7 @@
     "body": {
       "checked": true,
       "applicable": true,
-      "note": "逐字比对全部五个材料块，重复了字差异已定位。"
+      "note": "五材料块全文核对；初审误判单了，独立高倍复核确认原印两个了。"
     },
     "footnotes": {
       "checked": true,
@@ -60,20 +60,22 @@
   ],
   "observations": [
     "拱桥类比、不可拆分、双象三条分类说明、父与子及对数关系全文核对。",
-    "对数段原印共同表达了，旧转写多一个了；初中原印保留，定义域不是本页原文。"
+    "原印对数段确为三者共同表达了了；4倍局部与独立复核确认重复来自原印，不删除。"
   ],
-  "corrections": [
+  "corrections": [],
+  "printed_issues": [
     {
-      "before": "三者共同表达了了",
-      "after": "三者共同表达了",
-      "category": "transcription",
+      "quote": "三者共同表达了了",
       "location": "对数结构末句",
-      "rationale": "完整扫描仅一了，重复字来自旧转写。",
-      "confidence": "confirmed_visual"
+      "note": "原印重复了字，旧转写忠实；不改作者原印。",
+      "leave_unchanged": true
     }
   ],
-  "printed_issues": [],
   "uncertain_readings": [],
-  "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_finish",
+    "history_path": "docs/proofreading/2026-10-12/history/p0100-root-initial.json"
+  }
 }

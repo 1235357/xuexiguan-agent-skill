@@ -1,0 +1,74 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 108,
+  "print_page": 102,
+  "unit_id": "12",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0108.md",
+  "source_text_sha256": "6882acf66782cf15f2d5a2370d4f62efd9b81504795e78845f40c808a70097d9",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+  "scan_sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对真理执念续段、受何影响、双因素、绘制地图；客体影响和主体影响两个定义、长句关系囊括文字与扫描相符；知之甚少漏下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "划线范围以现行提案与高dpi复核为准，旧误判保留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首学理论续107页科字；绘制地图在109页继续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "102 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "核对真理执念续段、受何影响、双因素、绘制地图；客体影响和主体影响两个定义、长句关系囊括文字与扫描相符；知之甚少漏下画线。",
+    "以原PDF高dpi独立复核修订现行提案，初审不同判断留在history。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/remaining_227_240",
+    "history_path": "docs/proofreading/2026-10-12/history/p0108-rejected-review.json"
+  }
+}

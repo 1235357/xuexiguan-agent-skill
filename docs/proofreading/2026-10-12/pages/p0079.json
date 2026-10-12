@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "页首蓝定义续；一生/专业化红例；组块启示蓝定义。两处划线这字范围补文为markup提案，其余模型/箱子/汉字等一致。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -60,28 +60,16 @@
   ],
   "observations": [
     "组块代价四段、一生五段、专业化两段及组块启示首段全文核对；整合多训练量大的条件未漏。",
-    "原PDF放大组块代价第二段，两条划线分别延续到组块化这和工作记忆容量这的这字，转写少标该字。"
+    "原PDF放大组块代价第二段，两条划线分别延续到组块化这和工作记忆容量这的这字，转写少标该字。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
   ],
-  "corrections": [
-    {
-      "before": "<u>组块化</u>这个概念",
-      "after": "<u>组块化这</u>个概念",
-      "category": "markup",
-      "location": "组块代价第二段前半",
-      "rationale": "原扫描下画线到这字，转写只划组块化。",
-      "confidence": "confirmed_visual"
-    },
-    {
-      "before": "<u>组块化能帮助优化工作记忆容量</u>这一现象",
-      "after": "<u>组块化能帮助优化工作记忆容量这</u>一现象",
-      "category": "markup",
-      "location": "组块代价第二段后半",
-      "rationale": "原扫描跨行划线到这字，转写止于容量。",
-      "confidence": "confirmed_visual"
-    }
-  ],
+  "corrections": [],
   "printed_issues": [],
   "uncertain_readings": [],
-  "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_finish",
+    "history_path": "docs/proofreading/2026-10-12/history/p0079-rejected-review.json"
+  }
 }

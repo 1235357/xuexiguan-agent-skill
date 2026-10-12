@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 254,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_5",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "6b3cfa4173c38b3c99465f632f402f9cfdd55de2f5a7a73bc1842818642acfd8",
+  "source_text_sha256": "ae07586c8b0d2cd189b63b16420038dad4c04731e2d29183c8d2c44838379d44",
+  "checks": [
+    {
+      "correction_id": "p0254-c01",
+      "correction_sha256": "2a9055cedbf876048d93be056fe9307e8a494fb82f223cc57559bf232694e782",
+      "result": "confirmed",
+      "rationale": "付费对象末段直接买知识的归属权整短语有线。"
+    },
+    {
+      "correction_id": "p0254-c02",
+      "correction_sha256": "150867bdf8428d4d7ed6cdee7e92e998aed2b8bffaeab3ec6f2f1307489c2ac0",
+      "result": "confirmed",
+      "rationale": "末句用于教学的学习材料跨行有线，和无，教学服务另有线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

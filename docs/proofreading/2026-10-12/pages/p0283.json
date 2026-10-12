@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 283,
+  "print_page": 277,
+  "unit_id": "29",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0283.md",
+  "source_text_sha256": "4d230e18e05e5c7571b8576c68cbce42ea9d6bf5df0671cd504956c87fa766c5",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0283.png",
+  "scan_sha256": "db112ec6a79c5e70ac7ed79f14a804c3993d67478d806eaac45efaf8846174a9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "认知适配命名句、天赋怀疑五段及言不尽性两段和两个条目逐字一致；焦虑不会存在为原印表述保留。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "认知适配、良莠不齐材料/人人懂王评论、上料效果/学习者结构、主动挑选材料基础渐构、意识已渐构概念/处理概念数量/支撑性概念下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首承282认知适配；末还会出与284现我们所说连续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "29 上料前提 | 277"
+    }
+  ],
+  "observations": [
+    "认知适配命名句、天赋怀疑五段及言不尽性两段和两个条目逐字一致；焦虑不会存在为原印表述保留。",
+    "认知适配、良莠不齐材料/人人懂王评论、上料效果/学习者结构、主动挑选材料基础渐构、意识已渐构概念/处理概念数量/支撑性概念下画线对应。",
+    "首承282认知适配；末还会出与284现我们所说连续。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

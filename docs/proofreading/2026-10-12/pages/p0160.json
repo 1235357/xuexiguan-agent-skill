@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -59,17 +59,10 @@
     }
   ],
   "observations": [
-    "常量与变量区分、对应关系及苹果例子逐句一致；苹果例子的下画线有三处转写范围或遗漏。"
+    "常量与变量区分、对应关系及苹果例子逐句一致；苹果例子的下画线有三处转写范围或遗漏。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
   ],
   "corrections": [
-    {
-      "before": "在“<u>这个苹果</u>是<u>酸的</u>”",
-      "after": "在“<u>这个苹果是酸的</u>”",
-      "category": "markup",
-      "location": "这个苹果第一句",
-      "rationale": "放大扫描下画线连续包含是字。",
-      "confidence": "confirmed_visual"
-    },
     {
       "before": "这个苹果是输入常量，酸的是输出常量",
       "after": "<u>这个苹果</u>是输入常量，<u>酸的</u>是输出常量",
@@ -82,5 +75,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_remaining",
+    "history_path": "docs/proofreading/2026-10-12/history/p0160-rejected-review.json"
+  }
 }

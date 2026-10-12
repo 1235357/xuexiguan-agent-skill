@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 278,
+  "print_page": 272,
+  "unit_id": "29",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0278.md",
+  "source_text_sha256": "896cbd5de7c9d2adbcd90c889c60382837dac7090057566800eb3c0df7c46f67",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0278.png",
+  "scan_sha256": "6ecaa603e28fda289777f115a6210950afa99112244ddfba546366a8f0a5149b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "熵增换述、积和概念引文、术语壁垒、能通俗吗及不可避免全部四段逐字相符；引文若和超过10进1原字照录。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "竖式i、j、i+j-1、10、1实际核对，无上下标；Markdown数学呈现忠实。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "积/和、乘法竖式计算、组块化、提前渐构概念/记忆名称下画线对应；紫引文块和红例证、蓝知识、灰说明角色对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首承277熵增例；末不可避免说明完整，279开始术语之痛。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top left",
+      "text": "272 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "熵增换述、积和概念引文、术语壁垒、能通俗吗及不可避免全部四段逐字相符；引文若和超过10进1原字照录。",
+    "积/和、乘法竖式计算、组块化、提前渐构概念/记忆名称下画线对应；紫引文块和红例证、蓝知识、灰说明角色对应。",
+    "首承277熵增例；末不可避免说明完整，279开始术语之痛。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "若和超过10，则向前进1。",
+      "location": "积和概念引文末句",
+      "note": "扫描原印确为超过10和向前进1；恰为10及多位进位适用界限未在该句给出，不作算法修订。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

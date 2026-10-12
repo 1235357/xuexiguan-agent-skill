@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "逐处核对下画线和说明/概念/类比/实例角色。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -60,17 +60,10 @@
   ],
   "observations": [
     "文件处理三个目标依次剪辑视频、区分处理进度、腾出空间；抽象依据段齐。",
-    "页末如何划分承接下一页概念；发现观念翻译和建夹依据下画线缺漏。"
+    "页末如何划分承接下一页概念；发现观念翻译和建夹依据下画线缺漏。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
   ],
   "corrections": [
-    {
-      "before": "<u>该如何划分文件夹</u>",
-      "after": "该<u>如何划分文件夹</u>",
-      "category": "markup",
-      "location": "正文对应下画线",
-      "rationale": "扫描下画线从如何开始，不含该。",
-      "confidence": "confirmed_visual"
-    },
     {
       "before": "为了区分处理不同文件",
       "after": "为了<u>区分处理不同文件</u>",
@@ -91,5 +84,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_remaining",
+    "history_path": "docs/proofreading/2026-10-12/history/p0083-rejected-review.json"
+  }
 }

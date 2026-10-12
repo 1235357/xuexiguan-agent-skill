@@ -1,0 +1,66 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 298,
+  "print_page": 292,
+  "unit_id": "32",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0298.md",
+  "source_text_sha256": "42be141fa384db98af69ce40d396039d3cf959018143ef03d6a7dc3dceecd971",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0298.png",
+  "scan_sha256": "012815ee74168919f30b52bea4a6c65ed340082a63c920a4d446553a72d90182",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "章首32判别材料、特料用法四类及说明、内涵描述固定格式与直接间接材料区分全文相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "x、A、非A与两次满足/不满足格式逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "上下料一般用法/判联模型、针对什么、判别上料、某现象x/共有属性/A与非A、固定格式/获取共有属性、直接表述/联结上料及词络约束下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末间与299接表达共有属性的材料连续；章首无页眉。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首32判别材料、特料用法四类及说明、内涵描述固定格式与直接间接材料区分全文相符。",
+    "上下料一般用法/判联模型、针对什么、判别上料、某现象x/共有属性/A与非A、固定格式/获取共有属性、直接表述/联结上料及词络约束下画线对应。",
+    "末间与299接表达共有属性的材料连续；章首无页眉。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

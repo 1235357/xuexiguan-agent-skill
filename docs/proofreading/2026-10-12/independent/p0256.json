@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 256,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_5",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "17b24dfd9758c0401db0e39a8d1c9d2556e325f615c4294f3b5fc3f5ebbee55e",
+  "source_text_sha256": "912f257cb697682bc476e384182fb1705f95dbce99b7714a74e607074befd3a1",
+  "checks": [
+    {
+      "correction_id": "p0256-c01",
+      "correction_sha256": "55d15c7716c15ebb92ea73acccd1f33a218092e365254d8e96f2674ac7ded5e3",
+      "result": "confirmed",
+      "rationale": "4倍局部整数除法中仅整数二字下有线。"
+    },
+    {
+      "correction_id": "p0256-c02",
+      "correction_sha256": "07344773e05dee3cba2c4d531439aca1a46eda62ad4fd47bd67fa3799852eaf6",
+      "result": "confirmed",
+      "rationale": "4倍局部除数有独立下画线，前后是及减1无。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

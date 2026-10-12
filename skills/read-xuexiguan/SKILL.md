@@ -7,6 +7,12 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 
 版本：1.1.0。将本 skill 根目录作为相对路径基准。运行辅助命令时切换到此目录；脚本自身也能从任意工作目录定位资源。使用 Python 3.9+；阅读、检索、还原和验证均不依赖第三方库或在线服务。
 
+## 最终逐字校对层的读取优先级
+
+先检查 `references/proofread/active.json`。仅当其 `complete:true` 且所指报告 `passed:true` 时，默认阅读入口才使用独立确认的增量校对转写；否则仍为历史转写，不据理解验收记录推断逐字校对已完成。`book.py` 的页、章、段、搜索和读图上下文、`study.py` 的原段带读、`understanding.py packet/path/template` 及 `reading_ledger.py` 使用同一当前版本。运行 `python scripts/verify_proofread.py` 验证已启用层的完整正文与读取一致性。
+
+下方保留的固定 `references/pages/`、`references/units/` 路径及旧状态说明有历史身份。启用校对层后，直接读当前正文应从 `reading_catalog()` 或 `active.json` 指向的目录定位。复核历史原件或旧证据时，显式添加 `--prior-transcription`；不会改写原件。官网原文为独立版本，不由印刷转写勘误覆盖。
+
 ## 保持原文与证据身份
 
 遵守 [来源规则](references/source-policy.md)。按以下次序消解冲突：原扫描 PDF／原页图 → 完整逐页转写 → 原交付包连续正文 → 独立的前阶段编者解说 → 本次新增应用建议。不要悄悄修正原书疑误、改写例子、替换图中的数字，或把编者的概括归为作者原话。书中科学论述表示作者观点；声称独立证实需要额外证据。

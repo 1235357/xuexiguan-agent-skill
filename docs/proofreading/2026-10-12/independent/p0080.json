@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 80,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_2",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "6c5cf55d83d86d5c87222230bcbb562689ae1a4057b0dc6c02b6907849974ece",
+  "source_text_sha256": "bbbe6556e1bcf8672860bd6fe6a70a02dd672db582e7dbb47e45979ba0fa0f6d",
+  "checks": [
+    {
+      "correction_id": "p0080-c01",
+      "correction_sha256": "f466eca0d14a0137f47450f1681385b4870d83f2a4ef6e0a97f8ebfd0d57775a",
+      "result": "confirmed",
+      "rationale": "通过努力训练至判别模型整句无横线，判别模型型字底为自身笔画。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

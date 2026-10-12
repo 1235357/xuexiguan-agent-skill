@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 295,
+  "print_page": 289,
+  "unit_id": "31",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0295.md",
+  "source_text_sha256": "ceed08e0c715ea9622002ca59084b9b00480d77a0139373b84c8b0f7d5f321fe",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+  "scan_sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "验证材料三段、习题定义、非文字乒乓球两段、例习互转、无习题两段与例习循环开头全文相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "例子示范、例子用途/抽象编码寻因归纳、验证用途/评估表现、输入输出先后与自身预测、习题、发球视觉/接球肌肉、互转与规述例述下画线全部对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首承294验证材料；末第一个技巧是后296接三个编号。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "31 验证环节 | 289"
+    }
+  ],
+  "observations": [
+    "验证材料三段、习题定义、非文字乒乓球两段、例习互转、无习题两段与例习循环开头全文相符。",
+    "例子示范、例子用途/抽象编码寻因归纳、验证用途/评估表现、输入输出先后与自身预测、习题、发球视觉/接球肌肉、互转与规述例述下画线全部对应。",
+    "首承294验证材料；末第一个技巧是后296接三个编号。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

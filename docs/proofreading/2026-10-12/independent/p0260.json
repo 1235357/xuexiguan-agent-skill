@@ -1,0 +1,34 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 260,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_5",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "75bc22628483e1c23fc88e41addaafd400ab18c633ec1888def75efbae200d9f",
+  "source_text_sha256": "510fbf46058d85fa800ba81fb3a60288449cc30a717f1e9128056e3a4d406165",
+  "checks": [
+    {
+      "correction_id": "p0260-c01",
+      "correction_sha256": "69e5c71bc188b7e38fa471c3d1039c7e5514f56f3726e5026e0e90f14a01c9d4",
+      "result": "confirmed",
+      "rationale": "完整页及2倍跨行局部清晰显示加法结合律，律字被转写遗漏；已核读26章证明步骤解释，需要同步解释术语。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false,
+  "related_explanations_checked": true,
+  "related_explanation_segment_ids": [
+    "26-s0028"
+  ],
+  "explanation_update_proposals": [
+    {
+      "path": "skills/read-xuexiguan/references/study-data/26.json",
+      "segment_id": "26-s0028",
+      "field": "explanation",
+      "before": "【本轮带读】“任意偶数与任意奇数之和为奇数”是规述，借加法结合、整数加法封闭性作证明仍是上料。证明所复用的已有知识不能默默当成所有学习者都懂；这也为第29章前置知识条件提供具体例子。",
+      "after": "【本轮带读】“任意偶数与任意奇数之和为奇数”是规述，借加法结合律、整数加法封闭性作证明仍是上料。证明所复用的已有知识不能默默当成所有学习者都懂；这也为第29章前置知识条件提供具体例子。",
+      "rationale": "完整核读证明步骤段原文及带读解释；扫描跨行词为加法结合律，解释引用该术语漏律，需与确认转写层一致，不改original_text。"
+    }
+  ]
+}

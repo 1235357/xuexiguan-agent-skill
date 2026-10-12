@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "辅导数学红例、概念遮蔽蓝定义、老板指责红例；确认未知数/方程/模型/题四处漏u，其余术语划线匹配。"
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -60,16 +60,17 @@
   ],
   "observations": [
     "辅导数学多段连续引号按原印保留，金额与x/y消元步骤全核对，题目此处是正常加起来/多少钱。",
-    "放大原PDF确认孩子缺少未知数、方程、判别模型中的模型三处划线漏转；末句从题中的题亦有划线漏转。",
-    "概念遮蔽定义与老板加班费指责引句全文、两处问号核对。"
+    "概念遮蔽定义与老板加班费指责引句全文、两处问号核对。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。",
+    "模型无额外下画线，型字土部底横不能当作划线；仅未知数、方程、题补标。"
   ],
   "corrections": [
     {
       "before": "也就是缺少未知数和方程的判别模型。",
-      "after": "也就是缺少<u>未知数</u>和<u>方程</u>的判别<u>模型</u>。",
+      "after": "也就是缺少<u>未知数</u>和<u>方程</u>的判别模型。",
       "category": "markup",
       "location": "辅导数学中孩子不懂的原因段末",
-      "rationale": "扫描未知数和方程各有下画线，跨行判别模型中模型两字有线，转写未标。",
+      "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
       "confidence": "confirmed_visual"
     },
     {
@@ -84,5 +85,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_finish",
+    "history_path": "docs/proofreading/2026-10-12/history/p0074-rejected-review.json"
+  }
 }

@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 235,
+  "print_page": 229,
+  "unit_id": "24",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0235.md",
+  "source_text_sha256": "460c3a892b7718080c94de574bb896e87aec96b2785509c6cabd0f9f7b4ae947",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0235.png",
+  "scan_sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "读书学习引语和磨炼/磨练的不同原字均保留；放大确认直接经验没有下画线，而不再被他们视为学习了中学习有线；权威科学及评价验证三标题相合。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学或外文符号；年龄数字另已核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "读书学习引语和磨炼/磨练的不同原字均保留；放大确认直接经验没有下画线，而不再被他们视为学习了中学习有线；权威科学及评价验证三标题相合。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首接234未闭合引语；页末评价验证介绍接236考试段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "24 不适教育 | 229"
+    }
+  ],
+  "observations": [
+    "读书学习引语和磨炼/磨练的不同原字均保留；放大确认直接经验没有下画线，而不再被他们视为学习了中学习有线；权威科学及评价验证三标题相合。",
+    "页首接234未闭合引语；页末评价验证介绍接236考试段。"
+  ],
+  "corrections": [
+    {
+      "before": "通过<u>直接经验</u>来渐构知识",
+      "after": "通过直接经验来渐构知识",
+      "category": "markup",
+      "location": "读书学习第二段",
+      "rationale": "放大后直接经验下未印横线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "但已经不再被他们视为学习了。",
+      "after": "但已经不再被他们视为<u>学习</u>了。",
+      "category": "markup",
+      "location": "读书学习第二段",
+      "rationale": "学习二字下印有横线，原转写遗漏。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

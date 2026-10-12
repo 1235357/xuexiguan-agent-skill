@@ -1,0 +1,80 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 288,
+  "print_page": 282,
+  "unit_id": "30",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0288.md",
+  "source_text_sha256": "dedff0f5cf79103dd3dc8e4ee460b998cf840bc50ed3a2f8df5c4fa38afa28e7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0288.png",
+  "scan_sha256": "700deecb78c1106926ff7dcf59de80fe50f1bf5b1971762901ce7fad72046cba",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "教材青睐、数学定义、汇报青睐、适用场景全文文字一致，除法和最大余数公式逐项核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "17÷5=3……2、17/5/3/2角色与最大可能余数＝除数－1、例—规循环符号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "放大确认教材第一段下画线为知识所代表的那一类现象，原转写扩大到以…为学习目标；其余一类/单个、规述、数学角色、画轮廓填充、学习与循环下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页段落完整；289下上对齐开新节。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top left",
+      "text": "282 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "教材青睐、数学定义、汇报青睐、适用场景全文文字一致，除法和最大余数公式逐项核对。",
+    "放大确认教材第一段下画线为知识所代表的那一类现象，原转写扩大到以…为学习目标；其余一类/单个、规述、数学角色、画轮廓填充、学习与循环下画线相符。",
+    "本页段落完整；289下上对齐开新节。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>以知识所代表的那一类现象为学习目标</u>",
+      "after": "以<u>知识所代表的那一类现象</u>为学习目标",
+      "category": "markup",
+      "location": "教材青睐第一段",
+      "rationale": "放大原扫描，线从知识起至现象止，以及为学习目标无下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

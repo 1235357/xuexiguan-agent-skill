@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 294,
+  "print_page": 288,
+  "unit_id": "31",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0294.md",
+  "source_text_sha256": "e56042e03bb2db937a5467d93e0824440a1b9f365b92fd95e796299842ffc951",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+  "scan_sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "保存依赖续段、验证模型两段、找演讲三种编排路径及验证方法、可无意识与验证材料首句逐字相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "三条＋组合及四环→路径、陈下新上/陈上/错上括号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "新现象验证/学习、输入空间/未见对象、不同编排/不同观感、合适材料/动作跌倒、模型验证/验证材料下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首即使承293一个知识；末验证材料首句后295接例子示范区别。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top left",
+      "text": "288 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "保存依赖续段、验证模型两段、找演讲三种编排路径及验证方法、可无意识与验证材料首句逐字相符。",
+    "新现象验证/学习、输入空间/未见对象、不同编排/不同观感、合适材料/动作跌倒、模型验证/验证材料下画线对应。",
+    "首即使承293一个知识；末验证材料首句后295接例子示范区别。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 117,
+  "print_page": 111,
+  "unit_id": "13",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0117.md",
+  "source_text_sha256": "103f1cfdcdba2e1e8e24215e899c62904f5b92734c49c72ccee90a17075304c0",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+  "scan_sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对概念代理章题、例子体会、场景回想、字母回想及触发线索首项；L前字母和A/H/I/J/K/L字母链逐个核查。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查A/H/I/J/K/L大写字母及其顺序。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "触发线索第一项在本页，118页接模型归类第二项。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "章首页只有章号13及概念代理章题，无页眉页码。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "核对概念代理章题、例子体会、场景回想、字母回想及触发线索首项；L前字母和A/H/I/J/K/L字母链逐个核查。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

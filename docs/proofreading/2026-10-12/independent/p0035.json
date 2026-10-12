@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 35,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a",
+  "source_text_sha256": "fb3cdb7e25ef810ca12628d97a6d481eed886f1ef4b653c6bdfd0553b15e4233",
+  "checks": [
+    {
+      "correction_id": "p0035-c01",
+      "correction_sha256": "17bd5c2fafa2671e4aceac9940825d59bec1554b74efbfe306474b5c72e3b6f1",
+      "result": "confirmed",
+      "rationale": "和字下空白，水果与非水果各自划线。"
+    },
+    {
+      "correction_id": "p0035-c02",
+      "correction_sha256": "b2083b736f624ae651802adc610d9f9301604e7e36e8d485aea0c29d754f02ce",
+      "result": "confirmed",
+      "rationale": "既有的结构下连续线到构止，之上二字下无线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}
