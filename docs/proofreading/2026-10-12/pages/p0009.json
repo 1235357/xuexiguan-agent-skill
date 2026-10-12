@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 9,
+  "print_page": 3,
+  "unit_id": "01",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0009.md",
+  "source_text_sha256": "50c4ff699e234670994173ce42df4a88d4e2f7f9718c8c22ea73eb33fc6efb98",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0009.png",
+  "scan_sha256": "71db372d13af50ebf621f6368993d279d36d6818873161eca44e3e76f70aa4ae",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "翻页、让路、如何塑造、情况、现象对象五块及图1-1上下全文比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图号1-1与图内箭头方向已经比对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "翻页/让路红线#e，如何塑造灰线#c，情况/现象对象蓝线#d均对应；记忆、情况、回忆、前兆、后继下画线逐项对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图1-1处于情况定义与现象对象块之间；图中“情况”“前兆（现象）”“后继（现象）”及左→右箭头检查，嵌入保留。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页开始及结束均完整句，未见跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "01 何以避害 | 3"
+    }
+  ],
+  "observations": [
+    "“心脏骤停的患者是否能够恢复”保留是否与六点省略号，没有改成能/不能恢复。",
+    "图1-1横向箭头由前兆（现象）指向后继（现象），上方虚线括号标“情况”；图号为1-1，与所嵌入原页一致。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

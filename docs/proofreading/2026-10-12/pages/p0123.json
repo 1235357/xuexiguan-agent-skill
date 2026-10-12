@@ -1,0 +1,74 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 123,
+  "print_page": 117,
+  "unit_id": "14",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0123.md",
+  "source_text_sha256": "40806e30cf8df65686ba566d8e0c132ade9ac86fde5ab596e1e70d4f1eabeb94",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+  "scan_sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全文、段标题及标点已逐段与原扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学或外语字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "法律代理、替身演员是橄榄色类比段，符号含义和指代物是蓝色定义，谁有资格灰色说明，言外之意红色例段；首句下画线有一处范围差异。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图或图题。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末行“措辞、说话时机、是”接PDF124“否说话等）”，括号中列举跨页。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "章节首页无印刷页眉页码或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首页大号14与能指所指标题，法律代理和替身演员两类比、符号含义定义及言外之意首行全部核对。",
+    "放大扫描确认符号含义首句只在“实施者”三字下画线，转写将“代理的”也纳入强调，提出一处markup改动。"
+  ],
+  "corrections": [
+    {
+      "before": "同样地，当我们讨论概念的代理时，也需要明确区分<u>代理的实施者</u>和<u>承受者</u>。",
+      "after": "同样地，当我们讨论概念的代理时，也需要明确区分代理的<u>实施者</u>和<u>承受者</u>。",
+      "category": "markup",
+      "location": "符号含义首句",
+      "rationale": "3倍渲染局部实际查看，印刷下画线从“实施者”起，不包括其前“代理的”。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

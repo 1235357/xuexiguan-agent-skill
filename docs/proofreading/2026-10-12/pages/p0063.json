@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 63,
+  "print_page": 57,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0063.md",
+  "source_text_sha256": "3c71cf9249926c6e928e3ba788a04a2003c2787b49f1058509ddbc4bd20719db",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png",
+  "scan_sha256": "8d445e5b241dc7eedccf933403905307eba6f688451b1dd3b198e05c0e4e400a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "RGB、(120,120,120)、A/B、Edward H. Adelson、1995均核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "颜色判别段红例栏跨页承接，潜意识为灰说明栏；RGB颜色值、眼前的物理反光、不同颜色、无须意识参与的处理过程、无须意识干预的自主处理下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图7-4图号与棋盘A/B位置已视觉核对，扫描嵌入在正文说明前。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首图及正文续PDF62颜色判别；本页说明段完整结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "07 记忆编码 | 57"
+    }
+  ],
+  "observations": [
+    "棋盘图7-4中的A、B标记、圆柱与阴影均在页首；全文核对遮挡方法、RGB数值、Edward H. Adelson与1995年，未据扫描像素认证RGB真值。",
+    "潜意识说明栏实际写“浆果避开”，引号中的“污染”“潜能”及“未被开发的神秘潜能”原字保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

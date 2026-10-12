@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 124,
+  "print_page": 118,
+  "unit_id": "14",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0124.md",
+  "source_text_sha256": "476875a52922ca398f68f721f2e91a1f03497bc3f9a74c837cbe243b6313d748",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+  "scan_sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全文、段标题及标点已逐段与原扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "三次日语いいです逐字确认，包括浊点。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "言外之意、表情、刹那指代红色，需要类化和模型先行蓝色；类化之后的事物、绝对意义概念等下画线相应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对图14-1彩色猫字构形、图号、相邻解释；扫描图无其他文字标签。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首“否说话等）”续PDF123“是”；末句冒号引出PDF125的两个判别模型项目。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页实际印刷页眉页码已记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "118 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "页首续完言外之意；三次“いいです”、表情段、需要类化两段、刹那指代及模型先行均全文核对。",
+    "图14-1确为多色“猫”笔画，位于刹那指代首段之后、类化后的解释之前；原页嵌入与图号均存在。放大需要类化段确认所有下画线范围。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

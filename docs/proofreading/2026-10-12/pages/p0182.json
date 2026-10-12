@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 182,
+  "print_page": 176,
+  "unit_id": "19",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0182.md",
+  "source_text_sha256": "a9b9d5b451191163448e0a7ef903a140aef5e09f51a9cfc5eacd9e95e131a84f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0182.png",
+  "scan_sha256": "7a7112ec57195b6622350087a8a6744fa3a36a7702af57d8c5dc31e73571e1a6",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照页首续句、人会死段、三段论全部正文与三条列项、针对对象三段；各苏格拉底及常量/变量用字一致。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "输入变量、输出变量、常量括注；三条大小前提和结论逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "人会死为红色例子，三段论为灰色说明，针对对象为蓝色定义；“抽象概念本身”与“具体对象”等下画线保持。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图；正文图表引用逐字核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句接PDF181输入变量的取值；末段引图19-6，图落在PDF183。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际印刷页眉和页码记录在printed_header_footer；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "176 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "三段论的三句及大前提/小前提/结论顺序均一致。",
+    "“只是代表着一群具体数值的代表”是扫描原句中的重复措辞，照录不改。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "只是代表着一群具体数值的代表",
+      "location": "针对对象第二段末",
+      "note": "原印措辞含“代表着…代表”的重复；不是转写增字。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

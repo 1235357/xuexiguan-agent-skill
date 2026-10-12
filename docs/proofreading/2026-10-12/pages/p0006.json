@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 6,
+  "print_page": null,
+  "unit_id": "front",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0006.md",
+  "source_text_sha256": "1a2bff4f8bd7c04b009ee01ac857bab51bb7db6a1b2bd0964e2756fbcfb25538",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0006.png",
+  "scan_sha256": "afd14437ed16eea041429c47a248b581fd88ea7a01dae97cb0485a6f89960a65",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "目录第二部分标题、18章名、章序及页码全部比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未印页脚注释或脚注序号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "双栏目录18项从17信息推测/148至34渐构靶图/330逐项检查。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "17–34章序、147部分起始页及18项页码均已核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": false,
+      "note": "第二部分蓝底目录标题为结构提示，不含正文角色。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图号、图内标注或图形。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页书名/版权/目录条目均为完整独立内容，无跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉另列printed_header_footer；未见底页码。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "VI | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "第二部分页码147；17–25与26–34双栏逐项核对，“坍缩原因”“创继视角”“渐构靶图”字形一致。",
+    "18个页码从148至330均与扫描一致；VI印刷页眉另行记录，不混入目录表格。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

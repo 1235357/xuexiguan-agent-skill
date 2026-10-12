@@ -1,0 +1,83 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 122,
+  "print_page": 116,
+  "unit_id": "13",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0122.md",
+  "source_text_sha256": "0025a96d032c2f02263bb7f9982ef5c62c1f70571ae1fb6f31d7e3e66c171b1b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+  "scan_sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页从首字到末字的正文、标题与标点均已对扫描逐段比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐字核对两处日语表达、英词形及英语例句、加号；保留原印动词措辞。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "飞马至英名变动均为红色例段；如何建立灰色说明，主干提要蓝灰竖线；日语与名词复数表达下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描页无插图、图题或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页以新例段开始，章节末五项提要全部在本页结束，无断句跨页。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "扫描页印刷页眉与页码已单独记录，页底无文字页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "116 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "完整比较飞马、日名变动、单变复、英名变动、如何建立及主干提要五项，正文与扫描一致。",
+    "日语する、勉強、勉強する，英语book/books、learn/learning及完整句Learning is a fundamental ability of animals已按扫描核对；日名变动原印确为“动词＋する”。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "动词＋“する”",
+      "location": "日名变动第一句",
+      "note": "原印“动词”与同句“从名词性概念造出动词性概念”有措辞疑点；视觉确认原字，不能改成名词。",
+      "leave_unchanged": true
+    },
+    {
+      "quote": "英名变动",
+      "location": "例段标题",
+      "note": "标题与正文“将动词转换成动名词形式”的方向表述不同，原印标题如此，保留。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

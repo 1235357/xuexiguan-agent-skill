@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 5,
+  "print_page": null,
+  "unit_id": "front",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0005.md",
+  "source_text_sha256": "bf1e8c4f4f7de020d4e26c094d3d7019b43dfef515bf21945ab6e2a35b2ca943",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0005.png",
+  "scan_sha256": "7c68fadc73f925825ccc4310e7103f4e07bf8ecd51a55bc3f70a76d66ff2f89c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "目录第一部分标题、16章名、章序及页码逐项比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未印页脚注释或脚注序号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "双栏目录16项全部逐项检查，次序与页码对应扫描。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "01–16章节编号及所有目录页码逐位核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": false,
+      "note": "目录蓝底第一部分标题对应层级标题；无正文段落角色。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图号、图内标注或图形。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页书名/版权/目录条目均为完整独立内容，无跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "实际查看上下边缘，未印独立页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "第一部分页码1；01–08左列的2、7、19、26、33、41、53、65及09–16右列75、87、96、101、111、117、127、135全部一致。",
+    "目录将印刷两栏投影为双列Markdown表；人工表头属于结构，不视作原印文字。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

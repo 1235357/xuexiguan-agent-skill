@@ -1,0 +1,66 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 2,
+  "print_page": null,
+  "unit_id": "front",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0002.md",
+  "source_text_sha256": "0686b0cb7e31dc4ff92b5999047128a64dafd21ce521c82aae84a223f2d926bc",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0002.png",
+  "scan_sha256": "1fd6050570f0265031a2c972a02915b23b270a33415e29d64b8d0666d7a57270",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "内容简介四段、版权声明、CIP及全部出版联系方式从上至下全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未印页脚注释或脚注序号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格或跨页续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "ISBN全部数字、720×1000、1/16、22、457.6、100036、电话及邮箱英文均核过。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无正文角色标记；CIP标题、简介标题、版权独立段落对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图号、图内标注或图形。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页书名/版权/目录条目均为完整独立内容，无跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "实际查看上下边缘，未印独立页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "ISBN逐位核对为978-7-121-53141-5；CIP核字第202648UB98号与G442均对应原印。",
+    "责任编辑张月萍、北京宝隆世纪印刷有限公司、457.6千字、22印张、2026年7月版印、129.00元及三处电子邮箱均一致。",
+    "原印ISBN因换行分成978-7-121与-53141-5，转写正确接合。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
