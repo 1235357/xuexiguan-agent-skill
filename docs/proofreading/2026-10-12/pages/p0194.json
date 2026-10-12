@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 194,
+  "print_page": 188,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0194.md",
+  "source_text_sha256": "87cfec1566a13c7e581ab3e44561d76a9fbdca5e5090405cdbb63ee1d7d31e5a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0194.png",
+  "scan_sha256": "744072777008ce18ba050d30d36909fb0efd47156565513575159ea29568e50c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对贝叶斯续两段、判联错配两段、图号与人会衰老整段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "四项P(A|B)、P(A)、P(B|A)、P(B)及人/衰老两变量标签核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红贝叶斯续、蓝定义、红衰老例；实线/虚线括注与不适用对象下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图20-2实线蓝正确输入圈与虚线红错配输入圈交叠；输出空间独立紫圈；错配判别箭头、学偏联结模型（错误知识）标签完整。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段续PDF193，末段引图20-3在PDF195。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "188 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "错配是其他判别模型顶替，原文定义完整。",
+    "实线/虚线输入空间没有转写颠倒。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

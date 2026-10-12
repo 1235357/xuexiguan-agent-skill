@@ -1,0 +1,95 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 245,
+  "print_page": 239,
+  "unit_id": "25",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0245.md",
+  "source_text_sha256": "eb3726095645c7b876ac406b33239f61c10eeeaf513e085e039bd1e4e99c32d0",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0245.png",
+  "scan_sha256": "3173af65a815cde76c3d353bb8f8a23ebb6f58235e9218ec6ac289c642caffc1",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "重新核对脱节性续项和普遍性/理解性/缺乏对象全部文字。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "首列表续项，无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学/外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "三个蓝色段和首灰色续块核对；下画线范围/遗漏三项。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首接244第三项；末常量叙述接246变量。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上25章和239。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "25 下上视角 | 239"
+    }
+  ],
+  "observations": [
+    "重新完整原页视觉核对后，自下/自上比较正文一致。",
+    "越少两字单独下画线，共性跨行下画线，抽象表述有下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>已见情况数量越少</u>",
+      "after": "已见情况数量<u>越少</u>",
+      "category": "markup",
+      "location": "普遍性第二段",
+      "rationale": "原印仅越少两字下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "都会影响所挖掘的共性。",
+      "after": "都会影响所挖掘的<u>共性</u>。",
+      "category": "markup",
+      "location": "普遍性第二段第三句",
+      "rationale": "原印共性下画线被遗漏。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "所需理解的并非抽象表述，而是",
+      "after": "所需理解的并非<u>抽象表述</u>，而是",
+      "category": "markup",
+      "location": "理解性末段",
+      "rationale": "原印抽象表述下画线被遗漏。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "confirmed_differences"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 135,
+  "print_page": 129,
+  "unit_id": "15",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0135.md",
+  "source_text_sha256": "331b15821ba1dc95252f5df67965e2b86a0e954a6c5e1db50d30ef04129ce04b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0135.png",
+  "scan_sha256": "7541833d76a11dc993c1822cc7d2ce838c0ddbfbc1a59d32d6a65a9e8c35dbae",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页标题及全文正文/提要均逐字对扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "v=gt及v/g/t说明、P与D集合大括号、f:P→D全部核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "续说明及语言子类灰色；自然语言、数学语言红色例段；从人/是否永生下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首“其实”续PDF134不统咋办；末行“如下公式表示人皆有一死”引出PDF136公式。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已独立记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "15 语言世界 | 129"
+    }
+  ],
+  "observations": [
+    "续不统咋办首段、语言子类三段、自然语言两段及数学语言三段全文核对；v=gt、P/D两集合及f:P→D的符号逐个核对，未发现转写差异。",
+    "续说明及语言子类灰色；自然语言、数学语言红色例段；从人/是否永生下画线对应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

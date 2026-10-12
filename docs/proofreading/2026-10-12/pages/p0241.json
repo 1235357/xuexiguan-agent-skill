@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 241,
+  "print_page": 235,
+  "unit_id": "25",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0241.md",
+  "source_text_sha256": "110c88f37a70c3b265aacb4006968de9405d131bab06026d3f819fbf27d8cd69",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0241.png",
+  "scan_sha256": "a14d8e8d6999facacfe32cd7bf2d6db1d1637c24d3e71112173d295c7f133aaa",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "重新逐字对照A/B、定义选择及龙例。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "A/B为列表，无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "观点A/B与图25-1。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "也有下层蓝色块及下画线核对，发现两处范围差异。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图25-1引用下页图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首A/B续240，龙例接242图。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上章名和235。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "25 下上视角 | 235"
+    }
+  ],
+  "observations": [
+    "重新clone后重新打开完整原页、读取全页MD；观点选择与龙例正文相符。",
+    "没学会三字原印下画线，未见过的无下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>没有下层意味着没学会</u>",
+      "after": "没有下层意味着<u>没学会</u>",
+      "category": "markup",
+      "location": "也有下层第二段",
+      "rationale": "原印仅末三字下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>未见过的</u>",
+      "after": "未见过的",
+      "category": "markup",
+      "location": "龙例末段括号",
+      "rationale": "原印该短语无下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "confirmed_differences"
+}
