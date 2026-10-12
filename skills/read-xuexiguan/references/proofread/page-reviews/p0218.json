@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 218,
+  "print_page": 212,
+  "unit_id": "22",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0218.md",
+  "source_text_sha256": "cc7c1c40c54a37c15a3f04475b143e15623a110a877f7e308b5db8218b282b37",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0218.png",
+  "scan_sha256": "5bc80c6cdbdaec77a4e4ad74c7280b3c60f531ff00ad01d1e4a40e23ac981352",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对下上维度末段、主体维度全文机器/人脑与内隐/外显四项、两机制例段、机学-人学说明两段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "变量、映射、输入/输出斜线及梯度下降/参数复制术语逐字相符。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝下上续与主体维度，灰机学-人学说明；四项学习类型结构对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段接PDF217；末尾正因为目标相同逗号接PDF219对于机器学习和人脑学习。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "212 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "内隐实施者自主系统、外显意识系统没有互换。",
+    "外显工作记忆有限与自主系统大量因素/快速反应两段限制齐全。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

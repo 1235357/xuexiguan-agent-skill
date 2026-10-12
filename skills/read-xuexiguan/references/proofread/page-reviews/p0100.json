@@ -1,0 +1,81 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 100,
+  "print_page": 94,
+  "unit_id": "10",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0100.md",
+  "source_text_sha256": "dae7f1f8eb2b6042a4a378ac1ae5b296fa788adee20be1f357ea0a22f3ed6085",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0100.png",
+  "scan_sha256": "1dbbc104449e3738866592381a87f17670fe541f00b3ae3524b55c9e5dbc3863",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "五材料块全文核对；初审误判单了，独立高倍复核确认原印两个了。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "对数x、底数a、真数N及x=log_a N符号对应。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "依存概念、三个分类概念、对现象进行分类、父母孩子及对数三个变量下画线均核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无实际图，拱桥是文字类比。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首拱桥材料完整，末对数例结句无跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上书页94和书名已独立记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "94 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "拱桥类比、不可拆分、双象三条分类说明、父与子及对数关系全文核对。",
+    "原印对数段确为三者共同表达了了；4倍局部与独立复核确认重复来自原印，不删除。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "三者共同表达了了",
+      "location": "对数结构末句",
+      "note": "原印重复了字，旧转写忠实；不改作者原印。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_finish",
+    "history_path": "docs/proofreading/2026-10-12/history/p0100-root-initial.json"
+  }
+}

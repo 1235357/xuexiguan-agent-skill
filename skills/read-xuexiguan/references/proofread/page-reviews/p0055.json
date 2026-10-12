@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 55,
+  "print_page": 49,
+  "unit_id": "06",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0055.md",
+  "source_text_sha256": "272cd753c2b3be116b9ea04e725e4f30890f51f7b57e51b484aba9149ae785e4",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0055.png",
+  "scan_sha256": "770ae303ebaae6caa43b467ba67a1f5407db51c0a7b746d3ce21fbf3b0a4f465",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "大小概念定义、四说明块、使用问题和大小箱子全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "大类小类范围、狭隘、箱子大小、运用者与外延大小下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图，箱子是文字类比。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首有些概念续54，末箱子类比完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上06概念世界49。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "06 概念世界 | 49"
+    }
+  ],
+  "observations": [
+    "大类小类以相对外延定义，不带褒贬；两种偏好及箱子类比全文齐全。",
+    "使用问题区分运用者与外延大小，所有限定相对字完整保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

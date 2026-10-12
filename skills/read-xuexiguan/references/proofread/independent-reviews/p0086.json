@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 86,
+  "reviewer_identity": "/root/remaining_227_240",
+  "primary_reviewer_identity": "remaining_86_120",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "d03ed1f2bc31eb27f1bf384c7b8ef8d7aa377bdc7c3462e2a310184e057d4f34",
+  "source_text_sha256": "e85a3360fc38d0e23beed2d2f46d84d11ef7ecc6f8b9ef7164a21816713ddaa9",
+  "checks": [
+    {
+      "correction_id": "p0086-c01",
+      "correction_sha256": "08bdd98685f7e7d4f37b1cc5d03f8b57bcdc4679195d5209d5d2bbb50dcd4dea",
+      "result": "confirmed",
+      "rationale": "完整原PNG与300dpi原PDF局部均显示单次式建构无下画线，确认删除u。"
+    },
+    {
+      "correction_id": "p0086-c02",
+      "correction_sha256": "1e2ba9a7e5996ba7882121ae58d595dcbd9dbf910007bb42d8e0a813c78d74ae",
+      "result": "confirmed",
+      "rationale": "完整原PNG与300dpi原PDF局部均显示渐进式建构无下画线，确认删除u。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

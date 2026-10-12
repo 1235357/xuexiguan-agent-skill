@@ -1,0 +1,604 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "24",
+  "original_unit_sha256": "368db2e33c78fa4f4cc8946b4373f8133b08eadb9e350e95bdfbfd4dcb46b27c",
+  "segments": [
+    {
+      "segment_id": "24-s0001",
+      "original_text": "# 24 不适教育\r\n\r\n",
+      "source_sha256": "a7f9e95ea4840b22c05b78bb4e1d5a91f82e5d3c4b56c1a35dd12c119eee3e47",
+      "explanation": "【本轮带读】标题预告本章诊断继承低效感与教育安排之间的关系。它不重新定义继承，而要检查社会需求怎样影响个体认识、方法、动机和材料用法。",
+      "source_citations": [
+        "24-s0001"
+      ],
+      "prior_source_sha256": "a7f9e95ea4840b22c05b78bb4e1d5a91f82e5d3c4b56c1a35dd12c119eee3e47",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 0,
+        "end_char": 13,
+        "pdf_page": 232,
+        "pdf_end": 232,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 232,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0232.png",
+            "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0002",
+      "original_text": "#c 说明 感觉来源\r\n\r\n实际上，这些人感受到的低效，不是来自于继承学习，而是来自于<u>不适的教育</u>。\r\n\r\n此前提到过，现代教育中的很多概念，不是以<u>个体认知视角</u>来划分的，而是以<u>社会需求视角</u>来划分的，因此人们很容易基于社会视角做出一些<u>不符合人脑特点的行为</u>。\r\n\r\n我们可以把学习能力分成<u>先天学习能力</u>和<u>后天学习能力</u>。先天学习能力包括出生便具有的好奇心、归纳能力等，后天学习能力主要是<u>利用语言来学习</u>的能力。教育的理想状态是保留先天学习能力，同时增强后天学习能力，但不适的教育不仅无法提升后天学习能力，还会弱化先天学习能力。\r\n\r\n",
+      "source_sha256": "ec8b951a0b64b4ac8342eba97229e2812f95ff7529ddb29a226fb745e115a7a2",
+      "explanation": "【本轮带读】接上章低效感追问，作者把不适教育与继承学习分开；先天包括好奇归纳，后天主要利用语言学习，理想是保留前者增强后者。不适教育可能两者都未支持。解释须保留“很多”“主要”等范围，不把所有教育或所有语言训练判为损害。",
+      "source_citations": [
+        "24-s0002"
+      ],
+      "prior_source_sha256": "ec8b951a0b64b4ac8342eba97229e2812f95ff7529ddb29a226fb745e115a7a2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 13,
+        "end_char": 323,
+        "pdf_page": 232,
+        "pdf_end": 232,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 232,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0232.png",
+            "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0003",
+      "original_text": "#c 说明 弱化现象\r\n\r\n下面从先天本能、概念错位、方法错位、动机错位、普遍结果、社会改造这几方面，大致描述一下这种弱化是如何产生的。\r\n\r\n",
+      "source_sha256": "91b57d1fe38d67d1cb0212b97779ca5ca9b815e917838aa4aeb4369073600ad5",
+      "explanation": "【本轮带读】六个方面构成后面顺序：先天本能、概念、方法、动机、普遍结果、社会改造。读者可分别追踪起点与后果，而非把多种问题合成孩子不努力。",
+      "source_citations": [
+        "24-s0003"
+      ],
+      "prior_source_sha256": "91b57d1fe38d67d1cb0212b97779ca5ca9b815e917838aa4aeb4369073600ad5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 323,
+        "end_char": 395,
+        "pdf_page": 232,
+        "pdf_end": 232,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 232,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0232.png",
+            "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0004",
+      "original_text": "#d 先天本能\r\n\r\n人类婴儿从出生开始，就会不断地与周围的环境进行交互，这碰碰、那摸摸，观察所发生的一切，并利用交互得到的经验（数据）渐构对世界的认识。他们很快就能下意识地完成抽象和归纳，自行学会“跌倒会感到疼痛”“冒烟的水会烫嘴”等知识。这种学习能力和学习动机，是人类经过数亿年的演化所形成的生存本能。\r\n\r\n",
+      "source_sha256": "49aa81088262b98cca67ec93797113d083f1f30d3c10473d6434f8fa2aa5c389",
+      "explanation": "【本轮带读】婴儿通过碰摸观察交互经验，抽象归纳疼痛与烫嘴预测，展示校园前就有学习。数亿年演化与生存本能是书中解释，未作外部经验验证；例子旨在说明先天能力，不要求把有风险行为安排作练习。",
+      "source_citations": [
+        "24-s0004"
+      ],
+      "prior_source_sha256": "49aa81088262b98cca67ec93797113d083f1f30d3c10473d6434f8fa2aa5c389",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 395,
+        "end_char": 552,
+        "pdf_page": 232,
+        "pdf_end": 232,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 232,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0232.png",
+            "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0005",
+      "original_text": "#d 概念错位\r\n\r\n大约在5到8岁时，孩子就会被送到学校，整天听老师讲课，放学回家做作业，有的还会被辅导班塞满业余时间。\r\n\n\n家长和老师反复叮嘱孩子要“好好学习”，但并没解释<u>什么是学习</u>，孩子只能根据校园现象来自行归纳。于是不少孩子便把自己每天上课所做的“听课和看书”归为“学习”。同时，家长也会把所有不利于应试的行为都归为“贪玩”，使得孩子对学习的认知逐渐被改造成与社会视角一致。\r\n\r\n",
+      "source_sha256": "d6c5d3718c9beb79cdef0316eb4d48420145ef1b3abcfcaf21bd854180fac035",
+      "explanation": "【本轮带读】约5—8岁校园活动被反复称“学习”却没有概念说明，孩子据听讲看书归纳外延；家长把不利应试行为叫贪玩，使目标向社会视角偏移。原文“不少”“有的”须保留，学校在场或听课本身不足以证明概念错位。",
+      "source_citations": [
+        "24-s0005"
+      ],
+      "prior_source_sha256": "d6c5d3718c9beb79cdef0316eb4d48420145ef1b3abcfcaf21bd854180fac035",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 552,
+        "end_char": 755,
+        "pdf_page": 232,
+        "pdf_end": 233,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 232,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0232.png",
+            "sha256": "a6c2bde4960de7b66387a521a942d8af86c315508bbad8ff1f40ea5598643713"
+          },
+          {
+            "pdf_page": 233,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0233.png",
+            "sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0006",
+      "original_text": "#d 方法错位\r\n\r\n孩子同样不清楚<u>怎么学习</u>，只能再次根据什么行为让自己得到了夸奖来猜测。当家长向亲朋炫耀孩子能背古诗或小九九时，孩子就会把“背诵书中和老师讲的内容”作为<u>怎么学习</u>的答案。于是，对于这些孩子来说，“怎么提升学习能力”自然就变成了“怎么提升背诵和记忆能力”。这也注定了他们会在学习方法的探求上走错方向。\r\n\r\n",
+      "source_sha256": "40aa5d6f9ca941ea22f8ef77967a11111a1ce688783f6ebaf9520e7511e1436b",
+      "explanation": "【本轮带读】背古诗、小九九受赞扬成为孩子归纳“怎样学”的材料，继而把提升学习误作提升记忆。问题是将此用法泛化成所有学习方法，不是原文宣称背诵没有任何用途；要检查目标需重现信息还是形成未见泛化。",
+      "source_citations": [
+        "24-s0006"
+      ],
+      "prior_source_sha256": "40aa5d6f9ca941ea22f8ef77967a11111a1ce688783f6ebaf9520e7511e1436b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 755,
+        "end_char": 930,
+        "pdf_page": 233,
+        "pdf_end": 233,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 233,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0233.png",
+            "sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0007",
+      "original_text": "#d 动机错位\r\n\r\n至于学习动机，也在社会视角的改造下，被替换成了自我强迫。\r\n\r\n不同于探索欲、好奇心等这些<u>先天本能的学习动机</u>，<u>社会视角下的学习动机</u>是需要被后天渐构的。\r\n\r\n然而，小孩子没有工作经验，父母所说的“学习是为了找到好工作”，对他们来说，只能成为<u>言存义空</u>的一句话。所以直到参加工作前，孩子都会疑惑于<u>为什么要学习</u>，不明白自己为什么不得不每天听课、做作业、考试，去记平时根本用不到的东西。孩子只知道这样可以让父母开心，于是，很多孩子或是为了讨父母开心，或是害怕被惩罚，强迫自己继续做这些事。\r\n\r\n",
+      "source_sha256": "d3e9fea4d9a72a819739a1bc6966cf585d9efa7aa8d9c4ac2cd1117efe73965d",
+      "explanation": "【本轮带读】先天探索欲与后天社会动机分开。无工作经验时“好工作”可能言存义空，实际驱动改成讨父母开心或怕罚而强迫；作者“只能”“直到工作前”的概括范围较强，须作为论述保留而不替具体孩子做确定心理诊断。",
+      "source_citations": [
+        "24-s0007"
+      ],
+      "prior_source_sha256": "d3e9fea4d9a72a819739a1bc6966cf585d9efa7aa8d9c4ac2cd1117efe73965d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 930,
+        "end_char": 1213,
+        "pdf_page": 233,
+        "pdf_end": 233,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 233,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0233.png",
+            "sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0008",
+      "original_text": "#d 普遍结果\r\n\r\n到了初中阶段，孩子就会出现以下几种反应。\r\n\r\n小部分孩子：先天学习能力因为其他幸运的因素被较好保留，同时还能适应随后的高中教学，一路稳步升学，是这套教育模式所筛选出的优胜者。\r\n\r\n小部分孩子：始终无法适应这种教学模式，以自己的方式进行逃避或对抗，是这套教育模式的淘汰者。\r\n\r\n大部分孩子：先天学习能力被逐渐弱化，或多或少地被记忆和背诵所取代，由\r\n\n\n于方法错误，自然也难以适应随后的高中生活，成绩平平。\r\n\r\n等到高中毕业，在学校里形成的片面的对学习的认知，会持续影响孩子的余生，以后每当要“学习”什么时，他们就会习惯性地按照在学校里采用的方式来学，期待别人的教授，习惯性地记忆别人的总结，对现象和数据越来越不敏感。\r\n\r\n例如，曾有习惯了高中教学方式的学生，在大学实验课上说：“做实验是在浪费时间，不如赶紧写出知识点让我们去记。”\r\n\r\n当这些孩子为人父母之后，又会基于自己对学习的认知去要求孩子，不断循环下去。\r\n\r\n",
+      "source_sha256": "e60eafd2e3294bcf0cb35b98bcb39bf6a1dd4c8849fd55606398bf430bfda622",
+      "explanation": "【本轮带读】作者按少部分保留且适应、少部分逃避对抗、大部分能力被背记替换描绘结果，再举大学实验被嫌不如知识点、成年继续记忆并传给下一代。比例和长期因果是作者群体概括，无本章测量依据；不能凭分数或课堂态度把个人确定归入某组。",
+      "source_citations": [
+        "24-s0008"
+      ],
+      "prior_source_sha256": "e60eafd2e3294bcf0cb35b98bcb39bf6a1dd4c8849fd55606398bf430bfda622",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 1213,
+        "end_char": 1639,
+        "pdf_page": 233,
+        "pdf_end": 234,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 233,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0233.png",
+            "sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275"
+          },
+          {
+            "pdf_page": 234,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0234.png",
+            "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0009",
+      "original_text": "#d 社会改造\r\n\r\n现代教育有一种改造力，会将人们<u>先天演化出的学习认识、方法和动机</u>，改造成<u>社会视角下的学习认识、方法和动机</u>。可一些孩子在这种改造中并未成功，还被覆盖掉了先天的学习本能。这便是为什么<u>不适的教育</u>会弱化一部分学生原本就有的学习能力。\r\n\r\n",
+      "source_sha256": "a76c6933e4d65835ccf1c30a8a7322f6889a6767704c5912fbb1fdd760d6e634",
+      "explanation": "【本轮带读】社会改造回收认识、方法和动机三轴：有些孩子新能力未成而旧本能被覆盖。限定“一些”“一部分”要保留，不推出社会需要与人脑特点必然不可兼容。",
+      "source_citations": [
+        "24-s0009"
+      ],
+      "prior_source_sha256": "a76c6933e4d65835ccf1c30a8a7322f6889a6767704c5912fbb1fdd760d6e634",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 1639,
+        "end_char": 1786,
+        "pdf_page": 234,
+        "pdf_end": 234,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 234,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0234.png",
+            "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0010",
+      "original_text": "#t 动物类比\r\n\r\n这就好比一只猫头鹰从小被按宠物猫的习性饲养，试着学习“卖萌”来换取被投喂，结果不仅没学成，飞天猎捕的本能也被覆盖掉了。\r\n\r\n",
+      "source_sha256": "f55087f4a0e9dd4d7316f68d4e23c19339ecb84b0f2cf1d3902befb3a5dd685e",
+      "explanation": "【本轮带读】猫头鹰按猫习性饲养，卖萌未学成又失猎捕，类比新能力未得且旧能力损失的结构。它不证明人脑本能覆盖的实际机制，也不把教育中的学生等同动物习性。t在此是类比而非练习。",
+      "source_citations": [
+        "24-s0010"
+      ],
+      "prior_source_sha256": "f55087f4a0e9dd4d7316f68d4e23c19339ecb84b0f2cf1d3902befb3a5dd685e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 1786,
+        "end_char": 1860,
+        "pdf_page": 234,
+        "pdf_end": 234,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 234,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0234.png",
+            "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0011",
+      "original_text": "#c 说明 错位理解\r\n\r\n社会视角下的学习还会让学生对<u>学习中的不同行为和角色</u>产生错位理解。这里简单罗列几类：\r\n\r\n- 混淆学习和读书。\r\n\r\n- 混淆科学和权威。\r\n\r\n- 混淆验证和评价。\r\n\r\n- 混淆概念和语言。\r\n\r\n",
+      "source_sha256": "bf9ef5de66fc0ba2eae5f701b131b9341ff81f7b619891568ece79e4ea0eed7c",
+      "explanation": "【本轮带读】四组错位把论证从能力弱化转向行为角色：学习/读书、科学/权威、验证/评价、概念/语言。先认识这些轴，再看实际材料被如何使用，不能只换词语就认为已解决。",
+      "source_citations": [
+        "24-s0011"
+      ],
+      "prior_source_sha256": "bf9ef5de66fc0ba2eae5f701b131b9341ff81f7b619891568ece79e4ea0eed7c",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 1860,
+        "end_char": 1982,
+        "pdf_page": 234,
+        "pdf_end": 234,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 234,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0234.png",
+            "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0012",
+      "original_text": "#c 说明 读书学习\r\n\r\n第一种错位理解是混淆学习和读书。\r\n\r\n很多学生在离开学校后，觉得自己不再需要“学习”了，还会说“学习没用，\r\n\n\n不如在社会上磨炼”之类的话。这说明，经过多年的社会化改造，他们对<u>学习</u>的认识已经被局限在了校园中。\r\n\r\n“在社会上磨炼”其实就是通过直接经验来渐构知识的创验学习，是最古老、最原始的学习形式，但已经不再被他们视为<u>学习</u>了。“学习”二字，已经被这些学生特指为了<u>读书</u>，也就是<u>基于语言材料的继承学习</u>。\r\n\r\n前面说过，语言的描述能力是有限的，并且继承学习又存在无法即时更新这一不足，所以一个人是不可能仅靠继承学习来认识世界的。如果这些学生只是用“学习”指代继承学习，用“磨练”指代创验学习，那也没有什么问题。然而，当面对需要进行创验学习的任务时，如学察言观色、学说话、学交际、学玩游戏，这些学生就因其中的“学”字，便不假思索地采用<u>看书、听讲的继承学习模式</u>。甚至连学游泳、学玩游戏，一些学生都想买本“教材”来学。也就是说，他们确实是对概念出现了混淆，而非指代方式不同。\r\n\r\n",
+      "source_sha256": "09615c0e170c85ce6793e2346cda322dd16e413d34807cf11d51aad12ce5ff0c",
+      "explanation": "【本轮带读】如果只是把继承叫学习、创验叫磨练但能正确选择行为，作者说没有问题；真正混淆表现为遇到任何“学”字任务便只读教材听讲。语言描述有限且继承更新不即时，需有直接经验创验；游泳游戏例批评的是不假思索单一选择，不禁止为实践读有用规则。",
+      "source_citations": [
+        "24-s0012"
+      ],
+      "prior_source_sha256": "edc3942d0719a1d416d216f5c471de32f491f922ec07256eaa2509e21c886005",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 1982,
+        "end_char": 2471,
+        "pdf_page": 234,
+        "pdf_end": 235,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 234,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0234.png",
+            "sha256": "34ba7f9759156685e09a2e7f68ac101a5a6af69df4488dd6e3946cbd076c7c36"
+          },
+          {
+            "pdf_page": 235,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0235.png",
+            "sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0013",
+      "original_text": "#c 说明 权威科学\r\n\r\n第二种错位理解是混淆科学和权威。\r\n\r\n刚上学时，孩子面对和自己想法不一样的知识时，会质疑并与老师争论。\r\n\r\n但在现行的教育体制中，学校不仅传授知识，还承担着升学选拔的责任。学生很快意识到，在这种选拔中，他们就像运动员，而学校就像裁判，是制定规则的权威，他们想得分就必须遵守规则。久而久之，他们不再质疑，而是形成了一种“老师说什么便是什么，只要能得分”的态度。\r\n\r\n同时，若学校以“科学”自居，会让学生认为“科学就是权威说对的东西”。这也是为什么很多学生会问：“科学一定是正确的吗？”在他们心中，这个问题真正的意思是：“科学是权威机构判定为对的东西，那么权威机构就不会犯错吗？”\r\n\r\n实际上，科学是一套用来创造和验证知识的方法论，其核心就在于质疑和验证。而作为选拔机构的学校由于缺乏鼓励质疑的环境，在教科学时可能会教出适得其反的效果，那就是“别质疑科学知识”的盲从态度。\r\n\r\n",
+      "source_sha256": "5b19653a37fd06ee1573b99138a22c26f1872510b812fd99d572bb6df2b76dcb",
+      "explanation": "【本轮带读】学校选拔规则与科学知识检验是不同角色。学生按裁判规则得分可能迁移成“权威说对就真”，作者以科学的质疑验证反驳。原文“若”“可能”保留；遵守考试规则与核对知识证据可以并存，不能反向把任何权威来源都判为无价值。",
+      "source_citations": [
+        "24-s0013"
+      ],
+      "prior_source_sha256": "5b19653a37fd06ee1573b99138a22c26f1872510b812fd99d572bb6df2b76dcb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 2471,
+        "end_char": 2877,
+        "pdf_page": 235,
+        "pdf_end": 235,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 235,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0235.png",
+            "sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0014",
+      "original_text": "#c 说明 评价验证\r\n\r\n第三种错位理解是混淆验证和评价。\r\n\n\n在现有的社会视角下，考试会被用来评价学生，并决定其是否能进入重点班、知名大学。久而久之，学生就会把<u>考试</u>和<u>评价</u>关联在一起。\r\n\r\n但在个体认知视角下，考试其实是继承学习的一环，学生需要利用考试来判断知识的掌握情况，决定接下来如何进行渐构。不论考试题目是做错了，还是没做错，都提供了经验和反馈，都有利于学习。有时，甚至<u>做错了</u>比<u>做对了</u>更有利于学习。\r\n\r\n然而，由于一些学生把<u>考试</u>单纯视为了<u>评价</u>，就会害怕犯错、逃避考试。不少学生宁可背书十遍，也不愿意去做题，一次又一次地放弃宝贵的学习材料。\r\n\r\n为什么这种心态是升学、选拔所导致的呢？\r\n\r\n因为孩子在非校园的学习中并不会逃避验证，没有害怕自己的评分受损的心理负担。\r\n\r\n例如，一些孩子遇到一款特别难的游戏，会十分兴奋地去尝试，不断基于失败的结果调整自己的策略，并不会担心自己在尝试的过程中暴露错误，甚至会为了得到验证（参加考试）而掏钱（投币玩游戏）购买一次额外机会。\r\n\r\n",
+      "source_sha256": "086d48ebb9f7479e0cc103ca33029ef2d1a9cb7f23617c2be261c96a126476c1",
+      "explanation": "【本轮带读】同一考试可用于社会选拔评价，也可提供个体模型反馈；对错都能帮助决定下一步，有时错误更有利。把考试单纯当评价导致怕错避题，游戏投币失败再调整作对照。例子支持反馈作用，不是所有孩子非校园都无负担、任何错题都会自动学习的实证证明。",
+      "source_citations": [
+        "24-s0014"
+      ],
+      "prior_source_sha256": "5fea31d0d8ef07a042fd3f41a22c9d7d4ea5830ef259cca9462d91da6d93e293",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 2877,
+        "end_char": 3365,
+        "pdf_page": 235,
+        "pdf_end": 236,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 235,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0235.png",
+            "sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f"
+          },
+          {
+            "pdf_page": 236,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0236.png",
+            "sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0015",
+      "original_text": "#c 说明 概念语言\r\n\r\n最后一种错位理解是混淆概念和语言。\r\n\r\n前面讲过，大脑是通过语言来间接地表达概念及其关系的。在继承学习中，<u>知识的描述</u>和<u>知识的名称</u>都只是语言符号，并非<u>知识本身</u>，因为这些语言符号是不固定、不唯一的，会在不同的语境中变换指代。这些语言是<u>学习材料</u>。正确的学习方式是运用学习材料来渐构知识。\r\n\r\n然而，那些认为“学习就是把书中和老师讲的内容记住”的学生，很容易把<u>语言材料</u>和<u>知识本身</u>混淆，每次学习都着力于记住讲解，努力的方向错了，结果并未渐构出知识，只是把概念的名称和概念的定义记忆了下来。这将导致他们越学越吃力，尤其是在数学概念的学习上。\r\n\r\n更糟的是，这种错误认识会伴随他们成长。等他们参加工作后，每当想学习什么新知识时，还是习惯性地去记忆语言符号。\r\n\n\n",
+      "source_sha256": "26d0c2ca7147690b97c159a74862cfe92f52bbe01ffea36b3747d34173f971d6",
+      "explanation": "【本轮带读】知识名称和描述是随语境变指代的语言材料，所需知识是借材料渐构的概念与关系。只保存名称定义可能没有判别推测能力；越多符号不等于越强知识。记忆材料可服务渐构，问题在用它替代目标，不应删除原始文字或停止必要记忆。",
+      "source_citations": [
+        "24-s0015"
+      ],
+      "prior_source_sha256": "26d0c2ca7147690b97c159a74862cfe92f52bbe01ffea36b3747d34173f971d6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 3365,
+        "end_char": 3749,
+        "pdf_page": 236,
+        "pdf_end": 236,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 236,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0236.png",
+            "sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0016",
+      "original_text": "#c 说明 引入下上\r\n\r\n接下来，我们将进入<u>下上视角</u>（以继承学习为主的下上视角）。该视角是最核心的学习分类方式，没有之一。\r\n\r\n",
+      "source_sha256": "c40877e60c797e2b4b850e071e92512f1b0233ad306552f4bebe91739562e311",
+      "explanation": "【本轮带读】作者引入以继承为主的下上视角并称最核心；这是本书后续的讲解重心与价值判断。它未声称所有学习只有该维度，前章四维相对独立仍有效。",
+      "source_citations": [
+        "24-s0016"
+      ],
+      "prior_source_sha256": "c40877e60c797e2b4b850e071e92512f1b0233ad306552f4bebe91739562e311",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 3749,
+        "end_char": 3822,
+        "pdf_page": 237,
+        "pdf_end": 237,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 237,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0237.png",
+            "sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0017",
+      "original_text": "### 主干提要\r\n\r\n1.基于社会视角划分的概念，易构造出违背大脑先天机制的“学习”要求。\r\n\r\n2.很多人感觉继承学习低效，是因为将其与校园中的低效学习混淆了。\r\n\r\n3.教育的理想状态是保留先天学习能力，增强后天学习能力。\r\n\r\n4.不适的教育不仅无法提升后天学习能力，还会弱化先天学习能力。\r\n\r\n5.社会视角下的学习常让学生混淆学习和读书、科学和权威、验证和评价、概念和语言。\r\n\r\n",
+      "source_sha256": "a2d3ce21bf1f6defc0f7852bafc76f75e80a36a017be2109db7d844be476e43e",
+      "explanation": "【本轮带读】五条主干回收社会视角要求、继承与校园低效混淆、两能力理想及损害、四组角色。复习可为每条选实验、游戏或猫头鹰等材料说明其作用；提要是作者论证概括，不是群体比例的独立证据。",
+      "source_citations": [
+        "24-s0017"
+      ],
+      "prior_source_sha256": "a2d3ce21bf1f6defc0f7852bafc76f75e80a36a017be2109db7d844be476e43e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 3822,
+        "end_char": 4019,
+        "pdf_page": 237,
+        "pdf_end": 237,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 237,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0237.png",
+            "sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "24-s0018",
+      "original_text": "### 概念提要\r\n\r\n- 先天学习能力：出生便具有的探索、观察和归纳冲动等学习能力。\r\n\r\n- 后天学习能力：以语言材料为主、需要后天训练才有的学习能力。\r\n",
+      "source_sha256": "cb3f63bd7da88c84e5a9cbc84ff0f4f5338893453ec23f2dc0320401aabebba5",
+      "explanation": "【本轮带读】先天是出生便有探索观察归纳冲动等，后天是以语言材料为主、需训练的能力。抓住“为主”“等”，避免先天等于所有非语言、后天等于所有继承的严格等号。",
+      "source_citations": [
+        "24-s0018"
+      ],
+      "prior_source_sha256": "cb3f63bd7da88c84e5a9cbc84ff0f4f5338893453ec23f2dc0320401aabebba5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/24.md",
+        "start_char": 4019,
+        "end_char": 4099,
+        "pdf_page": 237,
+        "pdf_end": 237,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 237,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0237.png",
+            "sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "afe733394ef761c64ef50a8a94f5e4fa98a41226bff83576729a920b2a6348af",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/24.json",
+    "fields": {
+      "chapter_question": "23-s0035问继承为什么仍被感低效，24-s0002把来源追向教育安排如何偏离个体认知；0003—0015描述弱化链及四组混淆，为0016转下上视角准备材料用途问题。",
+      "definitions_and_distinctions": "24-s0002/0018区分先天探索观察归纳与以语言为主需训练的后天能力；0005—0007概念/方法/动机错位不同；0011—0015区分学习/读书、科学方法/权威规则、验证反馈/评价选拔、概念关系/语言材料。名称不同未必混淆，0012以行动选择是否错判。",
+      "argument_in_source_order": "24-s0002承接低效感和两能力理想→0003列路线→0004先天交互→0005校园外延归纳→0006赞扬导出背记方法→0007远期动机言存义空→0008三组反应与代际循环→0009社会改造→0010类比→0011列四混淆→0012—0015逐项展开→0016引入继承下上→0017—0018提要。",
+      "examples_and_analogies": "24-s0004婴儿疼痛/烫嘴说明交互预测；0006古诗小九九说明方法归纳；0007好工作与讨父母说明动机条件；0008实验句显示习惯延续；0010猫头鹰仅映射新未成旧被覆盖；0012游泳游戏检查材料选择；0013运动员裁判仅对应选拔规则；0014游戏投币显示反馈探索。",
+      "figures_and_tables": "无独立原图、表或脚注；PDF232—237六张scan均已view_image original查看。概念错位232—233、普遍结果233—234、读书学习234—235、评价验证235—236连续读完；PDF237五主干和二概念完整核对。",
+      "conditions_and_limits": "24-s0002“很多/主要”、0005“约/有的/不少”、0009“一些/一部分”、0013“若/可能”、0014“有时”均保留。0007工作前动机与0008多数结果、0004演化因果是作者概括，书内未提供统计测量，本轮无独立认证。类比不充作神经机制证明；考试评价与验证可同时存在，背记可用于信息重现。",
+      "links_to_previous_and_next": "实际已读23-s0004—0015的创继来源和学习目的、0028—0034的效率前提/材料协议/实践；22-s0002—0004说明单维片面与下上起点。24-s0015材料不是知识接回来源比对和重建，0016明确下一章下上视角以继承为主，当前不提前把新维度当唯一分类。",
+      "author_editor_new_separation": "18段作者原书及六扫描完整；独立官网24框架已读但没有本章作者右栏。完整旧编者批注含调试重看课程新题解析，未作为本轮盲题。本轮诊断提醒与三道证书/岗位/双目标课程题是新应用层，不覆盖作者群体判断。",
+      "unresolved_questions": "六页没有确定扫描/转写差异或未读段；群体比例、动力发展及本能覆盖的科学范围、下上“最核心”比较依据未在本章详细证明，保持作者论述身份。未以个人成绩替代学习诊断；peer与heldout pending、semantic_truth_certified=false。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      232,
+      233,
+      234,
+      235,
+      236,
+      237
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0235-c01",
+        "pdf_page": 235,
+        "before": "通过<u>直接经验</u>来渐构知识",
+        "after": "通过直接经验来渐构知识",
+        "category": "markup",
+        "location": "读书学习第二段",
+        "rationale": "放大后直接经验下未印横线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0235-c02",
+        "pdf_page": 235,
+        "before": "但已经不再被他们视为学习了。",
+        "after": "但已经不再被他们视为<u>学习</u>了。",
+        "category": "markup",
+        "location": "读书学习第二段",
+        "rationale": "学习二字下印有横线，原转写遗漏。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0236-c01",
+        "pdf_page": 236,
+        "before": "在现有的社会视角下，<u>考试</u>会被用来<u>评价</u>学生",
+        "after": "在现有的社会视角下，考试会被用来评价学生",
+        "category": "markup",
+        "location": "页首第一句",
+        "rationale": "放大确认第一句考试、评价均未下画线，后句两词有线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0236-c02",
+        "pdf_page": 236,
+        "before": "不论考试题目是<u>做错了</u>，还是没做错",
+        "after": "不论考试题目是做错了，还是没做错",
+        "category": "markup",
+        "location": "第二段",
+        "rationale": "第一处做错了无横线；后文两处做错了/做对了有线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0236-c03",
+        "pdf_page": 236,
+        "before": "就会害怕犯错、逃避<u>考试</u>。",
+        "after": "就会害怕犯错、逃避考试。",
+        "category": "markup",
+        "location": "第三段",
+        "rationale": "逃避考试无下画线，该段前面的考试和评价有线。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/24.md",
+    "text": "## 第24章 不适教育\r\n\r\n### 本章脉络\r\n\r\n上一章说明继承的效率条件，本章把某些低效感追到不适的教育安排。先按认识、方法、动机三条路径描述错位，再看长期习惯与社会评价怎样维持这些过程。随后分清四组被混淆的角色，最后为下上视角铺路：学习不仅要接收材料，还要恢复它们与模型、实践和反馈的关系。\r\n\r\n### 感觉来源·弱化现象·先天本能\r\n\r\n原文：[原文·感觉来源](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0002) · [原文·弱化现象](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0003) · [原文·先天本能](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0004)\r\n\r\n本章区分与环境互动中已有的探索、观察和归纳能力，以及后天需要训练的语言材料加工能力。理想的教育是让两者共同发展；低效感若来自加工语言的方法失配，就不能据此判定继承这一形成方式本身无效。婴儿交互的例子让“学习”从校园名称退回认识世界的活动，随后才便于检查教育安排是否支持这种活动。\r\n\r\n### 概念错位·方法错位·动机错位\r\n\r\n原文：[原文·概念错位](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0005) · [原文·方法错位](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0006) · [原文·动机错位](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0007)\r\n\r\n三条路径各有起点：学校里反复发生的听讲与看书，可能被孩子归纳成学习的全部外延；背诵获得赞扬，可能被归纳成唯一有效方法；远期的工作目标缺少具体经验，又可能只能靠外部要求维持行为。这样一来，想提升学习能力便被转成想提升背诵能力，探索的目标与加工的方式一同偏移。\r\n\r\n诊断时要分别问“他认为什么算学习、实际做了什么、为何愿意继续做”，而不是把三个问题全归成不够努力。这些路径也可以单独出现：知道目标却不懂方法，与会用方法却缺少动机，需要的材料和反馈并不相同。\r\n\r\n### 普遍结果·社会改造·动物类比\r\n\r\n原文：[原文·普遍结果](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0008) · [原文·社会改造](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0009) · [原文·动物类比](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0010)\r\n\r\n原书按适应、对抗和习惯被替换的表现描绘结果，再用“实验不如直接给知识点”的话说明，错误用法可延续到后来的任务。父母沿自己的旧认识教下一代，又让同一过程循环。猫头鹰类比所强调的是：一个安排可能既未形成所求的新能力，又挤掉原本可用的能力；它是结构类比，不是人脑学习的生物机制证明。\r\n\r\n这些群体叙述用于提出诊断方向，实际分析一个人时，还须检查他的具体活动与反馈。适应选拔、保持探索和善用语言材料并不天然互斥，不能仅凭成绩或对课堂的态度，把个人直接装入一种结果类别。\r\n\r\n### 错位理解·读书学习\r\n\r\n原文：[原文·错位理解](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0011) · [原文·读书学习](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0012)\r\n\r\n“读书”与“社会磨炼”若只是两种名称，未必影响实际学习；问题出在看见任务叫“学”，便只选听讲与看书。书中游泳、交际和游戏等例子要求根据模型类型选择材料：继承可提供概念、规则和方向，但现实交互还会提供描述难以穷尽、需要自主系统调整的信息。将这两种来源并用，比凭活动名称预先排除一类更符合所要形成的能力。\r\n\r\n### 权威科学\r\n\r\n原文：[原文·权威科学](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0013)\r\n\r\n学校作为选拔者制定得分规则，与科学通过质疑、验证形成知识，是两种角色。学生若把“按规则得分”推广成“权威认可就等于知识有效”，便会把规则来源错当真伪证据。学习时需要能说明采用某个概念与关系的依据，以及它如何接受检查；承认考试规则，并不要求放弃对知识范围和证据的核对。\r\n\r\n### 评价验证\r\n\r\n原文：[原文·评价验证](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0014)\r\n\r\n同一道考试题既可参与社会评价，也可提供个体学习反馈，二者的作用可以共存。游戏里不断失败再调整的例子，显出验证在没有评分身份负担时怎样支持改进。错误要有可解释的反馈，并转成模型或材料的调整，才发挥这项作用；对学习者而言，避开所有检查只会失去判断下一步该补什么的依据。\r\n\r\n### 概念语言·引入下上\r\n\r\n原文：[原文·概念语言](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0015) · [原文·引入下上](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0016)\r\n\r\n名称和描述是语言材料，概念及可用关系是应渐构的内容。若只保存前者，就会在越复杂的知识里积累越多符号，而没有同步增加现实判别与推测能力。这一错位把本章重新接回三大世界和知识坍缩，也引出下章：从具体材料与抽象关系的连接方向，进一步说明拿到材料究竟怎样加工。\r\n\r\n### 主干提要·概念提要\r\n\r\n原文：[原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0017) · [原文·概念提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=24&segment=24-s0018)\r\n\r\n本章提要可按“保留交互探索、增加语言加工、使验证服务改进”回顾，再分别核查学习与读书、科学与权威、评价与验证、概念与语言四组角色。四组都不是只换名称，而是要让实际行动回到正确目标和材料用途。\r\n\r\n### 消化后的判断\r\n\r\n我会把需要保存、需要理解和需要实际练习的内容放回各自用途，并为练习保留可暴露错误的机会。读者在本书中得到一个漂亮解释，也需要接到具体对象和新情境；批注因此应帮助读者使用材料、追踪关系与获得反馈，而不只是让“感觉懂了”更强。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**学生连续看完十节调试课程，觉得讲得都懂，却怕自己写程序会犯错，于是继续重看课程。怎样调整这次学习？\r\n\r\n**解析：**先选一个与课程范围相合、但实例不同的小程序，实际预测行为、运行并定位一个错误，再把反馈回接到具体规则和判别条件。重看可以补缺失的语言理解，但不能替代操作中的验证。记录哪里判断不同、怎样修正，比仅记录看了几遍更能决定下一步材料；这项练习提供证据，不代表完成后所有调试能力都已掌握。\r\n\r\n"
+  }
+}

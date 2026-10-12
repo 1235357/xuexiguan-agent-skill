@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 344,
+  "print_page": 338,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0344.md",
+  "source_text_sha256": "989b3d6272691f8ae9de99a18c341abe71cbc020505df28dc5632787db88d1ab",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0344.png",
+  "scan_sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "续横纵扩展段、靶图原理和靶图使用全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "表格仅作为文字提及，无实际表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "输入→表征→输出箭头与三个模型列举核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "有结构地组织、要素/关系、三个模型及不断更新积累等下画线逐处核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首不然续343限定；末在靶图的续345下层里。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上338和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "338 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "靶图原理说明方框线条颜色不重要、表格可表达关系；三个模型和三类表述定义全文齐全。",
+    "归纳映射、抽象输入、抽象输出三个条目保留；验证使用靶图下层没有的新情况，末句跨345。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

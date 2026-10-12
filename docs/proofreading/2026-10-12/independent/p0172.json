@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 172,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "321687fc71e7003045d095d0682f72e4ca8075c9c0a76072424f8000f069ccb3",
+  "source_text_sha256": "11308f3c369aaa5c665fd663355cd12c84ed919f9a796cef2b0b42c244ddf58f",
+  "checks": [
+    {
+      "correction_id": "p0172-c01",
+      "correction_sha256": "261fc811369b46e814edafa6c9511d3e46d8f6c13fda310b138490a4bba9a3f1",
+      "result": "confirmed",
+      "rationale": "已独立打开完整原页和原PDF 300 dpi直接写出段裁切。下画线明显起于“判”字之前，其字下方没有连续细线；保留其字且将其移出u标签符合原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

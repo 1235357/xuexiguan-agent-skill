@@ -1,0 +1,92 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 83,
+  "print_page": 77,
+  "unit_id": "09",
+  "reviewer_identity": "/root/visual_b",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0083.md",
+  "source_text_sha256": "f6a0b3d7f0dea8bfebabe32fff66a9e2e744a3b904050e4450d0b2bab66bba6c",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0083.png",
+  "scan_sha256": "23ce219e3f9681475444b0397131925978ad3310083b6c06acfc7dcd20123299",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已逐字比较本页全文及角色标题。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无独立数学或外文符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对页末/页首概念、是否天然存在的续句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉实际印字另列，正文不混入。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "页眉右",
+      "text": "09 类固有观 | 77"
+    }
+  ],
+  "observations": [
+    "文件处理三个目标依次剪辑视频、区分处理进度、腾出空间；抽象依据段齐。",
+    "页末如何划分承接下一页概念；发现观念翻译和建夹依据下画线缺漏。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
+  ],
+  "corrections": [
+    {
+      "before": "为了区分处理不同文件",
+      "after": "为了<u>区分处理不同文件</u>",
+      "category": "markup",
+      "location": "正文对应下画线",
+      "rationale": "扫描区分处理不同文件有下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "连划分文件夹的行为都是多余的",
+      "after": "连<u>划分文件夹的行为</u>都是多余的",
+      "category": "markup",
+      "location": "正文对应下画线",
+      "rationale": "扫描划分文件夹的行为有下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_remaining",
+    "history_path": "docs/proofreading/2026-10-12/history/p0083-rejected-review.json"
+  }
+}

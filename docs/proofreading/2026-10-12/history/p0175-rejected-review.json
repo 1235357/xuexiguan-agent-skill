@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 175,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "e626df7f5dadd198dc46bb455be0e79257ba9617b1e8510fdfe24772ca6a0787",
+  "source_text_sha256": "149209c3d341a221e5b3b613472fc834309f7f6b6b5418bdf344ba0f97f8919f",
+  "checks": [
+    {
+      "correction_id": "p0175-c01",
+      "correction_sha256": "e94c911db979225bd6d3ac4a823607d70ba93c425b5f28f36a98619d60a379fe",
+      "result": "confirmed",
+      "rationale": "独立整页查看并检查原PDF 300 dpi判别能力段裁切。“把所有对象都给判别模型”中所有对象下方存在独立连续细线，止于象字，补u标签符合原印。"
+    },
+    {
+      "correction_id": "p0175-c02",
+      "correction_sha256": "4a7432403d5790d93a91b37d331036976a6b51e5e4891ff955dabadbe055a405",
+      "result": "rejected",
+      "rationale": "独立整页查看并检查原PDF 300 dpi难举例子段裁切。“哪些具体问题”下方无独立连续细线；些、具等字的底横属于字形笔画，不能当作下画线。应保留原有未加u标签文本。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

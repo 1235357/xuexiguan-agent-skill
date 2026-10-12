@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 105,
+  "print_page": 99,
+  "unit_id": "11",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0105.md",
+  "source_text_sha256": "96543853cfe02f47bd5bad4618c37775eb24c199f88e88f40eef0fcebc5797a2",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0105.png",
+  "scan_sha256": "57dc38d38747a5266d8b5cf5372424be11533e8ed40c9f7adfb9ebb2217ba95e",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对趋同何来续句、多联约束、交通约束、生物基础、真理吗及主干提要第1项；A/B/C/D/E各字母下画线和两个因素说明相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查A/B/C/D/E，无公式。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开头概念时续104页；第1项主干提要后106页接第2项。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "11 理论不一 | 99"
+    }
+  ],
+  "observations": [
+    "核对趋同何来续句、多联约束、交通约束、生物基础、真理吗及主干提要第1项；A/B/C/D/E各字母下画线和两个因素说明相符。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,1847 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "17",
+  "original_unit_sha256": "654fa8eff259b26c925cda593e2f764adcebed322effd7addf01dd5cdd67ae0e",
+  "segments": [
+    {
+      "segment_id": "17-s0001",
+      "original_text": "# 17 信息推测\n\n",
+      "source_sha256": "1e25f1abfeb3eeed01449b4c2d51efa3ecadcbd36255afb484eca74940254b73",
+      "explanation": "【本轮带读】章题将第二部分的量化任务落实到思考怎样描述。此处先给信息推测的共同结构，尚未解释模型每个部分怎样建立。",
+      "source_citations": [
+        "17-s0001"
+      ],
+      "prior_source_sha256": "1e25f1abfeb3eeed01449b4c2d51efa3ecadcbd36255afb484eca74940254b73",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 154,
+        "pdf_end": 154,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 154,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+            "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0154",
+            "pdf_page": 154,
+            "labels": [
+              "17-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+            "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+            "unit_id": "17",
+            "size_px": [
+              475,
+              245
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0002",
+      "original_text": "#c 说明 何谓思考\n\n学习的成果，最终会体现在思考能力上。那么如何描述思考呢？\n\n先看两个例子。\n\n",
+      "source_sha256": "0689b036740e2c29cc522a18ee505f000a7b9e545509dab9ad2bc871ad2c57bf",
+      "explanation": "【本轮带读】开头把学习成果连接到思考能力，提问如何描述思考；随后的打车和打球是寻找共性的两种材料，而不是以能计算车费概括全部学习。",
+      "source_citations": [
+        "17-s0002"
+      ],
+      "prior_source_sha256": "0689b036740e2c29cc522a18ee505f000a7b9e545509dab9ad2bc871ad2c57bf",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 11,
+        "end_char": 62,
+        "pdf_page": 154,
+        "pdf_end": 154,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 154,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+            "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0154",
+            "pdf_page": 154,
+            "labels": [
+              "17-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+            "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+            "unit_id": "17",
+            "size_px": [
+              475,
+              245
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0003",
+      "original_text": "#e 打车推测\n\n打出租车时，我们可以查到距离、起步价、每公里计价等信息，而我们需要知道的是<u>总价</u>。于是，我们常会根据<u>距离</u>、<u>起步价</u>、<u>每公里计价</u>等信息去推测<u>总价</u>。\n\n",
+      "source_sha256": "54ad918ffe10af04ae55e8d248fd942448fa160c203fa1b951a281092e09e158",
+      "explanation": "【本轮带读】车费例明确已知的是距离、起步价、每公里计价等，未知目标是总价。不要将距离当目标或把总价误记为已有依据；例中“等”保留还有其他计价条件的可能。",
+      "source_citations": [
+        "17-s0003"
+      ],
+      "prior_source_sha256": "54ad918ffe10af04ae55e8d248fd942448fa160c203fa1b951a281092e09e158",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 62,
+        "end_char": 178,
+        "pdf_page": 154,
+        "pdf_end": 154,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 154,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+            "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0154",
+            "pdf_page": 154,
+            "labels": [
+              "17-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+            "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+            "unit_id": "17",
+            "size_px": [
+              475,
+              245
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0004",
+      "original_text": "#e 打球推测\n\n打羽毛球时，我们可以观测到对手的动作和球的位置等信息，而大脑需要确定的是控制相应肌肉进行反击的神经信号（一种内隐信息）。于是，大脑会根据<u>对手的动作和球的位置</u>等信息去推测<u>反击的神经信号</u>。\n\n",
+      "source_sha256": "141e777a059e6b9ed82ec26ec7f02c502032c2c106e0d3a139c5f0f8867f1fa0",
+      "explanation": "【本轮带读】打球例的依据是对手动作和球位置，目标是控制反击肌肉的神经信号。输出可以内隐，不限于能说出的一句话；此例保留作者关于大脑处理的描述身份。",
+      "source_citations": [
+        "17-s0004"
+      ],
+      "prior_source_sha256": "141e777a059e6b9ed82ec26ec7f02c502032c2c106e0d3a139c5f0f8867f1fa0",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 178,
+        "end_char": 295,
+        "pdf_page": 154,
+        "pdf_end": 154,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 154,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+            "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0154",
+            "pdf_page": 154,
+            "labels": [
+              "17-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+            "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+            "unit_id": "17",
+            "size_px": [
+              475,
+              245
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0005",
+      "original_text": "#d 信息推测\n\n从这两个例子中可以发现思考的一个共性——都是从一堆信息出发，加工，得到另一堆信息。我们可以将大脑的思维过程抽象类化为一种关于信息的加工过程，如图17-1所示。\n\n![[Assets/Pages/page-0154.png]]\n\n图17-1\n\n若仅从过程视角来看，我们会忽略信息加工前后的作用，将思维过程称为“信\n\n\n息加工”或“从输入推测输出”。\n\n但若从功能视角来看，我们则会保留信息加工前后的作用，将思维过程称为“信息推测”或“从已知推测未知”。\n\n基于这两种视角的称呼都可以使用，但本书强调目的，因此采用“信息推测”这个名称。\n\n",
+      "source_sha256": "897ffb5cd5d3fec68f5c04fa99ee9b290a0a064ee0b2df9182488d2c6a6bc633",
+      "explanation": "【本轮带读】两例被抽象为由信息经加工得到信息；图17-1左依据右目标。过程视角称信息加工，功能视角称已知推未知，作者因强调目的采用信息推测，两种称呼都准许。跨页的“信息加工”须连读。",
+      "source_citations": [
+        "17-s0005"
+      ],
+      "prior_source_sha256": "897ffb5cd5d3fec68f5c04fa99ee9b290a0a064ee0b2df9182488d2c6a6bc633",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 295,
+        "end_char": 572,
+        "pdf_page": 154,
+        "pdf_end": 155,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 154,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+            "sha256": "8f130e400cf1e69d1d36bdb2954edae9dc3594d039af6c87a0763d5aa673abf6"
+          },
+          {
+            "pdf_page": 155,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+            "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0154",
+            "pdf_page": 154,
+            "labels": [
+              "17-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+            "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+            "unit_id": "17",
+            "size_px": [
+              475,
+              245
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0006",
+      "original_text": "#e 预测\n\n本书之前提到的预测实际上就是信息推测的一种特例，不同之处在于：预测是从当下推测未来，而推测的外延更广，不仅可以从当下推测未来，还可以是（但不限于）：\n\n- 从当下推测过去。\n- 从后果推测前因。\n- 从微观推测宏观。\n- 从行为推测心理。\n- 从局部推测全局。\n\n",
+      "source_sha256": "88a07c9e6c1ae2ec64f24a0feba54a25e8d30fec8df2fc8b334dd62adaba3114",
+      "explanation": "【本轮带读】预测是从当下到未来的特例；推测还可当下到过去、后果到前因、微观到宏观、行为到心理、局部到全局，并明确不限于这五项。把推测都解成预测会缩小其外延。",
+      "source_citations": [
+        "17-s0006"
+      ],
+      "prior_source_sha256": "88a07c9e6c1ae2ec64f24a0feba54a25e8d30fec8df2fc8b334dd62adaba3114",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 572,
+        "end_char": 711,
+        "pdf_page": 155,
+        "pdf_end": 155,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 155,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+            "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0007",
+      "original_text": "#d 基础组件\n\n当然，人脑的思维过程并非总是上例中那样的简单情况，但不论多复杂的思维过程，都可以被拆解成若干个信息推测的组合。\n\n",
+      "source_sha256": "f351eba51f21c9e7be1265d35825f22269eaab78ab65704a83e8754d426df719",
+      "explanation": "【本轮带读】复杂思维被作者主张可拆为若干信息推测的组合。此段是基础组件观点，不能推成组合总是线性、每步都外显或每项推测都正确。",
+      "source_citations": [
+        "17-s0007"
+      ],
+      "prior_source_sha256": "f351eba51f21c9e7be1265d35825f22269eaab78ab65704a83e8754d426df719",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 711,
+        "end_char": 777,
+        "pdf_page": 155,
+        "pdf_end": 155,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 155,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+            "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0008",
+      "original_text": "#e 做数学题\n\n例如，做数学题的思维过程，就可以被拆解成若干个信息推测的组合，每个信息推测都涉及从输入信息到输出信息的加工。\n\n",
+      "source_sha256": "19c9a6eecda0728fe0e4ec77e98acbb68c8c61cc8112c3af8514cd66f620d3a0",
+      "explanation": "【本轮带读】数学解题被归入多项输入到输出加工的组合，用熟悉活动支持上一段共同描述；作者没有在这里给某一道具体题的拆解步骤。",
+      "source_citations": [
+        "17-s0008"
+      ],
+      "prior_source_sha256": "19c9a6eecda0728fe0e4ec77e98acbb68c8c61cc8112c3af8514cd66f620d3a0",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 777,
+        "end_char": 842,
+        "pdf_page": 155,
+        "pdf_end": 155,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 155,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+            "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0009",
+      "original_text": "#d 两类推测\n\n信息推测也可分为两种类型——经验推测和模型推测，区别为是否<u>要运用可泛化模型来推测未见信息</u>。\n\n此前讲过<u>经验预测</u>和<u>模型预测</u>，只要将二者扩展一下，去掉“从当下推测未来”的限制，就可以直接扩展到<u>经验推测</u>和<u>模型推测</u>。\n\n\n",
+      "source_sha256": "d6391ec99565e0af98632c4eea34192c47d0f49619ca89e7f87984755716a003",
+      "explanation": "【本轮带读】分经验与模型的标准是是否运用可泛化模型处理未见信息，沿用前文两类预测但去掉时间方向限制。活动复杂与否、是否数字运算不是这个分类标准。",
+      "source_citations": [
+        "17-s0009",
+        "03-s0012",
+        "03-s0018"
+      ],
+      "prior_source_sha256": "d6391ec99565e0af98632c4eea34192c47d0f49619ca89e7f87984755716a003",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 842,
+        "end_char": 993,
+        "pdf_page": 155,
+        "pdf_end": 155,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 155,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0155.png",
+            "sha256": "0edda1a7db2b12d24838c33a453d6db296813f5fd2217ec687865d01e702dcf7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0010",
+      "original_text": "#c 说明 数学描述\r\n\r\n对<u>信息推测</u>有了基础认识后，接下来，我们将运用数学概念对信息推测进行更深入的探讨。毕竟“从一堆信息推测另一堆信息”的表述，只是一种简略说法，缺失很多细节，容易让人以为自己理解了，但实际难以应用。\r\n\r\n",
+      "source_sha256": "7a6b8771f1de8125a61b98cf506757dc91a94c7e7a672b043566ecd5e8ea9c71",
+      "explanation": "【本轮带读】自然语言的“一堆到另一堆”过于简略，可能造成感觉懂却难用；因此接下来用数学概念细化描述。数学术语在这里服务于执行和检验范围。",
+      "source_citations": [
+        "17-s0010"
+      ],
+      "prior_source_sha256": "7a6b8771f1de8125a61b98cf506757dc91a94c7e7a672b043566ecd5e8ea9c71",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 993,
+        "end_char": 1114,
+        "pdf_page": 156,
+        "pdf_end": 156,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 156,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+            "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0011",
+      "original_text": "#c 说明 本体数学\r\n\r\n在开始探讨之前，需要提醒大家避开两个误区。\r\n\r\n首先，数学概念只是我们用来分析和描述思维过程的一个工具，并不是说思维过程在本体上等同于数学。\r\n\r\n之所以要提醒大家这一点，是因为生活中经常能听到诸如“X不过是数学/统计学”的言论。这其实也是类固有观的一种表现，因为说话人把<u>“X是Y”的句式</u>解读成了“X在物质世界中的本体是Y”。“不过是”这个用语，也反映了说话人在得知X只是数学后，感叹自己此前高估了X的本体。\r\n\r\n",
+      "source_sha256": "c852f2035723ab504885f501494a32578543087d0512f561462b6c8d191893f6",
+      "explanation": "【本轮带读】第一误区把描述工具误认成对象本体。“X不过是数学”被作者归为类固有观表现，提醒数学概念分析思考不等于思考在物质本体上变为数学。",
+      "source_citations": [
+        "17-s0011",
+        "09-s0012"
+      ],
+      "prior_source_sha256": "c852f2035723ab504885f501494a32578543087d0512f561462b6c8d191893f6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 1114,
+        "end_char": 1344,
+        "pdf_page": 156,
+        "pdf_end": 156,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 156,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+            "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0012",
+      "original_text": "#d 两种是\r\n\r\n实际上，汉语中的“是”有两种含义：一个是<u>经验推测下的“是”</u>，即<u>等同于</u>；另一个是<u>模型推测下的“是”</u>，即<u>被归于</u>。\r\n\r\n- 当X和Y的抽象层级没有差异时，<u>“X是Y”句式</u>中的“是”意为<u>等同于</u>。\r\n- 当X和Y的抽象层级一低一高时，<u>“X是Y”句式</u>中的“是”意为<u>被归于</u>，也就是<u>将X归类于Y</u>，暗示着我们接下来将用Y的处理方式来处理X。\r\n\r\n",
+      "source_sha256": "96e0cd40f6ef9d86ca5763c2d2e9a83842f5650811fdd9f365a8c16028436fc7",
+      "explanation": "【本轮带读】作者在本书语境按抽象层级解释两种“是”：同层等同、低高层归类；被归于Y意味着用Y的统一处理法处理X。这是本章处理句式的规定，不能宣称已穷尽汉语全部用法。",
+      "source_citations": [
+        "17-s0012"
+      ],
+      "prior_source_sha256": "96e0cd40f6ef9d86ca5763c2d2e9a83842f5650811fdd9f365a8c16028436fc7",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 1344,
+        "end_char": 1582,
+        "pdf_page": 156,
+        "pdf_end": 156,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 156,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+            "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0013",
+      "original_text": "#e 是H₂O\r\n\r\n举例说明，“王阳明是王守仁”“水的化学式是H₂O”，其中的“是”都意为<u>等同于</u>。\r\n\r\n但“苏格拉底是哲学家”并非在说“苏格拉底”在本体上与<u>哲学家</u>这一概念等同，而是说：我们暂时剥离“苏格拉底”的部分属性，将其<u>归于哲学家</u>这个概念，并按照<u>哲学家的统一应对法</u>来分析和描述“苏格拉底”。\r\n\r\n",
+      "source_sha256": "b39c6db5005d921155f3473a8a0f29d81e004a0be60ee1b64eef311a0cabe78d",
+      "explanation": "【本轮带读】同名人和水的化学式例表达等同；苏格拉底归哲学家则临时剥离部分属性，使用哲学家统一应对法。他的具体全部属性不等同于抽象概念。",
+      "source_citations": [
+        "17-s0013"
+      ],
+      "prior_source_sha256": "b39c6db5005d921155f3473a8a0f29d81e004a0be60ee1b64eef311a0cabe78d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 1582,
+        "end_char": 1763,
+        "pdf_page": 156,
+        "pdf_end": 156,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 156,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+            "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0014",
+      "original_text": "#e 是数学\r\n\r\n同理，当我们用数学概念来描述思维过程时，意味着我们将按照<u>数学概念的统一应对法</u>来处理<u>思维过程</u>，并不是在宣称：思维过程在本体上等同于数学。\r\n\n\n",
+      "source_sha256": "a1301b94268dce952ab928447b093a6ee045f000e96282a50172f1286a328311",
+      "explanation": "【本轮带读】数学描述思考也属于以一类统一应对法处理对象，承接苏格拉底例；它许可数学分析，仍不提出思考的物质本体就是数学。",
+      "source_citations": [
+        "17-s0014"
+      ],
+      "prior_source_sha256": "a1301b94268dce952ab928447b093a6ee045f000e96282a50172f1286a328311",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 1763,
+        "end_char": 1858,
+        "pdf_page": 156,
+        "pdf_end": 156,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 156,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0156.png",
+            "sha256": "70f1aaf6b9f22e8d11b81958537f38d800162af4fb0b79943f4272c5a77c7ceb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0015",
+      "original_text": "#c 说明 就是计算\n\n第二个误区：很多人一听到数学，就会下意识地联想到复杂的公式和令人头疼的计算，认为自己不擅长数学，担心看不懂书中的内容。\n\n其实，数学就像汉语，也是一种用来描述世界的语言。\n\n本书内容基本不会涉及计算，你所要做的，就是渐构出一个个数学概念。只要你能像在语文课上造句那样，用这些概念来正确描述（造句）自己平时的思维过程和学习过程，就意味着你掌握了它们。\n\n",
+      "source_sha256": "2d36c5f9bca9cf74bbcf0323c6bdc5d5cbd73280a7251c9c886b242e5b9ee049",
+      "explanation": "【本轮带读】第二误区是把数学自动等同于困难公式和计算。作者说本书基本不涉及计算，目标是渐构概念并正确造句描述自己的学习思考，措辞“基本”不能改成绝无计算。",
+      "source_citations": [
+        "17-s0015"
+      ],
+      "prior_source_sha256": "2d36c5f9bca9cf74bbcf0323c6bdc5d5cbd73280a7251c9c886b242e5b9ee049",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 1858,
+        "end_char": 2046,
+        "pdf_page": 157,
+        "pdf_end": 157,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 157,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+            "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0157",
+            "pdf_page": 157,
+            "labels": [
+              "17-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+            "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+            "unit_id": "17",
+            "size_px": [
+              520,
+              255
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0016",
+      "original_text": "#c 说明 双语描述\n\n能用来描述思维过程的数学概念有很多，为了照顾大多数读者，浆果选用人们熟悉的数学概念进行描述。\n\n在引入数学概念时，浆果会先用日常语言来描述，随后介绍相应的数学描述。\n\n",
+      "source_sha256": "bf350dec4e906b99860c05d3fee36ce65f36cf3e05a1d25283666fb0636ba63f",
+      "explanation": "【本轮带读】作者选择熟悉的数学概念并先用日常语言说明、随后数学描述，交代带读顺序。读者应检验两种描述是否指向相同任务，而非只背新名词。",
+      "source_citations": [
+        "17-s0016"
+      ],
+      "prior_source_sha256": "bf350dec4e906b99860c05d3fee36ce65f36cf3e05a1d25283666fb0636ba63f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2046,
+        "end_char": 2142,
+        "pdf_page": 157,
+        "pdf_end": 157,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 157,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+            "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0157",
+            "pdf_page": 157,
+            "labels": [
+              "17-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+            "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+            "unit_id": "17",
+            "size_px": [
+              520,
+              255
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0017",
+      "original_text": "#d 输入输出\n\n信息推测的日常描述是“从一堆信息推测另一堆信息”或“从已知推测未知”，若用数学语言来描述，则是“从输入到输出的单向关系”，如图17-2所示。\n\n![[Assets/Pages/page-0157.png]]\n\n图17-2\n\n之所以这样描述，是因为：信息推测具有方向性，而输入和输出分别意味着关系的起点和关系的终点，刚好适合表达信息推测中的<u>推测依据（输入）</u>和<u>推测目标（输出）</u>。\n\n",
+      "source_sha256": "cef0c5d9f68b3ba427f9442fb6c59e0bce702f6248a12e862a560a30f39a9bbf",
+      "explanation": "【本轮带读】输入为推测依据、输出为推测目标，单向关系表达方向；图17-2左输入箭头右输出。倒转方向会形成另一项任务，不是同一关系自动反用。",
+      "source_citations": [
+        "17-s0017"
+      ],
+      "prior_source_sha256": "cef0c5d9f68b3ba427f9442fb6c59e0bce702f6248a12e862a560a30f39a9bbf",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2142,
+        "end_char": 2354,
+        "pdf_page": 157,
+        "pdf_end": 157,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 157,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+            "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0157",
+            "pdf_page": 157,
+            "labels": [
+              "17-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+            "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+            "unit_id": "17",
+            "size_px": [
+              520,
+              255
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0018",
+      "original_text": "#d 形式约束\n\n输入和输出在本质上是一种“状态”，而二者的关系在本质上是一种“变化/运动”。\n\n但要注意：这里的“状态”和“变化/运动”并不是<u>内容</u>上的，而是<u>形式</u>上的。\n\n\n即使一个东西在<u>内容</u>上属于一种变化或动作，我们也可以不将其按照<u>关系</u>来处理，而按照输入和输出来处理，只需将其转换成输入和输出的形式即可。\r\n\r\n这也意味着：一个东西能否作为输入或输出，并不是客观的，而是人主观选择的，是我们决定要如何描述。\r\n\r\n",
+      "source_sha256": "1b4f9bc2fc81d39c76767fa6438a18e4ede6a71671db25dee3cad5941e4a9985",
+      "explanation": "【本轮带读】输入输出的状态性、关系的运动性约束形式而非内容；一个动作也可整体包装为输入或输出。作者强调这是描述者的选择，不等于可任意省掉真实任务所需的条件。",
+      "source_citations": [
+        "17-s0018"
+      ],
+      "prior_source_sha256": "1b4f9bc2fc81d39c76767fa6438a18e4ede6a71671db25dee3cad5941e4a9985",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2354,
+        "end_char": 2590,
+        "pdf_page": 157,
+        "pdf_end": 158,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 157,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+            "sha256": "58891daccec54bd166ac73efc10e33a02f0528db6a251d12771378b7c961f5b6"
+          },
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0157",
+            "pdf_page": 157,
+            "labels": [
+              "17-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+            "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+            "unit_id": "17",
+            "size_px": [
+              520,
+              255
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0019",
+      "original_text": "#t 词性形式\r\n\r\n这就像英语中的词性。虽然<u>游泳</u>这个概念在内容上属于一种动作，但我们也可以不将其按照<u>动词“swim”</u>来处理，而按照<u>名词“swimming”</u>来处理，只要我们将它变成<u>形式上的名词</u>即可。然后，我们就可以套用“Swimming is a popular sport”这个名词的句式。\r\n\r\n",
+      "source_sha256": "8ac0dc743353066d9fc8670a9dd9ba7235ec1c4cc4c5b8a328b52e51f30aa616",
+      "explanation": "【本轮带读】游泳内容上是动作，但swimming形式上作名词后可填名词句式，类比动作整体可作状态输入。类比只说明形式转换，不证明英语语法和思维机制相同。",
+      "source_citations": [
+        "17-s0019"
+      ],
+      "prior_source_sha256": "8ac0dc743353066d9fc8670a9dd9ba7235ec1c4cc4c5b8a328b52e51f30aa616",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2590,
+        "end_char": 2768,
+        "pdf_page": 158,
+        "pdf_end": 158,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0020",
+      "original_text": "#e 是否可导\r\n\r\n再举一个实际例子。\r\n\r\n从<u>光的传播时间</u>推测<u>光的传播距离</u>时，会得到二者的关系，姑且称其为“关系A”。此时，<u>光的传播时间</u>是输入，<u>光的传播距离</u>是输出，而关系A既不是输入，也不是输出。但是，在另一个推测中，我们其实可以把关系A视为输入去推测<u>是否可导</u>和<u>是否连续</u>。\r\n\r\n",
+      "source_sha256": "9116eace81b7d741ee54eae9b08d4cefbd36cde91db8e6c9c7fea539da12d0b2",
+      "explanation": "【本轮带读】传播时间到距离时关系A为规则；另问A是否可导、连续时A可成为输入。相同东西在不同任务承担不同角色，不能从“是关系”推出“永远不能作输入”。",
+      "source_citations": [
+        "17-s0020"
+      ],
+      "prior_source_sha256": "9116eace81b7d741ee54eae9b08d4cefbd36cde91db8e6c9c7fea539da12d0b2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2768,
+        "end_char": 2952,
+        "pdf_page": 158,
+        "pdf_end": 158,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0021",
+      "original_text": "#e 函数输入\r\n\r\n熟悉编程的人更容易理解这一点。在编程中，函数是输入和输出之间的关系，但函数也可以作为输入传递给另一个函数。\r\n\r\n",
+      "source_sha256": "6f8a3abedc3267415ef8fe3a19793e0e983fb204576b20d5d7ee6119034b3e15",
+      "explanation": "【本轮带读】编程函数平时连接输入输出，也能传给另一函数作参数。此例支持上一段角色转换，未说所有函数传参都一定连续或可导。",
+      "source_citations": [
+        "17-s0021"
+      ],
+      "prior_source_sha256": "6f8a3abedc3267415ef8fe3a19793e0e983fb204576b20d5d7ee6119034b3e15",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 2952,
+        "end_char": 3020,
+        "pdf_page": 158,
+        "pdf_end": 158,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0022",
+      "original_text": "#c 说明 多输入呢\r\n\r\n对于输入和输出的数量，一定有人会好奇：如果遇到<u>从多个输入向多个输出的推测</u>，该如何描述呢？\r\n\r\n",
+      "source_sha256": "3e30c4b23cdb1963178121ec2b32afb3e5f53fb7255ec4c7b3785227de9d9b96",
+      "explanation": "【本轮带读】过渡问题专门处理多个依据和多个目标，后文维度是统一表示方式；此处没有把多输入现实强行删成只有一个量。",
+      "source_citations": [
+        "17-s0022"
+      ],
+      "prior_source_sha256": "3e30c4b23cdb1963178121ec2b32afb3e5f53fb7255ec4c7b3785227de9d9b96",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3020,
+        "end_char": 3089,
+        "pdf_page": 158,
+        "pdf_end": 158,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0023",
+      "original_text": "#d 维度\r\n\r\n其实，只要引入<u>维度</u>这个数学概念，就可以避免使用“多个输入”的说法。因为无论有多少个“输入”，都可以被视为<u>一个输入的不同维度</u>。“输出”也可以按这个逻辑处理。换句话说，我们将输入或输出看作<u>一个多维向量</u>而不是<u>多个一维标量</u>。\r\n\n\n这样做的好处是：我们不必为不同数量的输入和输出建立不同的描述方式，可以使用统一的描述方式来应对各种数量的情况。\n\n我们知道，任何概念都可以被拆分成多个概念，而多个概念也可以被组合为单一概念。所以，无论说“一个概念”还是“一堆概念”都没什么本质差别。但说“一个概念”会更加方便，之后可以在必要的时候，再把“一个概念”详细描述成“一堆概念”。\n\n",
+      "source_sha256": "860875a91c06e03514716f2de5e02b3e887d3876a66cc7b8f79fad5b991cbf17",
+      "explanation": "【本轮带读】将多项信息组合成一多维向量，必要时再拆开，从而保持统一描述。这里“一个”指组织形式，分量仍保有含义；不是说大小、方向等相互区别不存在。",
+      "source_citations": [
+        "17-s0023"
+      ],
+      "prior_source_sha256": "5091223463d1e2ddf6f2bb433a62e01e8f644c1f87d61bea7066788b52128252",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3089,
+        "end_char": 3409,
+        "pdf_page": 158,
+        "pdf_end": 159,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 158,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0158.png",
+            "sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08"
+          },
+          {
+            "pdf_page": 159,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+            "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0159",
+            "pdf_page": 159,
+            "labels": [
+              "17-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+            "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+            "unit_id": "17",
+            "size_px": [
+              510,
+              250
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0024",
+      "original_text": "#e 矢量维度\n\n例如，从初中开始，物理就引入了矢量这一概念，也就是既有大小、又有方向的量，而大小和方向就可以被视为两个维度。就拿速度来说，其本身会被视为一个输入或输出，但其包含了两个维度——速度大小和速度方向。\n\n",
+      "source_sha256": "fec03647ccdc2d52e60e81c61005cde239f4c49be25f3a9d63b8a2f5d7aa4248",
+      "explanation": "【本轮带读】速度作为一个输入或输出可按大小与方向描述两维。作者用这两个成分示意维度，不应把示意例升级为任意空间中速度只需两个独立数值的普遍断言。",
+      "source_citations": [
+        "17-s0024"
+      ],
+      "prior_source_sha256": "fec03647ccdc2d52e60e81c61005cde239f4c49be25f3a9d63b8a2f5d7aa4248",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3409,
+        "end_char": 3517,
+        "pdf_page": 159,
+        "pdf_end": 159,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 159,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+            "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0159",
+            "pdf_page": 159,
+            "labels": [
+              "17-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+            "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+            "unit_id": "17",
+            "size_px": [
+              510,
+              250
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0025",
+      "original_text": "#e 打球维度\n\n又如，在打羽毛球的例子中，我们可以将对手的动作和球的位置视为<u>一个输入的两个维度</u>，而不是两个独立的输入。同样地，<u>控制肌肉的神经信号</u>其实也有很多个，我们也可以将它们看作<u>一个输出的不同维度</u>。\n\n",
+      "source_sha256": "216cf24eed7127211da51d574e904d110b043e49df3bd93d8cae5db3eaaaf26f",
+      "explanation": "【本轮带读】对手动作、球位置可以共同作一个输入的两维，多项肌肉神经信号共同作多维输出。组合没有去掉输入细节或将反击神经信号误作依据。",
+      "source_citations": [
+        "17-s0025"
+      ],
+      "prior_source_sha256": "216cf24eed7127211da51d574e904d110b043e49df3bd93d8cae5db3eaaaf26f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3517,
+        "end_char": 3641,
+        "pdf_page": 159,
+        "pdf_end": 159,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 159,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+            "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0159",
+            "pdf_page": 159,
+            "labels": [
+              "17-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+            "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+            "unit_id": "17",
+            "size_px": [
+              510,
+              250
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0026",
+      "original_text": "#d 经验推测\n\n前面说过，信息推测可以细分为<u>经验推测</u>和<u>模型推测</u>两种类型。\n\n当进行<u>经验推测</u>时，信息推测的数学描述会变得更加具体：由“从输入到输出的关系”转变为“从<u>输入常量</u>到<u>输出常量</u>的<u>对应关系</u>”，如图17-3所示。\n\n![[Assets/Pages/page-0159.png]]\n\n图17-3\n\n",
+      "source_sha256": "d365ba4dd89e051c543ac2be66596ff788d16beedc1f51c8966a9df33fb277a9",
+      "explanation": "【本轮带读】经验推测由较宽的输入到输出结构细化成输入常量到输出常量的对应；图17-3只有一对实心点和一条箭头，描述已见固定情况。",
+      "source_citations": [
+        "17-s0026"
+      ],
+      "prior_source_sha256": "d365ba4dd89e051c543ac2be66596ff788d16beedc1f51c8966a9df33fb277a9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3641,
+        "end_char": 3832,
+        "pdf_page": 159,
+        "pdf_end": 159,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 159,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+            "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0159",
+            "pdf_page": 159,
+            "labels": [
+              "17-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+            "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+            "unit_id": "17",
+            "size_px": [
+              510,
+              250
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0027",
+      "original_text": "#d 常量\n\n之所以用<u>常量</u>描述，是因为：经验推测中的输入、输出都是<u>确定的唯一可能状态</u>，不像模型推测中的输入、输出可以是多个可能状态中的任意一个。常量，正是\n\n\n用于表达这种确定的唯一可能状态的特性的。\n\n注意，常量虽有一个“量”字，但它不必是<u>数字</u>，在本质上是<u>状态</u>。\n\n",
+      "source_sha256": "b135ae6837bf11e895ed703eadb5ee768d8fa41fec7012a390dc8afc196114f9",
+      "explanation": "【本轮带读】常量表确定的唯一可能状态，且未必为数字。判断是当前描述把对象当作唯一状态还是可在范围内变换，不能只凭字符有无数字分类。",
+      "source_citations": [
+        "17-s0027"
+      ],
+      "prior_source_sha256": "b135ae6837bf11e895ed703eadb5ee768d8fa41fec7012a390dc8afc196114f9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3832,
+        "end_char": 3994,
+        "pdf_page": 159,
+        "pdf_end": 160,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 159,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+            "sha256": "b972c46ec78bfedcad33dc663bae35c3c4fc5e8245c3f16a3c7c58dc94f10291"
+          },
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0159",
+            "pdf_page": 159,
+            "labels": [
+              "17-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+            "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+            "unit_id": "17",
+            "size_px": [
+              510,
+              250
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0028",
+      "original_text": "#e 3-1=2\n\n举例来说，当我们把<u>对象层</u>设为<u>具体数字所处的层面</u>时，在“3-1=2”这一关系中，3和1是输入常量，2是输出常量，因为3、1、2都是确定的唯一可能状态。\n\n但是，在“被减数－减数＝差”这一关系中，被减数和减数不是输入常量，差也不是输出常量，而是<u>变量</u>，因为被减数、减数、差都可以代表1、2、1.2等多个可能状态中的任意一个，而非确定的唯一可能状态。\n\n",
+      "source_sha256": "cf7926f9c5866aaffb375bcc206627fb319a3a64c3ac16a1b9818a31df0ac89d",
+      "explanation": "【本轮带读】对象层设为具体数字时3、1输入而2输出，都是固定值；“被减数－减数＝差”则这些角色可代不同值。对象层限定不可漏，同一表达在不同层面可能被整体作为对象。",
+      "source_citations": [
+        "17-s0028",
+        "05-s0031"
+      ],
+      "prior_source_sha256": "cf7926f9c5866aaffb375bcc206627fb319a3a64c3ac16a1b9818a31df0ac89d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 3994,
+        "end_char": 4198,
+        "pdf_page": 160,
+        "pdf_end": 160,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0029",
+      "original_text": "#d 对应关系\n\n之所以用对应关系来描述，是因为在经验推测中，输入、输出的关系是两个<u>具有唯一可能状态的对象</u>之间的直接对应，不像在模型推测中的关系是两个<u>可以有多个可能状态的概念</u>之间的映射关系。\n\n在本书中，“对应（关系）”一词专门用来指代<u>一个常量和另一个常量之间的关系</u>。当出现“对应”一词时，也意味着我们将当前讨论的对象视为一个常量。\n\n",
+      "source_sha256": "4c7579577641401fe0ff5a850f6e7a7eb544436cde1b8f0f2c3e2aa32bf31f4a",
+      "explanation": "【本轮带读】本书专用“对应”指常量之间个别关系，区别于概念变量间映射。日常语言可泛用的“对应”在阅读此章时应按该规定判断。",
+      "source_citations": [
+        "17-s0029"
+      ],
+      "prior_source_sha256": "4c7579577641401fe0ff5a850f6e7a7eb544436cde1b8f0f2c3e2aa32bf31f4a",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4198,
+        "end_char": 4387,
+        "pdf_page": 160,
+        "pdf_end": 160,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0030",
+      "original_text": "#e 这个苹果\n\n例如，在“<u>这个苹果</u>是<u>酸的</u>”这一关系中，<u>这个苹果</u>是输入常量，<u>酸的</u>是输出常量。<u>这个苹果</u>和<u>酸的</u>之间的关系就是<u>对应关系</u>，因为二者被我们视为常量，都是具有唯一可能状态的对象。\n\n但是，在“<u>苹果</u>是<u>可食用的</u>”这一关系中，苹果可以被我们视为一类事物，包含红苹果、绿苹果、国光、红富士等多个可能状态，不是常量，而是变量。此时，<u>苹果</u>和<u>可食用的</u>之间的关系，就不是对应关系，而是映射关系。\n\n",
+      "source_sha256": "b294eba10f7956b83a25a631121d431fc66c1fd6872bbc117901a39afb598bc1",
+      "explanation": "【本轮带读】这个苹果到酸的为单一对象关系；苹果类别到可食用的则可遍及不同品种，是映射。例只服务于量与关系的区别，不凭其概括给腐坏苹果安全判定。",
+      "source_citations": [
+        "17-s0030"
+      ],
+      "prior_source_sha256": "190faf47b3a2e7675ce1be7cecabb4ca9a22c8e7a2249d4c1b096a0fa0a7c91d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4387,
+        "end_char": 4657,
+        "pdf_page": 160,
+        "pdf_end": 160,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0031",
+      "original_text": "#t 实心点\n\n经验推测中的输入常量、输出常量、对应关系，这三者的关系就好比将一个实心点（输入常量）与另一个实心点（输出常量）用一条实线（对应关系）连上。\n\n",
+      "source_sha256": "d675b06248d383696e973a54f52093fac1c2e2232b56c838d9047ec0d94c14f9",
+      "explanation": "【本轮带读】两个实心点和一条实线类比常量、对应，帮助回想个别情况结构。图形不表示空间距离、测量值或物理连线。",
+      "source_citations": [
+        "17-s0031"
+      ],
+      "prior_source_sha256": "d675b06248d383696e973a54f52093fac1c2e2232b56c838d9047ec0d94c14f9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4657,
+        "end_char": 4736,
+        "pdf_page": 160,
+        "pdf_end": 160,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0032",
+      "original_text": "#d 模型推测\n\n同样地，当进行<u>模型推测</u>时，信息推测的数学描述也会更加具体：由“从输入\n\n\n到输出的关系”转变为“从输入变量到输出变量的映射关系”或“从输入空间到输出空间的映射关系”，如图17-4所示。\n\n![[Assets/Pages/page-0161.png]]\n\n如图17-4\n\n",
+      "source_sha256": "b0e6a1a4594264970be32077eb556b965a4c05c982b94ec170c2d0eed78ee19a",
+      "explanation": "【本轮带读】模型推测细化为变量映射，也可说空间到空间。图17-4同时呈现上层变量映射和下层多个固定对应；3、4可汇到同一输出c，唯一输出不等于不同输入输出各不相同。",
+      "source_citations": [
+        "17-s0032"
+      ],
+      "prior_source_sha256": "b0e6a1a4594264970be32077eb556b965a4c05c982b94ec170c2d0eed78ee19a",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4736,
+        "end_char": 4887,
+        "pdf_page": 160,
+        "pdf_end": 161,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 160,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0160.png",
+            "sha256": "e87d52f3927e1813facb8f0761497516d45efb36c20767881545aff2b23c4d53"
+          },
+          {
+            "pdf_page": 161,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+            "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0161",
+            "pdf_page": 161,
+            "labels": [
+              "17-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+            "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+            "unit_id": "17",
+            "size_px": [
+              550,
+              535
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0033",
+      "original_text": "#d 变量\n\n之所以用<u>变量</u>描述，是因为：模型推测中的输入、输出并非确定的唯一可能状态，可以是多个可能状态中的任意一个。变量正是用于表达这种可以在特定范围内任意取值的特性的。\n\n",
+      "source_sha256": "d71df84b49380bdc6d9385a0ad6ac873199b6791bdf31bcf4193364a486c97d5",
+      "explanation": "【本轮带读】变量可在特定范围内任意取值，区别于唯一状态的常量。“任意”受范围约束，不能解释成没有条件随便取值。",
+      "source_citations": [
+        "17-s0033"
+      ],
+      "prior_source_sha256": "d71df84b49380bdc6d9385a0ad6ac873199b6791bdf31bcf4193364a486c97d5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4887,
+        "end_char": 4982,
+        "pdf_page": 161,
+        "pdf_end": 161,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 161,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+            "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0161",
+            "pdf_page": 161,
+            "labels": [
+              "17-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+            "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+            "unit_id": "17",
+            "size_px": [
+              550,
+              535
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0034",
+      "original_text": "#e 酸碱性\n\n例如，“从<u>溶液</u>到<u>酸碱性</u>”的推测中，作为输入（推测依据）的<u>溶液</u>，并非确定的唯一可能状态，可以是温泉水、啤酒、洗衣液、氢氧化钠溶液等多个可能状态中的任意一个，因此是变量。而作为输出（推测目标）的<u>酸碱性</u>也不是唯一可能状态，可以是酸性、中性、碱性等多个可能状态中的任意一个，因此也是变量。\n\n",
+      "source_sha256": "e46f80dd3c4bfab62c0b09a57c37b984457714b1c81eadc155d0f1a98d6cc405",
+      "explanation": "【本轮带读】溶液能取温泉水、啤酒、洗衣液、氢氧化钠等，酸碱性能取酸中碱，因此两端都是变量。对象清单只是举例，并非输入空间只含四种溶液。",
+      "source_citations": [
+        "17-s0034"
+      ],
+      "prior_source_sha256": "e46f80dd3c4bfab62c0b09a57c37b984457714b1c81eadc155d0f1a98d6cc405",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 4982,
+        "end_char": 5160,
+        "pdf_page": 161,
+        "pdf_end": 161,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 161,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+            "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0161",
+            "pdf_page": 161,
+            "labels": [
+              "17-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+            "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+            "unit_id": "17",
+            "size_px": [
+              550,
+              535
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0035",
+      "original_text": "#d 空间\n\n我们也可以使用输入空间和输出空间来描述输入变量的可取值范围和输出变量的可取值范围。\n\n可能一些人不熟悉<u>空间</u>这个数学概念，高中教过<u>集合</u>，而<u>空间</u>实际上就是<u>满足特定性质的集合</u>。\n\n\n在这里，<u>变量</u>对应着自然语言中的<u>概念</u>，<u>空间</u>对应着自然语言中的<u>概念的外延</u>，<u>空间里的元素</u>则对应着自然语言中的<u>外延里的对象</u>。\r\n\r\n输入空间和输出空间也有别名，分别叫作<u>定义域</u>和<u>到达域（陪域）</u>。注意与<u>值域</u>相区分，输出的实际取值范围是值域，但输出空间是输出的可能取值范围，因此不是值域，而是到达域。\r\n\r\n之所以描述<u>输出空间（到达域）</u>，而非<u>值域</u>，是因为在进行信息推测之前，我们只知道可能取值范围，并不知道实际取值范围。\r\n\r\n",
+      "source_sha256": "50f11e3cc0d5d28d117b6989d821f10e155bb6e699d114c772abf666dfb74a72",
+      "explanation": "【本轮带读】空间是变量取值范围；变量对应概念，空间对应外延，元素对应对象。输入空间为定义域，输出空间为到达域/陪域而非实际值域；描述推测目标时保留未推测前可能范围。",
+      "source_citations": [
+        "17-s0035"
+      ],
+      "prior_source_sha256": "788f3bf0faa5211c4f5bbc0a77322382df89980e173ce798c3f236c454dc0458",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 5160,
+        "end_char": 5567,
+        "pdf_page": 161,
+        "pdf_end": 162,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 161,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+            "sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39"
+          },
+          {
+            "pdf_page": 162,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+            "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0161",
+            "pdf_page": 161,
+            "labels": [
+              "17-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+            "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+            "unit_id": "17",
+            "size_px": [
+              550,
+              535
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "17-s0036",
+      "original_text": "#e 寿命有限\r\n\r\n例如，在“从<u>人</u>到<u>寿命是否有限</u>”的推测中，输入空间是<u>所有具体的人</u>（如嬴政、孔子）所组成的集合，也就是<u>人的外延</u>，而输出空间是“<u>有限</u>和<u>无限</u>两个可能状态所组成的集合”，也就是<u>是否有限</u>的外延。\r\n\r\n尽管通过归纳，我们得出“所有人的寿命都是有限的”，即“输出的实际取值范围都是<u>有限</u>这一个可能状态”，但在描述这个信息推测时，我们应该说“我们在探究<u>人</u>与<u>寿命是否有限</u>的关系”，而不该说“我们在探究<u>人</u>与<u>寿命有限</u>的关系”，因为后者只不过是探究的结果。这也是为什么我们要描述“输入空间和输出空间的关系”，而不是描述“输入空间和值域的关系”。\r\n\r\n",
+      "source_sha256": "58f16a55b416da4016e6580033a9001482e37de5d05ecbc53a246aa111e3e2b3",
+      "explanation": "【本轮带读】问人寿命是否有限时目标空间含有限和无限；归纳结果只有有限是实际值域。不能将所得结果提前替代原问题，抹掉原来的二选一任务。",
+      "source_citations": [
+        "17-s0036"
+      ],
+      "prior_source_sha256": "f79d63bf998a950dafbc6c66444fe9415eb4e81b6565334a3ad33cae6136135e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 5567,
+        "end_char": 5925,
+        "pdf_page": 162,
+        "pdf_end": 162,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 162,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+            "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0037",
+      "original_text": "#d 映射关系\r\n\r\n至于模型推测中<u>输入（变量）和输出（变量）的关系</u>，则选用映射关系来描述。原因在于：我们进行信息推测时，是为了做决策，需要获得确定的输出结果，而非“既是又是”的输出结果，因此，输入变量在输入空间内的每一个可选取值，都只能对应唯一一个输出取值，不可以对应两个以上的输出取值，否则会得出矛盾的结论。而映射关系就是具有这种约束的变量间的关系，即：<u>输入变量</u>在<u>输入空间的每一个可选取值</u>，都只能<u>对应</u>一个<u>唯一的输出取值</u>。\r\n\r\n",
+      "source_sha256": "0e89f41bffaa48f36075267ea31323a77ccc84955b4430182afa2d86f87b7d0d",
+      "explanation": "【本轮带读】作者因决策需确定输出而采用映射：范围内每个输入有唯一输出。此段约束函数式任务，并未展开概率输出、缺信息或一对多关系的处理，不能私自改定义。",
+      "source_citations": [
+        "17-s0037"
+      ],
+      "prior_source_sha256": "a01938716f66cc331e17c04b1717fdce7d78ea7519c2e8744d702e3cfbffad20",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 5925,
+        "end_char": 6176,
+        "pdf_page": 162,
+        "pdf_end": 162,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 162,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+            "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0038",
+      "original_text": "#e 及格映射\r\n\r\n例如，“从<u>大学期末分数</u>到<u>是否及格</u>”的推测中，输入空间是0至100的有理数所构成的集合，输出空间是“及格”和“不及格”两个元素所构成的集合。输入变量在0至100范围内的每一个取值，都只能对应一个唯一的输出取值，要么\r\n\n\n输出“及格”，要么输出“不及格”，如果既对应“及格”又对应“不及格”，就相当于没推测。\r\n\r\n通常，大学的判定规则都是：当输入为0至59时，都对应<u>不及格</u>，而输入为60至100时，都对应<u>及格</u>，因此这是一个映射关系。若150分为满分，那么输入为0至89时，都对应<u>不及格</u>，输入为90至150时，都对应<u>及格</u>，这又是另一个映射关系。\r\n\r\n",
+      "source_sha256": "e6fe8e178cd85b10cafcae21a5115ff76d3b046b3133532ee2083a96d85791a8",
+      "explanation": "【本轮带读】满分100与150具有不同分数范围和60/90阈值，输出都是及格/不及格；二者不同映射。原文以有理数为输入却用0至59、60至100分段，59与60之间非整数覆盖疑点需保留，不能悄悄修补。",
+      "source_citations": [
+        "17-s0038"
+      ],
+      "prior_source_sha256": "e6fe8e178cd85b10cafcae21a5115ff76d3b046b3133532ee2083a96d85791a8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 6176,
+        "end_char": 6504,
+        "pdf_page": 162,
+        "pdf_end": 163,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 162,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+            "sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5"
+          },
+          {
+            "pdf_page": 163,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+            "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0039",
+      "original_text": "#c 说明 有什么用\r\n\r\n当我们渐构好<u>输入/输出</u>、<u>常量</u>、<u>变量</u>、<u>维度</u>、<u>空间</u>、<u>对应关系</u>、<u>映射关系</u>这些数学概念后，还可以用它们来更精确地描述<u>思维过程</u>、<u>经验</u>和<u>知识</u>。\r\n\r\n",
+      "source_sha256": "851fec63b41692a4b05ba57c56eca40e47325211ccc3278c81463c80f04b38f7",
+      "explanation": "【本轮带读】过渡将新概念集合投入描述思维、经验、知识，说明前面术语为什么需要一起学；不是把每个词分别背下来即自动会诊断。",
+      "source_citations": [
+        "17-s0039"
+      ],
+      "prior_source_sha256": "851fec63b41692a4b05ba57c56eca40e47325211ccc3278c81463c80f04b38f7",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 6504,
+        "end_char": 6657,
+        "pdf_page": 163,
+        "pdf_end": 163,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 163,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+            "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0040",
+      "original_text": "#d 思维过程\r\n\r\n<u>思维过程</u>可以被描述为<u>从输入到输出的推测（加工）过程</u>。\r\n\r\n输入是思维过程的起点，也是推测的依据。\r\n\r\n输出是思维过程的终点，也是推测的目标。\r\n\r\n",
+      "source_sha256": "512a42a99d6646277346243901bf7ba67d47f562702c2c5e4c6dbb9e5159f5ce",
+      "explanation": "【本轮带读】思维过程被描述为加工，输入为起点和依据，输出为终点和目标。此定义关乎本章描述结构，尚不宣称每个人实际推测结果都正确。",
+      "source_citations": [
+        "17-s0040"
+      ],
+      "prior_source_sha256": "512a42a99d6646277346243901bf7ba67d47f562702c2c5e4c6dbb9e5159f5ce",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 6657,
+        "end_char": 6758,
+        "pdf_page": 163,
+        "pdf_end": 163,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 163,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+            "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0041",
+      "original_text": "#d 描述经验\r\n\r\n<u>事件/情况</u>可以被描述为“从一个输入常量到一个输出常量的对应关系”。\r\n\r\n这样一来，我们就能用数学语言来描述<u>经验</u>了，也就是<u>已见情况</u>。\r\n\r\n",
+      "source_sha256": "a653b3ed1fcf1e44869f5a1edd1f7ac7f847cd80a0869abd1356a0017d723699",
+      "explanation": "【本轮带读】事件或情况写成输入常量到输出常量的对应，由此把已见情况即经验数学化。已见关系能重现不等于它已获得处理整类未见情况的能力。",
+      "source_citations": [
+        "17-s0041"
+      ],
+      "prior_source_sha256": "a653b3ed1fcf1e44869f5a1edd1f7ac7f847cd80a0869abd1356a0017d723699",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 6758,
+        "end_char": 6860,
+        "pdf_page": 163,
+        "pdf_end": 163,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 163,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+            "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0042",
+      "original_text": "#d 描述知识\r\n\r\n至于<u>知识</u>，之前我们只能粗略地将其描述为“从一类事物到另一类事物的通用关系”或“多个情况之间的共有关系”，但这些描述仍不能清晰地说明知识的适用范围和作用。\r\n\r\n现在，我们有了更好的描述方式。\r\n\r\n在<u>一个信息推测（任务）</u>中，我们通常依靠记忆和回忆已见情况（经验），来根据输入推测输出，也就是进行经验推测。我们也可以渐构出一些<u>通用规律</u>。如果某个通用规律不仅能用于推测<u>已见情况（经验）的输入该对应什么输出</u>，还能用于推测广泛的<u>未见情况的输入该对应什么输出</u>，那么这个通用规律就是\r\n\n\n基于该信息推测的一个知识。\r\n\r\n这里有几个要点：\r\n\r\n- 知识总是属于某个信息推测（任务）的，但对于同一个信息推测，可以渐构出多个不同知识。\r\n\r\n- 知识不能仅适用于一种情况，必须能用于推测多种情况，同时包括未见情况。\r\n\r\n- 知识的映射关系必须符合实际情况。\r\n\r\n若用数学语言描述：\r\n\r\n- 知识是在一个信息推测中对<u>所有输入变量的取值</u>都能推测出<u>正确的对应输出</u>的映射。\r\n\r\n- 知识的适用范围就是其输入变量的取值范围，也就是它的输入空间。\r\n\r\n- 知识的作用是帮助我们推测未见情况。\r\n\r\n需要注意的是：在描述一个知识时，不能只说它的映射关系，必须说明这个映射关系是“从哪个变量到哪个变量的映射关系”。换句话说，需要输入空间、输出空间、映射关系三个要素，才能完整描述一个知识。\r\n\r\n",
+      "source_sha256": "80b49f147bb0a58ed21b8d125339975fb4252990e65180954d04029b336c7e7d",
+      "explanation": "【本轮带读】知识归属于信息推测任务，同任务可有多个知识；必须覆盖多种及广泛未见情况且符合实际。完整描述需输入空间、输出空间、映射三者，适用范围由输入空间表达，不能只留公式。此章“所有取值正确”与第3章可接受成功率的口径差异保留待复核。",
+      "source_citations": [
+        "17-s0042",
+        "03-s0012"
+      ],
+      "prior_source_sha256": "80b49f147bb0a58ed21b8d125339975fb4252990e65180954d04029b336c7e7d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 6860,
+        "end_char": 7509,
+        "pdf_page": 163,
+        "pdf_end": 164,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 163,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0163.png",
+            "sha256": "cf2fe3a410e82ae50ea5569d008d9acdadaa988828ec94db7dd09ce91b34899e"
+          },
+          {
+            "pdf_page": 164,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0164.png",
+            "sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0043",
+      "original_text": "#e 惯性定律\r\n\r\n举例来说，牛顿第一定律（惯性定律）是一个知识，属于“从<u>受外力为零的物体</u>到<u>物体的加速度</u>的推测规律”。\r\n\r\n- 知识的输入空间是所有受外力为零的物体组成的集合，元素可以是在桌面上受重力和桌面支持力作用的苹果或不受摩擦阻力作用的滚动的小球等。\r\n\r\n- 知识的输出空间是所有物体的加速度组成的集合，元素可以是－2 m/s²、9.8m/s²或静止等。\r\n\r\n- 知识的映射关系是“所有受外力为零的物体都对应加速度为零（静止或匀速直线运动）”。\r\n\r\n- 知识的适用范围是所有受外力为零的物体组成的集合。如果某对象不属于<u>物体</u>，则不适用；如果不是<u>受外力为零的物体</u>，也不适用。\r\n\r\n",
+      "source_sha256": "68854afb923085d94d31db0ec2aa92e4f1672c12c7d25cec6ed5ae8578388ff1",
+      "explanation": "【本轮带读】惯性定律例把受外力为零的物体作范围、加速度作目标、加速度为零作映射，静止/匀速直线运动都是作者例述。扫描确实把“静止”列为加速度空间元素，层次疑点保留；解释时不能把速度为零当唯一输出。",
+      "source_citations": [
+        "17-s0043"
+      ],
+      "prior_source_sha256": "68854afb923085d94d31db0ec2aa92e4f1672c12c7d25cec6ed5ae8578388ff1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 7509,
+        "end_char": 7834,
+        "pdf_page": 164,
+        "pdf_end": 164,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 164,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0164.png",
+            "sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0044",
+      "original_text": "#e 浮力定律\r\n\r\n又如，阿基米德定律（浮力定律）是一个知识，属于“从<u>浸入液体的物体</u>到<u>物</u>\r\n\n\n<u>体受到的浮力</u>的推测规律”。\n\n- 知识的输入空间是所有浸入液体的物体所构成的集合，元素可以是部分浸入水中的木块或完全浸入油中的铁球等。\n\n- 知识的输入可以分成两个维度，即<u>浸入液体的体积</u>和<u>液体的密度</u>。\n\n- 知识的输出空间是所有物体受到的浮力的集合。\n\n- 知识的映射关系是F=ρ<sub>液</sub>V<sub>排</sub>g。\n\n- 知识的适用范围是所有浸入液体的物体所构成的集合。\n\n",
+      "source_sha256": "c97bb5c891961470e9be6ffa4cc2d70fef18892ca2fd6e24cdd3089252136b99",
+      "explanation": "【本轮带读】浮力例输入限浸入液体的物体，可拆浸入体积、液体密度两维，目标为浮力，映射F=ρ液V排g。半浸水木块和全浸油铁球示对象多样，排液体积不能自动换成总体积，g的固定背景未展开。",
+      "source_citations": [
+        "17-s0044"
+      ],
+      "prior_source_sha256": "c97bb5c891961470e9be6ffa4cc2d70fef18892ca2fd6e24cdd3089252136b99",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 7834,
+        "end_char": 8115,
+        "pdf_page": 164,
+        "pdf_end": 165,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 164,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0164.png",
+            "sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f"
+          },
+          {
+            "pdf_page": 165,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0165.png",
+            "sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0045",
+      "original_text": "#d 对照表\n\n表17-1展示了自然语言和数学语言的概念对照。\n\n表17-1 自然语言和数学语言的概念对照表\n\n| 自然语言 | 数学语言 |\n| --- | --- |\n| 信息推测/思维过程/认知过程 | 从输入到输出的关系 |\n| 对象/现象（推测依据） | 输入常量（输入空间的元素） |\n| 对象/现象（推测目标） | 输出常量（输出空间的元素） |\n| 仅对单一情况有效的关系 | 对应关系 |\n| 一个对象和另一个对象的个别关系（情况） | 从输入常量到输出常量的对应关系（有序对） |\n| 概念（推测依据） | 输入变量 |\n| 概念（推测目标） | 输出变量 |\n| 推测依据的概念外延 | 输入空间 |\n| 推测目标的概念外延 | 输出空间 |\n| 对一类情况有效的通用关系 | 映射关系 |\n| 一个概念和另一个概念的通用关系（知识） | 从输入空间到输出空间的映射关系（可泛化模型） |\n| 知识的适用范围 | 映射的输入空间 |\n| 可拆分成多个概念的概念 | 多维向量 |\n\n",
+      "source_sha256": "885c9c5d2d94008f441ef18f71d77bdc9f70dd743d45723e2b9c7352f65729d0",
+      "explanation": "【本轮带读】表17-1两列13项把自然语言角色与数学角色对齐：过程、依据对象、目标对象、单一有效关系、个别情况、依据概念、目标概念、两种外延、通用关系、知识、适用范围、多维概念。不要只挑变量和空间两行，其余行支撑常量/映射及范围区别。",
+      "source_citations": [
+        "17-s0045"
+      ],
+      "prior_source_sha256": "885c9c5d2d94008f441ef18f71d77bdc9f70dd743d45723e2b9c7352f65729d0",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 8115,
+        "end_char": 8567,
+        "pdf_page": 165,
+        "pdf_end": 165,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 165,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0165.png",
+            "sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0046",
+      "original_text": "#d 明确入出\n\n可以发现，知识的输入空间表达了知识的适用范围，而知识的输出空间表达了预测目标——能让我们明白该知识可以告诉我们什么信息。\n\n\n如果一个人在学习某个知识时，不清楚这个知识的输入空间，他就不知道该知识在什么情况下有效、什么情况下无效。如果不清楚知识的输出空间，他就无法判断何时能用上该知识。\n\n因此，我们可以得到学习的第一原则：学习任何知识时，都要先明确该知识的输入空间和输出空间，简称“明确输入输出”。\n\n",
+      "source_sha256": "da544cec99a0e8e8fb9f0186c885e3cc8e4cc8649ffabc5fcfc7b53a3d2c80dd",
+      "explanation": "【本轮带读】输入空间告诉何种情境有效，输出空间告诉能回答什么，因而学习第一原则是先明确输入输出。明确名词还要明白实际外延；否则知道术语也不知道何时能使用。",
+      "source_citations": [
+        "17-s0046"
+      ],
+      "prior_source_sha256": "da544cec99a0e8e8fb9f0186c885e3cc8e4cc8649ffabc5fcfc7b53a3d2c80dd",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 8567,
+        "end_char": 8778,
+        "pdf_page": 165,
+        "pdf_end": 166,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 165,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0165.png",
+            "sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400"
+          },
+          {
+            "pdf_page": 166,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0166.png",
+            "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0047",
+      "original_text": "#c 说明 如何明确\n\n不过，要依靠什么明确输入输出呢？\n\n",
+      "source_sha256": "18cbcfb43fd0fdab2fae76b163a4426d15fbc45887fe0df1d4b3cd81dd2f88f9",
+      "explanation": "【本轮带读】最后提问靠什么明确两端，留下执行问题给下一章判别模型。此段没有现成步骤，不能把本次应用答案伪装成作者在此已给的结论。",
+      "source_citations": [
+        "17-s0047"
+      ],
+      "prior_source_sha256": "18cbcfb43fd0fdab2fae76b163a4426d15fbc45887fe0df1d4b3cd81dd2f88f9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 8778,
+        "end_char": 8808,
+        "pdf_page": 166,
+        "pdf_end": 166,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 166,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0166.png",
+            "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0048",
+      "original_text": "### 主干提要\n\n1. 思维过程可抽象类化成信息推测过程。\n\n2. 复杂的思维过程可拆解为若干信息推测的组合。\n\n3. 信息推测分为经验推测和模型推测。\n\n4. 思维过程并非本体上是数学，而是可由数学语言所描述。\n\n5. “是”有等同于和被归于两种含义。\n\n6. 推测依据和推测目标可用输入和输出描述。\n\n7. 输入和输出是形式上的，而非内容上的。\n\n8. 任何数量的信息都可以被一个多维输入和一个多维输出所描述。\n\n9. 经验推测和模型推测在数学语言下有了更准确的描述。\n\n10. 经验和知识在数学语言下也有了更准确的描述。\n\n11. 学习任何知识，都需要先明确知识的推测依据（输入）和推测目标（输出）。\n\n",
+      "source_sha256": "a6a5936e9c8d682affc9697702815ced765f58f327f20fdeecbac5ed37513e76",
+      "explanation": "【本轮带读】11条主干按顺序回想抽象信息推测、拆分、两类、数学非本体、两种是、输入输出、形式、维度、两类数学描述、经验知识、明确入出。要能沿标题回想论证，提要不替代前述完整例子。",
+      "source_citations": [
+        "17-s0048"
+      ],
+      "prior_source_sha256": "a6a5936e9c8d682affc9697702815ced765f58f327f20fdeecbac5ed37513e76",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 8808,
+        "end_char": 9114,
+        "pdf_page": 166,
+        "pdf_end": 166,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 166,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0166.png",
+            "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "17-s0049",
+      "original_text": "### 概念提要\n\n- 信息推测：从一堆信息到另一堆信息的推测。\n\n- 输入：推测依据。\n\n- 输出：推测目标。\n\n- 维度：描述一个状态时所需的独立参数。\n\n- 常量：确定的唯一可能状态。\n\n- 经验推测：基于输入常量到输出常量的对应关系所实施的推测。\n\n\n- 对应关系：一个常量和另一个常量之间的对应。\n\n- 模型推测：基于输入变量到输出变量的映射关系所实施的推测。\n\n- 变量：可在特定范围内任意取值的状态。\n\n- 空间：变量可取值的范围。\n\n- 映射关系：输入变量到输出变量的一种关系（条件是：输入空间的每个取值有且仅有一个对应的输出变量）。\n\n- 思维过程：从输入到输出的推测。\n\n- 经验：（反映现实的）输入常量到输出常量的对应。\n\n- 知识：（反映现实的）输入变量到输出变量的映射关系。\n",
+      "source_sha256": "799bc9f2c35b606c606bf89071f846de44f4ce25553f32d4e570bd09081a6f40",
+      "explanation": "【本轮带读】14项概念提要固定术语；维度明确为独立参数，映射要求每个输入有且仅有一个对应输出；经验和知识均有“反映现实”限定。末尾“输出变量”措辞与正文“输出取值”须对照而不改原字。",
+      "source_citations": [
+        "17-s0049"
+      ],
+      "prior_source_sha256": "799bc9f2c35b606c606bf89071f846de44f4ce25553f32d4e570bd09081a6f40",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/17.md",
+        "start_char": 9114,
+        "end_char": 9465,
+        "pdf_page": 166,
+        "pdf_end": 167,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 166,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0166.png",
+            "sha256": "21ac5ed1028c566500e24da015970699548121699c845c670a6dbcc8e2a479a6"
+          },
+          {
+            "pdf_page": 167,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0167.png",
+            "sha256": "5223cfaf07db58bdc4e69327a28f7ef981ed1f82741fccc4359a6af50ae4c554"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "302477ec307a00b65705ec4731bdcb2183b3cd2415af936fe3f146b0775b47aa",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/17.json",
+    "fields": {
+      "chapter_question": "怎样把思考与学习成果描述成可检验任务，而非只觉得懂？17-s0002–0009先抽象信息推测；0010指出简略语言难应用；0046提出明确输入输出，0047把“如何明确”交给后章。",
+      "definitions_and_distinctions": "17-s0005、0006分信息推测与时间限定的预测；0009、0026–0037分常量对应和变量映射；0012分等同/归类；0018分形式/内容；0023与0049规定维度；0035分空间/元素和陪域/值域；0042知识需任务、两空间、映射与现实正确性。",
+      "argument_in_source_order": "车费/打球共性（0002–0006）→组合及两类（0007–0009）→数学工具两误区与两种是（0010–0016）→方向、形式、维度（0017–0025）→经验常量对应（0026–0031）→模型变量空间映射（0032–0038）→思维、经验、知识精确描述及物理例（0039–0044）→完整表及学习原则（0045–0047）→两提要（0048–0049）。",
+      "examples_and_analogies": "打车与打球分外显/内隐输出（0003–0004）；同名和苏格拉底分同层/高低层（0013）；swimming只类比形式（0019）；关系A/高阶函数转换任务角色（0020–0021）；速度与打球组合维度（0024–0025）；数字及苹果分个别/通用（0028、0030）；实心点只结构类比（0031）；溶液、寿命、分数分别演示变量、陪域、唯一输出（0034、0036、0038）；惯性与浮力保留适用条件（0043–0044）。",
+      "figures_and_tables": "14扫描和4原图均实际打开。17-1信息经加工向右，17-2换为输入/输出单向，17-3实心常量点对应；17-4上层变量箭头与下层四输入三输出，输入3/4同指c且斜虚包围一次情况（0005、0017、0026、0032）。PDF165表17-1两列13行全部核对（0045），无续表。",
+      "conditions_and_limits": "预测只是特例（0006）；数学为描述非本体且基本不计算（0011、0015）；角色由任务形式决定（0018）；变量在指定范围取值（0033）；陪域不先写结果（0035–0036）；作者选择确定性映射（0037）；知识要求多种含未见且真实正确（0042）。物理、神经等书中陈述本轮未独立事实核验，原例的数学/物理疑点单列。",
+      "links_to_previous_and_next": "已实际补读03-s0010–0014及0016–0020的泛化、知识、信息、记忆学习，05-s0031对象层/未见，09-s0012类固有观，15-s0023数学语言。对应17-s0009、0011、0028、0042。下一章承接0047明确空间元素要靠判别，尚待全文读取才确认。",
+      "author_editor_new_separation": "作者层为PDF154–167正文/扫描及四图和表；references/annotations/17.md已完整读取，属于前阶段编者，延迟/吞吐量案例归编者。逐段解释及新盲题归本轮应用。本章官网仅框架可导航，未冒称取得作者右栏。",
+      "unresolved_questions": "PDF163/17-s0038以有理数为范围却留59–60及89–90间隙；PDF164/0043在加速度元素中列静止；0037确定输出没有展开不确定任务；0042所有取值正确与03-s0012接受成功率口径需跨章解释；PDF167提要用输出变量而正文用输出取值。均保留原文，不覆盖修正。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0158-c01",
+        "pdf_page": 158,
+        "before": "有<u>多少</u>个“输入”",
+        "after": "有多少个“输入”",
+        "category": "markup",
+        "location": "维度段",
+        "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0158-c02",
+        "pdf_page": 158,
+        "before": "被视为一个输入的不同维度",
+        "after": "被视为<u>一个输入的不同维度</u>",
+        "category": "markup",
+        "location": "维度段",
+        "rationale": "原扫描一个输入的不同维度有完整下画线，转写遗漏。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0160-c01",
+        "pdf_page": 160,
+        "before": "这个苹果是输入常量，酸的是输出常量",
+        "after": "<u>这个苹果</u>是输入常量，<u>酸的</u>是输出常量",
+        "category": "markup",
+        "location": "这个苹果第一句后半",
+        "rationale": "扫描这两项分别有下画线，转写遗漏。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0161-c01",
+        "pdf_page": 161,
+        "before": "而空间实际上就是",
+        "after": "而<u>空间</u>实际上就是",
+        "category": "markup",
+        "location": "空间末段",
+        "rationale": "原扫描空间二字亦有下画线，转写漏标。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0162-c01",
+        "pdf_page": 162,
+        "before": "实际取值范围都是有限这一个可能状态",
+        "after": "实际取值范围都是<u>有限</u>这一个可能状态",
+        "category": "markup",
+        "location": "寿命有限第二段",
+        "rationale": "原扫描结果中的有限有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0162-c02",
+        "pdf_page": 162,
+        "before": "<u>人与寿命是否有限的关系</u>",
+        "after": "<u>人</u>与<u>寿命是否有限</u>的关系",
+        "category": "markup",
+        "location": "寿命有限第二段",
+        "rationale": "放大确认人和寿命是否有限分别下画线，与及的关系不在下画线内。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0162-c03",
+        "pdf_page": 162,
+        "before": "<u>人与寿命有限的关系</u>",
+        "after": "<u>人</u>与<u>寿命有限</u>的关系",
+        "category": "markup",
+        "location": "寿命有限第二段",
+        "rationale": "放大确认人和寿命有限分别下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0162-c04",
+        "pdf_page": 162,
+        "before": "<u>输入变量在输入空间的每一个可选取值，都只能对应一个唯一的输出取值</u>",
+        "after": "<u>输入变量</u>在<u>输入空间的每一个可选取值</u>，都只能<u>对应</u>一个<u>唯一的输出取值</u>",
+        "category": "markup",
+        "location": "映射关系末句",
+        "rationale": "放大核对原扫描为四段独立下画线，转写合并为全句。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [
+      {
+        "pdf_page": 161,
+        "quote": "如图17-4",
+        "location": "图17-4图题",
+        "note": "图题原印有如字，不删。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 164,
+        "quote": "或静止等",
+        "location": "惯性定律输出空间项",
+        "note": "加速度示例中的静止为原印文字，保留而不改为零。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 167,
+        "quote": "有且仅有一个对应的输出变量",
+        "location": "映射关系概念提要括号内",
+        "note": "原印使用输出变量，虽数学描述可能有疑问仍不改。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/17.md",
+    "text": "## 第17章 信息推测\r\n\r\n### 本章脉络\r\n\r\n由打车和打球提炼思考的共同任务，再用输入、输出表示方向。之后先区分描述工具与对象本身，再分别把经验写成常量对应、把模型写成变量映射；最后用输入空间和输出空间明确知识的适用范围与作用。\r\n\r\n### 何谓思考·打车推测·打球推测·信息推测·预测\r\n\r\n原文：[原文·何谓思考](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0002) · [原文·打车推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0003) · [原文·打球推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0004) · [原文·信息推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0005) · [原文·预测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0006)\r\n\r\n车费例子中的距离和计价信息用来推测总价，打球例子中的动作和球位用来确定反击信号；一个外显、一个内隐，但都由已知信息走向目标信息。预测只限定当下到未来，信息推测还可追因或补全局部。描述这项任务不意味着推测结果必真，正确性要另看材料和模型。\r\n\r\n### 基础组件·做数学题·两类推测\r\n\r\n原文：[原文·基础组件](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0007) · [原文·做数学题](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0008) · [原文·两类推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0009)\r\n\r\n复杂解题可以拆成一串推测，让上一步输出成为下一步输入。经验推测靠已见对应，模型推测靠可泛化关系，区别不在运算是否繁复。拆解后可以逐步查错：是哪一步没有足够依据，哪一步把旧题对应当成可推广规则。\r\n\r\n### 数学描述·本体数学·两种是·是H₂O·是数学\r\n\r\n原文：[原文·数学描述](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0010) · [原文·本体数学](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0011) · [原文·两种是](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0012) · [原文·是H₂O](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0013) · [原文·是数学](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0014)\r\n\r\n这里引入数学，是为统一描述思维，不是把对象的物质本体改成公式。同层对象之间的“等同于”与低层对象“被归于”高层类别要分开。苏格拉底被归为哲学家后可用该类的处理方式研究他，但具体的人并未变成抽象类别；思维被数学描述也同理。\r\n\r\n### 就是计算·双语描述·输入输出\r\n\r\n原文：[原文·就是计算](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0015) · [原文·双语描述](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0016) · [原文·输入输出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0017)\r\n\r\n本章所需的是用数学概念正确描述任务，未必进行数字计算。日常语句中的推测依据对应输入，推测目标对应输出；先用日常语言找这两端，再写数学描述。箭头有方向，从病状推病因与从病因推病状虽然共享词汇，仍是不同任务。\r\n\r\n### 形式约束·词性形式·是否可导·函数输入\r\n\r\n原文：[原文·形式约束](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0018) · [原文·词性形式](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0019) · [原文·是否可导](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0020) · [原文·函数输入](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0021)\r\n\r\n输入和输出按当前任务的角色划定，动作也可整体作为待处理状态。动词变成名词的类比展示形式变换；传播关系在第一个任务中是规则，在判断其连续性时又成为输入，编程中的高阶函数也如此。先明确观察层次，才能避免把“是一个关系”误认为“永远不能作输入”。\r\n\r\n### 多输入呢·维度·矢量维度·打球维度\r\n\r\n原文：[原文·多输入呢](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0022) · [原文·维度](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0023) · [原文·矢量维度](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0024) · [原文·打球维度](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0025)\r\n\r\n把多个量组织成一个向量，统一了不同复杂度任务的描述形式。速度可按大小与方向拆开，球位和对方动作可共同描述一次输入，多个神经信号可共同描述一次输出。维度要由任务需要确定；组合成“一个输入”只是组织方式，并没有消除各分量的含义和测量要求。\r\n\r\n### 经验推测·常量·3-1=2·对应关系·这个苹果·实心点\r\n\r\n原文：[原文·经验推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0026) · [原文·常量](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0027) · [原文·3-1=2](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0028) · [原文·对应关系](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0029) · [原文·这个苹果](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0030) · [原文·实心点](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0031)\r\n\r\n具体的3、1、2各是当前层面中固定取值，“被减数”则可取不同值。这个苹果的味道也是个别对应，不能直接等同于整类苹果的规则。实心点连线的类比把已见情况描成两个固定状态的关系。常量未必是数字，判断依据是本次描述把它当作唯一状态还是可变范围。\r\n\r\n### 模型推测·变量·酸碱性·空间·寿命有限\r\n\r\n原文：[原文·模型推测](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0032) · [原文·变量](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0033) · [原文·酸碱性](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0034) · [原文·空间](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0035) · [原文·寿命有限](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0036)\r\n\r\n溶液和酸碱性都能取多个状态，空间列出允许的取值。输出空间要包括任务开始时的可能结果，值域才是实际映射到的结果集合。寿命例子中，“有限或无限”是提问范围，“全部有限”是得到的结果。把结果预先塞进输出空间，容易抹掉任务原本要区分的可能性。\r\n\r\n### 映射关系·及格映射\r\n\r\n原文：[原文·映射关系](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0037) · [原文·及格映射](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0038)\r\n\r\n本书用每个输入只对应一个输出的映射描述确定任务。满分100时的60分线与满分150时的90分线分别属于不同规则下的模型，不能只抄阈值而省掉输入范围。即使分数相同，规则条件变化也可能改变结论；如果现实中还依赖其他条件，应把它们补入输入，而非假装同一输入有两个互相矛盾的答案。\r\n\r\n### 有什么用·思维过程·描述经验·描述知识\r\n\r\n原文：[原文·有什么用](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0039) · [原文·思维过程](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0040) · [原文·描述经验](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0041) · [原文·描述知识](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0042)\r\n\r\n现在三者可被分开描述：过程是输入到输出的加工，经验是个别常量的已见对应，知识是能正确处理适用范围内未见取值的关系。一个知识要写清输入空间、输出空间及映射，单独的公式不足以说明用途。同一任务也可能有不同知识方案，必须检查各自的范围与正确性。\r\n\r\n### 惯性定律·浮力定律\r\n\r\n原文：[原文·惯性定律](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0043) · [原文·浮力定律](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0044)\r\n\r\n惯性例子的输入限制在合外力为零的物体，输出所问是加速度，静止与匀速直线运动是零加速度的两种情形，不宜把速度为零当作定律唯一结果。浮力式中的排液体积与液体密度说明输入可多维，也提醒辨认浸入体积而非不加区分地用物体总体积。两例都服务于“条件、目标、规则必须一起描述”。\r\n\r\n### 对照表·明确入出·如何明确·主干提要·概念提要\r\n\r\n原文：[原文·对照表](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0045) · [原文·明确入出](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0046) · [原文·如何明确](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0047) · [原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0048) · [原文·概念提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=17&segment=17-s0049)\r\n\r\n对照表帮助在自然语言与数学语言之间转换，不能只靠术语一一背对。明确输入决定规则何时适用，明确输出决定它能回答什么。章末尚未解决“怎样辨认空间里的现实对象”，因此把问题交给下一章的判别模型；这是原则向执行条件的推进。\r\n\r\n### 消化后的判断\r\n\r\n学习公式前，我会写一句任务描述：已知什么，要知道什么，允许处理哪些对象。若只会说“这个公式很重要”，却写不出这句话，就尚未明确使用入口。描述空间和映射不是做复杂计算，而是让知识范围可检验。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**有人把“运行时间＝请求数÷吞吐量”用于预估在线系统的延迟。需要先核对什么？\r\n\r\n**解析：**先区分总处理时长与单个请求延迟这两个输出，再核对吞吐量的适用负载、并发和稳态条件。相同算式不能自动回答不同任务。若存在排队、启动或速率变化，需补条件或换模型，不能只因能代入数值便认定知识适用。\r\n\r\n"
+  }
+}

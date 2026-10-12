@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 239,
+  "print_page": 233,
+  "unit_id": "25",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0239.md",
+  "source_text_sha256": "107b9af46434f2c2e8551d538e57ccaa45ef8d92dc6fe458ac59a430f69ad4be",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0239.png",
+  "scan_sha256": "951f6f5aaed876561b434fe42a5cb4448a7a3f6161d0f6d6130f7a129debf5fd",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "自下/自上枯草例、直接间接经验区分及两项命名理由完整相合；《断墨寻径》书名号及首个数列1+2+3+…+100=(1+100)×100/2=5050相合。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格；编号论证为正文列表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "自下/自上枯草例、直接间接经验区分及两项命名理由完整相合；《断墨寻径》书名号及首个数列1+2+3+…+100=(1+100)×100/2=5050相合。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "自下/自上枯草例、直接间接经验区分及两项命名理由完整相合；《断墨寻径》书名号及首个数列1+2+3+…+100=(1+100)×100/2=5050相合。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首处拽断的费劲程度承238概念列表；页末数列首例接240另外两例。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "25 下上视角 | 233"
+    }
+  ],
+  "observations": [
+    "自下/自上枯草例、直接间接经验区分及两项命名理由完整相合；《断墨寻径》书名号及首个数列1+2+3+…+100=(1+100)×100/2=5050相合。",
+    "首处拽断的费劲程度承238概念列表；页末数列首例接240另外两例。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

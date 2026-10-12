@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 195,
+  "print_page": 189,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0195.md",
+  "source_text_sha256": "5431bd8dac7268e7fe3b437fe2dc59e83550ea200a4566f273616229ffcdc15a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0195.png",
+  "scan_sha256": "53de9518d1e808112feccbd69d41323cbe1a5333465b600fb261dbf72575a51a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对图20-3、三段论三列项、即段、修改衰老段、空间提醒及女去女组三段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图人/是否会衰老变量、孔子嬴政数字人、会/不会逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两段红色例子；原本/后来联结、版本过时和两套性别判别下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图20-3扩大输入圈包含数字人；正确圈含孔子嬴政；右联结线和错误知识、变量标签均保留。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首图接PDF194引文；女去女组段末完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "20 坍缩原因 | 189"
+    }
+  ],
+  "observations": [
+    "女去女组例的假如/假定及举办方本意限定未缺。",
+    "改定义后不是同一知识的文字与原印一致。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 171,
+  "print_page": 165,
+  "unit_id": "18",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0171.md",
+  "source_text_sha256": "7618b3858032a677fe7376ed85012b444c6b20babec961007d28febc97f55ff7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png",
+  "scan_sha256": "7a9f5e834d0b8a1a9d04e64c7383a1dde338ce2424d16e74ea5703aa13baeb17",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "相对优势续句、经济活动和二类输出全文一致；漏标经济活动的判别模型下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对本页字母、集合或图中数字、变量和下标；无增添或修正原印数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "高倍确认经济活动的判别模型整词有下画线；给压岁钱、正外部性、非正外部性及二类输出均准确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图18-3绝对/相对输入圈图，给压岁钱、3、黄河、接种疫苗、苹果标注；图18-4二类输出空间含此概念和非此概念。现有完整页嵌入同时包含两图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句承170页倘若。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "18 判别模型 | 165"
+    }
+  ],
+  "observations": [
+    "相对优势续句、经济活动和二类输出全文一致；漏标经济活动的判别模型下画线。"
+  ],
+  "corrections": [
+    {
+      "before": "搭配经济活动的判别模型来一起",
+      "after": "搭配<u>经济活动的判别模型</u>来一起",
+      "category": "markup",
+      "location": "经济活动图后段",
+      "rationale": "扫描整段词组下有实线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

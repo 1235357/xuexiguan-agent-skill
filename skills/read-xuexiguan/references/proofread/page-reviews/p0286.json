@@ -1,0 +1,75 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 286,
+  "print_page": 280,
+  "unit_id": "30",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0286.md",
+  "source_text_sha256": "68e24b8637aa60ecac7f4736dcbcfbff16b238e2f739ef181971939643c72c72",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0286.png",
+  "scan_sha256": "f59150d4eb781b1b6e653476dfdc7d9542faab06af79e98c8b62d4fe74ca832c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "章首30下上结合、各有利弊、结合说明、两种结合顺序及例规观感全文核对；正文文字相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "下层材料是什么/想表达什么下画线对应；局部放大发现悬空经验原印仅引号无下画线，转写多加u标记。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页例规观感段完整，287接因此路径句；章首无页眉。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首30下上结合、各有利弊、结合说明、两种结合顺序及例规观感全文核对；正文文字相符。",
+    "下层材料是什么/想表达什么下画线对应；局部放大发现悬空经验原印仅引号无下画线，转写多加u标记。",
+    "本页例规观感段完整，287接因此路径句；章首无页眉。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>悬空经验</u>",
+      "after": "悬空经验",
+      "category": "markup",
+      "location": "各有利弊第三段",
+      "rationale": "原印悬空经验带引号但没有下画线，已放大确认。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

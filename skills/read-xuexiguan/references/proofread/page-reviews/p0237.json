@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 237,
+  "print_page": 231,
+  "unit_id": "24",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0237.md",
+  "source_text_sha256": "e4cdca7db9ffee0c0a6cee4410a7c743eb9d8b33118f5b281447788976c4a59c",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0237.png",
+  "scan_sha256": "8c50f2bef592026cd946cd95b3aa6b6d35da94889cb9ace3d56f47ab183eb6b2",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "引入下上首处下上视角下画线一致；五主干与二概念完整；没有之一与后天训练才有的学习能力保持原印。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格；编号论证为正文列表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学或外文符号；章号与实例数字核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "引入下上首处下上视角下画线一致；五主干与二概念完整；没有之一与后天训练才有的学习能力保持原印。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "承236概念与语言讨论，收束24并引入238下上视角。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "24 不适教育 | 231"
+    }
+  ],
+  "observations": [
+    "引入下上首处下上视角下画线一致；五主干与二概念完整；没有之一与后天训练才有的学习能力保持原印。",
+    "承236概念与语言讨论，收束24并引入238下上视角。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

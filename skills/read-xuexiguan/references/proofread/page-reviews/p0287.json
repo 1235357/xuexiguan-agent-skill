@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 287,
+  "print_page": 281,
+  "unit_id": "30",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0287.md",
+  "source_text_sha256": "8fe40784e0e2acfbb13fc69d979d07f2b6c465e5e7abc2229dbaa677fb389212",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0287.png",
+  "scan_sha256": "17f8d44dc4490adb127df3670b3da22d8192bdfeb74011257c65f5d0538cc6b7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "例规路径、演讲青睐两段、TED故事两段、规例观感两段及作画类比全文相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "两组→路径、TED、Adam Grant、The surprising habits of original thinkers及6逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "例规编排、一定范围内取值的变量、先填色后画轮廓与反向下画线对应；英文演讲题名斜体与Markdown星号对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首因此承286例规说明；末作画完整，288教材段开始。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "30 下上结合 | 281"
+    }
+  ],
+  "observations": [
+    "例规路径、演讲青睐两段、TED故事两段、规例观感两段及作画类比全文相符。",
+    "例规编排、一定范围内取值的变量、先填色后画轮廓与反向下画线对应；英文演讲题名斜体与Markdown星号对应。",
+    "首因此承286例规说明；末作画完整，288教材段开始。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

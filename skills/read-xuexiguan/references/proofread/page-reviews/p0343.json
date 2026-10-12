@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 343,
+  "print_page": 337,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0343.md",
+  "source_text_sha256": "6a8e24c87694612a156b2e4a4da4cf20edd067d7bfb8c69b9d9133eb112ed73b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0343.png",
+  "scan_sha256": "4902cc58fb098ff160706c6d1c65a274d13bb9db78f7093cfaf7759079416c4f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "横纵扩展正文和末复杂性限定核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "34-4推测11/12/21/22及概念常量1、2标签核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝色定义标题、两种扩展与例子角色核对，无正文下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "34-4中介两阶段箭头，34-5三层分类虚线和下层具体箭头全图查看。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末除非观察多关系限定句续344。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上34渐构靶图337。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "34 渐构靶图 | 337"
+    }
+  ],
+  "observations": [
+    "横向增加中介变量、纵向增加层级的定义及两个示例全文核对。",
+    "页图嵌入同时完整包含图34-4和34-5，后图虽无第二个嵌入仍无图像遗漏。",
+    "图34-5上层所有人都不能永生；中层男人女人、能否永生；下层牛顿伊藤博文李清照杨宝球及三种死亡输出均可查。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

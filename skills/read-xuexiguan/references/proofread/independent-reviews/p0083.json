@@ -1,0 +1,32 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 83,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_b",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "23ce219e3f9681475444b0397131925978ad3310083b6c06acfc7dcd20123299",
+  "source_text_sha256": "f6a0b3d7f0dea8bfebabe32fff66a9e2e744a3b904050e4450d0b2bab66bba6c",
+  "checks": [
+    {
+      "correction_id": "p0083-c01",
+      "correction_sha256": "f2a8bded3f63d07766418cfb8c1bddc251f8ee276d080f29a8a92e0007be8640",
+      "result": "confirmed",
+      "rationale": "正文为了之后区分处理不同文件整段有细下画线。",
+      "prior_correction_id": "p0083-c02"
+    },
+    {
+      "correction_id": "p0083-c02",
+      "correction_sha256": "c6a656230f4afdf61e553517264480c525c6b67b331aa92cc84f1d79f824b0e7",
+      "result": "confirmed",
+      "rationale": "扫描划分文件夹的行为下画线止于为，不含都是多余的。",
+      "prior_correction_id": "p0083-c03"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false,
+  "adapted_to_current_proposal_set": {
+    "history_path": "docs/proofreading/2026-10-12/history/p0083-rejected-review.json",
+    "method": "Exact unchanged correction SHA-256 carries an existing confirmation; revised corrections remain pending."
+  }
+}

@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "对照有色边栏、标题和下画线。"
+      "note": "以当前corrections及独立高dpi复核为准，初审误判留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -59,20 +59,25 @@
     }
   ],
   "observations": [
-    "混淆经模四段、主干提要八项、概念提要四项逐字一致。浆果名字及永生反问保持原印；首个任何层级下画线仅覆盖这四字。"
+    "混淆经模四段、八主干和四概念条目完整核对；任何层级的概念全串原已有线，保持。",
+    "浆果能否永生全串原印下画线漏转；初审缩任何层级的提案拒绝保留history。"
   ],
   "corrections": [
     {
-      "before": "<u>任何层级的概念</u>",
-      "after": "<u>任何层级</u>的概念",
+      "before": "例如，当我们要预测浆果能否永生时",
+      "after": "例如，当我们要预测<u>浆果能否永生</u>时",
       "category": "markup",
-      "location": "混淆经模第二段",
-      "rationale": "扫描下画线到层级止，的概念没有下画线。",
+      "location": "混淆经模第三段",
+      "rationale": "root实际查看整页原PDF300dpi及局部，浆果能否永生全串有连续下画线；独立复核者亦实际查看。",
       "confidence": "confirmed_visual"
     }
   ],
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/final_old_reviews",
+    "history_path": "docs/proofreading/2026-10-12/history/p0038-root-rejected-review.json"
+  }
 }

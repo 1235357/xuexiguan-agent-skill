@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 318,
+  "print_page": 312,
+  "unit_id": "33",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0318.md",
+  "source_text_sha256": "c705d8021323c87eba4433ed03c6b45f0b790ee40908b80908c62abd3b1d45a7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0318.png",
+  "scan_sha256": "ddb6cef21a37332e9f5c5538860392babea56d3438609fb7aeb3c17f4f85d467",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；万有引力三维输入[m₁,m₂,r]及因素/判别两项区别完整核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "m的下标1、2和r、方括号、A/B以及五句A角色全检。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首蓝个数辨析续栏、红万有引力与生育房价、蓝因素判别/因素表达；各概念和关系下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图号、图形或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句推测目标/表征续317；因素表达五句后接319关联词说明。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "312 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "万有引力三维输入[m₁,m₂,r]及因素/判别两项区别完整核对。",
+    "材料A/B生育率例与因素表达五句逐字核对；A影响/决定为输入，受影响/依赖为输出。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

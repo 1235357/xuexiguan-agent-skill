@@ -4,6 +4,8 @@
 
 技能入口：[skills/read-xuexiguan/SKILL.md](skills/read-xuexiguan/SKILL.md)。严格目标与后续验收：[docs/GOALS.md](docs/GOALS.md)。研究依据：[research-basis.md](skills/read-xuexiguan/references/research-basis.md)。
 
+**当前最终校对通过（2026-10-12）：**350页实际逐字比较完成，153项修正全部独立确认；37单元、1055段、83原图完整保留，111次完整章节读取一致。默认Skill入口已使用新增校对层，原件与历史记录保留。查看[最终报告](docs/proofreading/2026-10-12/FINAL.md)及[当前来源层](skills/read-xuexiguan/references/proofread/README.md)。旧v2.0.0下载附件保持原版，本次校对以main为准。
+
 ## 完整内容与增量组织
 
 | 内容 | 保存与Agent入口 |
@@ -60,7 +62,9 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 
 [remote-verification.json](docs/remote-verification.json) 记录完整核心提交的远端逐文件核验。使用 `tools/verify_remote.py` 可再次比较当前提交的全部原始文件字节、Git对象、大小和远端模式；凭证从仓库外读取，报告写明其验证的确切提交，不把文件数当作完整性证据。
 
-## 已知边界
+## 初建阶段的核验边界（历史记录）
+
+以下为初建时的检查范围；当前逐字校对状态以页首最终报告为准。
 
 本次核验完整保存和读取组织；没有重新视觉校对350页，也没有证据表明某个Agent已吸收作者全部本意。原包39项校对疑点、旧索引差异和历史记录继续保存，新增说明另列。官网取得HTTP源码和数据，内置浏览器视觉检查未成功；只取得第一章作者带读与全书框架，未声称取得其他33章作者右栏。
 

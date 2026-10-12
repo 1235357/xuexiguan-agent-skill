@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 297,
+  "print_page": 291,
+  "unit_id": "31",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0297.md",
+  "source_text_sha256": "c2a3052eb8c97a1324741df24173e60313ad48e24c6a7c9ff805848c2ebdb1d9",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0297.png",
+  "scan_sha256": "f82b26e9771f75955d6802174056b330a50a35c2e1d1c0ec0aec640cb8c6b98d",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "主干提要5–9和六条概念提要逐字一致，下部空白无遗漏。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "提要灰说明角色，列表数目准确，无正文下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首5接296前四项形成九条；概念提要结束后298新章。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "31 验证环节 | 291"
+    }
+  ],
+  "observations": [
+    "主干提要5–9和六条概念提要逐字一致，下部空白无遗漏。",
+    "提要灰说明角色，列表数目准确，无正文下画线。",
+    "首5接296前四项形成九条；概念提要结束后298新章。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

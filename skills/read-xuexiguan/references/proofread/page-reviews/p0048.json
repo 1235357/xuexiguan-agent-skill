@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 48,
+  "print_page": 42,
+  "unit_id": "06",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0048.md",
+  "source_text_sha256": "1e0ddd702e11b99e394975ee73d30e4df6c9c965f8a5c8e1d9919bd42f98aa28",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0048.png",
+  "scan_sha256": "a3f1860272c9cf98eaddc1320d83f96bf8aa90d487b9e9042139701447bdc06b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "概念世界续定义、物质说明、非原貌全部正文比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "12、A/F及非A/非F与6-1/6-2图号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "全部A/F原子、未经大脑加工、微观粒子、现象集合、原始样貌和抽象类别下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图6-2三层类别图全部文字及箭头核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "命名续47，非原貌引出49图形界面类比。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上42书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "42 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "概念世界A–F与非A–非F共12概念；物质未经分类、物理概念近似描述的限定全文保留。",
+    "图6-2三层物质世界→上层微观粒子时间空间→更上层概念的向上箭头实际核对。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

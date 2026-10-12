@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 29,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "7f1230ba24a9b761454842a5f958e3a910ea0caca81069d22f318038bec5f074",
+  "source_text_sha256": "565905ee1f74b7184343156789d14ef53ed6bc4ee9d38e64974f7c55d69f053b",
+  "checks": [
+    {
+      "correction_id": "p0029-c01",
+      "correction_sha256": "0a06bd832482cd029633fd290a08e228a1090aef6abc7dbd2613ef2e0e5afb93",
+      "result": "confirmed",
+      "rationale": "末句学习下方确有独立线，与记忆分别划线。"
+    },
+    {
+      "correction_id": "p0029-c02",
+      "correction_sha256": "dd1e720ae2980fd7bacedb60fffb74fcaef3937bc0cd814e92901c879e4248b5",
+      "result": "confirmed",
+      "rationale": "线从基于的基字下开始，前面的没人能确保均没有线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

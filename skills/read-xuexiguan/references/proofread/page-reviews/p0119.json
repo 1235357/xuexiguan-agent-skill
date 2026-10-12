@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 119,
+  "print_page": 113,
+  "unit_id": "13",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0119.md",
+  "source_text_sha256": "74331088059a9b8765fc3f22651f9767d8fcb49d36a8cd030c93313aa481ff8a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+  "scan_sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对跨时整合续句、鱼代老子、语音代理、超验思考、违背常理及文字代理；反常句树掉叶避暑长叶过冬、鱼教鸟游泳、鲸鱼煮微笑、大肠杆菌吃微积分均忠实原印。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开头间中续118页认知空；文字代理后120页接读书。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "13 概念代理 | 113"
+    }
+  ],
+  "observations": [
+    "核对跨时整合续句、鱼代老子、语音代理、超验思考、违背常理及文字代理；反常句树掉叶避暑长叶过冬、鱼教鸟游泳、鲸鱼煮微笑、大肠杆菌吃微积分均忠实原印。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

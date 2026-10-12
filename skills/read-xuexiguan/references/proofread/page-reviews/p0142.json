@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 142,
+  "print_page": 136,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0142.md",
+  "source_text_sha256": "227f0805a6b3f76637bf03026b763612b8881df360150cf630e2e5e20c4d074e",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0142.png",
+  "scan_sha256": "8d307769e8cdf086d7166ad90589825e0ae58d85b763c8168e70d58e5a7707c9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文与标题、引文、标点逐字对照。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学外语符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "熵增材料红色例段、引文框投影为引用块；哪些误区灰色，记言代学蓝色；各强调相应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末“在意义世界”接PDF143“中渐构可泛化模型”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已单独记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "136 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "熵增材料引文框及四步骤、补充材料限定逐字比较；哪些误区和记言代学首行亦已核。放大确认第三步两种映射、第四步所渐构概念关系的下画线。",
+    "熵增材料红色例段、引文框投影为引用块；哪些误区灰色，记言代学蓝色；各强调相应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

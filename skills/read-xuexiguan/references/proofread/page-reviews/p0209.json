@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 209,
+  "print_page": 203,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0209.md",
+  "source_text_sha256": "8404887cc62aec3adffa14d5b6b7f646ab33a39bcf6526cbbbdd027320db017b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0209.png",
+  "scan_sha256": "6f8b3155a123a90f62ad2d6c2f72aad3d22c992a77194226508d49309788079a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对高中白读、以为会了两段、职考标准与医生警察两列项、费曼两段、机械记忆三段到页末。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无公式、外文字母或数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "四红例后蓝机械记忆；学习材料记忆与可泛化模型、能否处理未见下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末本该用接PDF210于学习的语言材料。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "21 学习记忆 | 203"
+    }
+  ],
+  "observations": [
+    "职考医生未见病症、警察未见案件没有互换或删词。",
+    "费曼段含讲解新情况、举新例子，不仅是重复原句。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

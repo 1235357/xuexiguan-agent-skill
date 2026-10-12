@@ -188,7 +188,8 @@ def render(result, args):
         layer = "本轮逐页视觉复核转写" if result.get("text_layer") == "visually_proofread_transcription" else "前阶段逐页转写"
         return f"[{result['citation']}; {layer}]\n原页图: {result['scan_absolute_path']}\n{figures}\n\n" + result["text"]
     if args.command == "chapter":
-        blocks = [f"# {result['unit']['title']} · 完整逐页原文\n"]
+        layer = '本轮逐页视觉复核转写' if result['content_layer'] == 'visually_proofread_transcription' else '前阶段逐页转写'
+        blocks = [f"# {result['unit']['title']} · 完整逐页原文（{layer}）\n"]
         for page in result["pages"]:
             blocks.append(f"\n--- {page['citation']} ---\n原页图: {page['scan_absolute_path']}\n\n" + page["text"])
         if "annotation" in result:

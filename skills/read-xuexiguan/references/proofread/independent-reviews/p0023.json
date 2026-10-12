@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 23,
+  "reviewer_identity": "/root",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "8b039cf98133b2612d2bb5b4d9498e789d704d8b7834f0a5a5187109a638b61b",
+  "source_text_sha256": "eda70a536e64ec3f1d2c7b76cef3d4ea6a36b56dbca4f6f35a129eeffc49cfdd",
+  "checks": [
+    {
+      "correction_id": "p0023-c01",
+      "correction_sha256": "be31a248e0fc7adde3271b68f5d8af03ff30442415bba9e3cd985f026e91bb3c",
+      "result": "confirmed",
+      "rationale": "重新独立查看整页及框架理解第二段：原印划线仅人脑在认识世界时遇到的障碍，不包括前以和后为切入点，脚注及其他强调未受改动。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

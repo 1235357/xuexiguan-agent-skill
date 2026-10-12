@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 88,
+  "print_page": 82,
+  "unit_id": "09",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0088.md",
+  "source_text_sha256": "bc7301129d505ac2387ae23958b1798935fca8b72d1a1a2133a9d8e399988f12",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0088.png",
+  "scan_sha256": "fd2e3fef51ea74b9109baefa78bd6a5154b2a0447aad848183dcb450b7a421f1",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对标签续段、神化古类及神化今类全文；学渣学霸学神、熵增定律、bug（缺陷）及观察者效应引起量子坍缩引语均与扫描相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查bug外文字母及括号解释；无数学公式。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首一旦类固有观的持有者续87页类天然化。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "82 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "核对标签续段、神化古类及神化今类全文；学渣学霸学神、熵增定律、bug（缺陷）及观察者效应引起量子坍缩引语均与扫描相符。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

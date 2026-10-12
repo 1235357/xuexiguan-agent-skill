@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 52,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "eea45ffd3c70a8ffa5daec67f42c017daf6daee41aeb1f19fe1cda669f470e49",
+  "source_text_sha256": "f5bfc7f3bdc590074775898ddd5fa685688e2ac000dc854092d8f0ae72e1c981",
+  "checks": [
+    {
+      "correction_id": "p0052-c01",
+      "correction_sha256": "e2fa9549b06c78a63a045d11b251aa57842e0549f4ec47cf2e5adc1fd2b43ce3",
+      "result": "confirmed",
+      "rationale": "丈夫脑中后的转弯短语整段有线，线终在灯字下。"
+    },
+    {
+      "correction_id": "p0052-c02",
+      "correction_sha256": "412dc9793f87c79994f0c4b578627b2658e7ff1fb34f79194710523d2b6017d1",
+      "result": "confirmed",
+      "rationale": "三种报道分别划线，顿号及或字之间留空，群众纠纷跨行继续划线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

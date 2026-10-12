@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 3,
+  "print_page": null,
+  "unit_id": "front",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0003.md",
+  "source_text_sha256": "c1f2771e4940e6d563729823236d8eaff5937d0bb9f26982692a8c353e4c6aa4",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0003.png",
+  "scan_sha256": "76473c43db1fd3d3a0fab6664f2ad1be0490bce7ba498b1d22fbdd3530341d90",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "序言第一页从“如果你正在为这样的事苦恼”至结尾提问逐段逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未印页脚注释或脚注序号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格或跨页续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有数学公式、英文字母或希腊符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": false,
+      "note": "函数定义单独成段，序言没有正文颜色角色标记。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图号、图内标注或图形。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "序言继续于p0004，但本页末“然后努力记住这句话？”是一整句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "实际查看上下边缘，未印独立页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "“肌纤维微损伤”增肌例、“抛石头”与枪例及函数定义全句均忠实。",
+    "两道末尾提问和对“感觉懂了”的引号保留；本页结尾问句完整，没有断在下一页的半句。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

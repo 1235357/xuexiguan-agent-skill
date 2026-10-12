@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 126,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_3",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f",
+  "source_text_sha256": "63e4e56fa6d8fc8a90889a3a28c02945f678969e091f91bd135dbd9d05b16191",
+  "checks": [
+    {
+      "correction_id": "p0126-c01",
+      "correction_sha256": "d5e881c8c346c49ea5940b27a8d1aa166c2d2518affa5d9cf8cca4cf70053f18",
+      "result": "confirmed",
+      "rationale": "多指代句两处多个均没有下画线。"
+    },
+    {
+      "correction_id": "p0126-c02",
+      "correction_sha256": "e94b0ac9489773283e2c38310ef9c2dfb47514e6418b13c6b35c78a6ed5e648b",
+      "result": "confirmed",
+      "rationale": "扫描苹果手机段下有完整图14-4，图号前补该已有裁切符合版面。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

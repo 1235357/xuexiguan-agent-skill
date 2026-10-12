@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 176,
+  "print_page": 170,
+  "unit_id": "18",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0176.md",
+  "source_text_sha256": "2be3ec5fe0d608802c50f361bbb20a5a7b2495e6afc4ea714239db1ff0863150",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0176.png",
+  "scan_sha256": "112239800ce09d9217fae6cb215386eb112caf3059bb039fa55dfdd62e3be379",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "概念提要八项从绝对输入空间到具象能力，正文文字与符号一致；下方空白确认。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "已核对本页集合、变量、数字或数学措辞；无需增添数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "唯一所有类别的概率分布下画线与md一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "承175页主干提要，176页结束第18章。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "170 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "概念提要八项从绝对输入空间到具象能力，正文文字与符号一致；下方空白确认。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

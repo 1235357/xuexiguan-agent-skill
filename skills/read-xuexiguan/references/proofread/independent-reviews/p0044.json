@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 44,
+  "reviewer_identity": "/root/final_old_reviews",
+  "primary_reviewer_identity": "/root/visual_a",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "c7dec78922ae0ef758b5a084709e79398507e44b9987c104c5e766ee7ade750f",
+  "source_text_sha256": "ffbca474be5529117f18636f9a0efbff688a637e5fc4141f4e9c5f006b89d77c",
+  "checks": [
+    {
+      "correction_id": "p0044-c01",
+      "correction_sha256": "fee46fdc7b757c3f821b3888daca8b9447a2e857e787d552b3d6457d977884aa",
+      "result": "confirmed",
+      "rationale": "300dpi人非永生首问仅人字带线，能否永生无线。"
+    },
+    {
+      "correction_id": "p0044-c02",
+      "correction_sha256": "ce11b3781b4319b266bc18e13aaf2e4fa03145660c9fe225744f357d9340e26a",
+      "result": "confirmed",
+      "rationale": "同段回忆的短句仅人字带线，不能永生无线。"
+    },
+    {
+      "correction_id": "p0044-c03",
+      "correction_sha256": "9b6bc22284d4acf929b92e8dd0c19a37cf11bb4d8385a9520b6264984149ba41",
+      "result": "confirmed",
+      "rationale": "同段动物二字带线，不能永生无线。"
+    },
+    {
+      "correction_id": "p0044-c04",
+      "correction_sha256": "50fce3066de5fd432f531b15147d77d83869fbd5df94b494c3bd0ab2d24e3202",
+      "result": "confirmed",
+      "rationale": "300dpi两个必须第三段的引号内从字无线，线从前兆概念起，到后继概念仍按两条概念线呈现。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

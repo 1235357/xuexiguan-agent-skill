@@ -1,0 +1,32 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 236,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_227_240",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c",
+  "source_text_sha256": "78fefbfd869ee054f660e631830e8235b80885f7e9c8ec01d7229c2df8bf07f2",
+  "checks": [
+    {
+      "correction_id": "p0236-c01",
+      "correction_sha256": "9411b09f07a96b420bb1b298d32dde17de1674a730ff4cb85746cdf7998b426f",
+      "result": "confirmed",
+      "rationale": "独立打开完整原页及原PDF 300 dpi前三段裁切。第一句考试与评价下方无独立线，后句相同词组有清晰细线可作对照；删去第一句两处u标签符合原印。"
+    },
+    {
+      "correction_id": "p0236-c02",
+      "correction_sha256": "663048be058efaaa2effc7b1fd5841911859b4c8e2162584875f97da9a43b6b5",
+      "result": "confirmed",
+      "rationale": "同一300 dpi裁切显示不论考试题目是做错了中的做错了无独立下画线，后面的甚至做错了比做对了两处有线；删去第一处u标签符合原印。"
+    },
+    {
+      "correction_id": "p0236-c03",
+      "correction_sha256": "7c62daedcccc6ae98b7ebb40345343be2ad0dbd36a6ec47569b91aa07a1f9d27",
+      "result": "confirmed",
+      "rationale": "同一300 dpi裁切显示第三段前面的考试、评价分别有线，而逃避考试中的考试无线；只删去逃避考试中考试的u标签符合原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

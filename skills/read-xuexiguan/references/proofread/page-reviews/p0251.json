@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 251,
+  "print_page": 245,
+  "unit_id": "26",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0251.md",
+  "source_text_sha256": "13d8de547a0206557421e21d5cb71284178ca656ca66e30d4d00b3cc47a5da7c",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0251.png",
+  "scan_sha256": "95c149818eb527ca674ff20fd1702711d8c571044c995b3825f17d23e48a2b3e",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "甲午战争学习目的续段、误区比较、两层材料定义、数经例全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "两材料定义为列表，表26-1仅在下一页。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学公式和外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "国家实力/外交权、输入输出两定义及数据/样本/例子下画线和红灰蓝角色核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首段续250战争材料；末示范属于断在属字，252续于继承学习。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上26章及245。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "26 下上材料 | 245"
+    }
+  ],
+  "observations": [
+    "下料为输入/输出常量对应，上料为输入/输出空间映射规律，四个常量/空间词组没有错置。",
+    "国家实力和外交权目标下抽象取舍段完整，数经例末句跨页不漏字。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "matches_scan"
+}

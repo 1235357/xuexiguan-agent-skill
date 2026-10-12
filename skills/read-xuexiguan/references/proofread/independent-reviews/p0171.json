@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 171,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "7a9f5e834d0b8a1a9d04e64c7383a1dde338ce2424d16e74ea5703aa13baeb17",
+  "source_text_sha256": "7618b3858032a677fe7376ed85012b444c6b20babec961007d28febc97f55ff7",
+  "checks": [
+    {
+      "correction_id": "p0171-c01",
+      "correction_sha256": "c6385fcbe33176b116382779a3029b7e359c22a6dc75a893eb71c26266a4ed1f",
+      "result": "confirmed",
+      "rationale": "已独立打开完整原页和原PDF 300 dpi经济活动段裁切。第二行“经济活动的判别模型”下方可见连续细线，起止覆盖整词组；补充该u标签符合原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

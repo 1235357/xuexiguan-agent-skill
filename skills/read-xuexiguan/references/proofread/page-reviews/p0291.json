@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 291,
+  "print_page": 285,
+  "unit_id": "30",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0291.md",
+  "source_text_sha256": "6985079c3c02e63bac5ac7535c63da017de00eda804943a06f1b56965f0245ff",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0291.png",
+  "scan_sha256": "5885162e50b76360ef0acaa6d262a5d2423ebbc0d4b597e191e5a99b9e3f2e4c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "普遍缺下两段、一张纸英语语法对照、缺下怎办问句、八条主干与五条概念提要全文相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "两条箭头路径、a/b/A完整概例大小写核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰说明及两组提要角色对应；正文无下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首续290普遍缺下；章末排版对齐提要结束，292验证章承缺下怎办。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "30 下上结合 | 285"
+    }
+  ],
+  "observations": [
+    "普遍缺下两段、一张纸英语语法对照、缺下怎办问句、八条主干与五条概念提要全文相符。",
+    "灰说明及两组提要角色对应；正文无下画线。",
+    "首续290普遍缺下；章末排版对齐提要结束，292验证章承缺下怎办。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

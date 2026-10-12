@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 179,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "83eac9d2a1d35e0c9132ebdc22afcb374b3a6feb13dcafb84371d583964d2bfa",
+  "source_text_sha256": "eec648e0f55fef01756f613161229a9ef8349912d837e662cf3ca1f93cec0dea",
+  "checks": [
+    {
+      "correction_id": "p0179-c01",
+      "correction_sha256": "72eec734390c91e5f2801609dea186cbd002a0624fb191b117f59f6e9b0e7c3c",
+      "result": "confirmed",
+      "rationale": "已重新查看原PDF 300 dpi首段与600 dpi第二行裁切，并核对当前修订after。跨行手指数有独立下画线，的联结模型无下画线，型字底横属于字形。当前after仅为手指数保留u标签、去掉联结模型标签，忠实原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 342,
+  "print_page": 336,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0342.md",
+  "source_text_sha256": "c75caddd4145135c2e3d3813ff0c8e5b15fe3f119c17b0af464dd7366b65af84",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0342.png",
+  "scan_sha256": "00d16e5ada267b4cec44dedfc386c870081ca5053304d25bb19a9e0b893dca50",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "靶图结构全段及两条注意逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图中输入/输出常量1、2与对象间关系1、2核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "输入输出概念、内涵、外延、具体推测等下画线逐处核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图34-3虚线框、两条横向具体推测箭头及上层映射囊括下层连接均实际查看。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首具体推测续341末下画线短语。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上336和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "336 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "图34-3六要素上下双层，概念映射箭头与常量具体推测箭头均保留整页。",
+    "输入数量等于例数、输出数量不等于例数与陪域非值域的两条注意全文齐全。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

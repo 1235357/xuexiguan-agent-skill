@@ -1,0 +1,95 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 66,
+  "print_page": 60,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0066.md",
+  "source_text_sha256": "029f94a2ca46bb69333d013452e828ae2866ac3296e870c0a0cb243887d11c1b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png",
+  "scan_sha256": "fa0b1d62e4db4f2fdc4db73de0562a6d3d188048fd89aea8fca18625a8db7d9f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学式及外文字母，数字引用逐项检查。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两种记忆蓝定义续栏，苹果内隐红例；确认三处漏u，品种名及各阶段其他下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图7-6全标签、箭头、左分阶段括线、图号均查，页首嵌入顺序正确。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首图承接PDF65末图7-6引用；四阶段苹果说明完整结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "60 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "图7-6两处外显记忆、三处内隐记忆及底部无效记忆逐项核对，左侧三阶段向上加工依赖完整。",
+    "苹果内隐四条全字比对，感知阶段首次苹果画像、误以为真实苹果及“先将”后神经电信号组合三处扫描下画线漏转写。"
+  ],
+  "corrections": [
+    {
+      "before": "会变成苹果的画像。",
+      "after": "会变成<u>苹果的画像</u>。",
+      "category": "markup",
+      "location": "感知阶段第一句",
+      "rationale": "此处苹果的画像原扫描有下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "也是被人们误以为是真实苹果的东西。",
+      "after": "也是被人们误以为是<u>真实苹果</u>的东西。",
+      "category": "markup",
+      "location": "感知阶段第二句",
+      "rationale": "此处真实苹果原扫描有下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "感知系统先将神经电信号组合初步判别为",
+      "after": "感知系统先将<u>神经电信号组合</u>初步判别为",
+      "category": "markup",
+      "location": "感知阶段破折号后",
+      "rationale": "此处神经电信号组合原扫描有下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

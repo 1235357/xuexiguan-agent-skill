@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 61,
+  "print_page": 55,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0061.md",
+  "source_text_sha256": "e1fa3eabbf992d115b5fa757412102324ab2160274bea8d138f4c95af83c239a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+  "scan_sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "Sensation、Perception、Cognition及括号逐字检查；图中x保留。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "多层处理、三个阶段为蓝色定义栏；所看到的画面、人看到的画面、动物差异三处下画线及段落角色一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图7-3图号、五框文字、向上箭头及可选编码方式右括线已检查，扫描嵌入保留全图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首续PDF60视觉编码，页末两条阶段说明在PDF62续认知阶段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "07 记忆编码 | 55"
+    }
+  ],
+  "observations": [
+    "逐字比对页首承接拳击例的“高层概念的小宝宝”至不同动物视觉编码差异；页末感觉、感知两条与下一页认知条连读。",
+    "图7-3为五层编码图：物质层现象x向上，经所看到的图像、具象两名/观众/裁判监督/在围栏内/拳击运动员/在比赛、一般两名/拳击运动员/正在比赛，至抽象竞技运动/拳击赛；右虚括线“可选编码方式（不唯一）”由视觉至抽象。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "理论段所有对象与难举例子段哪些具体问题的下画线遗漏，其余49岁暴毙等一致。"
+      "note": "以当前corrections及独立高dpi复核为准，拒绝的初审判断保留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -59,7 +59,8 @@
     }
   ],
   "observations": [
-    "暴毙跨页续句、判别能力、难举例子、引出联结和主干提要八项全文核对。"
+    "暴毙跨页续句、判别能力、难举例子、引出联结和主干提要八项全文核对。",
+    "当前提案已依据独立高dpi复核修订；与当前提案相冲突的初审观察只具有历史身份。"
   ],
   "corrections": [
     {
@@ -68,14 +69,6 @@
       "category": "markup",
       "location": "判别能力第二段",
       "rationale": "扫描该处所有对象下有实线。",
-      "confidence": "confirmed_visual"
-    },
-    {
-      "before": "“哪些具体问题”",
-      "after": "“<u>哪些具体问题</u>”",
-      "category": "markup",
-      "location": "难举例子段",
-      "rationale": "扫描引号内哪些具体问题下有实线。",
       "confidence": "confirmed_visual"
     }
   ],
@@ -89,5 +82,9 @@
   ],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/final_new_reviews",
+    "history_path": "docs/proofreading/2026-10-12/history/p0175-root-rejected-review.json"
+  }
 }

@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 59,
+  "print_page": 53,
+  "unit_id": "07",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0059.md",
+  "source_text_sha256": "c1907904421443a32a5277aecf67359bedf49d8d243d89da562b5c383dee1703",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+  "scan_sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "记忆编码、选择容器、电影译名正文全部逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "X、7-1与斜体Inception核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "这些概念间关系、物质世界发生什么、信息形式转换、现象、某种形式及电影译名下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "7-1两层框与X到某概念虚线编码箭头实际查看。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开章答57问题，译名例续60。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "章起无页眉，07章号标题核对。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "07章起回答前章记忆问题，以概念间关系编码物质发生什么；编码也适用于任意概念层面。",
+    "图7-1现象X→某概念编码箭头、容器类比及Inception三个地区译名全部核对。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

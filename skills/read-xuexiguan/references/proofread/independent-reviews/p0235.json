@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 235,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_227_240",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "46dc2d63d79effe200031cb695bac22771a02bf5c939d0f7c70688517603578f",
+  "source_text_sha256": "460c3a892b7718080c94de574bb896e87aec96b2785509c6cabd0f9f7b4ae947",
+  "checks": [
+    {
+      "correction_id": "p0235-c01",
+      "correction_sha256": "2cb222d15a3309e709c4199af83e80473a413c707949b97e86ebda7714840d57",
+      "result": "confirmed",
+      "rationale": "独立打开完整原页及原PDF 300 dpi读书学习第二段裁切。直接经验四字下方无独立下画线，去掉该u标签符合原印。"
+    },
+    {
+      "correction_id": "p0235-c02",
+      "correction_sha256": "fa92a9cab8f2733ac3f5aa1f45b83f106f9ababf98ab8415114b9bc37c00384f",
+      "result": "confirmed",
+      "rationale": "同一300 dpi裁切显示但已经不再被他们视为学习了句中的学习二字下方有独立连续细线，了字在线外；补学习的u标签符合原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

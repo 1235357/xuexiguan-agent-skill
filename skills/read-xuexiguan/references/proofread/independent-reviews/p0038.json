@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 38,
+  "reviewer_identity": "/root/final_old_reviews",
+  "primary_reviewer_identity": "/root/visual_a",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d",
+  "source_text_sha256": "9f220e50c8817fa3f8ffbacda7ea963480cbc2f865f483a454862b80c7f00b69",
+  "checks": [
+    {
+      "correction_id": "p0038-c01",
+      "correction_sha256": "075e8ae1bdd5f1abaa9d7a46720a75c4c44defaeb0010c41b0deef9e47db6f83",
+      "result": "confirmed",
+      "rationale": "已独立实际打开原PNG全页及原PDF300dpi局部，并在新提案落盘后再次打开该局部。浆果能否永生六字下有连续独立细线，预测与时均不带线；新before/after准确补标全串，任何层级的概念原已有线保留。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

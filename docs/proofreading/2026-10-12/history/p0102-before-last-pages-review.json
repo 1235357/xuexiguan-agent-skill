@@ -1,0 +1,13 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 102,
+  "reviewer_identity": "/root/remaining_227_240",
+  "primary_reviewer_identity": "remaining_86_120",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "a32cc67624e4b013a978dd34fb0b26d12e1e072d253d62749c31c6919779aa12",
+  "source_text_sha256": "17b6a124e1071a40199b3706ed847427b6d6bf2c91b330bf0bb63e695a0f2055",
+  "checks": [],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 193,
+  "print_page": 187,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0193.md",
+  "source_text_sha256": "96903373bbeaa379f5dfcdc26fd794fe5a14304528ad555bba87c5ecfda3a616",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0193.png",
+  "scan_sha256": "816a006149045f924703422c5d3b9c494e3b618fd04e0f277f580ec14e8705ad",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对无效公式三段、对数公式两段、想不到两段、贝叶斯引句与等式。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "P(A|B)=P(A)P(B|A)/P(B)，分子分母、条件竖线及字母大小写与原印对应。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "金色类比、红色对数/贝叶斯、蓝色想不到；底数真数及判别泛化下画线完整。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末贝叶斯等式后的解释接PDF194。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "20 坍缩原因 | 187"
+    }
+  ],
+  "observations": [
+    "原印分母为P(B)，分子两个概率相乘，没有遗漏条件方向。",
+    "所有学生都背过及真正原因的强措辞照录作者原字。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

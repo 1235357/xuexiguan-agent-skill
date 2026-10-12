@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 201,
+  "print_page": 195,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0201.md",
+  "source_text_sha256": "e062137ba673c47e05c0f131e96821d0836c59e83254b2e144cb10d45283042a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0201.png",
+  "scan_sha256": "b9581fa03d37356ec4667c84756a604cfd4c00165f724ef758dd64c2e0fe232b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对21章题、展开解释、日常含义问答及两定义列项、等式、缺乏目标三段到末尾而字。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "学习＝先获取内容，再记忆内容等式与2007年数字核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰展开解释、蓝日常含义、灰缺乏目标；等式右侧下画线与原印一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末手机例“输入信息才是目标，而”接PDF202物理键盘续句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首没有印刷页眉页码，只有大21和学习记忆。",
+    "日常含义承认没有唯一固定含义后才概括两定义，文字完整。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

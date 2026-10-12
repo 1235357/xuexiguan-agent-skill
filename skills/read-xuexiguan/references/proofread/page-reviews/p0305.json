@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 305,
+  "print_page": 299,
+  "unit_id": "32",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0305.md",
+  "source_text_sha256": "cde21c9718a48a9eb807cadae0eafa9f7835230c4bfd8c35ac2d39fa046c35bf",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0305.png",
+  "scan_sha256": "4615ea4d1678a54d0a551d5f8397b382f7a884b0cf196d61abc45559a4d5884f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际打开PDF305完整原扫描并对照该页全部转写；正例3、11与负例1、4的全部解释逐字核对；四个数字与只能/仅能表述各自保留。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页扫描无脚注文字或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页为正文和列表，无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "3、11、1、4、2及A、P、N均已核对；没有集合关系图。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "质与非质红例子栏、负－反灰说明栏、对比例组蓝知识栏；正负概念、对立概念、补集、对象层及黑/非黑下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无图形、图号、嵌入或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首接304反例说明；页底同时给出两个例子P和N接306。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉标题与印刷页码另列；页脚无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "32 判别材料 | 299"
+    }
+  ],
+  "observations": [
+    "正例3、11与负例1、4的全部解释逐字核对；四个数字与只能/仅能表述各自保留。",
+    "补集与对立概念段、黑/非黑下画线与对比例组引入完整；页底P和N后冒号接306两条例子。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

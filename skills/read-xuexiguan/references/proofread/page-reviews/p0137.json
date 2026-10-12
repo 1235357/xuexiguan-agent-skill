@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 137,
+  "print_page": 131,
+  "unit_id": "15",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0137.md",
+  "source_text_sha256": "1a96c53667354a293e61158a7b9715de4198cbb1ff1b18f728333972215aeced",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0137.png",
+  "scan_sha256": "c1d26accc026f7e0b459a2264a924e6ec4802a317e07eb66362ac0b02efd9648",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文、标题、提要/项目与标点逐字比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "两种符号段的空双引号“”已核，无数学外语。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首续蓝色定义；其他区分、苹果红色；两种符号与语言世界蓝色；苹果概念下画线与苹果名称双引号对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图15-1物质世界、概念世界、两处归类、被指代物（含义）、指代物（符号）、指代关系、意义世界（含义世界）及语言世界（符号世界）标签和上下箭头已核。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首简称接PDF136两个项目；页末图15-1结束，本页无断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际印刷页眉页码已单列，页底无页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "15 语言世界 | 131"
+    }
+  ],
+  "observations": [
+    "页首语言/概念区别简称、其他区分、两种符号、苹果和语言世界全文逐字比較；图15-1物质世界到同一概念世界上下两半的标签与箭头都已查看。",
+    "页首续蓝色定义；其他区分、苹果红色；两种符号与语言世界蓝色；苹果概念下画线与苹果名称双引号对应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

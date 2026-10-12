@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 49,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "40e12b97bd928dec48723371851490cb75fd9c32631bf4e40172afba916bd718",
+  "source_text_sha256": "5956a79734e2040ea9b31516fb208a1f9aa8fcb365dd2356bfaf4cf69403bee4",
+  "checks": [
+    {
+      "correction_id": "p0049-c01",
+      "correction_sha256": "a988afce56e1ba60b2cc66ddbae5f96bd822c7b78aabc8107a5eef4559ad862f",
+      "result": "confirmed",
+      "rationale": "放大后可见原始样貌至右括号的线连续，含左右括号。"
+    },
+    {
+      "correction_id": "p0049-c02",
+      "correction_sha256": "09c4e7da690e9f24e2cb990a996cbbb186c750e250dd5877fe12b308ce2a2073",
+      "result": "confirmed",
+      "rationale": "其他形式至类比概念右括号同一连续横线，逗号不含。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 87,
+  "print_page": 81,
+  "unit_id": "09",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0087.md",
+  "source_text_sha256": "716f42dd0fc1215869b7f651f4981890eb4e66bc17f56f2a2b642528d2156f3f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0087.png",
+  "scan_sha256": "ffd885fbf478f96c8a766eef735d47b20655af73f2a74ec0c9f4c81082a1a24f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对续接双标排斥、借真袒权、让渡话权、两个极端、类天然化；19世纪、MBTI及16种类型均相符；借维护真理的名义有漏标下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐字核查MBTI及19、16；斜线为排印的分隔符。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "划线范围以现行提案与高dpi复核为准，旧误判保留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首承接86页双标排斥；页末类天然化在88页继续成段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "09 类固有观 | 81"
+    }
+  ],
+  "observations": [
+    "核对续接双标排斥、借真袒权、让渡话权、两个极端、类天然化；19世纪、MBTI及16种类型均相符；借维护真理的名义有漏标下画线。",
+    "以原PDF高dpi独立复核修订现行提案，初审不同判断留在history。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/remaining_227_240",
+    "history_path": "docs/proofreading/2026-10-12/history/p0087-rejected-review.json"
+  }
+}

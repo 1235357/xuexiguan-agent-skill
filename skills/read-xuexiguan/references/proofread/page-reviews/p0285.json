@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 285,
+  "print_page": 279,
+  "unit_id": "29",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0285.md",
+  "source_text_sha256": "5e21449189e9071204d5e27dfad3011927bd2980ce54801a225e9fddd876bae4",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0285.png",
+  "scan_sha256": "95eb9f257cde6f13b559d5508c8244d8dc85f95b0dd631884a8fd7dcc66c1fd6",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "主干提要4–8及六条概念提要全文相符；下半页空白无遗漏。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "输入/输出括号以及解释链A/B/C/D逐项对应。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "提要列表和灰说明角色对应，无下画线正文。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首4续284的1–3形成完整8条；章末解释链触底条结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "29 上料前提 | 279"
+    }
+  ],
+  "observations": [
+    "主干提要4–8及六条概念提要全文相符；下半页空白无遗漏。",
+    "提要列表和灰说明角色对应，无下画线正文。",
+    "首4续284的1–3形成完整8条；章末解释链触底条结束。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

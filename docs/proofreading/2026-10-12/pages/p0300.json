@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 300,
+  "print_page": 294,
+  "unit_id": "32",
+  "reviewer_identity": "/root/last_pages",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0300.md",
+  "source_text_sha256": "f292a7bcdf2ac6a391d8126607c2ae311161aafc1ed3fbc2e14d36c5270a0d06",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0300.png",
+  "scan_sha256": "0b311c8dafdf191a60d2131f3d04c45f90f9d0a2355489de71362a29c2c2ecf9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐字对照遗漏细节续句、映射定义引文及问题/解释、特征全段、特征描述两段和质数特征末句，未发现漏字、异字或标点差异。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无脚注或脚注标记。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格；映射定义使用浅色引文框。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核对集合A为{0, 2, 4}、集合B为{0, 1, 2}、f:x→1/x的分式与箭头，引用中的A/B及末句大于1均忠实。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对络约束、每个词的语义网络、集合A/集合B、属性及共有属性（内涵）中的单个判别依据的下画线；蓝栏特征/特征描述、红栏映射/质数例和引文角色一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图或图号；公式为行内关系表达，不是图嵌入。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页首络约束承299末词；本页末质数一个特征为大于1句已完，另开301原PNG确认随后为特述用法及质数大1。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "顶左页码294及书名学习观：从感觉懂了到真正学会清晰；页脚无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "294 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "原印映射定义确为在B中有且仅有唯一的元素与之对应；原转写保留有且仅有唯一的，未作数学措辞改写。",
+    "集合数值和倒数表达核对正确，原印仅以0不能做分母说明不符合；原文的有/仅有/且三个引号内字均忠实保留。",
+    "原印特征是共有属性（内涵）中的单个判别依据，所有特征以且组合回共有属性；末例只写质数的一个特征为大于1。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "<u>集合A</u>是{0, 2, 4}，<u>集合B</u>是{0, 1, 2}，问题 $f:x\\to\\frac{1}{x}$ 是不是一个映射？",
+      "location": "映射定义的集合问题与随后原因段",
+      "note": "这些集合及倒数关系均为原印；解释使用0不能做分母，2和4的倒数也不属于所给集合B。作为原例的限定保留，不改集合或补写作者原文。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

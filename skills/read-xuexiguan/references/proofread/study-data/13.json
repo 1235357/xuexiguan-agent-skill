@@ -1,0 +1,968 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "13",
+  "original_unit_sha256": "f746cd18a456c211e1985254041996d41e13f24d9b6f8ace352d9905717095df",
+  "segments": [
+    {
+      "segment_id": "13-s0001",
+      "original_text": "# 13 概念代理\n\n",
+      "source_sha256": "ea210f044d3a1326967c9ba43d2a4b7ae21f57943fabc49c13fd904e48ef3db1",
+      "explanation": "标题把讨论从概念世界内部转向唤起概念的外部代理；先问为何需要代理，再问代理能解除哪些限制。它不是概念本身的重新定义。",
+      "source_citations": [
+        "13-s0001"
+      ],
+      "prior_source_sha256": "ea210f044d3a1326967c9ba43d2a4b7ae21f57943fabc49c13fd904e48ef3db1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 117,
+        "pdf_end": 117,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 117,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+            "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0002",
+      "original_text": "#c 说明 例子体会\n\n概念世界无法独自应对的三大挑战分别是<u>缺席挑战</u>、<u>容量挑战</u>和<u>经验挑战</u>。\n\n下面从日常例子入手，逐一说明。\n\n",
+      "source_sha256": "0bf031b9a724a2e95438239dbe344b22e5a65f30dd711a7c348a308ca0d66f58",
+      "explanation": "开头明确三项挑战并选择日常例子作为进入路径。读者应先辨别缺席、容量、经验分别限制什么，不能仅记三个名称便认为已会选工具。",
+      "source_citations": [
+        "13-s0002"
+      ],
+      "prior_source_sha256": "0bf031b9a724a2e95438239dbe344b22e5a65f30dd711a7c348a308ca0d66f58",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 11,
+        "end_char": 96,
+        "pdf_page": 117,
+        "pdf_end": 117,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 117,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+            "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0003",
+      "original_text": "#e 场景回想\n\n你一定有过这样的经历：决定去拿某个东西，但到了地方却突然忘了要拿什么。你明明知道那个念头还在脑中，却就是提取不出来。\n\n此时，你会在脑中从头到尾按顺序回想一遍刚才的经历。如果还是想不起来，你会回到最初的位置，把刚才做过的动作再做一遍，借此唤起记忆。\n\n为何我们需要这样回想？\n\n",
+      "source_sha256": "b016a4b31ce011f42033a9f9c48cf1cb54c774bd298c8aae7971fdfc21b3c238",
+      "explanation": "要拿物品的念头已存在却提取失败；依序回想或重回原场景、重复动作，是重新提供触发线索。例子的目标是提取困难，不是证明记忆已经消失，也没保证重走必然成功。",
+      "source_citations": [
+        "13-s0003"
+      ],
+      "prior_source_sha256": "b016a4b31ce011f42033a9f9c48cf1cb54c774bd298c8aae7971fdfc21b3c238",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 96,
+        "end_char": 244,
+        "pdf_page": 117,
+        "pdf_end": 117,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 117,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+            "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0004",
+      "original_text": "#e 字母回想\n\n现在，请你回想<u>L的前一个字母</u>是什么。\n\n你大概需要从A（或者某个熟悉的中间字母）开始背，一直背到H、I、J、K、L，才能得出答案是K。可明明K就在L的前面，为什么大脑需要这样回想？\n\n",
+      "source_sha256": "9e7f489a853e5558a1ce0a61863ef0a0525827aacf5122e1f80ce8956ac92b8d",
+      "explanation": "寻找L之前的K可借从A或熟悉中间字母开始的顺序链。这是作者用‘大概’提出的典型路径，不要求每个人每次都按同一链回想；关键是相邻信息充当提取线索。",
+      "source_citations": [
+        "13-s0004"
+      ],
+      "prior_source_sha256": "9e7f489a853e5558a1ce0a61863ef0a0525827aacf5122e1f80ce8956ac92b8d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 244,
+        "end_char": 352,
+        "pdf_page": 117,
+        "pdf_end": 117,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 117,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+            "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0005",
+      "original_text": "#d 触发线索\n\n由这两个例子可以体会到，我们的思维并不像想象中那样自由。无论是<u>信息回忆</u>还是<u>模型归类</u>，大脑都需要线索。\n\n- 信息回忆：我们感觉上的“自由回想”，更多地是一种“链式回想”。这也是为何回想<u>L的前一个字母</u>是什么，需要将J作为K的线索，而回想J又需要将I作为线索，以此类推。\n\n\n\n- 模型归类：同样地，要激活一个高层概念，也必须有对应的感官线索，也就是需要亲自见到、听到、闻到。因为判别模型只有判别能力。\n\n",
+      "source_sha256": "244e4f1c3c3bbebc27e8404c9dcba26746aae8552e9abb72badf77cd4ee74c37",
+      "explanation": "将两例归到触发线索：信息回忆更多呈链式；模型归类也须有可供判别的感官现象。这段跨页，必须把117的回忆与118的模型两条读全。此处是书内对机制的陈述，未独立证实神经机制。",
+      "source_citations": [
+        "13-s0005"
+      ],
+      "prior_source_sha256": "244e4f1c3c3bbebc27e8404c9dcba26746aae8552e9abb72badf77cd4ee74c37",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 352,
+        "end_char": 583,
+        "pdf_page": 117,
+        "pdf_end": 118,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 117,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0117.png",
+            "sha256": "eeef5cef244f78ed4a0484103776a19af003a3b1619017407b9df816f5ab4db0"
+          },
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0006",
+      "original_text": "#d 缺席挑战\n\n既然思维活动依赖触发线索，那当多个概念无法同时被触发时，大脑要如何让它们在同一认知空间中相遇并互动呢？\n\n我们将这一挑战称为“线索缺席挑战”。\n\n",
+      "source_sha256": "0af38262fd63fe3bdb2c5813596adb6a128c5148f6bd23f6ae4f335306bd7954",
+      "explanation": "线索缺席挑战指相关概念不能同时被触发、因而难以在同一认知空间互动。问题是共同唤起的条件，不等同于概念数量超过工作记忆。",
+      "source_citations": [
+        "13-s0006"
+      ],
+      "prior_source_sha256": "0af38262fd63fe3bdb2c5813596adb6a128c5148f6bd23f6ae4f335306bd7954",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 583,
+        "end_char": 665,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0007",
+      "original_text": "#e 老子牛顿\n\n想象一下，老子、牛顿、网络聊天、宫保鸡丁——这些概念的具体现象不可能同时出现。那我们又如何去思考“老子和牛顿在网上讨论宫保鸡丁的正宗做法”这种问题呢？\n\n",
+      "source_sha256": "f0b47a5192f5b4a156a75cff532230ae6ace5cab87bb98190ce88b48aadfd4d5",
+      "explanation": "老子、牛顿、网络聊天、宫保鸡丁的真实现象难以共同在场，却能被组成想象中的讨论。此例专门呈现缺席挑战，组合能被思考并不表示历史上发生过。",
+      "source_citations": [
+        "13-s0007"
+      ],
+      "prior_source_sha256": "f0b47a5192f5b4a156a75cff532230ae6ace5cab87bb98190ce88b48aadfd4d5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 665,
+        "end_char": 751,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0008",
+      "original_text": "#d 容量挑战\n\n人脑的工作记忆容量非常有限。一旦概念数量超过工作记忆容量，大脑同样无法将它们整合到一个“认知空间”下思考。\n\n我们将这一挑战称为“记忆容量挑战”。\n\n",
+      "source_sha256": "f7e281ddb7ed4df8736d4592cf2683870cb50335a295b27b1145a5519c480345",
+      "explanation": "记忆容量挑战的条件是需同时处理的概念数量超过工作记忆容量。它与上一段区别在于：即使有线索，仍不能把过多内容一并维持、整合。作者未在这里给固定容量数值。",
+      "source_citations": [
+        "13-s0008"
+      ],
+      "prior_source_sha256": "f7e281ddb7ed4df8736d4592cf2683870cb50335a295b27b1145a5519c480345",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 751,
+        "end_char": 835,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0009",
+      "original_text": "#d 经验挑战\n\n如果仅有概念世界，那每一个模型的渐构都离不开经验的支撑。可现实中，这种对经验的需求程度是我们承受不起的。\n\n我们将这一挑战称为“经验稀缺挑战”。\n\n",
+      "source_sha256": "fb43a7218683b06095c2435e65dea1732f2776e88ce99ad4a417445776a0bb8d",
+      "explanation": "经验稀缺挑战针对仅靠概念世界时每个模型渐构都需要经验，而全部亲历的代价难承受。此处提出不足，尚未说明符号组合怎样降低新概念的经验需求。",
+      "source_citations": [
+        "13-s0009"
+      ],
+      "prior_source_sha256": "fb43a7218683b06095c2435e65dea1732f2776e88ce99ad4a417445776a0bb8d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 835,
+        "end_char": 918,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0010",
+      "original_text": "#c 说明 何以破局\n\n要如何应对这三个挑战呢？\n\n",
+      "source_sha256": "8ea45e534fc480cfb3dbc6c568ccc4a9efb6de970dc1936e9089b62d383a34cc",
+      "explanation": "这句过渡把三项限制转为共同解法的问题。接下来的代理机制是回答，不应把三项限制合成一种记性差。",
+      "source_citations": [
+        "13-s0010"
+      ],
+      "prior_source_sha256": "8ea45e534fc480cfb3dbc6c568ccc4a9efb6de970dc1936e9089b62d383a34cc",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 918,
+        "end_char": 944,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0011",
+      "original_text": "#d 代理机制\n\n答案是：让每一个概念都有一个“代理线索”，当真实的感官线索无法同时出现时，由这些“代理线索”代为唤起对应的概念。\n\n",
+      "source_sha256": "784e0667deb81d168b4d6287d525a1a236f6b4d4c60ac7a6d77100f8c176b562",
+      "explanation": "代理线索在真实感官线索不能同时出现时替它唤起目标概念。功能关键是能唤起对应概念；代理不是替人验证世界，也不能仅因符号被展示就断言读者已被正确触发。",
+      "source_citations": [
+        "13-s0011"
+      ],
+      "prior_source_sha256": "784e0667deb81d168b4d6287d525a1a236f6b4d4c60ac7a6d77100f8c176b562",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 944,
+        "end_char": 1011,
+        "pdf_page": 118,
+        "pdf_end": 118,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0012",
+      "original_text": "#d 跨时整合\n\n有了代理线索后，大脑便能将原本无法同时被触发的概念汇集到同一个认知空\n\n\n\n间中，进行整合与加工。\n\n我们将这一优势称为“跨时空整合”。\n\n",
+      "source_sha256": "eeddb73f94c4994e9a4920ed06e766b77e3c11f950daf396092a52eb1fecab6c",
+      "explanation": "跨时空整合把原本不能同时触发的概念汇集起来加工。跨PDF118–119的实际跨页处是‘认知空／间’，不应割断定义。优势在操作概念的共同可用性，未保证加工所得判断真实。",
+      "source_citations": [
+        "13-s0012"
+      ],
+      "prior_source_sha256": "eeddb73f94c4994e9a4920ed06e766b77e3c11f950daf396092a52eb1fecab6c",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1011,
+        "end_char": 1090,
+        "pdf_page": 118,
+        "pdf_end": 119,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 118,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0118.png",
+            "sha256": "c57dbc14877628302ac0d8a9b95ca472215c6f13058a26d278cf3849e8b698d5"
+          },
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0013",
+      "original_text": "#e 鱼代老子\n\n例如，用<u>鱼</u>作为老子的代理，用<u>苹果</u>作为牛顿的代理，用<u>渔网</u>作为网络聊天的代理，用<u>花生</u>作为宫保鸡丁的代理。\n\n老子、牛顿、网络聊天和宫保鸡丁的真实现象很难同时出现，但<u>鱼</u>、<u>苹果</u>、<u>渔网</u>、<u>花生</u>却容易同时摆在面前。\n\n",
+      "source_sha256": "03d658ce0d01c6de01cbc5641d5518bbaf97d78e5903ad2fcb7f3ad60a3794a2",
+      "explanation": "鱼对老子、苹果对牛顿、渔网对聊天、花生对菜肴构成四组代理。真实对象难共同出现，但代理实物容易一起摆放。作者先假定映射可用；不表示鱼天然就是老子或相似性是唯一建立方式。",
+      "source_citations": [
+        "13-s0013"
+      ],
+      "prior_source_sha256": "03d658ce0d01c6de01cbc5641d5518bbaf97d78e5903ad2fcb7f3ad60a3794a2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1090,
+        "end_char": 1257,
+        "pdf_page": 119,
+        "pdf_end": 119,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0014",
+      "original_text": "#d 语音代理\n\n不过，苹果和鱼等实物代理使用起来仍不够方便。有没有一种能随时唤起的代理呢？\n\n想必你已经想到了答案——特定的空气振动，也就是声音。\n\n我们可以随时发出特定的声音。\n\n",
+      "source_sha256": "d7b950c19d625d8b0e07fee45346c774b4a721f865c1a39c69d0d7823fa7545e",
+      "explanation": "声音作为特定空气振动比随身准备鱼、苹果便利，因为可以现场发出。这里选的是可随时制造的代理载体，而不是证明声音比所有其他载体都好。",
+      "source_citations": [
+        "13-s0014"
+      ],
+      "prior_source_sha256": "d7b950c19d625d8b0e07fee45346c774b4a721f865c1a39c69d0d7823fa7545e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1257,
+        "end_char": 1349,
+        "pdf_page": 119,
+        "pdf_end": 119,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0015",
+      "original_text": "#e 超验思考\n\n例如，浆果可以依靠朗读下面的句子，让你思考从未经历过的事情：\n\n- “一棵树决定掉光叶子来避暑，长满叶子来过冬。”\n- “一只<u>鱼</u>站在树顶上，给飞过的鸟儿们讲解如何游泳。”\n\n",
+      "source_sha256": "646f3417e0ae50e3a95d5725aef4040b21d2970bf6186e46a445b50e9f112939",
+      "explanation": "朗读树反常落叶、鱼在树顶教鸟游泳的句子，可唤起既有概念并组合从未亲历的情境。例子检验的是超越亲历的思考，不是树鱼行为的事实证明。",
+      "source_citations": [
+        "13-s0015"
+      ],
+      "prior_source_sha256": "646f3417e0ae50e3a95d5725aef4040b21d2970bf6186e46a445b50e9f112939",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1349,
+        "end_char": 1452,
+        "pdf_page": 119,
+        "pdf_end": 119,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0016",
+      "original_text": "#e 违背常理\n\n你甚至能想象违背常理的事情：\n\n- “鲸鱼坐在诗歌上煮了一个微笑。”\n- “大肠杆菌为了写出宫保鸡丁而无奈地吃了微积分。”\n\n",
+      "source_sha256": "a775ef23f1d9140084ba3f17da250d279495c9ee9d1a138f7b0c78343eee5e7e",
+      "explanation": "鲸鱼、诗歌、微笑以及大肠杆菌、菜肴、微积分可形成违背常理的组合，进一步说明符号组合不受实际经历直接限制。可处理一句话与能在现实执行它要分开。",
+      "source_citations": [
+        "13-s0016"
+      ],
+      "prior_source_sha256": "a775ef23f1d9140084ba3f17da250d279495c9ee9d1a138f7b0c78343eee5e7e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1452,
+        "end_char": 1524,
+        "pdf_page": 119,
+        "pdf_end": 119,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0017",
+      "original_text": "#d 文字代理\n\n然而，在没有录音技术时，声音会转瞬而逝，无法保存。\n\n什么代理更能长时间地保存呢？\n\n没错，答案是在石头、竹简、纸张上绘制的特定图案，也就是文字。\n\n\n\n",
+      "source_sha256": "22be641f9b72f1747b0f67e6dbebce65ce7ad308b798d4ced7295b960dc15a4e",
+      "explanation": "文字被引入以解决未有录音技术时声音短暂、不能长期保存的问题；石头、竹简、纸上的特定图案作为载体。限定‘没有录音技术’不能删去，否则把保存能力误说成声音固有绝无。",
+      "source_citations": [
+        "13-s0017"
+      ],
+      "prior_source_sha256": "22be641f9b72f1747b0f67e6dbebce65ce7ad308b798d4ced7295b960dc15a4e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1524,
+        "end_char": 1610,
+        "pdf_page": 119,
+        "pdf_end": 119,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 119,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0119.png",
+            "sha256": "54c1d9e7f94e8b34c90f4cde98b4417a839beafae77d4b25a4fa13035290b305"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0018",
+      "original_text": "#e 读书\n\n此时，真正帮助你突破“线索缺席挑战”的，正是文字代理。\n\n汇成体系\n\n也正是依靠文字代理，浆果能把自己不同时期的经验和思考整理成体系，呈现给你。\n\n这是仅靠概念世界自身无法办到的事情。\n\n",
+      "source_sha256": "ee17feeb06f250d99a6f2be5544de36ab3a717d0e297850e57a2840be53587eb",
+      "explanation": "当下阅读已借文字触发缺席概念，作者还能把不同时期经验和思考整理给读者。扫描中‘汇成体系’是独立一行但留在‘读书’例段内，转写忠实保留；不应另造一个未索引的新段。",
+      "source_citations": [
+        "13-s0018"
+      ],
+      "prior_source_sha256": "ee17feeb06f250d99a6f2be5544de36ab3a717d0e297850e57a2840be53587eb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1610,
+        "end_char": 1711,
+        "pdf_page": 120,
+        "pdf_end": 120,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0019",
+      "original_text": "#d 扩展记忆\n\n依靠声音和文字等符号的代理机制，我们还可以将无数概念存储在外部，随用随取，变相扩展大脑的记忆容量，增强处理能力。\n\n我们将这一优势称为“扩展工作记忆”。\n\n",
+      "source_sha256": "ab31383a3c1f30ab290281f76985121da077462788f1b7c3f109e0bd9c050ceb",
+      "explanation": "符号可把内容存于外部、随用随取，以有限的脑内工作记忆处理更多内容，名为扩展工作记忆。它是功能上的变相扩展，不意味着脑内永久容量实际变大。",
+      "source_citations": [
+        "13-s0019"
+      ],
+      "prior_source_sha256": "ab31383a3c1f30ab290281f76985121da077462788f1b7c3f109e0bd9c050ceb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1711,
+        "end_char": 1798,
+        "pdf_page": 120,
+        "pdf_end": 120,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0020",
+      "original_text": "#e 竖式计算\n\n一个典型的例子是竖式计算。例如，在计算 $23\\times47$ 时，需要通过多步计算才能得到结果，且每一步计算都需要用到上一步的结果。如果不借助概念的“<u>代理线索</u>”将中间结果存储在外部，光靠大脑的工作记忆，很容易在进行后面的计算时忘记前面算出的结果。\n\n",
+      "source_sha256": "5ad10a1a37d668ab816142aebe5517e27b2697c5c9540eb8826756a590f7231b",
+      "explanation": "23×47需要多步计算、中间结果供后步使用；纸面代理让这些结果保留下来，降低后算时忘前算的风险。数值是例子取值，论点依赖步骤之间的暂存需求，不依赖这两个整数。",
+      "source_citations": [
+        "13-s0020"
+      ],
+      "prior_source_sha256": "5ad10a1a37d668ab816142aebe5517e27b2697c5c9540eb8826756a590f7231b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1798,
+        "end_char": 1941,
+        "pdf_page": 120,
+        "pdf_end": 120,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0021",
+      "original_text": "#e 书写算式\n\n事实上，数学算式和书写符号的发明，极大地推动了数学研究。因为它们允许人们将中间思考过程清晰地保存下来，随用随取，突破了人脑工作记忆容量的限制。\n\n",
+      "source_sha256": "753dec065ac5b95af325c5c7e1454cc2bb95f2f0ec0fa0a68b677de3168f4b03",
+      "explanation": "算式和书写符号把中间思考过程清晰保存、再取用，展示代理对数学研究操作条件的帮助。这里是作者的历史作用判断，不把它扩张为纸笔足以产生正确数学知识。",
+      "source_citations": [
+        "13-s0021"
+      ],
+      "prior_source_sha256": "753dec065ac5b95af325c5c7e1454cc2bb95f2f0ec0fa0a68b677de3168f4b03",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 1941,
+        "end_char": 2023,
+        "pdf_page": 120,
+        "pdf_end": 120,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0022",
+      "original_text": "#e 语音环\n\n有人会说自己的记忆力很好，不需要借助代理。但在很多情况下，这些人依然借助了代理，只不过并非是文字代理，而是声音代理——通过内部或外部“复读”的方式，让所需信息在工作记忆中不断刷新，变相延长记忆时间。这种方式也叫作“语音环”。\n\n",
+      "source_sha256": "fccdc2f9c06ad162bdb3ef191cfdc6873210bd26745260d42da048ea8ef0d13d",
+      "explanation": "自称不借代理的人也可能内部或外部复读，用声音不断刷新所需信息、延长暂时可用时间；这被称为语音环。它不同于文字外存，持续刷新条件是本例重点。",
+      "source_citations": [
+        "13-s0022"
+      ],
+      "prior_source_sha256": "fccdc2f9c06ad162bdb3ef191cfdc6873210bd26745260d42da048ea8ef0d13d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2023,
+        "end_char": 2145,
+        "pdf_page": 120,
+        "pdf_end": 120,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0023",
+      "original_text": "#e 图与表\n\n同样的道理，流程图、韦恩图、思维导图等各种图表之所以好用，一个重要原\n\n\n\n因是它们能帮助大脑突破工作记忆的局限，会增强大脑的认知能力（在字面意义上）。\n\n",
+      "source_sha256": "025a5b6f1a7b5e000ee56bbd308931de2dce4bcf236d74c6049bb13e1da20781",
+      "explanation": "流程图、韦恩图、思维导图被归为帮助突破工作记忆局限的工具；‘一个重要原因’和‘在字面意义上’都保留。本段没有实际插图，不能据图表名称捏造本章图。",
+      "source_citations": [
+        "13-s0023"
+      ],
+      "prior_source_sha256": "025a5b6f1a7b5e000ee56bbd308931de2dce4bcf236d74c6049bb13e1da20781",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2145,
+        "end_char": 2231,
+        "pdf_page": 120,
+        "pdf_end": 121,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 120,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+            "sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c"
+          },
+          {
+            "pdf_page": 121,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0121.png",
+            "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0024",
+      "original_text": "#e 写作\n\n还有一件常被人们低估的事情，那就是写作。\n\n很多人单纯地把写作视为<u>思考结束后记录结果的行为</u>。\n\n但实际上，写作极大地增强了人的认知能力，因为写作也具有<u>跨时空整合</u>和<u>扩展工作记忆</u>的效果。\n\n脱离写作的思考，就如同脱离纸笔的计算，会使认知能力大打折扣。\n\n",
+      "source_sha256": "781d5f1c1b6173c7a6030e4418529aaeb402940227f781b4dab7629b7609e7b4",
+      "explanation": "写作既可记录也能在形成判断期间让分散材料共同可见、持续暂存。它兼具跨时空整合与扩展工作记忆；纸笔计算是功能类比，未表示写作保证推论无误或人人必须同一种写法。",
+      "source_citations": [
+        "13-s0024"
+      ],
+      "prior_source_sha256": "781d5f1c1b6173c7a6030e4418529aaeb402940227f781b4dab7629b7609e7b4",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2231,
+        "end_char": 2384,
+        "pdf_page": 121,
+        "pdf_end": 121,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 121,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0121.png",
+            "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0025",
+      "original_text": "#e 文字视频\n\n提到写作，顺便说说文字的优势。大家都能感觉到文字相比视频有某种优势。对此，一些人会说“文字的信息密度更大”。这种说法虽不准确，但在感受上是对的。\n\n不准确之处在于，视频其实是<u>文字信息</u>＋<u>视觉信息</u>＋<u>听觉信息</u>的组合，在视觉信息中也可以包括文字和图表，能提供任意密度的信息。换句话说，信息密度跟是文字还是视频无关，而是由作者控制的，通过文字也可以写出密度很低的信息。\n\n其实，文字相较视频的最大优势在于<u>扩展工作记忆</u>。视频虽然能传递大量信息，但人脑的工作记忆有限，无法同时保存那么多信息，思考时需要常常回顾。而在看视频时，想要回顾，前面的信息已经不在了。虽然视频可以回放，但查找和重播的过程容易让人遗忘其他信息，乃至忘记自己想思考的主题。于是，当人们需要整合信息来思考时，视频常常给人一种“使不上力”的感觉。相较之下，文字全部都呈现在那里，作为大脑工作记忆的一种扩展，允许人们随时将<u>自己所需的信息</u>整合在一起。于是人们便有了文字“信息密度更大”的感觉，这其实指的是“自己需要的信息”。\n\n",
+      "source_sha256": "7e3d8a9d38e375424535370203f5011bdd84d0752510d8df6f6e1c87c1089295",
+      "explanation": "比较文字与视频时，作者否定媒介必然决定信息密度，承认视频可含文字、视觉、听觉及任意密度；优势落在所需信息可方便回顾、共同整合。‘常常’、‘容易’等措辞不能改成视频绝无回顾功能。",
+      "source_citations": [
+        "13-s0025"
+      ],
+      "prior_source_sha256": "7e3d8a9d38e375424535370203f5011bdd84d0752510d8df6f6e1c87c1089295",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2384,
+        "end_char": 2866,
+        "pdf_page": 121,
+        "pdf_end": 121,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 121,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0121.png",
+            "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0026",
+      "original_text": "#c 说明 减少经验\n\n那代理机制是如何突破<u>经验稀缺挑战</u>的呢？\n\n",
+      "source_sha256": "9311f8c1e5e15a1c326e6fa38d8e630b71d4c30dd578aff2aad1f72da848c7d5",
+      "explanation": "第三次过渡回到经验稀缺，提醒前面的保存与整合仍未回答新概念为何可少亲历。下一段要看代理符号组织规则，而非再说外存。",
+      "source_citations": [
+        "13-s0026"
+      ],
+      "prior_source_sha256": "9311f8c1e5e15a1c326e6fa38d8e630b71d4c30dd578aff2aad1f72da848c7d5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2866,
+        "end_char": 2906,
+        "pdf_page": 121,
+        "pdf_end": 121,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 121,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0121.png",
+            "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0027",
+      "original_text": "#d 组织规则\n\n既然有了概念的代理符号，自然会涉及<u>代理符号的组织规则</u>。我们可以运用这些组织规则，零经验地创造出<u>新的概念</u>和<u>新的概念间关系</u>。\n\n\n\n",
+      "source_sha256": "0face2095abd17bd8bb0446bbffba3238b9bb553794c5be9a43e1264d97f251e",
+      "explanation": "符号具有组织规则，可以零经验创造新概念及概念间关系。结合随后例子，本轮把零经验限定到新组合所指对象未亲历；组成概念和组织规则本身的取得并没有被宣称完全无经验。",
+      "source_citations": [
+        "13-s0027"
+      ],
+      "prior_source_sha256": "0face2095abd17bd8bb0446bbffba3238b9bb553794c5be9a43e1264d97f251e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 2906,
+        "end_char": 3000,
+        "pdf_page": 121,
+        "pdf_end": 121,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 121,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0121.png",
+            "sha256": "d88d1711e761fa1974b6ea233f66bef570f9fd0cbdbe087077d498ae97549e04"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0028",
+      "original_text": "#e 飞马\n\n例如，可以通过将“飞”＋“马”组合成“飞马”一词，来创造出<u>飞马</u>这一概念，而且是零经验地创造。毕竟在物质世界中，我们没见过<u>飞马</u>这种生物。\n\n",
+      "source_sha256": "8cdea7dc4e675da28f2ffe45ce6a1151a5cd386df54ff8ce7159ea10ac5ffbbd",
+      "explanation": "‘飞’和‘马’组合成未在物质世界见过的飞马概念，显示新对象可由旧概念组合。能构造概念并不证明飞马存在，也不是凭空掌握其一切现实属性。",
+      "source_citations": [
+        "13-s0028"
+      ],
+      "prior_source_sha256": "8cdea7dc4e675da28f2ffe45ce6a1151a5cd386df54ff8ce7159ea10ac5ffbbd",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3000,
+        "end_char": 3090,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0029",
+      "original_text": "#e 日名变动\n\n在日语中，可以通过<u>动词＋“する”</u>的方式，从名词性概念造出动词性概念。\n\n比如，<u>“勉強”＋“する”得到“勉強する”</u>，意为动词性的“学习”。\n\n",
+      "source_sha256": "11481b0abc3de6a5b587578f92c472b7eef05716a6187cc59726fefb82e62072",
+      "explanation": "日语勉強＋する构成表达活动的勉強する，展示词形组织能改变概念用法。原扫描确实写‘动词＋する’，同句又说从名词性概念造动词性概念，保留这项原书内在措辞疑点，不能悄改为名词。",
+      "source_citations": [
+        "13-s0029"
+      ],
+      "prior_source_sha256": "11481b0abc3de6a5b587578f92c472b7eef05716a6187cc59726fefb82e62072",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3090,
+        "end_char": 3183,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0030",
+      "original_text": "#e 单变复\n\n还有，在英语中，可以通过<u>名词＋复数后缀</u>的方式，造出该名词的复数概念。比如，由“book”变成“books”，得到<u>多本书</u>的概念，哪怕说话人此生仅见过一本书。\n\n",
+      "source_sha256": "98e7f8a526d7392138f71455917292a3d6feb468e150b809f2afa9e8b8f47efb",
+      "explanation": "book加复数后缀成为books，即使只见过一本书也可形成多本书概念。对象经验缺席的是多本书这个新组合，仍需既有书、复数等理解。不能由能说复数推定对多本书所有事实都已掌握。",
+      "source_citations": [
+        "13-s0030"
+      ],
+      "prior_source_sha256": "98e7f8a526d7392138f71455917292a3d6feb468e150b809f2afa9e8b8f47efb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3183,
+        "end_char": 3284,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0031",
+      "original_text": "#e 英名变动\n\n我们还可以将动词转换成动名词形式，得到新概念。比如，由“learn”变成“learning”，进而表达“Learning is a fundamental ability of animals”，意为“学习是动物的基本能力”。\n\n",
+      "source_sha256": "381d976cfd0227bbaa86653036100a16a6d54cc4b779176f9ded2c0b3d2752e6",
+      "explanation": "learn变learning使活动可作为句子的论述对象，例句说明组织规则对表达的作用。题名‘英名变动’与正文‘动词转换成动名词’方向也不完全一致，按原样保留并待复核。",
+      "source_citations": [
+        "13-s0031"
+      ],
+      "prior_source_sha256": "381d976cfd0227bbaa86653036100a16a6d54cc4b779176f9ded2c0b3d2752e6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3284,
+        "end_char": 3408,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0032",
+      "original_text": "#c 说明 如何建立\n\n现在，我们看到了代理机制的好处。\n\n但代理机制究竟是怎样建立的？难道任何东西都可以被用作概念的代理吗？\n\n",
+      "source_sha256": "c1fc50229d6982ab1db5705cdd2cad0d2420b2a5fc021ee7d7987821930ec271",
+      "explanation": "结尾从代理好处推进到建立机制与资格条件：不是任意东西一摆就能有效代理。第14章将回答，此段尚未给建立步骤。",
+      "source_citations": [
+        "13-s0032"
+      ],
+      "prior_source_sha256": "c1fc50229d6982ab1db5705cdd2cad0d2420b2a5fc021ee7d7987821930ec271",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3408,
+        "end_char": 3473,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "13-s0033",
+      "original_text": "### 主干提要\n\n1. 单靠概念世界，存在触发线索缺席、工作记忆不够、建模经验不足等挑战。\n2. 为克服上述挑战，可为每个概念建立一个代理线索，代替感官线索来唤起概念。\n3. 借助代理机制能将无法同时触发的概念汇集到同一认知空间中，进行整合与加工。\n4. 通过代理机制，可依靠外部存储在有限的工作记忆下增强大脑的处理能力。\n5. 运用代理符号的组织规则，可零经验地创造新概念及其关系。\n\n",
+      "source_sha256": "312156ce939ed1aac7e2d2b2485c4bca4c4d3ac61e9c8b0169ecf0a553b784e8",
+      "explanation": "五项提要依次复盘三挑战、代理线索、共同整合、外存增强、规则造新概念关系。其作用是回想章节结构，不能替代前文对载体、条件和例子边界的读取。",
+      "source_citations": [
+        "13-s0033"
+      ],
+      "prior_source_sha256": "312156ce939ed1aac7e2d2b2485c4bca4c4d3ac61e9c8b0169ecf0a553b784e8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/13.md",
+        "start_char": 3473,
+        "end_char": 3668,
+        "pdf_page": 122,
+        "pdf_end": 122,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 122,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0122.png",
+            "sha256": "8625415b66b46a9729a3edbfbd2628e7539ccee9527dce095369acbf30f5ced4"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "f746cd18a456c211e1985254041996d41e13f24d9b6f8ace352d9905717095df",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/13.json",
+    "fields": {
+      "chapter_question": "概念世界如何克服线索缺席、容量不足和经验稀缺？第12章末PDF116说明仅有概念世界仍困难，13-s0002接续，以代理线索带来三种能力（13-s0011、0012、0019、0027），末尾再问建立机制（0032）。",
+      "definitions_and_distinctions": "缺席是概念不能同触发（0006），容量是超过工作记忆（0008），经验是每模型都需亲历不可承受（0009）；代理线索替真实线索唤起概念（0011）。跨时空整合（0012）与扩展工作记忆（0019）分别应对共同出现和维持处理；信息回忆与模型归类两种触发路径在0005分列。",
+      "argument_in_source_order": "标题和例子体会→场景、字母回想→触发线索→三挑战与老子牛顿→何以破局→代理及跨时整合→实物、声音、文字及超验组合→读书→外存与算式、语音环、图表、写作、文字视频→减少经验与组织规则→飞马及三种语言形式例→建立问题→五项提要；对应0001–0033全部原段。",
+      "examples_and_analogies": "场景与字母演示提取线索（0003–0005）；四组实物代理展示共同在场（0007、0013）；荒诞句展示可组合不等于现实存在（0015、0016）；23×47、符号、语音环分别暂存和刷新（0020–0022）；写作比纸笔计算属功能类比（0024）；飞马、日语、复数、动名词针对新组合零亲历（0028–0031）。",
+      "figures_and_tables": "本章原图0、表0。实际查看PDF117–122；蓝色知识、红色例子和灰色说明竖线清晰，跨页0005、0012、0023已连读。‘图与表’是举工具种类，未提供本章图，不能生成图号。",
+      "conditions_and_limits": "0004是‘大概’路径，0005‘更多地’并非所有回忆单一链；0017声音不可保存限定无录音；0023图表是一个重要原因；0025承认视频可回放及含任意密度。0027零经验不能抹掉既有概念和规则条件，概念组合不保证现实对应（0016、0028）。神经和历史作用陈述按作者观点记录。",
+      "links_to_previous_and_next": "实际补读02-s0011及02-s0022/0024，概念是代表一群现象的类别，判别模型须判别现象；06-s0002概念世界由概念构成，支撑本章不能仅靠自身的提问；03-s0016/0018区分记忆保存与学习泛化，防把外存当模型掌握。前章末PDF116明确引入三挑战；下一章问题由13-s0032提出，尚待实读14章。",
+      "author_editor_new_separation": "13-s0001–0033为书内转写并逐页对照扫描；官网第13章标题/intro只作当前框架导航，不是全章解说。references/annotations/13.md已完整读，明确是前阶段编者原创，其视频字幕等扩展属编者建议。本次逐段释义、盲题和载体边界为本轮新增，不冒充作者。",
+      "unresolved_questions": "原扫描PDF122／13-s0029写‘动词＋する’却说从名词性概念造动词性概念；13-s0031题名‘英名变动’与正文动词到动名词方向疑似不齐。PDF120／0018‘汇成体系’独立行属原排版，保留。独立审查和盲题作答待执行，不以当前自检证明全作者本意。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "accepted_corrections": [],
+    "original_print_issues": [
+      {
+        "pdf_page": 122,
+        "quote": "动词＋“する”",
+        "location": "日名变动第一句",
+        "note": "原印“动词”与同句“从名词性概念造出动词性概念”有措辞疑点；视觉确认原字，不能改成名词。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 122,
+        "quote": "英名变动",
+        "location": "例段标题",
+        "note": "标题与正文“将动词转换成动名词形式”的方向表述不同，原印标题如此，保留。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/13.md",
+    "text": "## 第13章 概念代理\r\n\r\n### 本章脉络\r\n\r\n先由回想困难指出概念活动需要线索，再把困难分成缺席、容量、经验三类。代理机制分别提供跨时空唤起、外部保存和符号组合；下一章才进一步解释代理双方及关系如何建立。\r\n\r\n### 例子体会·场景回想·字母回想·触发线索\r\n\r\n原文：[原文·例子体会](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0002) · [原文·场景回想](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0003) · [原文·字母回想](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0004) · [原文·触发线索](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0005)\r\n\r\n忘记要拿什么时重走原来的动作，与借字母顺序找回K，都在说明“已有内容”不等于“随时能取出”。前者重新提供场景线索，后者借相邻项目逐步触发。这里关注的是提取路径，不是断言每个人都只能按同一条字母链回想；模型归类也要先有可供判别的现象。\r\n\r\n### 缺席挑战·老子牛顿·容量挑战·经验挑战\r\n\r\n原文：[原文·缺席挑战](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0006) · [原文·老子牛顿](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0007) · [原文·容量挑战](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0008) · [原文·经验挑战](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0009)\r\n\r\n三种限制各自不同：缺席是相关现象不能同时在场，容量是在场的信息无法同时维持，经验是每次建构都亲历的代价太大。老子与牛顿的组合针对第一种限制：思考不要求两人真的来到面前，却需要某种方式唤起各自概念。不要把“想不起来”都归为记忆容量不足。\r\n\r\n### 何以破局·代理机制·跨时整合·鱼代老子\r\n\r\n原文：[原文·何以破局](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0010) · [原文·代理机制](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0011) · [原文·跨时整合](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0012) · [原文·鱼代老子](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0013)\r\n\r\n鱼、苹果、渔网、花生并不天然具有这些含义；例子先假设对应已经建立，再展示可操作的代理如何把缺席概念同时带入思考。代理的关键是能触发目标概念，形象相似只是建立联系的可能帮手。跨时整合解决共同在场的问题，还没有证明组合出的判断符合现实。\r\n\r\n### 语音代理·超验思考·违背常理·文字代理·读书\r\n\r\n原文：[原文·语音代理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0014) · [原文·超验思考](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0015) · [原文·违背常理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0016) · [原文·文字代理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0017) · [原文·读书](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0018)\r\n\r\n声音便于现场制造，文字便于跨时保存，因此从实物代理转向这两类符号。树的反常行动与鲸鱼煮微笑展示了符号可组合出没有直接经验、甚至现实中无法实现的内容；“可想象”与“现实中存在”必须分开。读书把作者分散的经验组织后交给读者，但读者仍需理解代理指向什么。\r\n\r\n### 扩展记忆·竖式计算·书写算式·语音环\r\n\r\n原文：[原文·扩展记忆](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0019) · [原文·竖式计算](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0020) · [原文·书写算式](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0021) · [原文·语音环](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0022)\r\n\r\n竖式把中间结果留在纸面，省去在下一步计算时持续记住它的负担；数学符号进一步让思考步骤可复用。语音环则不断刷新信息，维持临时可用性。二者共同改善处理条件，却不等于增强了永久记忆：纸上仍需查取，复述停止后信息仍可能消失。\r\n\r\n### 图与表·写作·文字视频\r\n\r\n原文：[原文·图与表](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0023) · [原文·写作](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0024) · [原文·文字视频](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0025)\r\n\r\n图表让关系外显，写作则把尚未完成的思考留在外部，允许比较和改写，因此写作也参与形成判断。文字与视频的比较落在检索和同时整合所需信息的成本上，不宜只看媒介本身的“密度”。有稳定字幕、分章索引或可暂停图示的视频也能降低回顾成本；此处应学习的是外部信息怎样支持当前任务。\r\n\r\n### 减少经验·组织规则·飞马·日名变动·单变复·英名变动\r\n\r\n原文：[原文·减少经验](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0026) · [原文·组织规则](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0027) · [原文·飞马](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0028) · [原文·日名变动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0029) · [原文·单变复](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0030) · [原文·英名变动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0031)\r\n\r\n飞马是既有概念的组合；日语形式变化、英语复数和动名词则展示组织规则如何改变表达所指。这里的“零经验”针对新组合，不表示组成它的概念和语法规则从未学习。能生成“多本书”或“学习这种活动”的概念，也不代表已验证关于这些对象的所有关系。\r\n\r\n### 如何建立·主干提要\r\n\r\n原文：[原文·如何建立](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0032) · [原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=13&segment=13-s0033)\r\n\r\n结尾把问题从代理的效果推进到代理的建立条件。提要中的五点形成一条因果链：概念操作受限，所以建立可触发的代理；代理可共同呈现、外部保存并组合，于是减少操作和亲历成本。若只记三大挑战名称，却不能判断一个工具解决哪种限制，本章仍未转成可用模型。\r\n\r\n### 消化后的判断\r\n\r\n选择笔记、图表或阅读工具时，我会先问：当前缺少概念的触发线索，还是需要同时比较的内容太多？前者要建立可靠回跳和解释，后者要让相关材料可共同查看。代理再漂亮，若不指向已理解的概念，也只是可见符号。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**讨论软件迁移方案时，大家记得三个方案名称，却不断忘记上一步比较结果。怎样改进？\r\n\r\n**解析：**先确认名称能唤起各方案的实际含义，再把成本、风险、条件放入同一张比较表。前一步处理代理是否有效，后一步扩展工作记忆。表格不能替代成本数据的真实性检查，也不能保证所选方案必然成功。\r\n\r\n"
+  }
+}

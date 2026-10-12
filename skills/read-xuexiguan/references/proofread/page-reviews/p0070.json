@@ -1,0 +1,83 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 70,
+  "print_page": 64,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0070.md",
+  "source_text_sha256": "1302a4f6ee868d20a07f293d0f98773d704d49124ed3756096d8a1b484b4d61a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0070.png",
+  "scan_sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "最后两项三词斜线及vs核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两提要均灰栏，1–9编号和圆点列表对应；原扫描正文无下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图；正文图号引用已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首续PDF69忆型转变，本章于末提要收束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "64 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "主干9项及概念14项全文逐项比对；页首转变成自主处理接上一页问句。",
+    "下一层依赖上一层，以及被意识和控制措辞原印确实如此，按原字保留并登记原印疑点。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "人脑下一层的加工依赖于上一层的结果。",
+      "location": "主干提要4",
+      "note": "原印上下层措辞与正文前序依赖的方向易混，保留原字。",
+      "leave_unchanged": true
+    },
+    {
+      "quote": "自主处理：不能被意识和控制的大脑处理过程。",
+      "location": "概念提要自主处理及后续意识/编码/记忆/模型项",
+      "note": "各项原印确为被意识和控制，缺少正文察觉的明确措辞，保留不补字。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

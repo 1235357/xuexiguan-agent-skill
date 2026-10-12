@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 133,
+  "print_page": 127,
+  "unit_id": "15",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0133.md",
+  "source_text_sha256": "0ce0b17b898d11b15872325ca5ea7ee908add924677541ef38cfb2dc4473e1c9",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0133.png",
+  "scan_sha256": "b8d5b8f66d9f11136d984e9f980f12f6653b633999bcf547be84ff6f56cb95a9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页标题及全文正文/提要均逐字对扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学或外语符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两部分均蓝色定义；与他人交流、限定词、个人思考、代理符号、塑造身份及抽象操作的下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页关注目的整段结束，无断句跨页；下一页本质盲求开始。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "章节首页无页眉页码。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首页15与语言世界标题已看；语言五段及关注目的两段全字校，六种感觉、引力波、图表归入及个人思考的用途限定均保留。",
+    "两部分均蓝色定义；与他人交流、限定词、个人思考、代理符号、塑造身份及抽象操作的下画线对应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

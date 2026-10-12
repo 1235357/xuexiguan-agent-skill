@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 192,
+  "print_page": 186,
+  "unit_id": "20",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0192.md",
+  "source_text_sha256": "d5e74259ea0ad9da8592d6171550a1d71e633503cb8faaedb2fb5971bd31dd87",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0192.png",
+  "scan_sha256": "5c598d61c6e76b2b185d60f0fda170c8012a0b777ae4112073b45630a38792bc",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对联结前提续句、缺判别坍塌段与导致丢下三段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图对象1–4到a/b/c、对应1–4、变量括注逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝色两段条；联结模型、单个经验、特定考试、谈资等下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图20-1剪刀虚线切下上层；共象层误当对象层、对象层丢失；下层1→a、2→b、3/4→c，浅字已辨。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句续PDF191；导致丢下段完整后转PDF193无效公式。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "186 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "图20-1下层刻意浅印，文本标签与箭头仍可辨。",
+    "代表着特定现象群的代表是原印重复措辞。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "仅仅是代表着特定现象群的代表",
+      "location": "导致丢下第一段",
+      "note": "原印重复代表措辞，保持不润色。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

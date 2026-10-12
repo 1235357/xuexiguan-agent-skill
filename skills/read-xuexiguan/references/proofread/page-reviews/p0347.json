@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 347,
+  "print_page": 341,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0347.md",
+  "source_text_sha256": "8972c7ffd042cdd8dfbcbd6db2ffa3636e47502edd4ef7da853fdd5e1de9561f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png",
+  "scan_sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "正外靶图、电子靶图、渐构段落全文逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图34-8与输入字符/核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "正外部性下画线与三种材料颜色核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "34-8免费第三方受益的判别、三例推测文字和三箭头实际查看。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "具体规则如下接348四条规则。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上34渐构靶图341。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "34 渐构靶图 | 341"
+    }
+  ],
+  "observations": [
+    "图34-8三个具体例为流感疫苗、自家庭院种花卉、大闸蟹享用，前两指向正外部性，第三指向非正外部性。",
+    "电子靶图创建菜单及渐构段落引出全文核对，末具体规则续348。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

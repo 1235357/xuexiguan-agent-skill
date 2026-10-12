@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 170,
+  "print_page": 164,
+  "unit_id": "18",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0170.md",
+  "source_text_sha256": "f10302e400560a327baf543885d3880ccf24ec0359d5e6141cd64c4199c05702",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0170.png",
+  "scan_sha256": "cd65b5de91fc6296957bcea7c868f928378b1b02b1bdb8b1fe04e207e90a218b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "相对输入续文、整数领域、经济领域与相对优势逐字吻合；2、4、6集合与3个情况均忠实。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对本页集合、变量、数字或数学措辞；无需增添数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "高倍确认任意一个东西、偶数、非偶数下画线彼此分开；黄河、苹果、3、整数及接种疫苗准确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开头象｝承169页；末尾倘若接171页遇到了。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "164 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "相对输入续文、整数领域、经济领域与相对优势逐字吻合；2、4、6集合与3个情况均忠实。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

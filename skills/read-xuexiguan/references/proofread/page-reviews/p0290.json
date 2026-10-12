@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 290,
+  "print_page": 284,
+  "unit_id": "30",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0290.md",
+  "source_text_sha256": "21c4b6f625b6f36ffa0d5bd14db5976d440c70871b88eb135b50a4d3f5a5f792",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0290.png",
+  "scan_sha256": "54fc687a02fe3769ca848b1f69de1e8e1dd45e10ad34aefc672552d58fc8016e",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "完整概例、疫苗全例、排版对齐、排版不齐引文和说明及普遍缺下开头全部相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "a/b/A大小写、是／不是斜线逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "排版对齐、哪个现象/哪个概念、非排版对齐、一一对应位置关系、内容对齐/排版对齐下画线对应，局部放大核实位置关系跨行线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末普遍缺下仅首句，291接在很多情况下段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top left",
+      "text": "284 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "完整概例、疫苗全例、排版对齐、排版不齐引文和说明及普遍缺下开头全部相符。",
+    "排版对齐、哪个现象/哪个概念、非排版对齐、一一对应位置关系、内容对齐/排版对齐下画线对应，局部放大核实位置关系跨行线。",
+    "末普遍缺下仅首句，291接在很多情况下段。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "虽然也提到了“经济活动”“正向影响”“无偿性”这三个特征",
+      "location": "排版不齐引文之后说明",
+      "note": "原印短例未显式写个人花钱或经济活动，却声称三特征内容对齐；可依上文语境理解，原文保留。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

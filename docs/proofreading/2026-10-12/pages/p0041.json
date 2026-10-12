@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "对照有色边栏、标题和下画线。"
+      "note": "以当前corrections及独立高dpi复核为准，初审误判留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -87,14 +87,6 @@
       "confidence": "confirmed_visual"
     },
     {
-      "before": "- <u>概念</u>可以选择<u>动物</u>。",
-      "after": "- <u>概念可以选择动物</u>。",
-      "category": "markup",
-      "location": "浆果永生末项",
-      "rationale": "扫描下画线连续覆盖概念可以选择动物。",
-      "confidence": "confirmed_visual"
-    },
-    {
       "before": "例如，如果对“<u>人能否永生</u>”",
       "after": "例如，如果对“<u>人</u>能否永生”",
       "category": "markup",
@@ -122,5 +114,9 @@
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/final_old_reviews",
+    "history_path": "docs/proofreading/2026-10-12/history/p0041-root-rejected-review.json"
+  }
 }

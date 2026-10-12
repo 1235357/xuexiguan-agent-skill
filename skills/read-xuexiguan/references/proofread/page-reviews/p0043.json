@@ -1,0 +1,102 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 43,
+  "print_page": 37,
+  "unit_id": "05",
+  "reviewer_identity": "/root/visual_a",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0043.md",
+  "source_text_sha256": "ca61744943e6014914a7d39c3bf7205c187cb0f9879c2cbc1e8f21cd69d29d75",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0043.png",
+  "scan_sha256": "90ae148c5310393bd7e867863905348e33c36ff5c0915deb3543de11eb48a1e2",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐句核对本页全部印刷正文及提要。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照有色边栏、标题和下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对本页开头结尾与相邻页衔接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉及印刷页码已核对。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "05 下上结构 | 37"
+    }
+  ],
+  "observations": [
+    "应用构造完整两段、区分未见、已见未见、笔者未见、模型选择、不必上升逐字核对一致；待解决的对象在页内换行而无缺字。四处浆果/人永生问句下画线只标对象。"
+  ],
+  "corrections": [
+    {
+      "before": "“<u>浆果能否永生</u>”的问题",
+      "after": "“<u>浆果</u>能否永生”的问题",
+      "category": "markup",
+      "location": "区分未见第二段",
+      "rationale": "扫描仅浆果下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>人能否永生</u>”时",
+      "after": "“<u>人</u>能否永生”时",
+      "category": "markup",
+      "location": "区分未见第二段",
+      "rationale": "扫描仅人下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>浆果能否永生</u>”是一个未见情况",
+      "after": "“<u>浆果</u>能否永生”是一个未见情况",
+      "category": "markup",
+      "location": "笔者未见",
+      "rationale": "扫描仅浆果下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>人能否永生</u>”来解决",
+      "after": "“<u>人</u>能否永生”来解决",
+      "category": "markup",
+      "location": "笔者未见",
+      "rationale": "扫描仅人下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

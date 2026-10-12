@@ -14,7 +14,7 @@
     "body": {
       "checked": true,
       "applicable": true,
-      "note": "核对工业革命时期至AI授课资源段全部；学记与习行、多巴胺、蓄水池等措辞相符；扫描由有限的回归终生的，Markdown误写有年限的。"
+      "note": "全文核对；末段有年限的原转写正确，高倍双来源复查一致。"
     },
     "footnotes": {
       "checked": true,
@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+      "note": "以当前corrections及独立高dpi复核为准，初审误判留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -59,20 +59,15 @@
     }
   ],
   "observations": [
-    "核对工业革命时期至AI授课资源段全部；学记与习行、多巴胺、蓄水池等措辞相符；扫描由有限的回归终生的，Markdown误写有年限的。"
+    "原PNG与原PDF高倍局部均为有年限的；此前看全页缩略误读为有限的，拒绝删除年字，保留原转写。"
   ],
-  "corrections": [
-    {
-      "before": "<u>有年限的</u>",
-      "after": "<u>有限的</u>",
-      "category": "transcription",
-      "location": "学论更新末段",
-      "rationale": "扫描明确印为有限的，转写多出年字且替换了限后内容。",
-      "confidence": "confirmed_visual"
-    }
-  ],
+  "corrections": [],
   "printed_issues": [],
   "uncertain_readings": [],
-  "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "result": "matches_scan",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/last_pages",
+    "history_path": "docs/proofreading/2026-10-12/history/p0114-root-rejected-review.json"
+  }
 }

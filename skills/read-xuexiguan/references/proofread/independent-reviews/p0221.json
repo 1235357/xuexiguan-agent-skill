@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 221,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_d",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "c26a6bcb2fc70cf12e4c8c95f93d4816545a5b6c5bbe3d7d5eae2e79b180a374",
+  "source_text_sha256": "7ff4667502d58750185f2b5e86a3203030affe23ac895b297cb74db799582bd7",
+  "checks": [
+    {
+      "correction_id": "p0221-c01",
+      "correction_sha256": "674f2f238cc7eef2af27302f42d0008560c2cd7a5304716541ca907939969f3c",
+      "result": "confirmed",
+      "rationale": "完整页及4倍局部可泛化模型下没有印刷线。"
+    },
+    {
+      "correction_id": "p0221-c02",
+      "correction_sha256": "bfe08a62ed65e831b3cff71371bb14e42aa4d36075f8c8816603c0760037e64b",
+      "result": "confirmed",
+      "rationale": "4倍局部继承学习及重建他人的可泛化模型无下画线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

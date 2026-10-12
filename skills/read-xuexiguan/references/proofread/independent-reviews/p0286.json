@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 286,
+  "reviewer_identity": "/root/remaining_166_180",
+  "primary_reviewer_identity": "remaining_269_300",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "f59150d4eb781b1b6e653476dfdc7d9542faab06af79e98c8b62d4fe74ca832c",
+  "source_text_sha256": "68e24b8637aa60ecac7f4736dcbcfbff16b238e2f739ef181971939643c72c72",
+  "checks": [
+    {
+      "correction_id": "p0286-c01",
+      "correction_sha256": "9f75af7186907d8fa5505e001421698486dcb8c2f9099dc950d8864c5a2b3044",
+      "result": "confirmed",
+      "rationale": "独立打开完整原扫描，并从原PDF重新渲染300dpi放大第三段；悬空经验有引号、无下画线，支持去除u标记。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

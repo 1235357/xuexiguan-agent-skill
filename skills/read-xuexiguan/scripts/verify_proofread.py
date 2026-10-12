@@ -43,12 +43,22 @@ def run():
             raise ValueError('Source spans have gaps or overlap')
         route=next(r for r in index['units'] if r['unit_id']==u['id'])
         study=load_json(checked_path(route['data_path']))
+        rendered=read_utf8(route['path']); rendered_cursor=0
+        if study['current_proofreading']['complete'] is not True:
+            raise ValueError('Current study status is incomplete')
         if [s['segment_id'] for s in study['segments']]!=[s['id'] for s in segments]:
             raise ValueError('Study segment identities differ')
         for s,r in zip(segments,study['segments']):
             text=body[s['start_char']:s['end_char']]
             if r['original_text']!=text or execute(SimpleNamespace(command='segment',segment=s['id'],context=0),data)['text']!=text:
                 raise ValueError('Segment or study route differs: '+s['id'])
+            anchor='【书籍原文 · 完整原段】\n\n'+text+'\n\n'
+            position=rendered.find(anchor,rendered_cursor)
+            if position<0:
+                raise ValueError('Rendered study source missing or reordered: '+s['id'])
+            rendered_cursor=position+len(anchor)
+            if rendered.find(r['explanation'],rendered_cursor)<0:
+                raise ValueError('Rendered study explanation differs: '+s['id'])
             seen.append(s['id'])
         for script,args in [('book.py',['chapter',u['id'],'--json']),('study.py',['chapter',u['id'],'--json']),('understanding.py',['packet',u['id'],'--with-prior-definitions','--json'])]:
             proc=subprocess.run([sys.executable,str(ROOT/'scripts'/script),*args],capture_output=True,encoding='utf-8',cwd='/tmp')

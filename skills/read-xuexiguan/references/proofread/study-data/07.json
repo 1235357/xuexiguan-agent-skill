@@ -1,0 +1,1280 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "07",
+  "original_unit_sha256": "b6828b5d4988796aed5d2d1c3b095b62600fafd32bb76423b63b1de81ca59722",
+  "segments": [
+    {
+      "segment_id": "07-s0001",
+      "original_text": "# 07 记忆编码\r\n\r\n",
+      "source_sha256": "e77414d158e51d900097d97e828473d62d589e228e4a0a169358cb4ac8305c6f",
+      "explanation": "【本轮带读】标题把第06章“如何记忆物质世界发生了什么”的问题收束为编码问题；不是把记忆与学习重新混为一谈。读本章时需分别追踪保存的结果与使它产生的判别关系。",
+      "source_citations": [
+        "07-s0001"
+      ],
+      "prior_source_sha256": "e77414d158e51d900097d97e828473d62d589e228e4a0a169358cb4ac8305c6f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 0,
+        "end_char": 13,
+        "pdf_page": 59,
+        "pdf_end": 59,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 59,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+            "sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0059",
+            "pdf_page": 59,
+            "labels": [
+              "7-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+            "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+            "unit_id": "07",
+            "size_px": [
+              547,
+              275
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0002",
+      "original_text": "#d 记忆编码\r\n\r\n有了前面的知识，你可以轻松回答上一章末提出的问题：把物质现象先归类到概念下，用<u>这些概念间的关系</u>间接地记忆<u>物质世界发生了什么</u>（如图7-1所示）。\r\n\r\n![[Assets/Pages/page-0059.png]]\r\n\r\n图7-1\r\n\r\n这种行为在大脑中非常普遍，不单单对物质现象适用，对任何层面的概念都可以做进一步编码，所以我们有必要专门为其创造一个概念。\r\n\r\n由于这一过程涉及<u>把信息从一种形式转换成另一种形式</u>，属于编码这一概念，又因为其作用是给<u>现象</u>选择<u>某种形式</u>用于记忆，所以我们将其称为“记忆编码”。\r\n\r\n",
+      "source_sha256": "1161a94649d343098f7e74bc2cf9f8863023720fcf65f9ffb26a69c0caa9759e",
+      "explanation": "【本轮带读】先把物质现象归到概念，再以概念及其关系间接保存现象；这是一种为记忆而转换形式的编码。适用范围包括任何层面的概念继续被编码，不只从物质到语言。图7-1的箭头表示现象x归到某概念，不表示原现象全部细节无损复制。",
+      "source_citations": [
+        "07-s0002"
+      ],
+      "prior_source_sha256": "1161a94649d343098f7e74bc2cf9f8863023720fcf65f9ffb26a69c0caa9759e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 13,
+        "end_char": 315,
+        "pdf_page": 59,
+        "pdf_end": 59,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 59,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+            "sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0059",
+            "pdf_page": 59,
+            "labels": [
+              "7-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+            "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+            "unit_id": "07",
+            "size_px": [
+              547,
+              275
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0003",
+      "original_text": "#t 选择容器\r\n\r\n我们可以把物质现象比作水：我们没办法直接存储水（类比记忆），需要选择一种容器（类比概念）来存储。为水选择存储容器的行为就相当于记忆编码。\r\n\r\n",
+      "source_sha256": "37c0566feda3d2d6a7265c413db692a7c4d448e85024b9c1fdf6b72f5e0bc700",
+      "explanation": "【本轮带读】水对应物质现象，容器对应概念，选容器对应记忆编码。类比只突出保存必须采用形式；容器可盛水这一物理事实不能推出概念同样完整装下现象的每一属性，也不能把它当练习。",
+      "source_citations": [
+        "07-s0003"
+      ],
+      "prior_source_sha256": "37c0566feda3d2d6a7265c413db692a7c4d448e85024b9c1fdf6b72f5e0bc700",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 315,
+        "end_char": 398,
+        "pdf_page": 59,
+        "pdf_end": 59,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 59,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+            "sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0059",
+            "pdf_page": 59,
+            "labels": [
+              "7-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+            "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+            "unit_id": "07",
+            "size_px": [
+              547,
+              275
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0004",
+      "original_text": "#t 电影译名\r\n\r\n<u>记忆编码</u>又可以类比为<u>给外国电影选择中文译名</u>。以电影 *Inception* 为例，它在国内大部分地区被译成《盗梦空间》，在香港地区被译成《潜行凶间》，在台湾地区则被译成《全面启动》。\r\n\n\n物质现象就好像 *Inception* 这部电影，为了让中国观众认识和记忆它，需要把它放到中文概念下。这就类似于记忆编码。不同地区有不同译法，也反映了编码的方式并不唯一。\n\n",
+      "source_sha256": "538a812a45b2e07e1de5d9759a90f162dc00137020dfa371f0126030d0e5fc56",
+      "explanation": "【本轮带读】同一部Inception在大陆、香港、台湾有盗梦空间、潜行凶间、全面启动三种译名，强调编码不唯一。译名是作者给的类比，不是关于所有概念都是文字的定义；不同编码保留的属性仍要另看。该原段跨PDF59–60。",
+      "source_citations": [
+        "07-s0004"
+      ],
+      "prior_source_sha256": "538a812a45b2e07e1de5d9759a90f162dc00137020dfa371f0126030d0e5fc56",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 398,
+        "end_char": 605,
+        "pdf_page": 59,
+        "pdf_end": 60,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 59,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+            "sha256": "e948592b1f14f36ea17d47e43ce682bb64289429de5fe061d9e8ab0b82fb5dbf"
+          },
+          {
+            "pdf_page": 60,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0060.png",
+            "sha256": "4a2d59b8fe960007c9d7947c29929420ecdcd8cd27859f10fbc0f5f2c867da30"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0059",
+            "pdf_page": 59,
+            "labels": [
+              "7-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+            "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+            "unit_id": "07",
+            "size_px": [
+              547,
+              275
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0060",
+            "pdf_page": 60,
+            "labels": [
+              "7-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0060.png",
+            "sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c",
+            "unit_id": "07",
+            "size_px": [
+              670,
+              493
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0005",
+      "original_text": "#e 图片编码\n\n下面，我们把图7-2所示的图片作为物质现象，来看几个编码的例子。\n\n![[Assets/Pages/page-0060.png]]\n\n图7-2\n\n- 没有编码：若直接把物质世界的层面作为对象层，也就是没有进行记忆编码，那即使记忆了该现象，也会因物质现象时刻不同，而无法用其指导未来的判别。\n- 较具象的编码：我们一般能想到的编码方式是，先将该现象判别到“<u>两名</u>”“<u>拳击运动员</u>”“<u>正在比赛</u>”概念下。然后可以通过记忆这几个概念来间接记忆该现象，还可以连同“<u>裁判</u>”“<u>观众</u>”“<u>围栏</u>”等细节一并保留。当然，还可以更细，把“<u>观众的数量</u>”“<u>运动员的长相</u>”“<u>裁判的年龄</u>”等细节一起加上，以此类推。\n- 较抽象的编码：也可以选择抽象程度较高的编码方式，将整个现象判别为“<u>拳击赛</u>”来编码，或者作为“<u>竞技运动</u>”来记忆。\n- 视觉编码：前两种编码其实都可以归为认知层面的编码，但在<u>认知层面的编码</u>和<u>物质世界的层面</u>之间，还有一个<u>视觉层面的编码</u>，也就是你现在所“看”到的<u>画面</u>本身。这个画面就是人<u>通过反光这一物理现象</u>，以及<u>眼睛（器官）</u>和<u>视觉系统</u>的处理，所得到的<u>抽象类别</u>，就像一个不懂“<u>拳手</u>”“<u>比赛</u>”等\n\n\n高层概念的小宝宝所能看到的画面。你也可以想象，当狗、苍蝇、老鹰观察同一个物质现象时，<u>所看到的画面</u>和<u>人看到的画面</u>是不同的。这就是<u>不同动物的视觉编码所导致的差异</u>。\n\n整个编码过程如图7-3 所示。\n\n![[Assets/Pages/page-0061.png]]\n\n图7-3\n\n",
+      "source_sha256": "9af2075b6d73300767ce4e78730e4e0b1a87a54707a44db9c0c08dd4440d9591",
+      "explanation": "【本轮带读】拳击图分别可编码为两名拳手正在比赛、连同裁判观众围栏的细节、或更高的拳击赛与竞技运动。关键补入视觉画像也是眼睛与视觉系统加工结果，低层抽象不等于未经加工；无编码假设会失去对时刻不同现象的通用判别。图7-3还容许多种可选编码，不能把较抽象必然读成较好。",
+      "source_citations": [
+        "07-s0005"
+      ],
+      "prior_source_sha256": "9af2075b6d73300767ce4e78730e4e0b1a87a54707a44db9c0c08dd4440d9591",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 605,
+        "end_char": 1405,
+        "pdf_page": 60,
+        "pdf_end": 61,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 60,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0060.png",
+            "sha256": "4a2d59b8fe960007c9d7947c29929420ecdcd8cd27859f10fbc0f5f2c867da30"
+          },
+          {
+            "pdf_page": 61,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+            "sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0060",
+            "pdf_page": 60,
+            "labels": [
+              "7-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0060.png",
+            "sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c",
+            "unit_id": "07",
+            "size_px": [
+              670,
+              493
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0061",
+            "pdf_page": 61,
+            "labels": [
+              "7-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png",
+            "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+            "unit_id": "07",
+            "size_px": [
+              645,
+              522
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0006",
+      "original_text": "#d 多层处理\n\n通过上例你会发现，当物质现象进入大脑后，并不是通过单一转换就编码成宏观概念的，而是一种层层加工模式。\n\n",
+      "source_sha256": "5618f18a3fee58026b12c6e2743f07db9566718cdafba133a06b5ac9734e6b17",
+      "explanation": "【本轮带读】从图片例归出物质输入并非一步变为宏观概念，而是层层转换。这里说多层不是指定恰有五层；五层图仅为前例展开，下一段才给粗略阶段划分。",
+      "source_citations": [
+        "07-s0006"
+      ],
+      "prior_source_sha256": "5618f18a3fee58026b12c6e2743f07db9566718cdafba133a06b5ac9734e6b17",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 1405,
+        "end_char": 1466,
+        "pdf_page": 61,
+        "pdf_end": 61,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 61,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+            "sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0061",
+            "pdf_page": 61,
+            "labels": [
+              "7-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png",
+            "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+            "unit_id": "07",
+            "size_px": [
+              645,
+              522
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0007",
+      "original_text": "#d 三个阶段\n\n由于我们无法确定具体有多少层，只能将这些层大致划分成三个阶段：感觉（Sensation）阶段、感知（Perception）阶段和认知（Cognition）阶段。\n\n这三个阶段的划分，类似于我们对少年、中年、老年的划分，只是一个粗略的分类，并没有严格定义界限。\n\n划分依据大致如下：\n\n- 感觉阶段：涉及眼、耳、鼻、舌、身的器官层面。\n\n- 感知阶段：涉及视觉、听觉、嗅觉、味觉、触觉的知觉层面。\n\n\n- 认知阶段：涉及对所见所闻进一步加工的思维层面。\n\n感知层面上的信息，也就是人们认为自己所接收到的“现实”。\n\n表 7-1 概括了三个阶段的特点。\n\n表7-1 三个阶段的特点\n\n| 加工阶段 | 加工前 | 加工后 | 加工系统 |\n| --- | --- | --- | --- |\n| 感觉阶段 | 物理感觉信号 | 神经电信号 | 眼睛、耳朵等器官 |\n| 感知阶段 | 神经电信号 | 概念（低层）| 视觉、听觉等感知系统 |\n| 认知阶段 | 概念（低层）| 概念（高层）| 认知系统 |\n\n",
+      "source_sha256": "71293759d6416f4b49e2c63df5be6064bf54c1256ff20e0c55342a3b13194fad",
+      "explanation": "【本轮带读】感觉、感知、认知是无严格边界的粗略分组。表7-1四列需顺读：感觉把物理感觉信号由器官变为神经电信号；感知系统把神经信号变为低层概念；认知系统把低层概念变为高层概念。人当作现实的已是感知信息，不是原物质。",
+      "source_citations": [
+        "07-s0007"
+      ],
+      "prior_source_sha256": "71293759d6416f4b49e2c63df5be6064bf54c1256ff20e0c55342a3b13194fad",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 1466,
+        "end_char": 1927,
+        "pdf_page": 61,
+        "pdf_end": 62,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 61,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+            "sha256": "7eb5a2e0d8451756ab65d55ddbd081d6469b1de5f135b472139f6bf1250eebd8"
+          },
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0061",
+            "pdf_page": 61,
+            "labels": [
+              "7-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png",
+            "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+            "unit_id": "07",
+            "size_px": [
+              645,
+              522
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0008",
+      "original_text": "#d 下层依赖\n\n每一个阶段的加工都依赖前一个阶段的加工结果，如果前面的阶段出了问题，后面的阶段就会跟着受影响。\n\n",
+      "source_sha256": "29a5ed2c5c00c3c00d71c0d7a6f57750a10bba0b676a5cb0b6190e7df67f1114",
+      "explanation": "【本轮带读】后序加工使用前序加工的结果，因此前序问题会传递到后序。此处“下层依赖”的抽象层关系应结合从物质向概念的方向理解；不要仅凭提要里下一层、上一层的称谓反转它。",
+      "source_citations": [
+        "07-s0008"
+      ],
+      "prior_source_sha256": "29a5ed2c5c00c3c00d71c0d7a6f57750a10bba0b676a5cb0b6190e7df67f1114",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 1927,
+        "end_char": 1985,
+        "pdf_page": 62,
+        "pdf_end": 62,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0009",
+      "original_text": "#e 器官问题\n\n当眼睛出现问题时，会影响到感觉阶段，进而影响感知和认知阶段，相关现象如弱视、近视等。\n\n",
+      "source_sha256": "92da8a1037205e61c5bc1bb1f6eaafcdad79b886e9b577c50ef077a7ec58bfea",
+      "explanation": "【本轮带读】弱视、近视等被书中用于展示器官阶段变化会影响后面的感知与认知。例子作用是定位依赖环节，不是提供诊断标准；不能凭视物困难就判定只有器官出了问题。",
+      "source_citations": [
+        "07-s0009"
+      ],
+      "prior_source_sha256": "92da8a1037205e61c5bc1bb1f6eaafcdad79b886e9b577c50ef077a7ec58bfea",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 1985,
+        "end_char": 2038,
+        "pdf_page": 62,
+        "pdf_end": 62,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0010",
+      "original_text": "#e 感知问题\n\n当视觉系统出现问题时，即使眼睛功能正常，感知阶段也会受到影响，相关现象包括失读症（文字辨识障碍）和面盲症（面部辨识障碍）等。\n\n",
+      "source_sha256": "5078c3282d50a337e2b7b253b249200f0a60055d6058d23b612266d64c887e67",
+      "explanation": "【本轮带读】失读与面盲在作者例中对应视觉系统的辨识环节：眼睛功能正常并不保证感知无问题。它与器官例对照，说明同类最终困难可由不同前序环节造成，本章未展开各病症机制。",
+      "source_citations": [
+        "07-s0010"
+      ],
+      "prior_source_sha256": "5078c3282d50a337e2b7b253b249200f0a60055d6058d23b612266d64c887e67",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2038,
+        "end_char": 2111,
+        "pdf_page": 62,
+        "pdf_end": 62,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0011",
+      "original_text": "#d 自主处理\n\n经过这样层层处理的结果，有些是我们意识所能感知到的，有些则不是。这里需要引入两个新概念——“意识处理”和“自主处理”。\n\n<u>自主处理</u>是指不能被意识直接控制和察觉的大脑处理过程，如紧张反应、颜色判别或<u>快与人相撞时自主躲闪</u>等。\n\n",
+      "source_sha256": "e6b965c86d481ebaf3663b2e52ef57fd8fb888ee4bef19cf2aa7d50ac06b3e94",
+      "explanation": "【本轮带读】自主处理被规定为意识不能直接控制和察觉的过程，例为紧张、颜色判别、临近相撞躲闪。自主不是个人主动选择的日常意思；它与意识处理的区别在可察觉、可直接控制，而非有无脑处理。",
+      "source_citations": [
+        "07-s0011"
+      ],
+      "prior_source_sha256": "e6b965c86d481ebaf3663b2e52ef57fd8fb888ee4bef19cf2aa7d50ac06b3e94",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2111,
+        "end_char": 2246,
+        "pdf_page": 62,
+        "pdf_end": 62,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0012",
+      "original_text": "#e 颜色判别\n\n现在，请快速判别图7-4 中 <u>A方块</u>和<u>B方块</u>的颜色深浅。\n\n\n![[Assets/Pages/page-0063.png]]\r\n\r\n图7-4\r\n\r\n你的判别结果应该是：A方块比B方块的颜色更深。这也是很正常的结果。\r\n\r\n接着，请你将图7-4 中除A方块和B方块外的区域遮挡住，只观察这两个方块。\r\n\r\n你会惊讶地发现，A、B 方块的颜色实际上是相同的。二者的 <u>RGB颜色值</u>均为(120,120,120)。若不相信，可以使用图像处理软件来检验。\r\n\r\n这张图是麻省理工学院的Edward H. Adelson教授在 1995年发表的视觉错觉图（棋盘阴影错觉）。它揭示了人脑对颜色的判别，会受到周围颜色和光影的共同影响，同时佐证了人脑看到的颜色不是客观物质现象，而是概念判别结果。\r\n\r\n颜色判别是一瞬间的事，在这个过程中我们也不会意识到<u>眼前的物理反光</u>是如何被判别成<u>不同颜色</u>的。而且，即使你知道 A、B 方块的颜色是相同的，在观察整张图时，你也无法通过意识改变自己对颜色的判别结果。\r\n\r\n该例子很好地展示了自主处理的特点。\r\n\r\n",
+      "source_sha256": "85f8985d08a6747a36f4c5a59568aee63b7d1de2f7a6f72d2d22e656ccc9378f",
+      "explanation": "【本轮带读】A在完整棋盘阴影场景中显得比B深，遮掉周围后作者称二者同色且RGB均120。已知同色仍难主动改变整图感受，用来显示自主归类受周围颜色光影影响。实际扫描可见字母与圆柱阴影；扫描重采样后的像素不等于原始120，本轮没有冒称做了像素实验。",
+      "source_citations": [
+        "07-s0012"
+      ],
+      "prior_source_sha256": "85f8985d08a6747a36f4c5a59568aee63b7d1de2f7a6f72d2d22e656ccc9378f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2246,
+        "end_char": 2755,
+        "pdf_page": 62,
+        "pdf_end": 63,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 62,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+            "sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7"
+          },
+          {
+            "pdf_page": 63,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png",
+            "sha256": "8d445e5b241dc7eedccf933403905307eba6f688451b1dd3b198e05c0e4e400a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0063",
+            "pdf_page": 63,
+            "labels": [
+              "7-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0063.png",
+            "sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d",
+            "unit_id": "07",
+            "size_px": [
+              462,
+              395
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0013",
+      "original_text": "#c 说明 潜意识\r\n\r\n自主处理也常被称为“潜意识”或“下意识”。然而，“潜意识”这个词已经被“污染”了。该词原本是描述<u>无须意识参与的处理过程</u>的一个术语，却在很多地方被“污染”成了一种“能够操纵人的行为的、未被开发的神秘潜能”，“潜”字被曲解成了“潜能”。所以，浆果避开“潜意识”这个词，改用“自主”，去凸显<u>无须意识干预的自主处理</u>的属性。\r\n\n\n",
+      "source_sha256": "923d2be809d998c85b794fddfb9ebc0b1f4582addc7d45f638734e47de6d77c9",
+      "explanation": "【本轮带读】作者弃用被神秘潜能话语污染的潜意识一词，改称自主以保留无需意识干预的处理含义。这是术语选择说明，不能反过来把内隐记忆说成等待开发的神秘内容。",
+      "source_citations": [
+        "07-s0013"
+      ],
+      "prior_source_sha256": "923d2be809d998c85b794fddfb9ebc0b1f4582addc7d45f638734e47de6d77c9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2755,
+        "end_char": 2943,
+        "pdf_page": 63,
+        "pdf_end": 63,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 63,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png",
+            "sha256": "8d445e5b241dc7eedccf933403905307eba6f688451b1dd3b198e05c0e4e400a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0063",
+            "pdf_page": 63,
+            "labels": [
+              "7-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0063.png",
+            "sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d",
+            "unit_id": "07",
+            "size_px": [
+              462,
+              395
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0014",
+      "original_text": "#d 意识处理\n\n意识处理是指能被意识直接控制和察觉的大脑处理过程。如连加计算、计数、未来计划等。\n\n",
+      "source_sha256": "4a589c601bd35e358164aa4bc593c56a068d2b3ad11e502d4e7c7f49606b5f66",
+      "explanation": "【本轮带读】意识处理可被意识直接察觉和控制，连加、计数与未来计划是例。该定义建立与自主处理的工作区分，下一例强调步骤、中间结果和重排过程，而不是仅知道最终答案。",
+      "source_citations": [
+        "07-s0014"
+      ],
+      "prior_source_sha256": "4a589c601bd35e358164aa4bc593c56a068d2b3ad11e502d4e7c7f49606b5f66",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2943,
+        "end_char": 2994,
+        "pdf_page": 64,
+        "pdf_end": 64,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 64,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0064.png",
+            "sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0015",
+      "original_text": "#e 连加计算\n\n现在，请口算 17+106−24。\n\n你可能会先算 17+106=123， 暂时记住该结果，再算 123−24=99。\n\n在计算中，你能意识到每一步计算过程、中间结果和最终结果。你还可以靠意识改变处理方式。例如，先算 106−24=82， 再算 17+82=99。\n\n这就是一个意识处理的例子。\n\n",
+      "source_sha256": "0e9930401f0cc26acc91bbe891e02aa0f0335f8372fb301e7cf46e43523244c9",
+      "explanation": "【本轮带读】17+106−24可先得123再得99，或先得82再得99。可察觉中间值并主动改变顺序体现意识处理；99这个结果本身不足以识别过程是哪一种处理。",
+      "source_citations": [
+        "07-s0015"
+      ],
+      "prior_source_sha256": "0e9930401f0cc26acc91bbe891e02aa0f0335f8372fb301e7cf46e43523244c9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 2994,
+        "end_char": 3152,
+        "pdf_page": 64,
+        "pdf_end": 64,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 64,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0064.png",
+            "sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0016",
+      "original_text": "#t 指挥乐手\n\n我们可以用管弦乐队来做类比。\n\n一支管弦乐队是由一个指挥和大量乐手共同组成的。\n\n指挥虽然是乐队的“灵魂”，但他无法独自完成演奏，其职责主要在于统筹全局与调整细节，具体乐曲由乐手演奏。\n\n乐手虽然听从指挥演奏，但如何具体实现指挥的要求，则由其凭借专业知识来进行自主处理，此过程不受指挥干预。\n\n大脑的<u>意识处理</u>就如同乐队中的<u>指挥</u>，而<u>自主处理</u>则类似乐队里的<u>乐手</u>，二者相互配合，才使人脑能够应对各种信息处理任务。\n\n",
+      "source_sha256": "6bd6a6443be542775b31507877a9d45a5995ff21f5fa0228e89b77b0ee7804e3",
+      "explanation": "【本轮带读】指挥对应意识统筹，乐手对应自主执行细节，双方配合完成演奏。乐手是有专业知识的真人，但对应关系只到控制分工；不能推出脑中有独立人的意志或意识可以精细指挥全部底层编码。",
+      "source_citations": [
+        "07-s0016"
+      ],
+      "prior_source_sha256": "6bd6a6443be542775b31507877a9d45a5995ff21f5fa0228e89b77b0ee7804e3",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 3152,
+        "end_char": 3394,
+        "pdf_page": 64,
+        "pdf_end": 64,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 64,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0064.png",
+            "sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0017",
+      "original_text": "#d 两种编码\n\n同样地，记忆编码也有意识处理和自主处理之分。这里分别将其命名为“意识编码”和“自主编码”。\n\n自主编码是大脑自主完成的，不需要意识干预，即使不想编码也不行。\n\n所以大家不必看到网络科普文章说“记忆需要编码”，就担心自己“（在意识上）没去编码，导致记不住”。\n\n\n如图7-5 所示，自主编码所涉及的大脑区域偏低层。越是低层的记忆编码，越倾向于自主处理；相反，越是高层的记忆编码，越倾向于意识处理。\r\n\r\n![[Assets/Pages/page-0065.png]]\r\n\r\n图7-5\r\n\r\n这点很好理解，因为越低层意味着<u>越具象</u>，需要保留的细节就<u>越多</u>，而负责整体调控的意识，无法同时对那么多的细节进行比较和处理，所以传递到意识层面的信息，都是去除了大量细节的、容易比较异同的<u>高层抽象类别</u>。\r\n\r\n我们可以大致认为，<u>感觉和感知阶段的记忆编码</u>通常属于自主处理，而<u>认知阶段的记忆编码</u>则属于意识处理。\r\n\r\n",
+      "source_sha256": "9ca1cb7371976d45482e2aac4cef90f77845cea2a78bf3ca15cb1097534b0933",
+      "explanation": "【本轮带读】同一编码行为按是否意识可察觉分意识编码与自主编码；没有主动编码感受不等于没编码。图7-5给低层更倾向自主、高层更倾向意识的粗略分布，正文有“大致”“通常”，不可变成所有低层必自主、所有认知必外显的硬规则。",
+      "source_citations": [
+        "07-s0017"
+      ],
+      "prior_source_sha256": "6a7cb6f9fc3ba56fdd3ab55787f1be62dd9cc4f7f28fdaaf9a899fd6ec72145b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 3394,
+        "end_char": 3836,
+        "pdf_page": 64,
+        "pdf_end": 65,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 64,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0064.png",
+            "sha256": "b5ab71e70e3703f08db00d74033903051ffdd747e4627bc481af829968018540"
+          },
+          {
+            "pdf_page": 65,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0065.png",
+            "sha256": "467c09f49608ac93e90863a32ca6579398f167e616ee11cd42b14afbf13a99c8"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0065",
+            "pdf_page": 65,
+            "labels": [
+              "7-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0065.png",
+            "sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4",
+            "unit_id": "07",
+            "size_px": [
+              664,
+              585
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0018",
+      "original_text": "#d 两种记忆\r\n\r\n通常，人们所说的“记忆”都是指<u>意识编码下的记忆</u>，我们称其为“外显记忆”。\r\n\r\n根据<u>记忆编码的分类</u>可知，大脑还可以有<u>自主编码下的记忆</u>。这就意味着，当一个物质现象从<u>物质世界层面</u>转换到<u>认知抽象层面</u>时，大脑会保存一些“中间”<u>判别结果（抽象类别）</u>。这些“中间”判别结果保存在<u>大脑的相对低层的系统</u>中，对意识而言是不可见的，我们称其为“内隐记忆”，如图7-6所示。\r\n\n\n![[Assets/Pages/page-0066.png]]\r\n\r\n图7-6\r\n\r\n需要指出的是，<u>内隐记忆</u>并不是经过某些“神秘开发”便能被意识提取的记忆，单纯就是不在意识层面上处理的记忆。\r\n\r\n",
+      "source_sha256": "21efde98c4cbc9fdaa08e8cdf9644e3b4618012166293ba048a386870468c832",
+      "explanation": "【本轮带读】意识编码的保存称外显记忆；自主编码会保存一些相对低层中间判别结果，称内隐记忆。“一些”不是所有中间结果必保存。图7-6将未加工物质标为无效记忆，作者同时排除神秘开发就可提取内隐内容的读法。",
+      "source_citations": [
+        "07-s0018"
+      ],
+      "prior_source_sha256": "21efde98c4cbc9fdaa08e8cdf9644e3b4618012166293ba048a386870468c832",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 3836,
+        "end_char": 4182,
+        "pdf_page": 65,
+        "pdf_end": 66,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 65,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0065.png",
+            "sha256": "467c09f49608ac93e90863a32ca6579398f167e616ee11cd42b14afbf13a99c8"
+          },
+          {
+            "pdf_page": 66,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png",
+            "sha256": "fa0b1d62e4db4f2fdc4db73de0562a6d3d188048fd89aea8fca18625a8db7d9f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0065",
+            "pdf_page": 65,
+            "labels": [
+              "7-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0065.png",
+            "sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4",
+            "unit_id": "07",
+            "size_px": [
+              664,
+              585
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0066",
+            "pdf_page": 66,
+            "labels": [
+              "7-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0066.png",
+            "sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f",
+            "unit_id": "07",
+            "size_px": [
+              633,
+              579
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0019",
+      "original_text": "#e 苹果内隐\r\n\r\n下面拿大脑对<u>被编码为苹果的物质现象（简称“真实苹果”）</u>的处理，来说明什么是<u>内隐记忆</u>。\r\n\r\n- 原始层面：<u>真实苹果</u>是未经任何大脑加工前的状态。此处无法形成有效记忆。\r\n- 感觉阶段：<u>真实苹果</u>经过人眼的处理后，会变成<u>神经电信号组合</u>。\r\n- 感知阶段：<u>神经电信号组合</u>经过感知系统的编码后，会变成<u>苹果的画像</u>。<u>苹果的画像</u>也是被人们误以为是<u>真实苹果</u>的东西。该阶段涉及很多层处理——感知系统先将<u>神经电信号组合</u>初步判别为<u>可能代表着光强、角、棱、弧等信号的组合</u>，再做层层判别，最后才有了<u>苹果的画像</u>。这些<u>中间处理结果（光强、角等）</u>有时也会被大脑所保存，但无法被意识所感知。这些就是<u>内隐记忆</u>。\r\n- 认知阶段：对大量不同的<u>苹果的画像</u>做进一步抽象，便能得到<u>红富士</u>、<u>国光</u>、<u>王林</u>等概念，还可以进一步抽象出<u>苹果</u>和<u>非苹果</u>的概念。这些就是<u>外显记忆</u>了。\r\n\n\n",
+      "source_sha256": "9ce1d0edc86674f614a0fa33486ffbe6e09a189180ffa4c3ef8e5d84fbd7d05c",
+      "explanation": "【本轮带读】真实苹果先经器官成神经信号，再经光强、角、棱、弧等多层判别成画像，部分中间结果可保存为内隐记忆；画像进一步被判别成红富士、国光、王林、苹果等可见概念。这是作者分层说明，不能把听过品种名便当已有高层判别能力。",
+      "source_citations": [
+        "07-s0019"
+      ],
+      "prior_source_sha256": "d8346e82c6aaa7c74ff42bc0ae5f5033830c0fb5b16c0d54fab9f602b25b6788",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 4182,
+        "end_char": 4703,
+        "pdf_page": 66,
+        "pdf_end": 66,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 66,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png",
+            "sha256": "fa0b1d62e4db4f2fdc4db73de0562a6d3d188048fd89aea8fca18625a8db7d9f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0066",
+            "pdf_page": 66,
+            "labels": [
+              "7-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0066.png",
+            "sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f",
+            "unit_id": "07",
+            "size_px": [
+              633,
+              579
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0020",
+      "original_text": "#d 三词辨析\r\n\r\n在心理学中，常把<u>对意识不可见的记忆编码</u>叫作“心理表征”，把<u>对意识可见的抽象类别</u>叫作“概念”。二者本质上都是<u>判别模型所划分出的抽象类别</u>，只不过在<u>能否被意识感知</u>上有差异。\r\n\r\n在本书中，表征有“内隐”和“外显”之分，所以不用“心理表征”这个名称。\r\n\r\n同理，本书还会用到“内隐概念”和“外显概念”，都用来表达<u>能否被意识感知</u>。\r\n\r\n不过，本书在使用“概念”“表征”“记忆”时，分别有不同的侧重。\r\n\r\n- 使用“概念”时：在突出<u>它有别于其他类别</u>的属性。\r\n- 使用“表征”时：在突出<u>它是被用于替代其他现象</u>的属性。\r\n- 使用“记忆”时：在突出<u>它是被保存以便日后重现</u>的属性。\r\n\r\n",
+      "source_sha256": "60b23da0ab49383ed633aac36e873ccab78f58b07eba30492fdca80f8381778f",
+      "explanation": "【本轮带读】概念强调与别类区分，表征强调替代原现象，记忆强调被保存便于重现；三者可指同一判别结果的不同侧面。作者自定内隐/外显表征和概念的用语，不直接照搬他概述的心理学用语；此处记忆指状态，与03章记忆行为的语境要区分。",
+      "source_citations": [
+        "07-s0020"
+      ],
+      "prior_source_sha256": "60b23da0ab49383ed633aac36e873ccab78f58b07eba30492fdca80f8381778f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 4703,
+        "end_char": 5060,
+        "pdf_page": 67,
+        "pdf_end": 67,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 67,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+            "sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0021",
+      "original_text": "#e 三词例句\r\n\r\n下面用三个例句来展现三个词语的区别。\r\n\r\n“概念”例句：“<u>苹果的画像和真实苹果</u>是两个不同的概念。”\r\n\r\n“表征”例句：“在大脑中，<u>苹果的画像</u>是对<u>真实苹果</u>的一种表征。不同动物感知到的画像并不相同，因而表征也各有差异。”\r\n\r\n“记忆”例句：“当我们回忆<u>真实苹果</u>时，脑中呈现的记忆是<u>苹果的画像</u>。”\r\n\r\n",
+      "source_sha256": "ca0c401cf555978868684f6f6874da4da2f1d13f9ea8dd32e630f5d58518c78b",
+      "explanation": "【本轮带读】苹果画像被分别用于“与真实苹果不同的类别”“替代真实苹果”“回忆时呈现的保存结果”，从同一材料显示三个用词的侧重点。真实苹果为便于讨论的概念化简称，不能忽略06章不可直接言说的限制。",
+      "source_citations": [
+        "07-s0021"
+      ],
+      "prior_source_sha256": "ca0c401cf555978868684f6f6874da4da2f1d13f9ea8dd32e630f5d58518c78b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5060,
+        "end_char": 5258,
+        "pdf_page": 67,
+        "pdf_end": 67,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 67,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+            "sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0022",
+      "original_text": "#d 状态关系\r\n\r\n注意，模型不同于概念、表征、记忆。\r\n\r\n模型是一种关系，而概念、表征、记忆则都是一种状态。\r\n\r\n<u>判别模型</u>对<u>现象</u>的<u>归类结果</u>是<u>概念/表征/记忆</u>。\r\n\r\n",
+      "source_sha256": "52b60c90c144a3fa37dc1c92a9d0d89eec03612142b35a37c91ed028565ab42f",
+      "explanation": "【本轮带读】模型是把输入变为归类结果的关系，概念/表征/记忆是所得状态。检查自己是否把记住某画像误当已有判别模型：仅有结果，还没有交代对其他输入怎样归类。",
+      "source_citations": [
+        "07-s0022"
+      ],
+      "prior_source_sha256": "52b60c90c144a3fa37dc1c92a9d0d89eec03612142b35a37c91ed028565ab42f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5258,
+        "end_char": 5373,
+        "pdf_page": 67,
+        "pdf_end": 67,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 67,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+            "sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0023",
+      "original_text": "#t 水管\r\n\r\n可以用流速和水管来类比概念、表征、记忆与模型的关系：\r\n\r\n<u>概念</u>、<u>表征</u>、<u>记忆</u>就好比入管前或出管后的<u>水流流速</u>。\r\n\r\n<u>模型</u>就好比水管，代表从一个流速到另一个流速的<u>转换关系</u>。\r\n\n\n在其他领域，“记忆”和“模型”经常有随意混用的情况。在本书中，将严格按照<u>上述区别</u>来使用这两个词语。\r\n\r\n",
+      "source_sha256": "97541adfbe306181bc02641acd744e4dde335d557825d5a64555e86cb324ae0d",
+      "explanation": "【本轮带读】入管前或出管后的流速对应状态，水管对应流速转换关系，承接模型与记忆区别。不是管中水量、容器容量的比喻，也不表示模型必须改变数值；作者明确本书将严格沿此区别用词。",
+      "source_citations": [
+        "07-s0023"
+      ],
+      "prior_source_sha256": "97541adfbe306181bc02641acd744e4dde335d557825d5a64555e86cb324ae0d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5373,
+        "end_char": 5573,
+        "pdf_page": 67,
+        "pdf_end": 68,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 67,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0067.png",
+            "sha256": "003ad9d86ebffc1019006f80acd720ac8ceda95521f7e77611e50bdf7bfa6721"
+          },
+          {
+            "pdf_page": 68,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+            "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0024",
+      "original_text": "#d 编码前提\r\n\r\n想用某个概念来对现象进行编码和记忆是有前提的，那就是<u>先渐构出对应的判别模型</u>。\r\n\r\n换句话说，具有<u>上层记忆</u>的前提，是先有<u>下层模型</u>，如果没有，就只能停留在<u>下层</u>进行记忆。\r\n\r\n",
+      "source_sha256": "7adbd9dab2399642964658c38de631f5db33cc4a354b67b5924b145d470b10df",
+      "explanation": "【本轮带读】能用某概念编码须先渐构相应判别模型：下层输入需能被归到该上层概念，否则只能较低层保存。它不是要求先背定义或名称；与02章判别模型以及05章对象到共象的连接有直接关系。",
+      "source_citations": [
+        "07-s0024"
+      ],
+      "prior_source_sha256": "7adbd9dab2399642964658c38de631f5db33cc4a354b67b5924b145d470b10df",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5573,
+        "end_char": 5699,
+        "pdf_page": 68,
+        "pdf_end": 68,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 68,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+            "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0025",
+      "original_text": "#e 孩子具象\r\n\r\n小孩子的记忆更加具象，这不单纯是因为小孩子记忆力好的缘故，也是由于小孩子没有渐构出高层模型，无法用更抽象的概念来编码现象，只能用具象概念来进行编码和记忆，因此就保留了更多的细节。\r\n\r\n例如，《你想活出怎样的人生》这部宫崎骏的电影，很多大人观看时，都会抱怨“看不懂”。这里的“看不懂”其实指的是<u>找不到某个高层概念对电影进行归类</u>。但小孩子没这个困扰，他们会把电影内容编码成各种神奇的怪鸟、鹦鹉，以及它们之间都发生了什么，由于没有归类到某个高层概念，反而保留了大量细节。\r\n\r\n",
+      "source_sha256": "7c9fdc8e9206b7cd9626ce76b2ee95f3b4fcf55b0e931aff0e849908425e4c4e",
+      "explanation": "【本轮带读】成人说宫崎骏电影看不懂，例中是寻找高层主题归类失败；孩子用怪鸟、鹦鹉与事件关系保存更多细节。该例说明模型与编码层级的差异，不支持所有儿童记忆必更佳，也不支持不抽象永远更佳。",
+      "source_citations": [
+        "07-s0025"
+      ],
+      "prior_source_sha256": "7c9fdc8e9206b7cd9626ce76b2ee95f3b4fcf55b0e931aff0e849908425e4c4e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5699,
+        "end_char": 5954,
+        "pdf_page": 68,
+        "pdf_end": 68,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 68,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+            "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0026",
+      "original_text": "#d 渐构内隐\r\n\r\n上层记忆的形成离不开下层模型的支持，同样地，下层模型又依赖更下层的记忆作为建模素材。\r\n\r\n这就是为什么内隐记忆虽然无法被意识感知，但是仍然至关重要。\r\n\r\n当大脑想要对<u>现象</u>产生<u>新感知</u>时，自主系统就需要对<u>更下层内隐记忆</u>进行类化，以得到新的内隐模型。\r\n\r\n当大脑发现自己对<u>现象</u>的<u>感知</u>存在缺陷时，想要<u>更新旧感知</u>，也需要用<u>更下层的内隐记忆</u>来调整旧的内隐模型。\r\n\r\n",
+      "source_sha256": "7deaabd14161f501da55bdcd2861bc78d880fdb86e61e470f0cdef346b849858",
+      "explanation": "【本轮带读】上层记忆依赖下层判别模型，下层模型又依赖更低层记忆作建模材料；新感知或修正旧感知都可需自主系统类化更下层内隐记忆。保存结果与更新关系交替组成链，而非高层解释能直接替代底层训练。",
+      "source_citations": [
+        "07-s0026"
+      ],
+      "prior_source_sha256": "7deaabd14161f501da55bdcd2861bc78d880fdb86e61e470f0cdef346b849858",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 5954,
+        "end_char": 6195,
+        "pdf_page": 68,
+        "pdf_end": 68,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 68,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+            "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0027",
+      "original_text": "#e 英语听力\r\n\r\n例如，很多中国人初学英语音标[th]时，很容易听（感知）成[s]。尽管他们在意识上知道[th]和[s]是不同的，也难以在单独听到“thinking”或“sinking”时\r\n\n\n区分二者。\n\n造成该现象的原因是：中文没有<u>[th]的音素概念</u>，所以当初学者听到<u>[th]的物理声音</u>时，都会被脑中既有的<u>[s]判别模型</u>自主编码成<u>[s]的音素</u>。\n\n然而，经过长时间的区分练习，学习者会发现自己能够听出[th]和[s]的区别了，可每次练习后，感觉自己并没有记住什么，因此往往十分惊喜。\n\n造成该现象的原因是：每次训练后，大脑实际上会保留一些内隐记忆，也就是从<u>[th]的物理声音</u>判别到<u>[s]的音素概念</u>的<u>“中间”归类结果</u>。这些<u>“中间”归类结果</u>会被大脑用来更新、调整<u>旧的内隐模型</u>，使其逐渐变成<u>能区分[th]和[s]的内隐判别模型</u>。此后，当再听到<u>[th]的物理声音</u>时，就会被脑中<u>新的内隐模型</u>判别成<u>[th]的音素概念</u>了，如图7-7所示。\n\n![[Assets/Pages/page-0069.png]]\n\n图7-7\n\n很多知识的学习，如外语的听音、发音、识字、写字/打字，都是在渐构内隐模型，但学习者往往误以为只要在意识层面懂了就是学会了，于是当自己听懂<u>[th]和[s]的发音讲解</u>时，便不再练习了，跳过了对应内隐模型的渐构。\n\n",
+      "source_sha256": "55385793a9c2e7ddad04253026f56f123a9194a2f0c6e3459c488e66afa89cc1",
+      "explanation": "【本轮带读】初学者意识知道[th]/[s]不同，却可能由旧内隐模型把声音都归成[s]；持续区分练习留下中间记忆、更新判别，从一个类变成两类。重点是讲解懂与听辨会分别验收。原书[th]符号和“中文没有”按原样保留，不把它当本轮语音学核验结论。",
+      "source_citations": [
+        "07-s0027"
+      ],
+      "prior_source_sha256": "1cb94ff4d7c839ae1f3a46521edf13aee6ade1cfc92943c424492e2a1c379bdc",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 6195,
+        "end_char": 6856,
+        "pdf_page": 68,
+        "pdf_end": 69,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 68,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0068.png",
+            "sha256": "09f779968e5bb402da40174e083f528e1e334281cacb6c50a3bff7a30bd7f08d"
+          },
+          {
+            "pdf_page": 69,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0069.png",
+            "sha256": "f78a498798579849e2148512727bd03cf010f5a9c9569cc2e3ec1e509ee668c3"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0069",
+            "pdf_page": 69,
+            "labels": [
+              "7-7"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0069.png",
+            "sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5",
+            "unit_id": "07",
+            "size_px": [
+              698,
+              592
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0028",
+      "original_text": "#c 说明 忆型转变\n\n至此，你可能会想到一个问题：大脑对某个任务的执行，是否可以从意识处理\n\n\n转变成自主处理？两种处理各有什么优劣？\r\n\r\n",
+      "source_sha256": "f2d2861efdf244fdafc4fe66a0c442a85759cd4b7e2b926c48052a0ae18f5b4f",
+      "explanation": "【本轮带读】章末把问题从两类编码结果推进到同一任务能否由意识转自主及各自优劣；这一问仍待第08章回答，不能借本章先宣布自主处理总较佳。",
+      "source_citations": [
+        "07-s0028"
+      ],
+      "prior_source_sha256": "f2d2861efdf244fdafc4fe66a0c442a85759cd4b7e2b926c48052a0ae18f5b4f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 6856,
+        "end_char": 6928,
+        "pdf_page": 69,
+        "pdf_end": 70,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 69,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0069.png",
+            "sha256": "f78a498798579849e2148512727bd03cf010f5a9c9569cc2e3ec1e509ee668c3"
+          },
+          {
+            "pdf_page": 70,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0070.png",
+            "sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0069",
+            "pdf_page": 69,
+            "labels": [
+              "7-7"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0069.png",
+            "sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5",
+            "unit_id": "07",
+            "size_px": [
+              698,
+              592
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "07-s0029",
+      "original_text": "### 主干提要\r\n\r\n1. 人脑需要将物质现象编码成某个概念进行记忆。\r\n\r\n2. 人脑的编码并非单一转换，而是多层加工。\r\n\r\n3. 人脑的多层加工可大致分为感觉、感知和认知三个阶段。\r\n\r\n4. 人脑下一层的加工依赖于上一层的结果。\r\n\r\n5. 根据能否被意识感知，人脑的加工处理可分为自主处理和意识处理。\r\n\r\n6. 编码可分为自主编码和意识编码。\r\n\r\n7. 记忆可分为内隐记忆和外显记忆。\r\n\r\n8. 运用某概念来编码的前提是已渐构此概念的判别模型。\r\n\r\n9. 内隐模型的渐构依赖于下层的内隐记忆。\r\n\r\n",
+      "source_sha256": "c83e7b665bde26b29cbf42d343e075767c129fbadcc754dfdf10c4c3b8fabe03",
+      "explanation": "【本轮带读】九条提要依次回想编码、多层、粗略三阶段、依赖、意识/自主、两类编码、两类记忆、判别前提、内隐材料。第4条原扫描确为下一层依赖上一层，与前序输出依赖的正文应并读，不能偷偷改字。",
+      "source_citations": [
+        "07-s0029"
+      ],
+      "prior_source_sha256": "c83e7b665bde26b29cbf42d343e075767c129fbadcc754dfdf10c4c3b8fabe03",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 6928,
+        "end_char": 7188,
+        "pdf_page": 70,
+        "pdf_end": 70,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 70,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0070.png",
+            "sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "07-s0030",
+      "original_text": "### 概念提要\r\n\r\n- 记忆编码：用对现象的归类来记忆原始现象的行为。\r\n\r\n- 感觉：器官的加工阶段。\r\n\r\n- 感知：在感觉基础上进一步加工的阶段。\r\n\r\n- 认知：在感知基础上进一步加工的阶段。\r\n\r\n- 自主处理：不能被意识和控制的大脑处理过程。\r\n\r\n- 意识处理：能被意识和控制的大脑处理过程。\r\n\r\n- 自主编码：不能被意识和控制的编码。\r\n\r\n- 意识编码：能被意识和控制的编码。\r\n\r\n- 内隐记忆：不能被意识和控制的记忆。\r\n\r\n- 外显记忆：能被意识和控制的记忆。\r\n\r\n- 内隐模型：不能被意识和控制的模型。\r\n\r\n- 外显模型：能被意识和控制的模型。\r\n\r\n- 概念/记忆/表征：用于区分现象/用于重现现象/用于代替现象。\r\n\r\n- 模型 vs 概念/记忆/表征：关系 vs 状态。\r\n",
+      "source_sha256": "312270141cac8c126ebfe32adf11ce165504b96fe726042f52bad960dec52585",
+      "explanation": "【本轮带读】十四项概念提要将正文术语压缩为定义索引：编码；三阶段；两类处理、编码、记忆、模型；三种状态侧重；关系/状态区别。提要的“不能被意识和控制”是原文措辞，精确含义仍需以正文直接察觉和控制补足，摘要本身不代替各例条件。",
+      "source_citations": [
+        "07-s0030"
+      ],
+      "prior_source_sha256": "312270141cac8c126ebfe32adf11ce165504b96fe726042f52bad960dec52585",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/07.md",
+        "start_char": 7188,
+        "end_char": 7546,
+        "pdf_page": 70,
+        "pdf_end": 70,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 70,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0070.png",
+            "sha256": "203deb4fc97289b6ba791e7566a0e3562b4c0a168dd8277ca29da1e2a30e03cf"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "d41dcdf95fbfbec505e761857b43a98dbac6d0967a1590f0b888cf32a6d5f956",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/07.json",
+    "fields": {
+      "chapter_question": "第06章PDF57的如何记忆之问，经07-s0002回答为先概念归类、再保存概念关系。本章继续解释这种保存形式怎样经多层加工产生，为何听懂发音解释仍不等于形成听辨能力（07-s0026–0028，PDF68–70）。",
+      "definitions_and_distinctions": "记忆编码是为记忆而将现象变换形式；感觉/感知/认知无严格界限（07-s0002、0007）。自主/意识按可直接察觉控制区分，编码及记忆继承该轴（0011、0014、0017–0018）。概念、表征、记忆突出区别、替代、保存，同属状态；模型是关系（0020–0023）。用上层概念编码须先有相应判别模型（0024）。",
+      "argument_in_source_order": "0002–0005定义和容器/译名/拳赛例→0006–0010分层及前序依赖→0011–0016以错觉、口算与乐队区别并联结自主和意识→0017–0019推两种编码记忆及苹果例→0020–0023区分结果状态与转换关系→0024–0027说明判别前提、下层记忆建模及听辨训练→0028提出自主化→0029–0030汇总（PDF59–70）。",
+      "examples_and_analogies": "容器和电影译名分别表现保存需形式、形式不唯一（0003–0004），不保证无损。拳赛逐层编码与视觉差异（0005）；器官和感知例对应依赖阶段（0009–0010）；棋盘错觉表自主不由答案直接改写（0012）；口算表可改步骤（0015）；乐队表协作、水管表状态/关系（0016、0023）。儿童电影与英语听力各表编码前提、内隐模型更新（0025、0027）。",
+      "figures_and_tables": "7-1两框编码箭头；7-2拳赛画面；7-3五层向上箭头及非唯一可选编码括线；7-5三组若干层加工括线，认知右标意识，其余自主；7-6沿同层右标外显/内隐和底端无效；7-7练前单类、练后两类及神经信号分组。7-4棋盘圆柱阴影A/B用于错觉。表7-1全三行四列已读：物理信号→神经信号→低层概念→高层概念（0007，PDF62）。",
+      "conditions_and_limits": "三阶段只是粗分，不是精确层数或严格神经界限（0007）；编码越低越倾向自主且作者说大致、通常（0017）；仅一些中间结果被保存（0018–0019）。原始物质不可直接言说的前章限制继续有效。作者病症、语音、神经机制论述为书内解释，本轮未独立科学核验；内隐不可解释为神秘潜能（0013、0018）。",
+      "links_to_previous_and_next": "已补读02-s0008抽象、0011概念、0022判别模型、0024判别；03-s0016记忆行为、0018学习、0023渐构；05-s0013下上结构；06-s0002–0003概念世界/物质以及PDF57–58结尾。07-s0024承接下上判别连接，0026说明模型与记忆层层依赖，0028交给08章自主化优劣。",
+      "author_editor_new_separation": "书内作者30原段及扫描7原图是本章来源；已全文读references/annotations/07.md的前阶段编者解说，其“支持关系”新情境不归原作者。本轮逐段解释和盲题均标新增。未取得第07章作者官网右栏；packet导航不等于作者右栏。",
+      "unresolved_questions": "PDF70主干4的上下层用语与PDF62前序依赖需复核解释，原扫描确认未改；[th]书中非标准符号保留（0027）。RGB120是作者原陈述，本轮仅视觉看图，未做原图像素实验；扫描颜色也不据此冒称相等数值。概念提要“不能被意识和控制”缺少察觉字样，正文作含义依据。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0065-c01",
+        "pdf_page": 65,
+        "before": "<u>低层的记忆编码</u>",
+        "after": "低层的记忆编码",
+        "category": "markup",
+        "location": "页首第一段“越是”后",
+        "rationale": "原扫描该短语无下画线，转写额外添加u标记。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0065-c02",
+        "pdf_page": 65,
+        "before": "<u>高层的记忆编码</u>",
+        "after": "高层的记忆编码",
+        "category": "markup",
+        "location": "页首第一段“相反，越是”后",
+        "rationale": "原扫描该短语无下画线，转写额外添加u标记。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0066-c01",
+        "pdf_page": 66,
+        "before": "会变成苹果的画像。",
+        "after": "会变成<u>苹果的画像</u>。",
+        "category": "markup",
+        "location": "感知阶段第一句",
+        "rationale": "此处苹果的画像原扫描有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0066-c02",
+        "pdf_page": 66,
+        "before": "也是被人们误以为是真实苹果的东西。",
+        "after": "也是被人们误以为是<u>真实苹果</u>的东西。",
+        "category": "markup",
+        "location": "感知阶段第二句",
+        "rationale": "此处真实苹果原扫描有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0066-c03",
+        "pdf_page": 66,
+        "before": "感知系统先将神经电信号组合初步判别为",
+        "after": "感知系统先将<u>神经电信号组合</u>初步判别为",
+        "category": "markup",
+        "location": "感知阶段破折号后",
+        "rationale": "此处神经电信号组合原扫描有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0069-c01",
+        "pdf_page": 69,
+        "before": "<u>渐构内隐模型</u>",
+        "after": "渐构内隐模型",
+        "category": "markup",
+        "location": "图7-7后段首句",
+        "rationale": "扫描该短语无下画线，转写额外添加u。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0069-c02",
+        "pdf_page": 69,
+        "before": "<u>听懂[th]和[s]的发音讲解</u>",
+        "after": "听懂<u>[th]和[s]的发音讲解</u>",
+        "category": "markup",
+        "location": "图7-7后段末句",
+        "rationale": "扫描下画线起自[th]，听懂二字未划线。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [
+      {
+        "pdf_page": 70,
+        "quote": "人脑下一层的加工依赖于上一层的结果。",
+        "location": "主干提要4",
+        "note": "原印上下层措辞与正文前序依赖的方向易混，保留原字。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 70,
+        "quote": "自主处理：不能被意识和控制的大脑处理过程。",
+        "location": "概念提要自主处理及后续意识/编码/记忆/模型项",
+        "note": "各项原印确为被意识和控制，缺少正文察觉的明确措辞，保留不补字。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/07.md",
+    "text": "## 第07章 记忆编码\r\n\r\n> [!note] 编者解说\r\n> 本节为编者新增。感觉、感知、认知及内隐外显等词按本书框架解释，不作为现实诊断结论。\r\n\r\n### 本章脉络\r\n\r\n上一章追问怎样记忆原始现象，本章以归类后的概念作为保存形式，命名为记忆编码。编码并非一次完成，而是多层处理；有些转换可被意识察觉，有些自主发生。概念、表征、记忆强调结果的不同属性，模型则强调转换关系。最后，书中把高层记忆与更低层模型、记忆连起来，解释为什么听懂说明仍未必形成新的感知能力。\r\n\r\n### 编码是一种选择保存形式的转换\r\n\r\n原文定位：[原文·记忆编码](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0002)—[原文·多层处理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0006)。\r\n\r\n“记忆编码”把原始现象归到概念，再保存概念及其关系。这个动作不限于原始物质层，高层概念也可被进一步编码。“选择容器”强调保存需要某种形式；“电影译名”强调同一材料可被不同形式表达，但类比不表示任意编码都保留同样的属性。\r\n\r\n“图片编码”把这种差异展开：可记拳手、裁判和围栏等细节，也可只记拳击赛或竞技运动。视觉画面本身也是较低层处理结果，并非完全没有编码的物质原貌。“多层处理”因此不是给同一张图片多贴几个名词，而是区分输入经过多次转换后形成不同层面的结果。选择何种形式保存，会影响之后能回忆和比较哪些属性。\r\n\r\n### 多层依赖与自主处理的特点\r\n\r\n原文定位：[原文·三个阶段](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0007)—[原文·颜色判别](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0012)。\r\n\r\n“三个阶段”把感觉、感知、认知作为粗略划分。按表7-1的转换关系，感觉把器官接收的物理信号转换为神经电信号，感知将神经信号转换为较低层概念（感知结果），认知再把低层概念转换为高层概念。后序转换以前序输出为材料，不能把三个名称当作互不关联的盒子。正文明确这种划分没有严格界限，不应将它当成完整、唯一的神经机制图。“下层依赖”说明后序加工受前序结果影响。“器官问题”与“感知问题”分别用器官输入和辨识过程的差异展示这种依赖，材料用于辨认层面，不足以凭本章给一个人作病症诊断。\r\n\r\n“自主处理”指意识不能直接察觉和控制的过程。“颜色判别”让读者在已知两个色块相同后仍感到不同：知道答案与改变自主归类结果是两件事。图中的周围光影参与了判别，因此删去周围区域会改变感知。这个材料的重点，是自主处理有自己的输入条件，不能通过一句“我已经知道了”直接重写。\r\n\r\n### 意识与自主配合，形成两种编码和记忆\r\n\r\n原文定位：[原文·潜意识](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0013)—[原文·苹果内隐](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0019)。\r\n\r\n“潜意识”说明作者为何另用自主一词，避免把无意识处理神秘化为潜藏力量。“意识处理”与“连加计算”展示可察觉的步骤、中间结果与可主动改动的顺序。“指挥乐手”类比二者协作：意识统筹并不能独自完成全部细节，自主过程执行细部，也不是完全与意识无关的另一套神秘意志。\r\n\r\n“两种编码”沿能否被意识察觉区分意识编码与自主编码，所以没有有意识做编码，不代表大脑没有编码。“两种记忆”把自主处理中保留的中间结果称为内隐记忆，把意识可察觉的称为外显记忆。“苹果内隐”逐层展示从感觉信号到画像，再到苹果品种与苹果概念，指出中间结果也可能被保存。内隐在这里不意味着等待某种神秘技术提取的秘密内容，而是意识不可直接察觉的处理与保存。\r\n\r\n### 概念、表征、记忆是状态，模型是关系\r\n\r\n原文定位：[原文·三词辨析](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0020)—[原文·水管](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0023)。\r\n\r\n“三词辨析”不把概念、表征、记忆规定成三个互不相干的实体，而是强调同一结果的不同用途：区别类别、替代原现象、保存以便重现。“三词例句”让苹果画像分别置于这三种关系中。一个结果可以同时承担这些作用，使用哪个词取决于当前强调什么。\r\n\r\n“状态关系”与“水管”进一步把结果与转换分开：流速对应状态，水管对应从一种流速到另一种流速的关系。把记住一个图形叫作已经形成模型，容易遗漏它如何把新输入转换为输出；反过来，把模型只看成一幅固定画像，也丢掉了关系。这项区别会贯穿后续的判别和联结学习。\r\n\r\n### 高层保存要有低层模型支持\r\n\r\n原文定位：[原文·编码前提](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0024)—[原文·忆型转变](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=07&segment=07-s0028)。\r\n\r\n“编码前提”要求先有对应判别模型，才可把不同输入编码到某概念。“孩子具象”解释，在缺少高层判别时，学习者可能保留更多具体细节；电影例子中成人想寻找一个高层主题，孩子却保存具体角色与事件。它说明编码入口不同，不能简单据年龄推定每个人的记忆优劣。\r\n\r\n“渐构内隐”把链条继续向下：上层记忆依赖下层模型，下层模型又须利用更低层的记忆作建模材料。“英语听力”示范意识知道两种发音不同，感知却仍把它们混同；区分训练可能逐步改变自主判别。这不是说听完解释没有价值，而是说明解释与实际辨音训练承担不同作用。“忆型转变”由此追问有些任务能否变成自主执行，引向下一章。\r\n\r\n### 消化后的判断\r\n\r\n我得到的判断是，能准确讲述一条规则，与实际观察新材料时能做出相应判别，需要分别检验。整理知识时既应保存可察觉的解释，也应为需要自主辨认的内容保留可比较的样本和实际练习。没有“又记住一句话”的感觉，不足以判断练习无效；同样，听懂说明也不足以判断训练完成。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n一位读者理解相似度公式，却在查看检索结果时分不清“措辞相近”与“证据真正支持结论”。他是否已掌握所需判别？\r\n\r\n公式理解证明他能处理一定的显式关系，不直接证明能辨认实际支持关系。还需用多种结果对照，明确支持与不支持的判别条件，并对未见材料检验。这个例子只说明两类能力应分开验收，不把人的学习机制等同于某个向量模型的运算机制。\r\n\r\n"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 78,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_2",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "18428dadecead7cb510b4891658bce023f46920a3e41992c5d58b565e204b282",
+  "source_text_sha256": "30c90ee97bf3a773fd45a5000c3bc58648b504055d367b523dd6142372374f5d",
+  "checks": [
+    {
+      "correction_id": "p0078-c01",
+      "correction_sha256": "cc00aaf4ca0354c80de2bacd0edfde7660e8c763a61ab31baa61b15fcc24bc99",
+      "result": "confirmed",
+      "rationale": "页首线起于对字，完整覆盖对现象的编码方式。"
+    },
+    {
+      "correction_id": "p0078-c02",
+      "correction_sha256": "a7fb25cb0e8c8fbb0f8ef9cd071bf057dd6b2910043f2684b7f38acdf6bbc52d",
+      "result": "confirmed",
+      "rationale": "概念数量超过工作记忆容量无下画线。"
+    },
+    {
+      "correction_id": "p0078-c03",
+      "correction_sha256": "5be2a76a0220acbd67ef0a9c63946bdb39e47aa47d6eef82825a65e1b46cdac2",
+      "result": "confirmed",
+      "rationale": "面对后的编码繁重四字划线，现象二字无。"
+    },
+    {
+      "correction_id": "p0078-c04",
+      "correction_sha256": "1c96205542f14eeb25b3f5db3a28b103b1c91ba76950aed36cfc2a8810eca66e",
+      "result": "confirmed",
+      "rationale": "原本靠多个概念所编码的部分与一个概念独立两段横线，仅用来编码无。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

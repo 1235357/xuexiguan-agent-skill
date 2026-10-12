@@ -221,12 +221,29 @@ def compile_layer(catalog, records, all_edits, corrections, report):
         study.update(schema='proofread-source-study/1', original_unit_sha256=sha(text.encode()),
                      prior_original_unit_sha256=sha(source.encode()), proofreading_report='references/proofread/report.json')
         evidence = load(SKILL/f'references/study-evidence/{uid}.json')
-        study['chapter_reconstruction'] = {'content_layer': 'new_source_based_interpretation',
-                                           'fields': evidence['source_reconstruction']}
+        study['chapter_reconstruction'] = {
+            'content_layer': 'prior_source_based_interpretation',
+            'source_evidence_path': f'references/study-evidence/{uid}.json',
+            'fields': evidence['source_reconstruction'],
+            'status_note': '保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。'}
+        unit_corrections = [c for c in corrections if unit['pdf_start'] <= c['pdf_page'] <= unit['pdf_end']]
+        study['current_proofreading'] = {
+            'complete': True, 'text_layer': 'visually_proofread_transcription',
+            'pdf_pages': list(range(unit['pdf_start'], unit['pdf_end']+1)),
+            'accepted_corrections': unit_corrections,
+            'original_print_issues': [i for i in report['original_print_issues']
+                                     if unit['pdf_start'] <= i['pdf_page'] <= unit['pdf_end']],
+            'unresolved_readings': [], 'report_path': 'references/proofread/report.json',
+            'semantic_truth_certified': False}
         study['previous_editor_annotation'] = {'content_layer': 'prior_editor_annotation',
             'path': unit['annotation_path'], 'text': (SKILL/unit['annotation_path']).read_bytes().decode('utf-8')}
         save_json(OUT/f'study-data/{uid}.json',study)
-        save(OUT/f'study/{uid}.md', old_rendered)
+        status = ('> 当前原文：2026-10-12最终逐字校对层；本单元全部扫描页已比较，'
+                  f'{len(unit_corrections)}项增量修正均经独立确认。\n'
+                  '> 以下带读和整章重构保留先前理解验收的文字。旧转写、候选差异和pending'
+                  '表示当时记录；当前转写状态见references/proofread/report.json。'
+                  '原书自身疑点及外部论述有效性须与转写差异分别判断。\n\n')
+        save(OUT/f'study/{uid}.md', status + old_rendered)
         entry=next(r for r in study_index['units'] if r['unit_id']==uid)
         entry.update(prior_path=entry['path'], prior_data_path=entry['data_path'],
                      path=f'references/proofread/study/{uid}.md', data_path=f'references/proofread/study-data/{uid}.json')

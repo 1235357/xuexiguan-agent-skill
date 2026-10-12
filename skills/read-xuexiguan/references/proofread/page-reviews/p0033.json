@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 33,
+  "print_page": 27,
+  "unit_id": "04",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0033.md",
+  "source_text_sha256": "5c775f9c06657b852899c3c7640d1c93b5ed86b5470bcc13b85508d2dbfbd434",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+  "scan_sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "记中国人、先判后化、先判偶数与图4-1、对象现象首句全部核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图中1/2/3/9、图4-1，正文偶数/非偶数双引号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "中国人/偶数红#e，先判后化/对象现象蓝#d；一处进行被多划需拆分，其余术语划线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图4-1在先判偶数红块中，偶数/非偶数、抽象层/新具象层、类对象化与下部整数点及向上箭头保存。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末对象现象冒号接p0034两分支；蓝角色跨页继续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "04 抽象层级 | 27"
+    }
+  ],
+  "observations": [
+    "图4-1底部具象层（无限正整数集）有1/2/3/9等点，向上判别模型到偶数/非偶数，再虚线类对象化与新具象层映射。",
+    "放大先判后化确认概念与对象化分别划线，连接进行无划线；末对象现象冒号引出下页两条区别。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>概念进行对象化</u>",
+      "after": "<u>概念</u>进行<u>对象化</u>",
+      "category": "markup",
+      "location": "先判后化第二段末",
+      "rationale": "原扫描下画线分列概念与对象化，未划中间进行。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

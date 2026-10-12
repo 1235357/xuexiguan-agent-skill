@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 210,
+  "print_page": 204,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0210.md",
+  "source_text_sha256": "c89b49bc379cf21f8b496cea1d3e8b06186fb9c246f1e0b604b83b2e39fe2cdf",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0210.png",
+  "scan_sha256": "6a3e0f529f9ca7ec012b00130a2b0bed4ef1718fa896ded5e15f2b0c859d1a2f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对机械记忆续文三段、三个类比三列项、机械危害两段、机械环境整段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无公式、外文字母或数学符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝机械记忆/危害/环境，金三个类比；努力了却不见效、成绩不佳、习得性无助、什么是学习下画线相符。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首于学习接PDF209本该用；机械环境本页完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "204 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "若学生目标就是记忆材料则不属于机械记忆的例外完整保留。",
+    "三个类比依次安装包、雕刻参照照片、电影票纸飞机，与原印完全对应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

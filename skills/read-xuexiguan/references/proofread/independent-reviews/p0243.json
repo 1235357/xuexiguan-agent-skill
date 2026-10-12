@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 243,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_5",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "95b73e0eb861a2aec56f483581200dbd6701d5735381db2f6c7f5394f56f9435",
+  "source_text_sha256": "9dd577c38f7daec54945f60c92f32604f61ec3c49e64d86486f13fdbbbd8e8a1",
+  "checks": [
+    {
+      "correction_id": "p0243-c01",
+      "correction_sha256": "51fe5219d22aaefaa7d5901e9456ae8af52ed590914d9ceac16fccb05d711464",
+      "result": "confirmed",
+      "rationale": "全页及3倍局部确认造一个锤子五字连续有线。"
+    },
+    {
+      "correction_id": "p0243-c02",
+      "correction_sha256": "09e7a8155fbe618d7f5aac809d761a41fd22feed086150f5a2d28a6619743409",
+      "result": "confirmed",
+      "rationale": "全页及3倍局部确认用这个锤子五字连续有线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

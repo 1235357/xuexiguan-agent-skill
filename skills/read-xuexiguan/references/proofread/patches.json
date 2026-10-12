@@ -1,0 +1,1532 @@
+[
+  {
+    "correction_id": "p0017-c01",
+    "pdf_page": 17,
+    "before": "<u>不再区别对待被划分到A的各个现象</u>",
+    "after": "不再区别对待<u>被划分到A的各个现象</u>",
+    "category": "markup",
+    "location": "概念块第一段",
+    "rationale": "放大原图可见下画线只从被划开始，不包含不再区别对待。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0017-c02",
+    "pdf_page": 17,
+    "before": "<u>非A这个类别视为一个对象 / 现象</u>",
+    "after": "<u>非A</u>这个类别视为<u>一个对象 / 现象</u>",
+    "category": "markup",
+    "location": "概念块同样地段",
+    "rationale": "原印分别划非A与一个对象/现象，中间这个类别视为无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0018-c01",
+    "pdf_page": 18,
+    "before": "<u>正概念</u>",
+    "after": "正概念",
+    "category": "markup",
+    "location": "正负概念末段",
+    "rationale": "页末原图非A、非非A、A有下画线，正概念无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0019-c01",
+    "pdf_page": 19,
+    "before": "<u>加分果</u>概念",
+    "after": "加分果概念",
+    "category": "markup",
+    "location": "好果判模正分支末",
+    "rationale": "放大扫描底部，当前现象有下画线而归类结果加分果无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0020-c01",
+    "pdf_page": 20,
+    "before": "<u>任意现象是信息还是非信息的判别模型</u>",
+    "after": "<u>任意现象</u>是<u>信息</u>还是<u>非信息</u>的<u>判别模型</u>",
+    "category": "markup",
+    "location": "学信息第一段判别模型句",
+    "rationale": "扫描分四段划线，不划是、还是、的等连接字。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0020-c02",
+    "pdf_page": 20,
+    "before": "<u>在学习信息</u>",
+    "after": "在学习<u>信息</u>",
+    "category": "markup",
+    "location": "学信息第一段后一句",
+    "rationale": "原印在学位于上一行、习位于下一行开头，只有信息二字带下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0021-c01",
+    "pdf_page": 21,
+    "before": "<u>没见过但具备该共有属性的现象</u>",
+    "after": "没见过但具备该共有属性的现象",
+    "category": "markup",
+    "location": "好果外延正文后半句",
+    "rationale": "原扫描该行没有下画线，而转写增加了整段下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0022-c01",
+    "pdf_page": 22,
+    "before": "可对于抽象时所用的<u>众多现象</u>而言",
+    "after": "可对于<u>抽象时所用的众多现象</u>而言",
+    "category": "markup",
+    "location": "好果内涵第二句前半",
+    "rationale": "扫描下画线从抽象开始，覆盖抽象时所用的众多现象，转写只划众多现象。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0022-c02",
+    "pdf_page": 22,
+    "before": "“有若干圆圈图案的果子”则是<u>共有属性</u>",
+    "after": "“<u>有若干圆圈图案的果子</u>”则是<u>共有属性</u>",
+    "category": "markup",
+    "location": "好果内涵第二句后半",
+    "rationale": "第二次共有属性表述在原印带下画线，转写漏该划线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0022-c03",
+    "pdf_page": 22,
+    "before": "称为“<u>抽象层</u>”或“概念层”",
+    "after": "称为“抽象层”或“概念层”",
+    "category": "markup",
+    "location": "抽象层命名第一段",
+    "rationale": "原印命名句中的抽象层没有下画线，后两段抽象层才有。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0022-c04",
+    "pdf_page": 22,
+    "before": "<u>基于一个判别模型所划分出的两个概念</u>",
+    "after": "基于<u>一个判别模型所划分出的两个概念</u>",
+    "category": "markup",
+    "location": "抽象层最后一段",
+    "rationale": "原印下画线从一个开始，基于不在划线范围内。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0023-c01",
+    "pdf_page": 23,
+    "before": "<u>以人脑在认识世界时遇到的障碍为切入点</u>",
+    "after": "以<u>人脑在认识世界时遇到的障碍</u>为切入点",
+    "category": "markup",
+    "location": "框架理解第二段",
+    "rationale": "放大扫描下画线起于人脑、止于障碍；以和为切入点无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0025-c01",
+    "pdf_page": 25,
+    "before": "并不满足“有若干圆圈图案的果子”这个属性",
+    "after": "并不满足“<u>有若干圆圈图案的果子</u>”这个属性",
+    "category": "markup",
+    "location": "拾取决策第二段前半",
+    "rationale": "扫描该共有属性短语带下画线，转写漏划线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0025-c02",
+    "pdf_page": 25,
+    "before": "将其判别到了<u>非加分果</u>",
+    "after": "将其<u>判别</u>到了<u>非加分果</u>",
+    "category": "markup",
+    "location": "拾取决策第二段中间",
+    "rationale": "扫描的动词判别带下画线，转写仅标判别模型和非加分果，漏此处。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0026-c01",
+    "pdf_page": 26,
+    "before": "“<u>拾取后果</u>”的预测",
+    "after": "<u>“拾取后果”的预测</u>",
+    "category": "markup",
+    "location": "拾新果子段前半",
+    "rationale": "原印下画线连续覆盖带引号的拾取后果及的预测，转写只标后果词。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0026-c02",
+    "pdf_page": 26,
+    "before": "<u>实际</u>的“<u>拾取后果</u>”",
+    "after": "<u>实际的“拾取后果”</u>",
+    "category": "markup",
+    "location": "拾新果子段后半",
+    "rationale": "原印实际的与带引号的拾取后果为连续下画线，转写遗漏的和引号的覆盖。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0027-c01",
+    "pdf_page": 27,
+    "before": "<u>已知的过世之人</u>",
+    "after": "已知的过世之人",
+    "category": "markup",
+    "location": "人非永生段",
+    "rationale": "放大扫描可确认整个短语均无下画线，转写添加了原印没有的强调。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0029-c01",
+    "pdf_page": 29,
+    "before": "这两种行为都不属于学习，而属于<u>记忆</u>",
+    "after": "这两种行为都不属于<u>学习</u>，而属于<u>记忆</u>",
+    "category": "markup",
+    "location": "定义不同身份证/名人比较段末",
+    "rationale": "原印学习与记忆均带下画线，当前只标记忆。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0029-c02",
+    "pdf_page": 29,
+    "before": "<u>没人能确保基于已见情况所建构的模型</u>",
+    "after": "没人能确保<u>基于已见情况所建构的模型</u>",
+    "category": "markup",
+    "location": "渐构第二段",
+    "rationale": "放大原印下画线从基于开始，没人能确保未划线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0032-c01",
+    "pdf_page": 32,
+    "before": "<u>现象A的类别与现象B的类别</u>",
+    "after": "<u>现象A的类别</u>与<u>现象B的类别</u>",
+    "category": "markup",
+    "location": "同类可能第三段",
+    "rationale": "原印两类别短语各划线，连接与字没有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0033-c01",
+    "pdf_page": 33,
+    "before": "<u>概念进行对象化</u>",
+    "after": "<u>概念</u>进行<u>对象化</u>",
+    "category": "markup",
+    "location": "先判后化第二段末",
+    "rationale": "原扫描下画线分列概念与对象化，未划中间进行。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0035-c01",
+    "pdf_page": 35,
+    "before": "<u>水果和非水果</u>",
+    "after": "<u>水果</u>和<u>非水果</u>",
+    "category": "markup",
+    "location": "水果来源第二段",
+    "rationale": "原印水果/非水果两词分别划线，和不在划线内。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0035-c02",
+    "pdf_page": 35,
+    "before": "<u>既有的结构之上</u>",
+    "after": "<u>既有的结构</u>之上",
+    "category": "markup",
+    "location": "类金字塔首段",
+    "rationale": "原印下画线只覆盖既有的结构，不包含之上。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0037-c01",
+    "pdf_page": 37,
+    "before": "一个已学过概念A的人，向一个没学过概念A的人谈起概念A时",
+    "after": "一个已学过<u>概念A</u>的人，向一个没学过<u>概念A</u>的人谈起<u>概念A</u>时",
+    "category": "markup",
+    "location": "高层切入第三段",
+    "rationale": "扫描三个概念A下均有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0038-c01",
+    "pdf_page": 38,
+    "before": "例如，当我们要预测浆果能否永生时",
+    "after": "例如，当我们要预测<u>浆果能否永生</u>时",
+    "category": "markup",
+    "location": "混淆经模第三段",
+    "rationale": "root实际查看整页原PDF300dpi及局部，浆果能否永生全串有连续下画线；独立复核者亦实际查看。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0040-c01",
+    "pdf_page": 40,
+    "before": "“<u>浆果能否永生</u>”",
+    "after": "“<u>浆果</u>能否永生”",
+    "category": "markup",
+    "location": "笔者首段",
+    "rationale": "扫描仅浆果二字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0040-c02",
+    "pdf_page": 40,
+    "before": "“<u>人能否永生</u>”",
+    "after": "“<u>人</u>能否永生”",
+    "category": "markup",
+    "location": "人段落",
+    "rationale": "扫描仅人字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c01",
+    "pdf_page": 41,
+    "before": "<u>相较对象层的元素更抽象的元素</u>",
+    "after": "相较<u>对象层的元素</u>更抽象的<u>元素</u>",
+    "category": "markup",
+    "location": "现象概念第二定义",
+    "rationale": "扫描分开标对象层的元素及末尾元素。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c02",
+    "pdf_page": 41,
+    "before": "“<u>浆果能否永生</u>”",
+    "after": "“<u>浆果</u>能否永生”",
+    "category": "markup",
+    "location": "浆果永生开头",
+    "rationale": "扫描只标浆果。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c03",
+    "pdf_page": 41,
+    "before": "“<u>人是否有生长周期</u>”",
+    "after": "“<u>人</u>是否有生长周期”",
+    "category": "markup",
+    "location": "浆果永生第二问句",
+    "rationale": "扫描只标人。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c04",
+    "pdf_page": 41,
+    "before": "例如，如果对“<u>人能否永生</u>”",
+    "after": "例如，如果对“<u>人</u>能否永生”",
+    "category": "markup",
+    "location": "永生预测首段",
+    "rationale": "扫描只标人。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c05",
+    "pdf_page": 41,
+    "before": "如果对“<u>人能否永生</u>”运用<u>模型预测</u>",
+    "after": "如果对“<u>人</u>能否永生”运用<u>模型预测</u>",
+    "category": "markup",
+    "location": "永生预测第二段",
+    "rationale": "扫描只标人。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0041-c06",
+    "pdf_page": 41,
+    "before": "“<u>动物 / 生物 / 有机体能否永生</u>”来预测“<u>人能否永生</u>”",
+    "after": "“<u>动物 / 生物 / 有机体</u>能否永生”来预测“<u>人</u>能否永生”",
+    "category": "markup",
+    "location": "永生预测末句",
+    "rationale": "扫描下画线仅标概念名词。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0043-c01",
+    "pdf_page": 43,
+    "before": "“<u>浆果能否永生</u>”的问题",
+    "after": "“<u>浆果</u>能否永生”的问题",
+    "category": "markup",
+    "location": "区分未见第二段",
+    "rationale": "扫描仅浆果下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0043-c02",
+    "pdf_page": 43,
+    "before": "“<u>人能否永生</u>”时",
+    "after": "“<u>人</u>能否永生”时",
+    "category": "markup",
+    "location": "区分未见第二段",
+    "rationale": "扫描仅人下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0043-c03",
+    "pdf_page": 43,
+    "before": "“<u>浆果能否永生</u>”是一个未见情况",
+    "after": "“<u>浆果</u>能否永生”是一个未见情况",
+    "category": "markup",
+    "location": "笔者未见",
+    "rationale": "扫描仅浆果下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0043-c04",
+    "pdf_page": 43,
+    "before": "“<u>人能否永生</u>”来解决",
+    "after": "“<u>人</u>能否永生”来解决",
+    "category": "markup",
+    "location": "笔者未见",
+    "rationale": "扫描仅人下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0044-c01",
+    "pdf_page": 44,
+    "before": "“<u>人能否永生</u>”",
+    "after": "“<u>人</u>能否永生”",
+    "category": "markup",
+    "location": "人非永生",
+    "rationale": "扫描只标人。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0044-c02",
+    "pdf_page": 44,
+    "before": "“<u>人不能永生</u>”",
+    "after": "“<u>人</u>不能永生”",
+    "category": "markup",
+    "location": "人非永生",
+    "rationale": "扫描只标人。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0044-c03",
+    "pdf_page": 44,
+    "before": "“<u>动物不能永生</u>”",
+    "after": "“<u>动物</u>不能永生”",
+    "category": "markup",
+    "location": "人非永生",
+    "rationale": "扫描只标动物。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0044-c04",
+    "pdf_page": 44,
+    "before": "“<u>从前兆概念</u>到<u>后继概念</u>的映射关系”",
+    "after": "“从<u>前兆概念</u>到<u>后继概念</u>的映射关系”",
+    "category": "markup",
+    "location": "两个必须第三段",
+    "rationale": "扫描从字不在下画线范围。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0045-c01",
+    "pdf_page": 45,
+    "before": "不具备映射关系，则无法应用。",
+    "after": "不具备<u>映射关系</u>，则无法应用。",
+    "category": "markup",
+    "location": "第一续项",
+    "rationale": "扫描映射关系带下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0045-c02",
+    "pdf_page": 45,
+    "before": "不具备归类的判别模型，也无法应用。",
+    "after": "不具备<u>归类的判别模型</u>，也无法应用。",
+    "category": "markup",
+    "location": "第二续项",
+    "rationale": "扫描归类的判别模型带下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0045-c03",
+    "pdf_page": 45,
+    "before": "“<u>嬴政的最大可能寿命</u>”",
+    "after": "“<u>嬴政</u>的最大可能寿命”",
+    "category": "markup",
+    "location": "寿命首句",
+    "rationale": "扫描只标嬴政。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0049-c01",
+    "pdf_page": 49,
+    "before": "<u>原始样貌</u>（<u>类比现实</u>）",
+    "after": "<u>原始样貌（类比现实）</u>",
+    "category": "markup",
+    "location": "把握结构第二段",
+    "rationale": "扫描下画线覆盖括号，旧标记分割范围。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0049-c02",
+    "pdf_page": 49,
+    "before": "<u>其他形式</u>（<u>类比概念</u>）",
+    "after": "<u>其他形式（类比概念）</u>",
+    "category": "markup",
+    "location": "把握结构第二段",
+    "rationale": "扫描括注和主短语同属连续下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0052-c01",
+    "pdf_page": 52,
+    "before": "在丈夫脑中，转弯未打转向灯",
+    "after": "在丈夫脑中，<u>转弯未打转向灯</u>",
+    "category": "markup",
+    "location": "夫妻例第二段首",
+    "rationale": "高倍局部首处转弯短语有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0052-c02",
+    "pdf_page": 52,
+    "before": "<u>警匪之战、黑社会内讧或群众纠纷</u>",
+    "after": "<u>警匪之战</u>、<u>黑社会内讧</u>或<u>群众纠纷</u>",
+    "category": "markup",
+    "location": "社会事实引文三种报道",
+    "rationale": "原印分别画三个报道短语，连接标点不在下画线内。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0053-c01",
+    "pdf_page": 53,
+    "before": "当记者选择用警匪之战来报道时",
+    "after": "当记者选择用<u>警匪之战</u>来报道时",
+    "category": "markup",
+    "location": "第二段首个报道",
+    "rationale": "原印警匪之战有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0053-c02",
+    "pdf_page": 53,
+    "before": "当记者选择用动物肉搏来报道时",
+    "after": "当记者选择用<u>动物肉搏</u>来报道时",
+    "category": "markup",
+    "location": "第二段第二个报道",
+    "rationale": "原印动物肉搏有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0065-c01",
+    "pdf_page": 65,
+    "before": "<u>低层的记忆编码</u>",
+    "after": "低层的记忆编码",
+    "category": "markup",
+    "location": "页首第一段“越是”后",
+    "rationale": "原扫描该短语无下画线，转写额外添加u标记。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0065-c02",
+    "pdf_page": 65,
+    "before": "<u>高层的记忆编码</u>",
+    "after": "高层的记忆编码",
+    "category": "markup",
+    "location": "页首第一段“相反，越是”后",
+    "rationale": "原扫描该短语无下画线，转写额外添加u标记。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0066-c01",
+    "pdf_page": 66,
+    "before": "会变成苹果的画像。",
+    "after": "会变成<u>苹果的画像</u>。",
+    "category": "markup",
+    "location": "感知阶段第一句",
+    "rationale": "此处苹果的画像原扫描有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0066-c02",
+    "pdf_page": 66,
+    "before": "也是被人们误以为是真实苹果的东西。",
+    "after": "也是被人们误以为是<u>真实苹果</u>的东西。",
+    "category": "markup",
+    "location": "感知阶段第二句",
+    "rationale": "此处真实苹果原扫描有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0066-c03",
+    "pdf_page": 66,
+    "before": "感知系统先将神经电信号组合初步判别为",
+    "after": "感知系统先将<u>神经电信号组合</u>初步判别为",
+    "category": "markup",
+    "location": "感知阶段破折号后",
+    "rationale": "此处神经电信号组合原扫描有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0069-c01",
+    "pdf_page": 69,
+    "before": "<u>渐构内隐模型</u>",
+    "after": "渐构内隐模型",
+    "category": "markup",
+    "location": "图7-7后段首句",
+    "rationale": "扫描该短语无下画线，转写额外添加u。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0069-c02",
+    "pdf_page": 69,
+    "before": "<u>听懂[th]和[s]的发音讲解</u>",
+    "after": "听懂<u>[th]和[s]的发音讲解</u>",
+    "category": "markup",
+    "location": "图7-7后段末句",
+    "rationale": "扫描下画线起自[th]，听懂二字未划线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0074-c01",
+    "pdf_page": 74,
+    "before": "也就是缺少未知数和方程的判别模型。",
+    "after": "也就是缺少<u>未知数</u>和<u>方程</u>的判别模型。",
+    "category": "markup",
+    "location": "辅导数学中孩子不懂的原因段末",
+    "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0074-c02",
+    "pdf_page": 74,
+    "before": "孩子无法从题中找出",
+    "after": "孩子无法从<u>题</u>中找出",
+    "category": "markup",
+    "location": "辅导数学最后段末句",
+    "rationale": "扫描题字有独立下画线，转写未标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0076-c01",
+    "pdf_page": 76,
+    "before": "”不能被归为<u>自私</u>，两个人的关系也不存在可被归为<u>奉献</u>的成分",
+    "after": "”不能被归为自私，两个人的关系也不存在可被归为奉献的成分",
+    "category": "markup",
+    "location": "关系回撤末段第一句",
+    "rationale": "原扫描此段这两处自私/奉献均无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0076-c02",
+    "pdf_page": 76,
+    "before": "“<u>老板称员工自私</u>”的行为是",
+    "after": "“<u>老板称员工自私”的行为</u>是",
+    "category": "markup",
+    "location": "关系回撤末段后半句",
+    "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0077-c01",
+    "pdf_page": 77,
+    "before": "<u>剥削</u>",
+    "after": "剥削",
+    "category": "markup",
+    "location": "页首关系回撤最后句",
+    "rationale": "扫描剥削两字无下画线，转写额外u。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0078-c01",
+    "pdf_page": 78,
+    "before": "对现象的<u>编码方式</u>",
+    "after": "<u>对现象的编码方式</u>",
+    "category": "markup",
+    "location": "页首段末",
+    "rationale": "原扫描下画线含对现象的，不只编码方式。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0078-c02",
+    "pdf_page": 78,
+    "before": "<u>概念数量超过工作记忆容量</u>",
+    "after": "概念数量超过工作记忆容量",
+    "category": "markup",
+    "location": "编码繁重第二解释段末",
+    "rationale": "原扫描这处短语无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0078-c03",
+    "pdf_page": 78,
+    "before": "<u>编码繁重现象</u>",
+    "after": "<u>编码繁重</u>现象",
+    "category": "markup",
+    "location": "组块化段首",
+    "rationale": "原扫描只编码繁重四字划线，现象未划。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0078-c04",
+    "pdf_page": 78,
+    "before": "<u>原本靠多个概念所编码的部分仅用一个概念来编码</u>",
+    "after": "<u>原本靠多个概念所编码的部分</u>仅用<u>一个概念</u>来编码",
+    "category": "markup",
+    "location": "组块化段中",
+    "rationale": "原扫描两段下画线不含仅用及来编码，转写连为整段。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0080-c01",
+    "pdf_page": 80,
+    "before": "<u>通过努力训练，渐构出更多的判别模型</u>",
+    "after": "通过努力训练，渐构出更多的判别模型",
+    "category": "markup",
+    "location": "组块启示末段",
+    "rationale": "原扫描这整个短语未划线，转写多u。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0083-c01",
+    "pdf_page": 83,
+    "before": "为了区分处理不同文件",
+    "after": "为了<u>区分处理不同文件</u>",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "扫描区分处理不同文件有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0083-c02",
+    "pdf_page": 83,
+    "before": "连划分文件夹的行为都是多余的",
+    "after": "连<u>划分文件夹的行为</u>都是多余的",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "扫描划分文件夹的行为有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0084-c01",
+    "pdf_page": 84,
+    "before": "<u>是否有需要的存储容量</u>",
+    "after": "是否有需要的存储容量",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "该条扫描没有下画线，前后预测条的下画线则存在。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0085-c01",
+    "pdf_page": 85,
+    "before": "不同的区域，如高温区和低温区",
+    "after": "不同的<u>区域</u>，如<u>高温区</u>和<u>低温区</u>",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "扫描区域、高温区、低温区各有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0085-c02",
+    "pdf_page": 85,
+    "before": "自然不会划分出高温区和低温区",
+    "after": "自然不会划分出<u>高温区</u>和<u>低温区</u>",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "该处两类名均有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0085-c03",
+    "pdf_page": 85,
+    "before": "而不可被划分到危险区或部落A的领地",
+    "after": "而不可被划分到<u>危险区</u>或部落A的领地",
+    "category": "markup",
+    "location": "正文对应下画线",
+    "rationale": "扫描危险区有下画线；部落A未标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0086-c01",
+    "pdf_page": 86,
+    "before": "<u>单次式建构</u>",
+    "after": "单次式建构",
+    "category": "markup",
+    "location": "观念影响第1条",
+    "rationale": "扫描无此下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0086-c02",
+    "pdf_page": 86,
+    "before": "<u>渐进式建构</u>",
+    "after": "渐进式建构",
+    "category": "markup",
+    "location": "观念影响第1条",
+    "rationale": "扫描无此下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0093-c01",
+    "pdf_page": 93,
+    "before": "这里的B不可以",
+    "after": "这里的<u>B</u>不可以",
+    "category": "markup",
+    "location": "AB关系图10-1后段",
+    "rationale": "扫描这里的B有下画线，转写漏标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0096-c01",
+    "pdf_page": 96,
+    "before": "<u>起点状态</u>（静止瞬间）",
+    "after": "<u>起点状态（静止瞬间）</u>",
+    "category": "markup",
+    "location": "拆解认识第2项",
+    "rationale": "扫描下画线覆盖状态和括号中的静止瞬间。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0096-c02",
+    "pdf_page": 96,
+    "before": "<u>终点状态</u>（静止瞬间）",
+    "after": "<u>终点状态（静止瞬间）</u>",
+    "category": "markup",
+    "location": "拆解认识第2项",
+    "rationale": "扫描下画线覆盖状态和括号中的静止瞬间。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0096-c03",
+    "pdf_page": 96,
+    "before": "<u>未被连接的两个点</u>无法表达线",
+    "after": "<u>未被连接的两个点无法表达线</u>",
+    "category": "markup",
+    "location": "拆解认识末段",
+    "rationale": "扫描下画线包括无法表达线，转写范围较短。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0097-c01",
+    "pdf_page": 97,
+    "before": "上面所说的状态就是<u>对象</u>",
+    "after": "上面所说的<u>状态</u>就是<u>对象</u>",
+    "category": "markup",
+    "location": "对象关系首段",
+    "rationale": "扫描状态另有独立下画线，转写漏标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0099-c01",
+    "pdf_page": 99,
+    "before": "“<u>反映关系，不反映本貌</u>”的认识方式",
+    "after": "“<u>反映关系，不反映本貌”的认识方式</u>",
+    "category": "markup",
+    "location": "所唯之物续段首句",
+    "rationale": "扫描下画线延伸到的认识方式，转写范围较短。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0102-c01",
+    "pdf_page": 102,
+    "before": "根据概念划分方式的不同，概念所代表的对象群就不同",
+    "after": "根据<u>概念划分方式</u>的不同，<u>概念所代表的对象群</u>就不同",
+    "category": "markup",
+    "location": "建模不一首句",
+    "rationale": "独立原PDF300dpi确认概念所代表的对象群为连续下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0107-c01",
+    "pdf_page": 107,
+    "before": "<u>无限未见情况的模型</u>",
+    "after": "<u>无限未见情况</u>的模型",
+    "category": "markup",
+    "location": "仅模型第2段",
+    "rationale": "扫描下画线止于情况，的模型不在范围内。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0113-c01",
+    "pdf_page": 113,
+    "before": "<u>“自上而下”</u>的学习",
+    "after": "<u>“自上而下”的学习</u>",
+    "category": "markup",
+    "location": "学论更新外部语言段",
+    "rationale": "扫描下画线延伸覆盖的学习。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0115-c01",
+    "pdf_page": 115,
+    "before": "<u>上面的所有例子</u>",
+    "after": "上面的所有例子",
+    "category": "markup",
+    "location": "举例目的段首",
+    "rationale": "独立原PDF300dpi和原PNG放大确认整串无下画线，上字的底横属于字形。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0123-c01",
+    "pdf_page": 123,
+    "before": "同样地，当我们讨论概念的代理时，也需要明确区分<u>代理的实施者</u>和<u>承受者</u>。",
+    "after": "同样地，当我们讨论概念的代理时，也需要明确区分代理的<u>实施者</u>和<u>承受者</u>。",
+    "category": "markup",
+    "location": "符号含义首句",
+    "rationale": "3倍渲染局部实际查看，印刷下画线从“实施者”起，不包括其前“代理的”。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0126-c01",
+    "pdf_page": 126,
+    "before": "此外，同一个指代物可对应<u>多个</u>被指代物，同一个被指代物可对应<u>多个</u>指代物。",
+    "after": "此外，同一个指代物可对应多个被指代物，同一个被指代物可对应多个指代物。",
+    "category": "markup",
+    "location": "多指代正文",
+    "rationale": "原扫描本句两处“多个”均无下画线；转写多加强调。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0126-c02",
+    "pdf_page": 126,
+    "before": "图14-4\n\n#c 说明 天然规定",
+    "after": "![[Assets/Figures/figure-page-0126-part-2.png]]\n\n图14-4\n\n#c 说明 天然规定",
+    "category": "embedding",
+    "location": "苹果手机例段正文后、图14-4图号前",
+    "rationale": "印刷图在此段落位置；转写相邻仅图号，补已有原图裁切嵌入。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0150-c01",
+    "pdf_page": 150,
+    "before": "例如，有的学习者仅仅理解了本书中的<u>红色</u>段落，并没有结合<u>蓝色</u>段落一起搭建下上结构",
+    "after": "例如，有的学习者仅仅理解了本书中的红色段落，并没有结合蓝色段落一起搭建下上结构",
+    "category": "markup",
+    "location": "本书丢上首句",
+    "rationale": "3倍局部渲染确认红色、蓝色均没有印刷下画线；原句只在后半“一模一样的情况”下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0158-c01",
+    "pdf_page": 158,
+    "before": "有<u>多少</u>个“输入”",
+    "after": "有多少个“输入”",
+    "category": "markup",
+    "location": "维度段",
+    "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0158-c02",
+    "pdf_page": 158,
+    "before": "被视为一个输入的不同维度",
+    "after": "被视为<u>一个输入的不同维度</u>",
+    "category": "markup",
+    "location": "维度段",
+    "rationale": "原扫描一个输入的不同维度有完整下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0160-c01",
+    "pdf_page": 160,
+    "before": "这个苹果是输入常量，酸的是输出常量",
+    "after": "<u>这个苹果</u>是输入常量，<u>酸的</u>是输出常量",
+    "category": "markup",
+    "location": "这个苹果第一句后半",
+    "rationale": "扫描这两项分别有下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0161-c01",
+    "pdf_page": 161,
+    "before": "而空间实际上就是",
+    "after": "而<u>空间</u>实际上就是",
+    "category": "markup",
+    "location": "空间末段",
+    "rationale": "原扫描空间二字亦有下画线，转写漏标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0162-c01",
+    "pdf_page": 162,
+    "before": "实际取值范围都是有限这一个可能状态",
+    "after": "实际取值范围都是<u>有限</u>这一个可能状态",
+    "category": "markup",
+    "location": "寿命有限第二段",
+    "rationale": "原扫描结果中的有限有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0162-c02",
+    "pdf_page": 162,
+    "before": "<u>人与寿命是否有限的关系</u>",
+    "after": "<u>人</u>与<u>寿命是否有限</u>的关系",
+    "category": "markup",
+    "location": "寿命有限第二段",
+    "rationale": "放大确认人和寿命是否有限分别下画线，与及的关系不在下画线内。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0162-c03",
+    "pdf_page": 162,
+    "before": "<u>人与寿命有限的关系</u>",
+    "after": "<u>人</u>与<u>寿命有限</u>的关系",
+    "category": "markup",
+    "location": "寿命有限第二段",
+    "rationale": "放大确认人和寿命有限分别下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0162-c04",
+    "pdf_page": 162,
+    "before": "<u>输入变量在输入空间的每一个可选取值，都只能对应一个唯一的输出取值</u>",
+    "after": "<u>输入变量</u>在<u>输入空间的每一个可选取值</u>，都只能<u>对应</u>一个<u>唯一的输出取值</u>",
+    "category": "markup",
+    "location": "映射关系末句",
+    "rationale": "放大核对原扫描为四段独立下画线，转写合并为全句。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0169-c01",
+    "pdf_page": 169,
+    "before": "<u>判别模型</u>是我们",
+    "after": "判别模型是我们",
+    "category": "markup",
+    "location": "描述模型首句",
+    "rationale": "高倍图中首词判别模型下方无印刷下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0171-c01",
+    "pdf_page": 171,
+    "before": "搭配经济活动的判别模型来一起",
+    "after": "搭配<u>经济活动的判别模型</u>来一起",
+    "category": "markup",
+    "location": "经济活动图后段",
+    "rationale": "扫描整段词组下有实线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0172-c01",
+    "pdf_page": 172,
+    "before": "<u>其判别模型的输入、输出</u>",
+    "after": "其<u>判别模型的输入、输出</u>",
+    "category": "markup",
+    "location": "直接写出首段",
+    "rationale": "高倍图下画线起于判字，其字未画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0175-c01",
+    "pdf_page": 175,
+    "before": "把所有对象都给判别模型",
+    "after": "把<u>所有对象</u>都给判别模型",
+    "category": "markup",
+    "location": "判别能力第二段",
+    "rationale": "扫描该处所有对象下有实线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0177-c01",
+    "pdf_page": 177,
+    "before": "<u>标签</u>",
+    "after": "标签",
+    "category": "markup",
+    "location": "文件夹间第二段",
+    "rationale": "高倍原扫描标签二字无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0178-c01",
+    "pdf_page": 178,
+    "before": "<u>人（身份）到手指数的单向关系</u>",
+    "after": "<u>人（身份）</u>到<u>手指数</u>的单向关系",
+    "category": "markup",
+    "location": "人手指数首段",
+    "rationale": "高倍仅人（身份）和手指数有线，单向关系无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0178-c02",
+    "pdf_page": 178,
+    "before": "<u>人的外延到手指数的外延的映射关系</u>",
+    "after": "<u>人的外延</u>到<u>手指数的外延</u>的<u>映射关系</u>",
+    "category": "markup",
+    "location": "人手指数首段后句",
+    "rationale": "扫描三组分别下画线，到与的字未画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0179-c01",
+    "pdf_page": 179,
+    "before": "<u>手指数</u>的<u>联结模型</u>",
+    "after": "<u>手指数</u>的联结模型",
+    "category": "markup",
+    "location": "开头续段",
+    "rationale": "独立原PDF高分辨率复核确认范围，旧提案已保留history。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0180-c01",
+    "pdf_page": 180,
+    "before": "<u>所有男人都是人</u>",
+    "after": "<u>所有男人</u>都是<u>人</u>",
+    "category": "markup",
+    "location": "男人为人首句",
+    "rationale": "高倍原扫描中都是无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0202-c01",
+    "pdf_page": 202,
+    "before": "该行为基本不会被归为日常语境下的“学习”。",
+    "after": "该行为基本不会被划为日常语境下的“学习”。",
+    "category": "transcription",
+    "location": "范围狭隘第二段转笔例",
+    "rationale": "完整扫描末段清楚印“划为”，而非“归为”。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0205-c01",
+    "pdf_page": 205,
+    "before": "以后每次，即使没有被嘱咐，也能懂得如何去实施这类行为",
+    "after": "以后每次，即使没有被嘱咐时，也能懂得如何去实施这类行为",
+    "category": "transcription",
+    "location": "记住学会第三段引号内",
+    "rationale": "扫描在被嘱咐后印“时”，转写遗漏；忠实保留原印略拗口措辞。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0211-c01",
+    "pdf_page": 211,
+    "before": "这种矛盾更可能源于学生认识和学生习惯，而非天赋。",
+    "after": "这种矛盾更可能源于学生认知和学生习惯，而非天赋。",
+    "category": "transcription",
+    "location": "两类学生第三段",
+    "rationale": "扫描该处印“认知”，不同于本页后一段原印“认识”。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0221-c01",
+    "pdf_page": 221,
+    "before": "创造并验证<u>可泛化模型</u>。",
+    "after": "创造并验证可泛化模型。",
+    "category": "markup",
+    "location": "概念提要创验学习",
+    "rationale": "高倍扫描确认下画线范围与原转写不同。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0221-c02",
+    "pdf_page": 221,
+    "before": "<u>继承学习</u>：<u>重建他人的可泛化模型</u>。",
+    "after": "继承学习：重建他人的可泛化模型。",
+    "category": "markup",
+    "location": "概念提要继承学习",
+    "rationale": "高倍扫描确认下画线范围与原转写不同。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0224-c01",
+    "pdf_page": 224,
+    "before": "这是在<u>继承联结模型</u>。",
+    "after": "这是在继承联结模型。",
+    "category": "markup",
+    "location": "枯草继承第四步",
+    "rationale": "高倍扫描确认下画线范围与原转写不同。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0235-c01",
+    "pdf_page": 235,
+    "before": "通过<u>直接经验</u>来渐构知识",
+    "after": "通过直接经验来渐构知识",
+    "category": "markup",
+    "location": "读书学习第二段",
+    "rationale": "放大后直接经验下未印横线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0235-c02",
+    "pdf_page": 235,
+    "before": "但已经不再被他们视为学习了。",
+    "after": "但已经不再被他们视为<u>学习</u>了。",
+    "category": "markup",
+    "location": "读书学习第二段",
+    "rationale": "学习二字下印有横线，原转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0236-c01",
+    "pdf_page": 236,
+    "before": "在现有的社会视角下，<u>考试</u>会被用来<u>评价</u>学生",
+    "after": "在现有的社会视角下，考试会被用来评价学生",
+    "category": "markup",
+    "location": "页首第一句",
+    "rationale": "放大确认第一句考试、评价均未下画线，后句两词有线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0236-c02",
+    "pdf_page": 236,
+    "before": "不论考试题目是<u>做错了</u>，还是没做错",
+    "after": "不论考试题目是做错了，还是没做错",
+    "category": "markup",
+    "location": "第二段",
+    "rationale": "第一处做错了无横线；后文两处做错了/做对了有线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0236-c03",
+    "pdf_page": 236,
+    "before": "就会害怕犯错、逃避<u>考试</u>。",
+    "after": "就会害怕犯错、逃避考试。",
+    "category": "markup",
+    "location": "第三段",
+    "rationale": "逃避考试无下画线，该段前面的考试和评价有线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0241-c01",
+    "pdf_page": 241,
+    "before": "<u>没有下层意味着没学会</u>",
+    "after": "没有下层意味着<u>没学会</u>",
+    "category": "markup",
+    "location": "也有下层第二段",
+    "rationale": "原印仅末三字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0241-c02",
+    "pdf_page": 241,
+    "before": "<u>未见过的</u>",
+    "after": "未见过的",
+    "category": "markup",
+    "location": "龙例末段括号",
+    "rationale": "原印该短语无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0243-c01",
+    "pdf_page": 243,
+    "before": "归纳相当于<u>造</u>一个锤子的阶段",
+    "after": "归纳相当于<u>造一个锤子</u>的阶段",
+    "category": "markup",
+    "location": "锤子比喻首句",
+    "rationale": "原下画线覆盖造一个锤子五字。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0243-c02",
+    "pdf_page": 243,
+    "before": "演绎相当于<u>用</u>这个锤子的阶段",
+    "after": "演绎相当于<u>用这个锤子</u>的阶段",
+    "category": "markup",
+    "location": "首句后半",
+    "rationale": "原下画线覆盖用这个锤子五字。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0245-c01",
+    "pdf_page": 245,
+    "before": "<u>已见情况数量越少</u>",
+    "after": "已见情况数量<u>越少</u>",
+    "category": "markup",
+    "location": "普遍性第二段",
+    "rationale": "原印仅越少两字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0245-c02",
+    "pdf_page": 245,
+    "before": "都会影响所挖掘的共性。",
+    "after": "都会影响所挖掘的<u>共性</u>。",
+    "category": "markup",
+    "location": "普遍性第二段第三句",
+    "rationale": "原印共性下画线被遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0245-c03",
+    "pdf_page": 245,
+    "before": "所需理解的并非抽象表述，而是",
+    "after": "所需理解的并非<u>抽象表述</u>，而是",
+    "category": "markup",
+    "location": "理解性末段",
+    "rationale": "原印抽象表述下画线被遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0246-c01",
+    "pdf_page": 246,
+    "before": "<u>和的第$i+j-1$位</u>、和等概念",
+    "after": "<u>和的第$i+j-1$位</u>、<u>和</u>等概念",
+    "category": "markup",
+    "location": "竖式表述引文后说明",
+    "rationale": "独立和字原印有下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0247-c01",
+    "pdf_page": 247,
+    "before": "<u>丝毫不进行泛化</u>",
+    "after": "<u>丝毫</u>不进行泛化",
+    "category": "markup",
+    "location": "丢－概说明",
+    "rationale": "原印只下画线丝毫二字。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0247-c02",
+    "pdf_page": 247,
+    "before": "自上学习丢失下层的一个典型例子",
+    "after": "<u>自上学习丢失下层</u>的一个典型例子",
+    "category": "markup",
+    "location": "知识没用首句",
+    "rationale": "原印该八字下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0248-c01",
+    "pdf_page": 248,
+    "before": "<u>失去验证自身理解</u>",
+    "after": "失去<u>验证自身理解</u>",
+    "category": "markup",
+    "location": "丧失验证第一段",
+    "rationale": "原下画线仅验证自身理解，不含失去。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0248-c02",
+    "pdf_page": 248,
+    "before": "下层的<u>实践结果</u>",
+    "after": "<u>下层的实践结果</u>",
+    "category": "markup",
+    "location": "丧失验证第二段",
+    "rationale": "原印下层的实践结果整短语下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0253-c01",
+    "pdf_page": 253,
+    "before": "<u>海拔和煮面时长</u>",
+    "after": "<u>海拔</u>和<u>煮面时长</u>",
+    "category": "markup",
+    "location": "Vlog第三段",
+    "rationale": "原印和字不在下画线范围。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0253-c02",
+    "pdf_page": 253,
+    "before": "基于你经历的<u>事件2</u>",
+    "after": "基于<u>你经历的事件2</u>",
+    "category": "markup",
+    "location": "Vlog朋友解释段",
+    "rationale": "原下画线从你字起至事件2，转写缩到事件2。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0253-c03",
+    "pdf_page": 253,
+    "before": "（学习）材料不等同于<u>知识</u>",
+    "after": "（学习）<u>材料</u>不等同于<u>知识</u>",
+    "category": "markup",
+    "location": "材料－知识首段",
+    "rationale": "原印材料二字下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0254-c01",
+    "pdf_page": 254,
+    "before": "直接买知识的<u>归属权</u>",
+    "after": "<u>直接买知识的归属权</u>",
+    "category": "markup",
+    "location": "付费对象末段",
+    "rationale": "原下画线覆盖完整直接买知识的归属权。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0254-c02",
+    "pdf_page": 254,
+    "before": "<u>用于教学的学习材料和教学服务</u>",
+    "after": "<u>用于教学的学习材料</u>和<u>教学服务</u>",
+    "category": "markup",
+    "location": "付费对象末句",
+    "rationale": "原印两串分别下画线，中间和无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0256-c01",
+    "pdf_page": 256,
+    "before": "<u>整数除法中</u>",
+    "after": "<u>整数</u>除法中",
+    "category": "markup",
+    "location": "最大余数首规律描述",
+    "rationale": "原印仅整数二字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0256-c02",
+    "pdf_page": 256,
+    "before": "<u>最大可能余数</u>是除数减1",
+    "after": "<u>最大可能余数</u>是<u>除数</u>减1",
+    "category": "markup",
+    "location": "首规律描述后半",
+    "rationale": "原印除数二字下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0257-c01",
+    "pdf_page": 257,
+    "before": "根据学习材料的类型、个数",
+    "after": "根据学习材料的<u>类型</u>、个数",
+    "category": "markup",
+    "location": "材料无限第二段",
+    "rationale": "原印类型二字下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c01",
+    "pdf_page": 259,
+    "before": "比较<u>关系的共性和差异性</u>",
+    "after": "<u>比较关系的共性和差异性</u>",
+    "category": "markup",
+    "location": "作用不同第二段",
+    "rationale": "原下画线包含比较二字。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c02",
+    "pdf_page": 259,
+    "before": "<u>输入常量</u>和<u>对应的输出常量</u>",
+    "after": "<u>输入常量和对应的输出常量</u>",
+    "category": "markup",
+    "location": "展现规律首句",
+    "rationale": "原下画线为连续短语，包含和。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c03",
+    "pdf_page": 259,
+    "before": "合格例子，还要展现",
+    "after": "合格<u>例子</u>，还要展现",
+    "category": "markup",
+    "location": "展现规律第二句",
+    "rationale": "原印例子二字下画线，转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c04",
+    "pdf_page": 259,
+    "before": "具体是怎么利用目标知识根据",
+    "after": "具体是怎么利用<u>目标知识</u>根据",
+    "category": "markup",
+    "location": "展现规律第二句",
+    "rationale": "原印目标知识有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c05",
+    "pdf_page": 259,
+    "before": "这段材料不仅说明了输入常量（",
+    "after": "这段材料不仅说明了<u>输入常量</u>（",
+    "category": "markup",
+    "location": "勾股例第二段",
+    "rationale": "原印输入常量有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c06",
+    "pdf_page": 259,
+    "before": "和输出常量（斜边5米）",
+    "after": "和<u>输出常量</u>（斜边5米）",
+    "category": "markup",
+    "location": "勾股例第二段",
+    "rationale": "原印输出常量有下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c07",
+    "pdf_page": 259,
+    "before": "不断在名字前加“上”会",
+    "after": "不断在名字前加“<u>上</u>”会",
+    "category": "markup",
+    "location": "上料范围首句",
+    "rationale": "原印引号内上字下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0259-c08",
+    "pdf_page": 259,
+    "before": "<u>共象层</u>及其<u>上层</u>",
+    "after": "<u>共象层及其上层</u>",
+    "category": "markup",
+    "location": "上料范围定义",
+    "rationale": "原下画线包含连接词及其。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0260-c01",
+    "pdf_page": 260,
+    "before": "<u>加法结合</u>",
+    "after": "<u>加法结合律</u>",
+    "category": "transcription",
+    "location": "证明步骤段",
+    "rationale": "原扫描加法结合后有律字，现转写遗漏。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0286-c01",
+    "pdf_page": 286,
+    "before": "<u>悬空经验</u>",
+    "after": "悬空经验",
+    "category": "markup",
+    "location": "各有利弊第三段",
+    "rationale": "原印悬空经验带引号但没有下画线，已放大确认。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0288-c01",
+    "pdf_page": 288,
+    "before": "<u>以知识所代表的那一类现象为学习目标</u>",
+    "after": "以<u>知识所代表的那一类现象</u>为学习目标",
+    "category": "markup",
+    "location": "教材青睐第一段",
+    "rationale": "放大原扫描，线从知识起至现象止，以及为学习目标无下画线。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0304-c01",
+    "pdf_page": 304,
+    "before": "<u>非A（概念）</u>",
+    "after": "<u>非A（负概念）</u>",
+    "category": "transcription",
+    "location": "正负例首段，A（正概念）还是非A的括号内",
+    "rationale": "原扫描及放大原PDF清楚印有“负概念”，当前转写漏“负”。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0311-c01",
+    "pdf_page": 311,
+    "before": "还要靠词络约束去挖掘材料中未言明的属性。",
+    "after": "还要靠<u>词络约束</u>去挖掘材料中未言明的属性。",
+    "category": "markup",
+    "location": "第二段特征拆解引入句，旧义重组之后",
+    "rationale": "完整扫描及原PDF放大局部明确给“词络约束”加下画线，转写未标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0327-c01",
+    "pdf_page": 327,
+    "before": "数学本身也是一门描述世界的语言。",
+    "after": "数学本身也是一门<u>描述世界的语言</u>。",
+    "category": "markup",
+    "location": "无用误解第三段第一句",
+    "rationale": "整页与原PDF放大局部清楚显示仅“描述世界的语言”七字有下画线，当前转写未标。",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0338-c01",
+    "pdf_page": 338,
+    "before": "塌缩误区：",
+    "after": "坍缩误区：",
+    "category": "transcription",
+    "location": "评估学况第三项",
+    "rationale": "原扫描土旁右部为丹；高倍确认坍缩",
+    "confidence": "confirmed_visual"
+  },
+  {
+    "correction_id": "p0341-c01",
+    "pdf_page": 341,
+    "before": "知识塌缩。",
+    "after": "知识坍缩。",
+    "category": "transcription",
+    "location": "验证模型最后一条",
+    "rationale": "原扫描土旁丹字为坍，不是塌。",
+    "confidence": "confirmed_visual"
+  }
+]

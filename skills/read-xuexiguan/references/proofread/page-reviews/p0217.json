@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 217,
+  "print_page": 211,
+  "unit_id": "22",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0217.md",
+  "source_text_sha256": "a19892fe20425e9f8572281c0888fce6b82dd1c40854cc21ac5ad17db18712aa",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0217.png",
+  "scan_sha256": "ae8228844e54a771c985f3cacf7c319bf30c21e6f38de9615806824f0582db82",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对22章题、四维框架两段、创继维度定义及两列项与说明三段、下上维度定义和两列项与末段。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "优势/劣势斜线与四维名称、创验/继承、下层/上层方向核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "三蓝定义条；创继/下上/主体/复用名称及可泛化模型、继承定义下画线正确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末段后PDF218续区分和掌握这两种学习方式。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章首大22与四维框架，没有页眉页码。",
+    "继承学习原印重建他人的可泛化模型，并非简单保存材料。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

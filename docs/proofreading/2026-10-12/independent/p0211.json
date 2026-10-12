@@ -26,5 +26,17 @@
     }
   ],
   "unresolved": [],
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "related_explanations_checked": true,
+  "related_explanation_segment_ids": [
+    "21-s0033"
+  ],
+  "related_explanation_review": {
+    "reviewer_identity": "/root",
+    "actually_viewed": true,
+    "complete_original_unit_read": "21",
+    "source_text_sha256": "4169d98bb15d96b6616d79bf96f75990974e0ab99bf63aa68ea6636bb4ab1d1b",
+    "scan_sha256": "6588f6826320548b5465f37c63c94f08d7149d662a975f4dec5ad5cad7595382",
+    "note": "本次重新打开完整p0211原页图，并分批完整读完21章原文、21-s0032至21-s0035的原段及解释。第三段学生认知与下一段认识分别确认；既有提案保留更可能限定，并未将E/T归因推广至所有学生。补记本次实际解释复核，不改原复核者及原提案。"
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 26,
+  "reviewer_identity": "/root",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "cb49029dceda1022172e86086f85522663125d454638f2df97e993b1a2c3ffd9",
+  "source_text_sha256": "9c5661228dbc6cfcb1c11ca1b4c8a9e1079d85722e412aa49bf9c8c880774b81",
+  "checks": [
+    {
+      "correction_id": "p0026-c01",
+      "correction_sha256": "1f83fece606650590424b998c14c785b0bd979ca79a157c8ed314f7fa1687bc9",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页拾新果子段：前处带引号的拾取后果的预测全部划线，后处实际的及带引号拾取后果连续划线。两提案符合原印；在将它的在原印保留，不按语法改写。"
+    },
+    {
+      "correction_id": "p0026-c02",
+      "correction_sha256": "4cc01a16b49ae7683f6be4343fa6079c8ea77f8e83d99fb638aa0e27286e91c0",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页拾新果子段：前处带引号的拾取后果的预测全部划线，后处实际的及带引号拾取后果连续划线。两提案符合原印；在将它的在原印保留，不按语法改写。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

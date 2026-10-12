@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 36,
+  "print_page": 30,
+  "unit_id": "04",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0036.md",
+  "source_text_sha256": "c2b66a644a80254398df8ed148e5a4ba8628a2b9f26edb868afea6334e3ccf40",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+  "scan_sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "两可困扰、绝对层级、无法贯彻、溯人、相对层级首段全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "两处170cm小写单位、女人/非女人对照与第一层字样核过。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两可困扰灰#c、两绝对块/相对蓝#d、溯人红#e；绝对意义下一层等所有范围匹配。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "相对层级块首段在页底，完整句后p0037续定义；蓝线延续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "30 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "动物、人、嬴政以及不同年龄嬴政/底层物质现象说明均忠实；各处原下画线与单双破折号对应。",
+    "两个170cm均小写cm，女人/非女人和长身高分类短语划线完整；相对层级定义接下一页。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

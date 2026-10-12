@@ -1,0 +1,76 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 174,
+  "print_page": 168,
+  "unit_id": "18",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0174.md",
+  "source_text_sha256": "4b4972902e53211d29e18c01444c92ae551c0dd8098f416406db59da703104a7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0174.png",
+  "scan_sha256": "66df009eb636f3f009841878cf5292e8210d8b7b4c46b84c150c4d4c3fd91a1e",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "判模用途及偶数判模段全文一致；图中所示对象与正文例子存在原印不一致，保留。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对本页字母、集合或图中数字、变量和下标；无增添或修正原印数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "归类前的现象、划分出来的类（标签）、实例－类关系及常量标签下画线已核。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图18-6全集、两类、判别模型箭头及偶数/非偶数标签；图下对象原印3、4、黄河。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末句嬴政（输接175页入常量）。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "168 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "判模用途及偶数判模段全文一致；图中所示对象与正文例子存在原印不一致，保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "其中，2（输入常量）对应偶数（输出常量）",
+      "location": "图18-6与图后举例",
+      "note": "图中标注3、4、黄河，正文却举2和给压岁钱；扫描和文本原本如此，不改正文或图。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

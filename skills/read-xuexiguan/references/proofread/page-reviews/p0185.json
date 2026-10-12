@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 185,
+  "print_page": 179,
+  "unit_id": "19",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0185.md",
+  "source_text_sha256": "70ae685d8516b3db6d867429ca94f60ebbebac18cbb1fdd8b20d2e1164bbb87b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0185.png",
+  "scan_sha256": "d3a82b5464f500448f39c8512800b0bf6615b3518dbd8f3f375dfdcfbe8563fe",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对续表五行、结合应用两列项及说明段、软件界面引句和两列项及末句。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "续表表头及输入空间、输出空间、构造条件、输入与输出的常量关系、用途类比五项全对照；“想造就造/未必有关”对应。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "集合{所有现象}/{此概念，非此概念}；两判别一联结与额外维度限定；A、B大写对应。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "续表和结合应用蓝色，软件界面金色类比；表内外延和用途类比下画线完整。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图；正文图表引用逐字核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首续表承PDF184；软件界面引图19-7，图位于PDF186。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际印刷页眉和页码记录在printed_header_footer；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "19 联结模型 | 179"
+    }
+  ],
+  "observations": [
+    "续表中判别输出为此概念/非此概念，联结输入输出均为划分出的概念的外延。",
+    "多维输入或输出需要每个额外维度再渐构一个判别模型，整句未被提要省略。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

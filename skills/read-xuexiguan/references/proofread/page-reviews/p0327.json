@@ -1,0 +1,86 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 327,
+  "print_page": 321,
+  "unit_id": "33",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0327.md",
+  "source_text_sha256": "6d0cf457e1efcf8500317fff49313721518068994affa34a2e5cf16c6c375adc",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0327.png",
+  "scan_sha256": "049941a0c4055ed334e28098ab683950121cf9d3a765d7b2ee0a541efb9ebd8d",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；表33-1标题、四列/两行全部单元与以下四个说明栏目逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "表33-1：阶段/条件/对应计费规则/关系类型；起步/距离≤3km/10元（固定）/常量映射；正常/距离>3km/超出距离×2元/km/距离正比。全格核对。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "≤、>、3km、10元、×2元/km、＋与表33-1编号逐项核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "表蓝栏，灰顺带介绍/数学误解/无用误解/领域捆绑；映射关系类型、类型＋性质、数学数字计算及领域下画线相符，描述世界的语言漏标。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "表题在表上方；全文扫描嵌入page-0327.png提供原页视觉，指向实际此页。无额外图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "表接326打车价；页尾输入－输接328出。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "33 联结材料 | 321"
+    }
+  ],
+  "observations": [
+    "表33-1标题、四列/两行全部单元与以下四个说明栏目逐字核对。",
+    "原PDF放大无用误解末段确认“描述世界的语言”七字有下画线，当前转写漏标，给唯一锚点；其余文字相符。"
+  ],
+  "corrections": [
+    {
+      "before": "数学本身也是一门描述世界的语言。",
+      "after": "数学本身也是一门<u>描述世界的语言</u>。",
+      "category": "markup",
+      "location": "无用误解第三段第一句",
+      "rationale": "整页与原PDF放大局部清楚显示仅“描述世界的语言”七字有下画线，当前转写未标。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [
+    {
+      "quote": "超出距离×2元／km",
+      "location": "表33-1正常行对应计费规则",
+      "note": "表内写超距部分，未明列加起步固定费后的总费用；这是原印简表的未明示处，不补成另一公式。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

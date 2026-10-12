@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 211,
+  "print_page": 205,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0211.md",
+  "source_text_sha256": "4169d98bb15d96b6616d79bf96f75990974e0ab99bf63aa68ea6636bb4ab1d1b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0211.png",
+  "scan_sha256": "6588f6826320548b5465f37c63c94f08d7149d662a975f4dec5ad5cad7595382",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对三傻电影七段、两类学生四段，确认倒数第二段认识/认知转写差异。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "E（Exhausted）/T（Talented）拼写、括号及字母大小写完整核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红电影例后蓝两类学生；努力成绩两表现及E/T标签下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页段落首尾完整，没有跨页句子。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "21 学习记忆 | 205"
+    }
+  ],
+  "observations": [
+    "更可能源于学生认知和学生习惯是原印，源转写错为学生认识。",
+    "电影对话的内外引号及风扇、电话、电脑、拉链四例完整。"
+  ],
+  "corrections": [
+    {
+      "before": "这种矛盾更可能源于学生认识和学生习惯，而非天赋。",
+      "after": "这种矛盾更可能源于学生认知和学生习惯，而非天赋。",
+      "category": "transcription",
+      "location": "两类学生第三段",
+      "rationale": "扫描该处印“认知”，不同于本页后一段原印“认识”。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

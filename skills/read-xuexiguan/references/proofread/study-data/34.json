@@ -1,0 +1,1104 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "34",
+  "original_unit_sha256": "f196fdb03c1017431d1e549b5434b7f47175e56fc4e35d2487bb7950b91a4965",
+  "segments": [
+    {
+      "segment_id": "34-s0001",
+      "original_text": "# 34 渐构靶图\n\n",
+      "source_sha256": "1288f19e5fae11e44407659997e2a1c2e078a7a189bb438f31befe83e0a33062",
+      "explanation": "【本轮带读 · 新增解释】标题把最后一章定位为渐构靶图；它是整合前文知识、记录继承学习目标和状态的工具章标题，不是新的知识定义。后续既有诊断流程，也有文字段落格式及范围交代。",
+      "source_citations": [
+        "34-s0001"
+      ],
+      "prior_source_sha256": "1288f19e5fae11e44407659997e2a1c2e078a7a189bb438f31befe83e0a33062",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 336,
+        "pdf_end": 336,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 336,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0336.png",
+            "sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0002",
+      "original_text": "#c 说明 本章目标\n\n最后一章包含四部分内容。\n\n首先，对“如何运用本书知识来提高继承学习的效率”进行整体总结。\n\n其次，介绍名为“渐构靶图”的辅助工具，以便帮助学习者明确学习目标、掌握当前的学习状态、知道下一步该如何学习。\n\n然后，介绍一种简单实用的记笔记方法。\n\n最后，交代本书尚未展开、未来计划编写的内容。\n\n",
+      "source_sha256": "dee9e840ddc94462035c6ca711895191a6d749a822c8264f24ed52180fa6e4fd",
+      "explanation": "【本轮带读 · 新增解释】开头将全章安排为四部分，顺序为继承学习效率的整体总结、帮助明确目标与当前状态及下一步的渐构靶图、简单实用的笔记方法、尚未展开的未来内容。四者不能因只关注图形而省略，且首项范围明确为继承学习。",
+      "source_citations": [
+        "34-s0002"
+      ],
+      "prior_source_sha256": "dee9e840ddc94462035c6ca711895191a6d749a822c8264f24ed52180fa6e4fd",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 11,
+        "end_char": 170,
+        "pdf_page": 336,
+        "pdf_end": 336,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 336,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0336.png",
+            "sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0003",
+      "original_text": "#d 学习诊断\n\n不同人对本书内容会有不同的使用方式，有些人会应用于哲学，有些人会应用于人工智能，有些人会应用于学校学习。这里，浆果仅对“如何运用本书知识来提高继承学习的效率”这一问题，进行一个概括性总结。\n\n需要明确的是，本书讲的“学习方法”并不是一套固定仪式，只要学习前做一遍就能让人拥有魔法，也不是一种调整心态的方法，而是一套分析诊断法——分析学习者当前最需要的<u>学习材料</u>，让其以正确的方式使用这些材料，然后根据<u>验证反馈</u>，重新分析学习者当前最需要的学习材料，如此循环。\n\n对学习者分析得越准确，学习材料使用得越合理，学习效率就越高，就像医生看病一样。因此，本书中的“渐构理论”并不是大众所理解的“学习方法”，而是一种“学习诊断学”，目标是让大家成为自己的“学习诊断师”。这种“学习诊断学”的一大优点在于：可以跟任何学习方法相结合。\n\n\n",
+      "source_sha256": "3e4613b489e418f7916467ac04adffd44c042596cf6ae5b37785ef07f981c01f",
+      "explanation": "【本轮带读 · 新增解释】本段先承认读者可将书用于哲学、AI或学校学习，再只概括提高继承学习效率。学习诊断按当前状态分析最需要的材料、正确使用材料，并根据验证反馈重新分析而循环；医生看病的类比强调针对性诊断与用法。作者说能结合任何学习方法，但没有把这一概括扩成所有学习分支的完整流程。",
+      "source_citations": [
+        "34-s0003"
+      ],
+      "prior_source_sha256": "3e4613b489e418f7916467ac04adffd44c042596cf6ae5b37785ef07f981c01f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 170,
+        "end_char": 554,
+        "pdf_page": 336,
+        "pdf_end": 336,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 336,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0336.png",
+            "sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0004",
+      "original_text": "#d 基本流程\r\n\r\n虽然根据前面的内容就能推出创继维度、下上维度、主体维度与复用维度的学习流程，但由于书中并未展开细讲，所以这里仅总结继承学习的流程。\r\n\r\n运用本书内容提高继承学习的效率的基本流程是一个五步循环流程：描述知识→评估学况→制定材料→继承模型→验证模型（如图34-1所示）。\r\n\r\n![[Assets/Pages/page-0337.png]]\r\n\r\n图34-1\r\n\r\n拿到一个任务时，先明确所掌握的内容是知识，而非信息。对于信息，需要采用记忆的流程，只有继承既有知识的学习才适用图34-1所示的流程。\r\n\r\n一般来说，这个循环流程在进行到第二次及更多次时，都从评估学况开始，但如果涉及<u>知识的拆分</u>，则从描述知识开始。该循环流程是以<u>模型为单位</u>进行的。\r\n\r\n",
+      "source_sha256": "f561e7dad23f2ac3079c28623e8f25a0684191df990e572109fdb29e459da2ff",
+      "explanation": "【本轮带读 · 新增解释】在创继、下上、主体、复用等分支未展开的前提下，只总结继承学习的五步循环：描述知识、评估学况、制定材料、继承模型、验证模型。先分清任务内容是知识还是信息；信息对应记忆流程。流程以模型为单位，后续轮次通常从评估开始，需要重新拆分知识才回到描述；图34-1将两条反馈路径区分为实线回评估与虚线回描述。",
+      "source_citations": [
+        "34-s0004"
+      ],
+      "prior_source_sha256": "f561e7dad23f2ac3079c28623e8f25a0684191df990e572109fdb29e459da2ff",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 554,
+        "end_char": 904,
+        "pdf_page": 337,
+        "pdf_end": 337,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 337,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0337.png",
+            "sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0337",
+            "pdf_page": 337,
+            "labels": [
+              "34-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0337.png",
+            "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358",
+            "unit_id": "34",
+            "size_px": [
+              655,
+              176
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0005",
+      "original_text": "#d 描述知识\r\n\r\n“描述知识”指描述和分析当前要学习的待学知识。\r\n\r\n如果学习者不清楚要学习哪些知识，只是拿到一份学习材料，就要先阅读材料，分析其中所包含的<u>所有待学知识</u>，然后将<u>待学知识</u>用<u>判别模型</u>和<u>联结模型</u>的形式表示。这样可以抓住知识的本质，不被语言讲解所束缚，避免将该知识的另一种解释视为不同知识。\r\n\r\n在描述知识时，也涉及将待学知识拆分成若干个子知识（子模型）以分别渐构。在这一部分，其实还会用到<u>知识的分类</u>和<u>迁移学习中的知识拆分</u>（这两大分支并未在本书中展开）。一般来说，一个实用知识能拆分出三个模型：输入概念的判别模型、输出概念的判别模型，以及输入到输出的联结模型。\r\n\r\n",
+      "source_sha256": "d1e099ee0a9fbe794d93f452f35b27393866c0c96750f8a47c0bcd66c134cd2d",
+      "explanation": "【本轮带读 · 新增解释】描述知识是分析待学内容。只有材料时先找出其中全部待学知识，用判别和联结模型表示，以免把同一知识的不同措辞误当新知识。可拆成子知识分别渐构，通常包含输入概念判别、输出概念判别和输入到输出的联结三个模型；知识分类及迁移中的拆分只提到，没有在书中完整展开。",
+      "source_citations": [
+        "34-s0005"
+      ],
+      "prior_source_sha256": "d1e099ee0a9fbe794d93f452f35b27393866c0c96750f8a47c0bcd66c134cd2d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 904,
+        "end_char": 1238,
+        "pdf_page": 337,
+        "pdf_end": 337,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 337,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0337.png",
+            "sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0337",
+            "pdf_page": 337,
+            "labels": [
+              "34-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0337.png",
+            "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358",
+            "unit_id": "34",
+            "size_px": [
+              655,
+              176
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0006",
+      "original_text": "#d 评估学况\r\n\r\n“评估学况”指根据<u>知识结构</u>和<u>验证反馈</u>评估学习者学习待学知识时<u>所处的状态</u>。\r\n\r\n如果学习者是首次接触待学知识，就根据学习者的<u>知识结构（历史信息）</u>来推测：\r\n\n\n- 学习误区：学习者是否出现记言待学、混淆记忆目标和学习目标情况。\n- 学习偏好：学习者偏好自下学习还是自上学习，偏好哪种下上结合编排顺序。\n- 坍缩误区：学习者是否出现下层丢失、上层丢失或下上错配情况。\n- 适配解释：用什么概念向学习者解释待学知识最适合。\n- 既有知识：学习者的认知结构对待学知识会产生怎样的正迁移和负迁移。\n- 适配拆分：如何将待学知识拆分成对学习者更友好的子知识。\n- 掌握情况：学习者对待学知识所建模型的泛化程度。\n\n当有了<u>验证反馈</u>后，要结合<u>验证反馈</u>再次推测<u>所处的状态</u>。倘若连学习者的<u>知识结构（历史信息）</u>也没有，那就只能将一般人在学习该知识时的<u>普遍状态</u>作为先验信息来实施推测。\n\n",
+      "source_sha256": "4f74378b02ace5d4d707f78ebd8c778788d709b62fde6c6b6f5da0ed8fd5eeab",
+      "explanation": "【本轮带读 · 新增解释】评估学况根据知识结构及验证反馈推测学习者所处状态。首次用历史知识结构检查七项：学习误区、下上学习及编排偏好、下层/上层丢失或错配、适配解释、既有知识的正负迁移、适配拆分、泛化掌握程度。反馈出现后重新推测；历史也未知时只能用一般学习者的普遍状态作先验，不能把推测写成已确认诊断。扫描PDF338写“坍缩误区”，既有转写为“塌缩误区”，两版本保留。",
+      "source_citations": [
+        "34-s0006"
+      ],
+      "prior_source_sha256": "961cd2af197543039c2caa796907c3b2795f1546e8534d857d86dfe624a05a8d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 1238,
+        "end_char": 1695,
+        "pdf_page": 337,
+        "pdf_end": 338,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 337,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0337.png",
+            "sha256": "580fad327583523d3a0d850ba3d00edb0ed46b4ae65bb186f1129f55a5082661"
+          },
+          {
+            "pdf_page": 338,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0338.png",
+            "sha256": "093a75c1e2a49cb3b336810dfc851e8dbf8813b53c1e0e3d5ad7937a2b34618a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0337",
+            "pdf_page": 337,
+            "labels": [
+              "34-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0337.png",
+            "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358",
+            "unit_id": "34",
+            "size_px": [
+              655,
+              176
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0007",
+      "original_text": "#d 制定材料\n\n“制定材料”指根据<u>所处状态</u>分析学习者当前最适合的<u>学习材料</u>。\n\n在该过程中，会用到本书中的以下知识：\n\n- 学习材料的定义：上料、正例、负例、因素材料、关系材料、验证材料等。\n- 学习材料应满足的条件：例子应交代“因果”、对比例组应有两个特定例子等。\n- 学习材料的性质和优劣：普遍性、理解性、下层材料建模方向不唯一等。\n\n明白定义和性质，才能知道不同学习材料对不同问题的针对性作用。例如：\n\n- 当出现概念混淆时，可以增加对比例组、外延对比、特征对比。\n- 当出现上层丢失时，要提供验证材料让学习者意识到目标不是记住例子，同时引导其接触上层材料。\n- 若学习者已掌握某个子知识，可以将目标知识拆分成该子知识加其他子知识，来形成正迁移。\n- 当例子起不到下层材料应有的作用时，可能需要降低例子的抽象层级。\n\n学习材料的简单分类如图34-2所示。\n\n\n![[Assets/Pages/page-0339.png]]\n\n图34-2\n\n如果已有学习材料，则需要“组织材料”——将<u>针对不同模型的学习材料</u>分门别类地整理好。\n\n例如，在一份材料中有3个模型——A、B、C，组织材料时便要将 A、B、C 的学习材料分开，避免把 A 的例子和 B 的例子混在一起而导致建模出现偏差。\n\n在制定材料环节中，还涉及“哪里获得学习材料”的问题，方法有以下几大类。\n\n- 教师与专家：找教师与专家帮助制定。\n- 书籍与教材：从教材、参考书、教辅材料中获得。\n- 验证与实践：在验证与实践中，自己获得新的下层材料。\n- 靠 AI 生成：给大语言模型提出明确的要求，让其帮忙生成材料。\n\n这几类方法各有利弊。例如，找教师与专家帮忙往往需要支付高额费用，书籍与教材的获取成本相对低廉，但未必能找到针对自己的材料。\n\n当然，你也可以利用书中提到的几个技巧——特征拆分、例习循环、遗例转习来扩充学习材料。\n\n\n靠 AI 生成学习材料可能会产生错误，需要自己鉴别。不过，随着 AI 技术的不断发展，该方法将会成为最具性价比，甚至效果最好的方式。\n\n其实，现在的大语言模型已经可以提供一条龙的学习辅助功能，仅仅需要一个理论框架。理论框架的作用就相当于中医理论或西医理论，让 AI 按照不同的理论框架辅助你学习，会得到不同的效果。\n\n本书就是一套学习的理论框架。你可以把书中的有关内容复制到千问、豆包、DeepSeek 等大语言模型中，让 AI 按照本书的理论框架生成最适合你的学习材料。你也可以把学习材料和书中的理论输入 AI，让它帮你将学习材料中的知识，按照书中的定义转换成判别模型和联结模型的表示形式。同理，你还可以让 AI 根据书中的理论分析你的<u>验证反馈</u>，指出你当前的学习问题，并生成可以采取的改进措施。\n\n如果你想对上面介绍的 AI 辅助操作有更直观的认识，可以体验浆果的网站——渐构网（modevol）提供的一些 AI 辅助功能，如 AI 生成例子、生成习题、自动批改、从一段讲解中分析判别模型和联结模型等。登录渐构网，点击首页右上角的“<u>学习</u>”链接，在打开的页面中可找到多种 AI 工具。\n\nAI 最大的优势在于：能每时每刻记录和更新你的<u>知识结构</u>，比你自己还了解你掌握了哪些知识。浆果正在研究和开发这种记录工具，目标是：一个人哪怕只是随意刷到了一个短视频，工具也能分析他学到了什么知识，并将有关内容记录在他的知识结构中。\n\n",
+      "source_sha256": "02b6cdc41690d338dccf9c696723bf9599d28f5dc4319bae43e701f6739cd303",
+      "explanation": "【本轮带读 · 新增解释】制定材料根据状态选择最适配材料，须理解材料定义、必要条件及普遍性/理解性等优劣。概念混淆可增特征/外延对比与对比例组；上层丢失须用验证让人意识到不是记例子，再接触上料；已掌握子知识可拆分形成正迁移；例子过于抽象可降低层级。图34-2分类判别与联结及各自上下料。已有材料按A、B、C模型分别组织，不混用例子。教师、教材、验证实践、AI四来源有不同成本和适配性，特征拆分、例习循环、遗例转习可扩充。作者明确AI生成会错需鉴别，并提出其未来性价比、理论框架辅助和知识结构记录工具的判断与研发愿景；此处是作者观点，不构成已经独立证实AI能从浏览活动判定掌握。",
+      "source_citations": [
+        "34-s0007"
+      ],
+      "prior_source_sha256": "02b6cdc41690d338dccf9c696723bf9599d28f5dc4319bae43e701f6739cd303",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 1695,
+        "end_char": 3143,
+        "pdf_page": 338,
+        "pdf_end": 340,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 338,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0338.png",
+            "sha256": "093a75c1e2a49cb3b336810dfc851e8dbf8813b53c1e0e3d5ad7937a2b34618a"
+          },
+          {
+            "pdf_page": 339,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0339.png",
+            "sha256": "5364df49c0f777639ba3ab7c313a72820fa096e81debb3374246903484ba5faf"
+          },
+          {
+            "pdf_page": 340,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0340.png",
+            "sha256": "c1b85573e06c940d21a3ef359fb3808184167ba3830fbc8b962bd9b7bb530ba0"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0339",
+            "pdf_page": 339,
+            "labels": [
+              "34-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0339.png",
+            "sha256": "30a7b3d10ca36985f737cbc9ea2e151f2dc62c92ae2e248114922b29461cacd0",
+            "unit_id": "34",
+            "size_px": [
+              772,
+              638
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0008",
+      "original_text": "#d 继承模型\n\n“继承模型”指的是正确地使用学习材料在脑中重建待学知识。\n\n在该环节中，要用到本书介绍的<u>旧义重组</u>、<u>词络约束</u>、<u>表述转换</u>、<u>抽编寻归</u>、<u>下上对齐</u>等一般性的学习材料使用方式，以及搭配<u>判别模型的固定格式</u>来运用<u>内涵描述</u>等特殊学习材料的使用方式。\n\n在该环节中，还必须搭配本书中的<u>学习的定义</u>，必须围绕<u>渐构可泛化模型</u>来运用上述使用方式。\n\n\n",
+      "source_sha256": "ac317641a5635cd3f63754d219cacefe2d5f358810b03a54da6fc4edafcc9dad",
+      "explanation": "【本轮带读 · 新增解释】继承模型是正确使用材料在脑中重建待学知识。旧义重组、词络约束、表述转换、抽编寻归、下上对齐属于一般用法；判别固定格式搭配内涵描述属特殊用法。所有操作都须围绕渐构可泛化模型的学习定义，不能以重现文字或填表替代模型重建。",
+      "source_citations": [
+        "34-s0008"
+      ],
+      "prior_source_sha256": "ac317641a5635cd3f63754d219cacefe2d5f358810b03a54da6fc4edafcc9dad",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 3143,
+        "end_char": 3377,
+        "pdf_page": 340,
+        "pdf_end": 340,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 340,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0340.png",
+            "sha256": "c1b85573e06c940d21a3ef359fb3808184167ba3830fbc8b962bd9b7bb530ba0"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0009",
+      "original_text": "#d 验证模型\r\n\r\n“验证模型”指的是依靠<u>验证材料</u>来评估学习者对待学知识的掌握情况。\r\n\r\n验证材料是在制定材料环节中根据学习者的学习状态有针对性地设计的，其设计目的在于尽可能暴露学习者在理解和应用上的问题。\r\n\r\n获得验证反馈后，学习流程将回到“评估学况”环节，重新进入“评估学况→制定材料→继承模型→验证模型”循环。该过程不断反复，直至所建知识的泛化能力达标。\r\n\r\n在验证环节，要用到本书中对<u>记忆</u>、<u>学习</u>、<u>信息</u>、<u>知识</u>的定义，从而明确：\r\n\r\n- 记忆所验证的是重现已见情况的能力。\r\n- 学习所验证的是泛化未见情况的能力。\r\n- 记忆的验证材料就是记忆材料本身。\r\n- 学习的验证材料必须是学习材料之外的未见情况。\r\n- 任何知识都是一种下上双层结构，要验证是否出现知识坍缩。\r\n\r\n",
+      "source_sha256": "63d093853f46917b1ac85cc2bfb230fa28668b2b9f5ffe999cbc4d6acc0e19a4",
+      "explanation": "【本轮带读 · 新增解释】验证模型依靠针对状态设计、尽量暴露理解应用问题的验证材料评估掌握。反馈返回评估，再经材料、继承、验证循环至泛化达标。记忆验证重现已见且材料本身即可；学习验证必须使用学习材料外的未见情况，同时检查下上双层是否知识坍缩。PDF341扫描写“坍缩”，转写末条为“塌缩”，原件分别保留。",
+      "source_citations": [
+        "34-s0009"
+      ],
+      "prior_source_sha256": "119844bd9a92f75a02121d040aa5df4d73b3d06741400b836f82a86f02d501ba",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 3377,
+        "end_char": 3757,
+        "pdf_page": 341,
+        "pdf_end": 341,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 341,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0341.png",
+            "sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0010",
+      "original_text": "#d 靶图作用\r\n\r\n对于习惯了校园学习方式的人而言，会很难适应书中的这种“规范化”学习方式，即便在意识层面已经充分理解了，可一旦实际开始学习，往往又会回到“顺序阅读、通篇记住”的凭感觉式学习方式。这也是大家常说的“脑子会了，手没会”。\r\n\r\n为了克服这种根深蒂固的习惯，浆果定义了一种靶图，把判别模型和联结模型等概念融入其中，帮助大家记录当前的学习状态，以及提示接下来该干什么。\r\n\r\n因为该图的主要作用是随时为学习者提供一个明确的目标（“靶”的含义），提醒学习者<u>接下来该怎么学</u>，同时，该图会在迭代建构（“渐构”的含义）中被反复使用，故称“渐构靶图”。\r\n\r\n",
+      "source_sha256": "8edfff0b478e1629306eb5465c9e3a642b952704e21ae17f18d60c95cb8a90be",
+      "explanation": "【本轮带读 · 新增解释】靶图作用是帮助已在意识上理解的人摆脱仍会回到顺序阅读、通篇记住的习惯，持续记录状态和提示下一步。名字中的靶强调随时明确目标，渐构强调在迭代中反复使用；工具不是一次画完就自动学会的凭证。",
+      "source_citations": [
+        "34-s0010"
+      ],
+      "prior_source_sha256": "8edfff0b478e1629306eb5465c9e3a642b952704e21ae17f18d60c95cb8a90be",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 3757,
+        "end_char": 4045,
+        "pdf_page": 341,
+        "pdf_end": 341,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 341,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0341.png",
+            "sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0011",
+      "original_text": "#d 靶图要素\r\n\r\n如图34-3所示，渐构靶图的<u>基本要素</u>有：输入概念名、输出概念名、输入内涵的表述、输出内涵的表述、映射规律的表述、<u>若干个从输入常量到输出常量的</u>\r\n\n\n<u>具体推测</u>。\r\n\r\n![[Assets/Pages/page-0342.png]]\r\n\r\n图34-3\r\n\r\n",
+      "source_sha256": "89d4fabd30e2f2d2fba255d6a90e55f25e5214e730f4f7dae69aedea8ae2c792",
+      "explanation": "【本轮带读 · 新增解释】靶图基本要素含输入概念名、输出概念名、两端内涵表述、映射规律表述，以及若干输入常量到输出常量的具体推测。最后一项跨PDF341—342接续，须保留完整对象关系，不能仅列五个上层文字字段。",
+      "source_citations": [
+        "34-s0011"
+      ],
+      "prior_source_sha256": "89d4fabd30e2f2d2fba255d6a90e55f25e5214e730f4f7dae69aedea8ae2c792",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 4045,
+        "end_char": 4204,
+        "pdf_page": 341,
+        "pdf_end": 342,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 341,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0341.png",
+            "sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae"
+          },
+          {
+            "pdf_page": 342,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0342.png",
+            "sha256": "00d16e5ada267b4cec44dedfc386c870081ca5053304d25bb19a9e0b893dca50"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0342",
+            "pdf_page": 342,
+            "labels": [
+              "34-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0342.png",
+            "sha256": "a22378fe7e49aad18347f43dfefe57dc21e61d4df110b64bbdbd45a751ba6246",
+            "unit_id": "34",
+            "size_px": [
+              718,
+              564
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0012",
+      "original_text": "#d 靶图结构\r\n\r\n渐构靶图有上下两个方框，分别代表上层和下层。上层包含<u>概念和概念间关系</u>，下层包含<u>对象和对象间关系</u>。\r\n\r\n在上层中，<u>输入概念</u>和<u>输出概念</u>之间有一条有向线段，线段上标有<u>映射规律</u>，用来表示<u>概念间关系</u>。同时，映射规律有一条线指向下层的所有<u>具体推测（对象间关系）</u>，用来表示这个<u>概念间关系</u>囊括所有<u>从输入常量到输出常量的具体推测（对象间关系）</u>。\r\n\r\n在下层中，所有<u>输入常量</u>被一个虚线框圈起来，并有一条线指向<u>输入概念名</u>，线旁标有<u>输入内涵</u>，用来表示<u>这些现象（常量）</u>满足<u>输入内涵</u>，因此被归入<u>输入概念</u>。这个虚线框同时也表示<u>输入概念的外延</u>。<u>输出概念</u>和<u>输出常量</u>之间也有上述关系。<u>输入常量</u>和对应的<u>输出常量</u>通过有向线段连接，线段上标有<u>具体推测过程</u>。\r\n\r\n注意两点：\r\n\r\n- 输入常量的数量等于例子的数量，但输出常量的数量不等于例子的数量。\r\n- 输出概念下的虚线框代表陪域，而非值域（输入实际对应的所有输出）。\r\n\n\n",
+      "source_sha256": "37caa686212551591d7917a88018bbff8b17c28dfdbfb29fabc06285c04fcd01",
+      "explanation": "【本轮带读 · 新增解释】上下框分别容纳概念及其关系、对象及其关系。上层有从输入概念到输出概念的有向映射，下指所有具体推测；下层虚线输入群由内涵归到输入概念，表示其外延，输出端同理；每对常量的箭头标具体推测过程。输入数等于例子数但输出数不等于例子数，因不同输入可对应同一输出；输出虚线框是陪域，不是已实际命中的值域。图34-3中的概括与逐例箭头两种关系都要保留。",
+      "source_citations": [
+        "34-s0012"
+      ],
+      "prior_source_sha256": "37caa686212551591d7917a88018bbff8b17c28dfdbfb29fabc06285c04fcd01",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 4204,
+        "end_char": 4758,
+        "pdf_page": 342,
+        "pdf_end": 342,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 342,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0342.png",
+            "sha256": "00d16e5ada267b4cec44dedfc386c870081ca5053304d25bb19a9e0b893dca50"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0342",
+            "pdf_page": 342,
+            "labels": [
+              "34-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0342.png",
+            "sha256": "a22378fe7e49aad18347f43dfefe57dc21e61d4df110b64bbdbd45a751ba6246",
+            "unit_id": "34",
+            "size_px": [
+              718,
+              564
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0013",
+      "original_text": "#d 横纵扩展\n\n渐构靶图有两种扩展方式，一种是横向扩展，另一种是纵向扩展。\n\n横向扩展是指在输入到输出的关系中再增加若干变量。\n\n例如，输入→表征（中介变量）→输出，如图34-4所示。\n\n![[Assets/Pages/page-0343.png]]\n\n图34-4\n\n纵向扩展是指在下上双层结构的基础上再增加若干层。\n\n例如，下层、“中层”、上层，如图34-5所示。\n\n图34-5\n\n不过，扩展后的靶图画起来更复杂。除非想要把各种关系放在同一张图中来观察，\n\n\n不然，两种扩展方式可以通过额外画一个渐构靶图来实现。最常用的扩展方式是“输入→表征→输出”这种横向扩展（因为需要放在一起整体观察）。\r\n\r\n",
+      "source_sha256": "e075240f920eac7028959632b871a317b26d759e9c08598c49759ad4390370a8",
+      "explanation": "【本轮带读 · 新增解释】横向扩展增加输入到输出间的变量，图34-4以输入、表征、输出串成两段映射；纵向扩展增加抽象层，图34-5有具体人物与结局、男人/女人等“中层”、人及能否永生的上层。绘制复杂时可另画靶图；最常用的输入→表征→输出需要整体看，作者优先放在一起。增加中介变量与增加抽象层级是不同操作。",
+      "source_citations": [
+        "34-s0013"
+      ],
+      "prior_source_sha256": "e075240f920eac7028959632b871a317b26d759e9c08598c49759ad4390370a8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 4758,
+        "end_char": 5060,
+        "pdf_page": 343,
+        "pdf_end": 344,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 343,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0343.png",
+            "sha256": "4902cc58fb098ff160706c6d1c65a274d13bb9db78f7093cfaf7759079416c4f"
+          },
+          {
+            "pdf_page": 344,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0344.png",
+            "sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0343-part-1",
+            "pdf_page": 343,
+            "labels": [
+              "34-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-1.png",
+            "sha256": "40693195f82d4bc697b851d130b355e69e2922d228811e8e2e820f1c05a7e082",
+            "unit_id": "34",
+            "size_px": [
+              774,
+              484
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0343-part-2",
+            "pdf_page": 343,
+            "labels": [
+              "34-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-2.png",
+            "sha256": "92e9517e05e0317c11a94073ae11004f8718d78262d7bc84c80b16465af66c3e",
+            "unit_id": "34",
+            "size_px": [
+              757,
+              438
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0014",
+      "original_text": "#d 靶图原理\r\n\r\n渐构靶图能够辅助学习的原理是：时刻提醒使用者<u>有结构地组织</u>和使用不同的要素，纠正“顺序阅读、通篇记住”的不良学习习惯。\r\n\r\n因此渐构靶图的本质在于这些<u>要素</u>和<u>要素间的关系</u>，至于用什么方框、线条、颜色等来表示它们，并不重要。即使用的是表格，只要心里默默明确<u>各要素间的关系</u>，也能形成渐构靶图。\r\n\r\n",
+      "source_sha256": "d95401a8c3501f30731d57b5fd0d0e6997f23da3154d9b0948c601e13731e114",
+      "explanation": "【本轮带读 · 新增解释】靶图的辅助原理是有结构地组织、使用要素以纠正通篇记忆习惯。关键在要素和关系，而非方框线条颜色；表格只要使用者明确各要素间关系也可承担靶图作用。此处谈载体可变，未取消下上关系或验证要求。",
+      "source_citations": [
+        "34-s0014"
+      ],
+      "prior_source_sha256": "d95401a8c3501f30731d57b5fd0d0e6997f23da3154d9b0948c601e13731e114",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 5060,
+        "end_char": 5246,
+        "pdf_page": 344,
+        "pdf_end": 344,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 344,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0344.png",
+            "sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0015",
+      "original_text": "#d 靶图使用\r\n\r\n使用渐构靶图时，核心目标是渐构三个模型——<u>输入概念的判别模型</u>、<u>输出概念的判别模型</u>、<u>输入到输出的联结模型</u>。若输入和输出有多个维度，则需要渐构多个维度的判别模型。\r\n\r\n<u>输入内涵的表述</u>、<u>输出内涵的表述</u>、<u>映射规律的表述</u>，由学习者自己总结，它们反映了学习者当前对三个模型的<u>掌握情况</u>。之所以都加上“表述”，是因为<u>学习的真实成果</u>是脑中的模型（无法直接观测），我们只是通过<u>语言表述</u>尽可能全面地反映成果。\r\n\r\n随着渐构的进行，学习者要<u>不断更新</u>靶图的这三个表述。不过不必精准，只是作为一种“提示”，自己能懂即可，毕竟语言表述无法完美反映脑中的模型。\r\n\r\n随着渐构的进行，学习者要<u>不断积累</u>靶图下层的<u>输入常量到输出常量的具体推测</u>：\r\n\r\n- 所有的<u>输入到输出的具体推测</u>，要被用于以<u>映射规律</u>为方向进行归纳。\r\n- 所有的<u>输入常量（现象）</u>，要被用于以<u>输入概念</u>为方向进行抽象。\r\n- 所有的<u>输出常量（现象）</u>，要被用于以<u>输出概念</u>为方向进行抽象。\r\n\r\n积累时要注意，不要把输入现象的细节都抽象掉了，应尽可能地保留细节。同时，在输入常量到输出常量的有向线段旁，要写上运用映射规律的具体推测过程。\r\n\r\n学习者的掌握情况要靠验证材料来评估，而非那三个表述，所以必须经历验证环节。\r\n\r\n当进入验证环节时，要将靶图的下层里没有的新情况作为验证材料。在靶图的\r\n\n\n下层里，只有那些被学习者遗忘的情况才可被作为验证材料。\r\n\r\n验证完新情况后，要将该情况添加到靶图的下层，并尝试更新那三个表述。\r\n\r\n",
+      "source_sha256": "f71b1a4d5b8df5c0ff02452cfe1e3c70a1e842a213500aa8dd716997e07b7bd6",
+      "explanation": "【本轮带读 · 新增解释】核心仍是输入判别、输出判别、联结三个模型，多维输入输出须分别渐构各维判别。三种表述由学习者总结更新，是无法直接观察的脑中模型的语言反映，能自懂作提示即可但不靠它评估掌握。下层具体推测用于归纳映射，两端常量分别朝概念抽象；保留输入细节和应用映射的具体步骤。验证用下层之外新情况，下层内只有已遗忘情况可用；验后加入下层并尝试更新表述，不能不断用记得答案的旧例充当未见验证。",
+      "source_citations": [
+        "34-s0015"
+      ],
+      "prior_source_sha256": "f71b1a4d5b8df5c0ff02452cfe1e3c70a1e842a213500aa8dd716997e07b7bd6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 5246,
+        "end_char": 6017,
+        "pdf_page": 344,
+        "pdf_end": 345,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 344,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0344.png",
+            "sha256": "7a7c3f79e442f9da729bf5f3473ef0adc94f8f57efa4c7d1889187a514bf3a86"
+          },
+          {
+            "pdf_page": 345,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0345.png",
+            "sha256": "ccb7000cc9ca349a29da44e69b8bc66b6f97cf39788636d26f46d79b86b2a315"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0345",
+            "pdf_page": 345,
+            "labels": [
+              "34-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0345.png",
+            "sha256": "e720fed877a2b220e76072d512e015d443b39f5d27599b3d1fdf3d1e710f90b0",
+            "unit_id": "34",
+            "size_px": [
+              807,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0016",
+      "original_text": "#e 牛一靶图\r\n\r\n下面拿牛顿第一定律的学习为例，演示一下渐构靶图的使用。\r\n\r\n假如，我作为初学者，拿到了下面的学习材料：\r\n\r\n> 牛顿第一定律表明，假若施加于某物体的外力为零，则该物体的运动速度不变。例如，冰面上匀速直线运动的小球，若忽略空气阻力和摩擦力，会保持匀速直线运动。又如，太空中被轻推一下的航天飞船会保持匀速直线运动。\r\n\r\n根据材料，我在图34-6所示的靶图中写入输入概念、输出概念，以及两个例子。\r\n\r\n![[Assets/Pages/page-0345.png]]\r\n\r\n图34-6\r\n\r\n接着，我把两个输入常量——“忽略阻力与摩擦力，冰上匀速平移的小球”和“太空中被轻推一下的航天飞船”，以<u>合外力和原始运动速度</u>为方向进行抽象，写出<u>输入内涵的一个表述</u>，也就是：来自物体外部的共同作用，位移与时间的比（矢量）。\r\n\r\n同理，写出<u>输出内涵的一个表述</u>：后续位移与时间的比（矢量）。\r\n\r\n再根据这两个例子，归纳出<u>映射规律的表述</u>：合外力为0 ⇒ 后速度＝原速度。\r\n\r\n这三个表述可以简写，只要个人能看懂即可。\r\n\n\n在验证环节，要选用靶图下层以外的情况作为验证材料：“书架上的一本书”。根据牛顿第一定律，推测它的<u>后续运动状态</u>和<u>具体推测过程</u>：受书架的支撑力和重力，合外力为0，原速度为0（静止），后续保持静止。\n\n然后，对照答案。将这个验证材料作为例子，也写入靶图的下层。接着，再试图更新那三个表述。\n\n注意，尽管没有任何输入常量与“变速运动”这个输出常量对应，但它还是被写到了“后续运动速度”下方的虚线框中，因为虚线框代表陪域，而非值域。\n\n填写这些信息的时候，我会强迫自己摆脱<u>特定语言讲解</u>的束缚，找到知识的本质，并时刻明确，每增加一个新例子，都需要结合以往的例子来更新对那三个模型的理解。\n\n",
+      "source_sha256": "dea3b50585909a602d24723e0a1f4c791402299bbd7503c1ca478b5da71e7d7e",
+      "explanation": "【本轮带读 · 新增解释】牛顿第一定律例按冰上小球及受轻推后的飞船建立输入“合外力、原运动速度”、输出后续运动速度，归纳合外力为0⇒后速度=原速度。再以未在下层的书架上书验证：支撑力和重力合为0、原速度0、后仍静止，核答案后转为例子并更新三个表述。变速输出虽未被示例命中仍保留，说明陪域区别。原引材料说“外力为零”而正文用合外力；图34-6输入端原速度内涵写“后续位移与时间的比”，正文仅“位移与时间的比”，这是图文时间指代冲突，不能悄悄统一。惯性参考系和受推期间的边界由旧编者补充，不是本段明说。",
+      "source_citations": [
+        "34-s0016"
+      ],
+      "prior_source_sha256": "dea3b50585909a602d24723e0a1f4c791402299bbd7503c1ca478b5da71e7d7e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 6017,
+        "end_char": 6822,
+        "pdf_page": 345,
+        "pdf_end": 346,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 345,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0345.png",
+            "sha256": "ccb7000cc9ca349a29da44e69b8bc66b6f97cf39788636d26f46d79b86b2a315"
+          },
+          {
+            "pdf_page": 346,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0346.png",
+            "sha256": "def15d5b83e07a66491f3215651a7b8cb8c4ba7dd92c55a98a4f228058d38e96"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0345",
+            "pdf_page": 345,
+            "labels": [
+              "34-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0345.png",
+            "sha256": "e720fed877a2b220e76072d512e015d443b39f5d27599b3d1fdf3d1e710f90b0",
+            "unit_id": "34",
+            "size_px": [
+              807,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0346",
+            "pdf_page": 346,
+            "labels": [
+              "34-7"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0346.png",
+            "sha256": "5727b80d4edbeb57db5cc7292cc164a644a954e5da94ca985426cc8b15dbca1a",
+            "unit_id": "34",
+            "size_px": [
+              605,
+              585
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0017",
+      "original_text": "#d 概念靶图\n\n渐构靶图也可以单独用于<u>判别模型</u>的渐构。此时，输入概念为万物，输出概念为 <u>A 或非 A（是否是 A）</u>，<u>输入内涵</u>和<u>输出内涵</u>不必写，而在<u>映射规律</u>处写<u>判别模型固定格式</u>，如图34-7所示。\n\n![[Assets/Pages/page-0346.png]]\n\n图34-7\n\n\n",
+      "source_sha256": "a6482395de33400316e26a802d76a66502a6375c5c9cfb74aac85769d388d47e",
+      "explanation": "【本轮带读 · 新增解释】单独渐构判别模型时，输入概念取万物，输出取A或非A；两端内涵不用写，映射位置换成判别模型固定格式。图34-7具体输入1、3指向A，输入2指向非A，说明多例可共享输出类别。该简化只针对独立判别，不把所有联结模型都变成二值输出。",
+      "source_citations": [
+        "34-s0017"
+      ],
+      "prior_source_sha256": "a6482395de33400316e26a802d76a66502a6375c5c9cfb74aac85769d388d47e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 6822,
+        "end_char": 7005,
+        "pdf_page": 346,
+        "pdf_end": 346,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 346,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0346.png",
+            "sha256": "def15d5b83e07a66491f3215651a7b8cb8c4ba7dd92c55a98a4f228058d38e96"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0346",
+            "pdf_page": 346,
+            "labels": [
+              "34-7"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0346.png",
+            "sha256": "5727b80d4edbeb57db5cc7292cc164a644a954e5da94ca985426cc8b15dbca1a",
+            "unit_id": "34",
+            "size_px": [
+              605,
+              585
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0018",
+      "original_text": "#e 正外靶图\n\n图34-8展示了辅助渐构“<u>正外部性</u>”判别模型的靶图。\n\n![[Assets/Pages/page-0347.png]]\n\n图34-8\n\n靶图中记录了三个具体例子，前两个是正例，第三个是负例。\n\n",
+      "source_sha256": "9c88b190aec7433f88d15f8777ce00e43e4e60caae2d0cd20d5d77cf36c467f1",
+      "explanation": "【本轮带读 · 新增解释】图34-8将正外部性固定格式写为“具有免费让第三方受益的属性，归为正外部性，否则归为非正外部性”。公司流感疫苗使第三方免费获传染率下降、院内种花使邻居免费享清新空气两正例同指正类；买大闸蟹享用未给第三方免费收益指负类。作者这里只说明三个例子及正负，细节在图内；不自行补疫苗价格等未给事实。旧编者另强调经济行为条件，要与图中较短表述分开归属。",
+      "source_citations": [
+        "34-s0018"
+      ],
+      "prior_source_sha256": "9c88b190aec7433f88d15f8777ce00e43e4e60caae2d0cd20d5d77cf36c467f1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 7005,
+        "end_char": 7118,
+        "pdf_page": 347,
+        "pdf_end": 347,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 347,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png",
+            "sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0347",
+            "pdf_page": 347,
+            "labels": [
+              "34-8"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0347.png",
+            "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5",
+            "unit_id": "34",
+            "size_px": [
+              860,
+              539
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0019",
+      "original_text": "#d 电子靶图\n\n使用渐构靶图可方便地整理同一个知识的不同学习材料，而其缺点也显而易见：当例子的描述文字很多时，会放不下。一个解决方案是做一个电子版的渐构靶图，不显示过多的文字，仅在需要查看时再全部展开。\n\n浆果开发了渐构靶图的线上编辑版。大家可以登录渐构网，打开主页右上角的“创作”下拉菜单，选择“线上文档创作”选项，新建一个文档，然后在文档中输入“/”，从弹出菜单中选择“渐构靶图”选项，即可开始创建。\n\n",
+      "source_sha256": "e7ad11c3c067f6d749bcc2139b9bd58f1a9a4dc1cf92d5ee044ee4c2ab2231a3",
+      "explanation": "【本轮带读 · 新增解释】电子靶图为同知识不同材料的组织服务，长例文字放不下时先少显示、按需完整展开。作者提供当时网站创作菜单、线上文档、新建文档、输入斜线选择靶图的入口；这是书内工具说明，本次仅阅读保存，没有据此执行登录、插件或声称2026界面仍相同。",
+      "source_citations": [
+        "34-s0019"
+      ],
+      "prior_source_sha256": "e7ad11c3c067f6d749bcc2139b9bd58f1a9a4dc1cf92d5ee044ee4c2ab2231a3",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 7118,
+        "end_char": 7323,
+        "pdf_page": 347,
+        "pdf_end": 347,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 347,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png",
+            "sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0347",
+            "pdf_page": 347,
+            "labels": [
+              "34-8"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0347.png",
+            "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5",
+            "unit_id": "34",
+            "size_px": [
+              860,
+              539
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0020",
+      "original_text": "#d 渐构段落\n\n渐构靶图本身就有整理学习材料和记笔记的作用，而且很直观。但大家平时可能没条件去画图，所以浆果设计了“渐构段落”，方便大家通过文字的段落格式来整理学习材料。具体规则如下：\n\n\n- 一个<u>段落</u>是一个<u>学习材料</u>（如正例、内涵描述、对比例组）。\n- 用<u>单个字母</u>和<u>颜色</u>指代<u>不同类型的学习材料</u>。\n- <u>段落首行</u>放置<u>代表学习材料的字母</u>，再加上<u>材料名（段落名）</u>。\n- 将<u>代表学习材料的颜色</u>加入段落首行或段落背景。\n\n就是用单个字母和不同颜色，为学习材料建立一种简易的符号语言，以便大家在阅读其具体内容前，就获知<u>学习材料的类型</u>，提前做好准备。\n\n浆果自己使用的语言指代规则如表34-1所示。\n\n表34-1 语言指代规则\n\n| 字母 | 颜色 | 指代的学习材料 | 字母的含义 |\n| --- | --- | --- | --- |\n| `#d` | 蓝色 | 上层材料（规述） | Description |\n| `#e` | 红色 | 下层材料（例述） | Experience/Example |\n| `#t` | 黄色 | 迁移材料（类比或对比） | Transfer |\n| `#v` | 紫色 | 验证材料（习题） | Verification |\n| `#c 两个汉字` | 灰色 | 自定义（汉字交代类型） | Custom |\n\n![[Assets/Pages/page-0348.png]]\n\n之所以在字母前统一加上“#”，是为了与普通正文段落形成明确区别。\n\n段落标识的书写格式为“#＋空格＋段落名”，以此作为段落的首行。\n\n其中，段落名的作用相当于“记忆锚点”，用于在头脑中组织、定位和回忆不同学习材料。因此，段落名应尽量简短，不超过四个汉字为宜，采用类似成语的概括性表达方式效果最佳。\n\n设置“#c”是为了照顾其他属于学习材料的段落，尤其是信息记忆材料和结构性说明。在这类段落标识中，字母“c”本身并不承担类型区分的作用，而是由后接的两个汉字来说明该段落的类型。例如：\n\n- “#c 过渡 段落名”表示该段落的主要作用为承上启下。\n- “#c 历史 段落名”表示该段落主要用于交代某一历史事件。\n\n",
+      "source_sha256": "65ebf87b2a5581935c6115d7b02d53ccd545aabd699b3864420ccce01ef600fd",
+      "explanation": "【本轮带读 · 新增解释】渐构段落在不便画图时用一个段落代表一个学习材料，以首行字母、材料名及首行/背景颜色预判类型。表34-1四列五行完整对应：d蓝上料规述Description、e红下料例述Experience/Example、t黄迁移类比对比Transfer、v紫验证习题Verification、c灰自定义Custom且后两个汉字交代类型。加井号区分普通正文；短段名作记忆锚点，建议≤四汉字。c不自己判类型，由“过渡”“历史”等后接汉字承担。原文格式句简写为“#＋空格＋段落名”，前后实例仍有d/e/c字母，不擅改原文而说明这个简写未完整列出前述字母规则。",
+      "source_citations": [
+        "34-s0020"
+      ],
+      "prior_source_sha256": "65ebf87b2a5581935c6115d7b02d53ccd545aabd699b3864420ccce01ef600fd",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 7323,
+        "end_char": 8302,
+        "pdf_page": 347,
+        "pdf_end": 348,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 347,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png",
+            "sha256": "50ae380841255eb63c1369e55dd4c78adb24af46d2c43c0798e098f1f610f444"
+          },
+          {
+            "pdf_page": 348,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0348.png",
+            "sha256": "528a0f2004dd6a2489fc2644fbca2b7e65b35a7bc97b07af75b4aa4c331008cd"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0347",
+            "pdf_page": 347,
+            "labels": [
+              "34-8"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0347.png",
+            "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5",
+            "unit_id": "34",
+            "size_px": [
+              860,
+              539
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0348",
+            "pdf_page": 348,
+            "labels": [
+              "表34-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0348.png",
+            "sha256": "569208d8515d1fea34ac0c104209a34369bad185620af0c200f804b52352b6ea",
+            "unit_id": "34",
+            "size_px": [
+              842,
+              267
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0021",
+      "original_text": "#d 线上编辑\n\n通过上述书写方式，可以利用字母和颜色来区分不同类型的内容。利用颜色来区分不同内容的效果很好，因为颜色本身是一种低认知负担、可并行感知的线索，\n\n\n它不占用语言理解通道，使我们稍微训练就能形成条件反射，从而瞬间完成“类型预判”。\n\n用颜色来区分不同内容，对于平时爱用彩色记号笔的学生来说很容易，可对仅用一支笔记笔记的人来说不方便。所以，浆果开发了一个线上编辑器，可以直接把按上述写法输入的字符解析成对应颜色。\n\n如果你想采用浆果介绍的这种编写方式，可以登录渐构网，通过主页右上角的“创作”下拉菜单进入线上文档创作环境，编写自己的内容。\n\n该线上文档创作环境除了支持渐构段落格式，还支持 Markdown 格式和 LaTex 公式。同时，针对不同段落还可以应用一些 AI 功能，如缩写、扩写、生成例子、输入／输出分析、生成类比、生成习题、AI 批改等。\n\n",
+      "source_sha256": "efd13fcecf9eacdf699931e1961dd858c4ce5cde553c3cc31e5cf5ec21f8699c",
+      "explanation": "【本轮带读 · 新增解释】颜色作为低负担并行线索、不占语言理解通道、训练可形成类型预判条件反射，是作者对格式效果的论述。线上编辑器把字符转对应颜色，解决单笔书写不便，并声称支持Markdown、LaTex及缩扩写、例子、输入输出分析、类比、习题、批改等AI功能。功能入口和效果声明是本书当时说明，不由本次读取证明当前在线状态或认知实验结论。",
+      "source_citations": [
+        "34-s0021"
+      ],
+      "prior_source_sha256": "efd13fcecf9eacdf699931e1961dd858c4ce5cde553c3cc31e5cf5ec21f8699c",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 8302,
+        "end_char": 8687,
+        "pdf_page": 348,
+        "pdf_end": 349,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 348,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0348.png",
+            "sha256": "528a0f2004dd6a2489fc2644fbca2b7e65b35a7bc97b07af75b4aa4c331008cd"
+          },
+          {
+            "pdf_page": 349,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0349.png",
+            "sha256": "9cb449c541c8c9d52febee12e6f0dc87c37064a76fd54fbf067dfa5a2a63f82f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0348",
+            "pdf_page": 348,
+            "labels": [
+              "表34-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0348.png",
+            "sha256": "569208d8515d1fea34ac0c104209a34369bad185620af0c200f804b52352b6ea",
+            "unit_id": "34",
+            "size_px": [
+              842,
+              267
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0349",
+            "pdf_page": 349,
+            "labels": [
+              "表34-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0349.png",
+            "sha256": "994dbcb76ffcce16c2aa53ad512435ebdbf49fe18c96d54696395bcb223afc7a",
+            "unit_id": "34",
+            "size_px": [
+              828,
+              580
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0022",
+      "original_text": "#e 偶数材料\n\n下面以偶数的学习材料为例，展示渐构段落的写法，以及在线上文档中输入字符并解析后的效果，如表34-2所示。\n\n表34-2 渐构段落示例\n\n| 源字符 | 渐构网解析后的效果 |\n| --- | --- |\n| `#d 偶数定义`<br>偶数是能被2整除的整数 | **偶数定义**<br>偶数是能被2整除的整数 |\n| `#e 4 是偶数`<br>4 是整数，因为4能被2整除 | **4是偶数**<br>4是整数，因为4能被2整除 |\n| `#c 作用 偶数作用`<br>用于判断数量是否<br>可以平均分成两份 | 作用 **偶数作用**<br>用于判断数量是否可以平均分成两份 |\n| `#t 男女`<br>奇偶的划分就好比男女的划分 | **男女**<br>奇偶的划分就好比男女的划分 |\n| `#v 7 是`<br>7 是偶数吗？ | **7是**<br>7是偶数吗？ |\n\n![[Assets/Pages/page-0349.png]]\n\n\n",
+      "source_sha256": "2523ac345a6fca06285265efc68981ce8309cd6a02dbfc23f1758fdc288eb4c4",
+      "explanation": "【本轮带读 · 新增解释】表34-2两列五条完整展示源字符到解析效果：d偶数定义、e4是偶数、c作用偶数作用、t男女类比、v7是偶数吗。重点是类型及名称被解析，不是仅检查标题或颜色。原书源列与解析列均写“4是整数，因为4能被2整除”，扫描已核实，不能当作本次生成的正确一般判别论证；完整偶数正例须同时满足整数与能被2整除，疑点独立标记不替换原字。男女类比只展示划分类比而未证明全部对应性质。",
+      "source_citations": [
+        "34-s0022"
+      ],
+      "prior_source_sha256": "2523ac345a6fca06285265efc68981ce8309cd6a02dbfc23f1758fdc288eb4c4",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 8687,
+        "end_char": 9122,
+        "pdf_page": 349,
+        "pdf_end": 349,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 349,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0349.png",
+            "sha256": "9cb449c541c8c9d52febee12e6f0dc87c37064a76fd54fbf067dfa5a2a63f82f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0349",
+            "pdf_page": 349,
+            "labels": [
+              "表34-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0349.png",
+            "sha256": "994dbcb76ffcce16c2aa53ad512435ebdbf49fe18c96d54696395bcb223afc7a",
+            "unit_id": "34",
+            "size_px": [
+              828,
+              580
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "34-s0023",
+      "original_text": "#e 本书编排\n\n你应该注意到了，本书就是参照渐构段落格式编写的。\n\n",
+      "source_sha256": "d3f64b2981180ca719ed3a9013233719915c57e1f07a4a81a71cefb6af99dbf5",
+      "explanation": "【本轮带读 · 新增解释】本书编排以一句话指出全书正文自身参照渐构段落格式，作为前述格式的整体实例。它是例述型演示材料，不新增定义，也不能因此把每一章的说明栏都硬归为知识定义。",
+      "source_citations": [
+        "34-s0023"
+      ],
+      "prior_source_sha256": "d3f64b2981180ca719ed3a9013233719915c57e1f07a4a81a71cefb6af99dbf5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 9122,
+        "end_char": 9157,
+        "pdf_page": 350,
+        "pdf_end": 350,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 350,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0350.png",
+            "sha256": "586059d8db2e0e07ddaf4932762742d915de554bc00b2f960670cb278c8ab0bc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "34-s0024",
+      "original_text": "#c 说明 更多内容\n\n一本书的内容过多，很容易“劝退”读者，因此本书只保留了最核心、最常用的部分，而以下内容并未展开。\n\n- 创验学习：关于在生活、工作中创造和验证新知识时的现象和规律。\n- 内隐学习：关于外语听说、运动、乐器、技能等内隐模型的学习现象和规律。\n- 迁移学习：关于通过拆分知识、复用旧知识学习新知识的现象与规律。\n- 知识类型：关于不同类型知识的分类方式及其各自的性质。\n- 语言学习：关于英语、日语等不同语言的学习现象和规律。\n- 图形辅助：关于如何高效利用思维导图、概念地图等工具辅助学习。\n\n这些内容将在浆果的其他作品中进行讨论。\n\n此外，这套“渐构理论”本身也会不断更新、改进。\n\n预知后续内容，可关注浆果的网站（渐构网）、微信公众号（超智能体），以及哔哩哔哩、抖音等平台账号，获取更新信息与相关内容。\n\n感谢阅读。\n",
+      "source_sha256": "336f4a269caf74137087176170889c9c0c69956261371f7b8e107113682004c9",
+      "explanation": "【本轮带读 · 新增解释】结尾说明只保留核心常用内容以避免劝退，六分支未展开：创验、内隐、迁移、知识类型、语言学习、图形辅助。各自研究对象与未来讨论计划完整保留；理论本身会更新改进，网站公众号及平台是关注后续的书内信息。未展开表示没有完整系统论述，不能因为已出现术语就声明这些分支已被本书穷尽。",
+      "source_citations": [
+        "34-s0024"
+      ],
+      "prior_source_sha256": "336f4a269caf74137087176170889c9c0c69956261371f7b8e107113682004c9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/34.md",
+        "start_char": 9157,
+        "end_char": 9529,
+        "pdf_page": 350,
+        "pdf_end": 350,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 350,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0350.png",
+            "sha256": "586059d8db2e0e07ddaf4932762742d915de554bc00b2f960670cb278c8ab0bc"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "f2cd0ca9e2559f2e104513344cb53ad9675e31fda8a495660d2a230ed9fdc473",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/34.json",
+    "fields": {
+      "chapter_question": "如何运用前33章提高继承学习效率，并用靶图与文字笔记克服顺序阅读、通篇记住的旧习惯？最后还要交代未展开内容。范围来自34-s0002、34-s0003、34-s0010、34-s0024，而非所有学习分支通用完整流程。",
+      "definitions_and_distinctions": "34-s0003—0009依次规定学习诊断及描述/评估/制定/继承/验证五环节；首次历史先验与事后验证反馈不同。34-s0004分知识/信息、继承学习/记忆；34-s0009分重现已见/泛化未见。34-s0011—0015区分上层概念关系与下层对象关系、内涵与外延、陪域与值域、三种表述与脑中模型；34-s0013分增加变量的横扩与增加抽象层的纵扩。34-s0017独立判别可简化A/非A；34-s0020给段落d/e/t/v/c的材料身份。",
+      "argument_in_source_order": "34-s0001—0002标题及四任务→0003诊断而非固定仪式→0004五步范围/两反馈路径→0005三个子模型→0006七类候选学况与历史/反馈→0007材料适配、组织和四来源及AI作者展望→0008正确重建→0009未见验证回评估→0010习惯问题引出靶图→0011—0012要素和上下结构/陪域→0013横纵扩→0014载体可变而关系不变→0015表述更新、具体推测积累与验证→0016牛一例从两例到新书验证→0017独立判别图→0018正外部性图→0019电子版→0020段落五类型规则→0021在线解析→0022偶数格式示例→0023本书自身采用→0024六未展开分支及更新。",
+      "examples_and_analogies": "34-s0003医生类比强调针对状态诊断，不证明医学或学习全领域效果。0007用概念混淆、上层丢失、子知识正迁移与例子层级四种状态说明选材料；A/B/C例强调按模型组织。0013纵扩人物/死亡图仅示层级。0016冰球与飞船两例作建模，书架书作为新验证，静止与变速陪域保留；0018两正一负免费第三方收益例说明固定判别；0022偶数示例展示五格式，男女类比未展开，而“4是整数，因为4能被2整除”须明确保留原书疑点。",
+      "figures_and_tables": "已实际view_image全部PDF336—350和10原图。34-1五步及回评估实线/重新拆分虚线；34-2完整判别/联结、上料/下料树；34-3两框、两内涵和映射到具体推测；34-4输入/表征/输出的两映射；34-5三层人物和死亡关系；34-6三输入共享运动/静止输出而未命中变速仍留陪域；34-7两正一负聚合；34-8疫苗/种花正、吃蟹负及理由；表34-1四列五行，表34-2两列五材料完整核对。图34-6原速度对应内涵标“后续”与正文不同，已定位记录。",
+      "conditions_and_limits": "五步只总结继承既有知识且以模型为单位，信息采用记忆；通常返评估，拆分才返描述（34-s0004）。学况是基于历史/反馈/一般先验的推测（0006）。AI生成可能错误需鉴别，其记录掌握优势与未来最好效果属作者判断/目标（0007）。语言表述不完美且不代替验证；新情况或真正遗忘旧情况才可验（0015）。独立判别简化有条件（0017）；图示物理与偶数疑点不改。六分支未展开、理论可更新（0024）。",
+      "links_to_previous_and_next": "本章内部明确回指：34-s0005调用判别/联结及子模型，0006调用知识结构、塌缩和迁移，0007调用32/33章材料名与31章扩料技巧，0008回指旧义重组、词络约束、抽编寻归、表述转换、下上对齐，0009重申记忆/学习、知识/信息和双层结构。此项仅确认34章实际点名的联系，不把packet的字面候选表当作已经实审的全书语义链。后无下一章；0024把未展开分支留给其他作品。",
+      "author_editor_new_separation": "作者层为34全部完整逐页转写和扫描/原图，本轮未改字节。完整旧编者注references/annotations/34.md已读，补充惯性系、飞船受推期间、经济行为及偶数示例边界；这些不标成34作者明说。官网packet框架仅导航且不替代原书，尚未取得34作者右栏。此证据、解释、图文差异和新盲题均【本次新增】；任何AI掌握证明要求属本次/编者的验收约束。",
+      "unresolved_questions": "具体已辨差异：PDF338/341扫描“坍缩”而34-s0006/0009转写“塌缩”；34-6“原运动速度”内涵用“后续位移与时间的比”而0016正文“位移与时间的比”；表34-2“4是整数，因为4能被2整除”两列一致为原书问题；0020格式句简写“#＋空格＋段落名”未列前后实例中的字母。保留各来源，不擅改；AI长期知识结构记录准确性、颜色认知论述及当前网站功能本次未独立验证。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0338-c01",
+        "pdf_page": 338,
+        "before": "塌缩误区：",
+        "after": "坍缩误区：",
+        "category": "transcription",
+        "location": "评估学况第三项",
+        "rationale": "原扫描土旁右部为丹；高倍确认坍缩",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0341-c01",
+        "pdf_page": 341,
+        "before": "知识塌缩。",
+        "after": "知识坍缩。",
+        "category": "transcription",
+        "location": "验证模型最后一条",
+        "rationale": "原扫描土旁丹字为坍，不是塌。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [
+      {
+        "pdf_page": 345,
+        "quote": "后续位移与时间的比",
+        "location": "图34-6输入内涵旁",
+        "note": "输入原速度处原图写后续，正文输入写位移与时间的比；保留原图，不按物理常识替换。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 349,
+        "quote": "4是整数，因为4能被2整除",
+        "location": "表34-2例述行",
+        "note": "原印用整数，忠实保留；不为使示例数学判断更规范改为偶数。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/34.md",
+    "text": "## 第34章 渐构靶图\r\n\r\n### 本章脉络\r\n\r\n最后一章将前面的定义与材料用法收拢成继承学习的诊断循环，再提供记录状态的靶图与段落格式。工具的工作是持续显现目标、关系和反馈，而不是靠画得完整证明掌握。结尾还明确了本书范围，避免把未展开的分支当成已经读过的完整理论。\r\n\r\n### 本章目标·学习诊断·基本流程\r\n\r\n原文：[原文·本章目标](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0002) · [原文·学习诊断](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0003) · [原文·基本流程](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0004)\r\n\r\n四项内容分别是流程总结、靶图、段落笔记和范围交代。学习诊断根据当前状态选择材料与用法，再根据验证更新判断，所以不是一套每次照做即可保证成功的固定仪式。五步循环以模型为单位：先描述知识，再评估、制定材料、继承和验证；再次迭代通常从评估开始，需要拆分模型时才重新描述。它面向继承既有知识，信息保存与其他尚未细讲的学习分支不能一概套入。\r\n\r\n### 描述知识·评估学况\r\n\r\n原文：[原文·描述知识](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0005) · [原文·评估学况](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0006)\r\n\r\n把材料中的待学内容转成判别或联结结构，有助于辨认不同表述是否说同一个知识。一个应用模型通常还依赖输入和输出概念的判别模型，所以会用公式却认不出对象，也要分别处理。初次评估借已有知识及一般先验提出候选诊断，之后用实际验证修正；偏好、坍缩、概念适配和掌握情况各是不同维度。推测的诊断应保留推测身份，不能因模型图上有某个标签就宣布学习者处于该状态。\r\n\r\n### 制定材料\r\n\r\n原文：[原文·制定材料](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0007)\r\n\r\n材料要针对诊断出的缺口：概念混淆可用特征对比和交叉例子，上层丢失要重新建立目标关系，例子太抽象则换到已经掌握的对象层。先按待学模型组织材料，避免把一个模型的实例归到另一个模型下面。教师、教材、实践及AI是不同来源；来源名称不保证材料正确或适配。AI可以帮助生成、分析和组织，但生成答案与记录“读过”都不能自动证明用户知识结构及掌握程度，仍须审查材料并取得独立预测与反馈。\r\n\r\n### 继承模型·验证模型\r\n\r\n原文：[原文·继承模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0008) · [原文·验证模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0009)\r\n\r\n继承是在学习者脑中重建关系，旧义重组、词络约束、抽编寻归、表述转换及下上对齐都按当前材料调用。验证则用能暴露当前误解的未见输入，实际作出预测后比较结果，再回到评估。这两个环节不能由“笔记已录入”替代。成功处理一个对象提供局部证据；是否达到目标，需要事先明确对象范围和可接受表现，并持续检查反馈。\r\n\r\n### 靶图作用·靶图要素·靶图结构\r\n\r\n原文：[原文·靶图作用](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0010) · [原文·靶图要素](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0011) · [原文·靶图结构](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0012)\r\n\r\n靶图将输入概念、输出概念、两端内涵、映射表述及具体推测放在可反复更新的位置。上下框显现概念关系与对象关系，内涵连接现象与概念，映射连接两端；因此不应只填名称而遗漏判别及具体推测过程。多个输入可以共享同一输出，所以例子数量不等于不同输出数量。输出虚线框是陪域，不是目前已命中的值域，不能因某种输出尚未在例子里出现就从全部可能输出中删去。\r\n\r\n### 横纵扩展·靶图原理·靶图使用\r\n\r\n原文：[原文·横纵扩展](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0013) · [原文·靶图原理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0014) · [原文·靶图使用](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0015)\r\n\r\n横向加入表征等变量，纵向加入抽象层级，分别改变关系链和层级关系；复杂时可以拆成额外靶图，减少同屏负担。靶图原理落在要素组织，表格也能承担这些关系，所以外观不是核心判据。三个表述记录当前理解，具体对象要保留可考察细节及推测步骤。新验证完成后转为例子，并据反馈更新表述；旧例若仍记住答案，就不适合继续作为独立泛化检验。\r\n\r\n### 牛一靶图·概念靶图·正外靶图\r\n\r\n原文：[原文·牛一靶图](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0016) · [原文·概念靶图](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0017) · [原文·正外靶图](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0018)\r\n\r\n冰上小球和飞船先帮助建立合外力与运动状态关系，书架上静止的书则检查“速度不变”是否包括零速度。应明确惯性参考系及合外力条件，不能把飞船受推期间也当成合外力为零。概念靶图改为判别固定格式。图34-8中的正外部性，要对齐“经济行为、第三方受益、第三方免费得到这份利益”。按图给定的情境，某公司研发流感疫苗，使第三方免费获得传染率下降的利益；在自家院子种花，使周围邻居免费享受清新空气，两者是正例。买大闸蟹自己享用，没有给第三方带来免费的利益，因此是负例。正负例所区分的是这些条件，不是行为看起来是否令人愉快；图未交代的价格、成本或其他受益人不能自行补成事实。\r\n\r\n### 电子靶图·渐构段落·线上编辑·偶数材料·本书编排\r\n\r\n原文：[原文·电子靶图](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0019) · [原文·渐构段落](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0020) · [原文·线上编辑](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0021) · [原文·偶数材料](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0022) · [原文·本书编排](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0023)\r\n\r\n电子靶图用按需展开缓解长例子放不下的问题，段落格式则在没有画图条件时提供材料类型与名称线索。d、e、t、v及自定义c区分规述、例述、迁移、验证和说明等作用，短段名帮助定位与回忆；颜色只是辅助，名称和字母也应可辨。偶数材料展示解析效果，但表中“4是整数，因为4能被2整除”不能当作一般数学判别规则：正例应同时呈现整数身份和整除条件。保留原书表述后，编者指出这个示范边界，不能借展示格式掩盖内容上的问题。网页编辑及AI功能提供工具入口，离线书库则仍以可编辑文件和真实反馈承载材料及结果。\r\n\r\n### 更多内容\r\n\r\n原文：[原文·更多内容](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=34&segment=34-s0024)\r\n\r\n创验、内隐、迁移、知识类型、语言及图形辅助等分支在本书只交代方向，没有完整展开。结尾还说明理论会继续改进。因此不能把本书给出的继承诊断流程包装成所有学习任务均已穷尽的标准答案。需要新分支时，先确认缺哪一部分，再查相应材料；不以“整本已读”推断边界外的内容也已掌握。\r\n\r\n### 消化后的判断\r\n\r\n我将本章落实为知识库中的证据循环：写清模型与对象范围，保留具体材料，用未见情境检查，再据结果更新。这个循环也要求助手诚实记录自身工作——原文保存、内容解说、界面验收、代码回归和读者掌握各有不同证据。靶图可以组织这些证据，却不能替它们成立；AI写满一张图同样不能代表用户已学会。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n学生把一个检索系统的输入、证据筛选规则和输出写满靶图，图中十个例子都是讲解时展示过的。系统生成的回答看起来流畅。下一步是否可以标为掌握？应如何验证并更新图？\r\n\r\n解析：图已组织材料，掌握仍未得到未见情况的证据。先明确目标是检索相关证据、判断来源支持，还是生成有依据的回答，必要时拆成多个模型。选择新的问题和有区分力的证据，先独立预测与说明理由，再核对来源和结果；错误反馈用于定位判别、联结或条件缺口。核对后的对象加入下层，更新相应表述，下一轮再选择新的检验。\r\n"
+  }
+}

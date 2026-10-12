@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 145,
+  "print_page": 139,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0145.md",
+  "source_text_sha256": "39f80563f91a4235290c7fd1bea40f74e42ae5f003c43cff4999293e82296b6b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0145.png",
+  "scan_sha256": "0ca90ea22b62230fd681f3c8dc7fadd78ab891ccd268fd70286e0a710e75c0f9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文与标题、引文、标点逐字对照。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "Talks to Teachers on Psychology大小写/词序及数字100已核。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "威廉地理和背经红色；英语书名原印斜体与转写对应，语料背诵和言存义空蓝色。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图；言存义空引图见下一页。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句“可能”接上页“不”；言存义空正文完整，图16-1在下一页。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已单独记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "16 脱离现实 | 139"
+    }
+  ],
+  "observations": [
+    "克劳修斯表述续段、威廉地理全文引文、语料背诵、背经、言存义空逐字比较。英文书名Talks to Teachers on Psychology、100米、炙热的熔岩状态与作者“细节上有些瑕疵”均保留。",
+    "威廉地理和背经红色；英语书名原印斜体与转写对应，语料背诵和言存义空蓝色。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 32,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82",
+  "source_text_sha256": "d7ea7113e4328088892fc1e875db2361a6036f9a393a6ce88d79eef00a4173af",
+  "checks": [
+    {
+      "correction_id": "p0032-c01",
+      "correction_sha256": "909cd240d4b0fa2e501bed7490d7d3ff80554b7bd1d36f5980ae01b20458c035",
+      "result": "confirmed",
+      "rationale": "类别与字之间线断开；与无横线，两个类别短语独立。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

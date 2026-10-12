@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 54,
+  "print_page": 48,
+  "unit_id": "06",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0054.md",
+  "source_text_sha256": "45b0e6d7ee295ca748ab246d6f8f4165d031aaa3c13d437860f684489c21b45b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0054.png",
+  "scan_sha256": "f9a071a38207fb397b833488b9e444943cdbeb3dfd755df659085a3cf0312884",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "农民工尾段、原貌才好、多维视角、大类小类全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学外文。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "恶意讨薪、渐构判别模型、物质世界现象和概念世界概念下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "照片为文字类比，无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首忙于澄清续53，末大类定义续55范围相对。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上48和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "48 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "原貌才好说明保留不归类仅能应对已见、看病需概念与谨慎选择眼睛的限定。",
+    "多维视角照片类比与大类小类的判别模型桥梁正文全部核对。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

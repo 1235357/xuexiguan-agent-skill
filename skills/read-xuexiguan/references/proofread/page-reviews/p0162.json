@@ -1,0 +1,102 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 162,
+  "print_page": 156,
+  "unit_id": "17",
+  "reviewer_identity": "/root/visual_c",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0162.md",
+  "source_text_sha256": "a660334258ead9084316c98f32965c859892f9f3b30c1ec648090538998795c0",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0162.png",
+  "scan_sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "概念/空间/外延对照、定义域与到达域、寿命例子及映射关系逐句核对；寿命结果和映射约束下画线与转写不同。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐一核对本页字母、公式和符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首续空间说明；及格映射末句要么接下一页输出及格。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际读取印刷页眉与页码。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "156 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "概念/空间/外延对照、定义域与到达域、寿命例子及映射关系逐句核对；寿命结果和映射约束下画线与转写不同。"
+  ],
+  "corrections": [
+    {
+      "before": "实际取值范围都是有限这一个可能状态",
+      "after": "实际取值范围都是<u>有限</u>这一个可能状态",
+      "category": "markup",
+      "location": "寿命有限第二段",
+      "rationale": "原扫描结果中的有限有下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>人与寿命是否有限的关系</u>",
+      "after": "<u>人</u>与<u>寿命是否有限</u>的关系",
+      "category": "markup",
+      "location": "寿命有限第二段",
+      "rationale": "放大确认人和寿命是否有限分别下画线，与及的关系不在下画线内。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>人与寿命有限的关系</u>",
+      "after": "<u>人</u>与<u>寿命有限</u>的关系",
+      "category": "markup",
+      "location": "寿命有限第二段",
+      "rationale": "放大确认人和寿命有限分别下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>输入变量在输入空间的每一个可选取值，都只能对应一个唯一的输出取值</u>",
+      "after": "<u>输入变量</u>在<u>输入空间的每一个可选取值</u>，都只能<u>对应</u>一个<u>唯一的输出取值</u>",
+      "category": "markup",
+      "location": "映射关系末句",
+      "rationale": "放大核对原扫描为四段独立下画线，转写合并为全句。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

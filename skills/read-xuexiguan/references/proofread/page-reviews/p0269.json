@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 269,
+  "print_page": 263,
+  "unit_id": "27",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0269.md",
+  "source_text_sha256": "2fb3515e455c8b36c7a91ee91297e3bd00eb2c0122c5ff8acd8c58a85785a0c6",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0269.png",
+  "scan_sha256": "677c35ff60f2da92711b2146591878d2c3236c735c3dab3fee702b335617ad25",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐字核对其一、农夫冻蛇故事及三种规律、不必表达两点、甜辣例、孩子父母例、何以可能过渡句；无正文差异。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学公式或外文字母。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "下画线传授者想传达的规律、行为后果/社交情感/信任关系、任意现象/哪个概念、两个概念状态、甜/辣/共有属性、自我行为/父母反应与上层材料的使用方式均对应；例证与说明色条角色一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首承268方向无限；末句完整，270接何以可能的下一段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "27 下料用法 | 263"
+    }
+  ],
+  "observations": [
+    "逐字核对其一、农夫冻蛇故事及三种规律、不必表达两点、甜辣例、孩子父母例、何以可能过渡句；无正文差异。",
+    "下画线传授者想传达的规律、行为后果/社交情感/信任关系、任意现象/哪个概念、两个概念状态、甜/辣/共有属性、自我行为/父母反应与上层材料的使用方式均对应；例证与说明色条角色一致。",
+    "页首承268方向无限；末句完整，270接何以可能的下一段。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

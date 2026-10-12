@@ -1,0 +1,1577 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "14",
+  "original_unit_sha256": "5015472bc65cef4815d4ded61f9a0ffc5fe03841d2307f00ab04b4e90a4a539c",
+  "segments": [
+    {
+      "segment_id": "14-s0001",
+      "original_text": "# 14 能指所指\n\n",
+      "source_sha256": "d3bbd4ea408c66bff1cdf942d2ba8cf418bab6bede732a9eaacd0dca0b0d801b",
+      "explanation": "【本轮带读】章名将上一章代理机制细化为代理双方与对应关系的规定。后文先辨双方资格，再辨搭配和实际使用中的变化。",
+      "source_citations": [
+        "14-s0001"
+      ],
+      "prior_source_sha256": "d3bbd4ea408c66bff1cdf942d2ba8cf418bab6bede732a9eaacd0dca0b0d801b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0002",
+      "original_text": "#t 法律代理\n\n在法律诉讼中，为了清晰描述代理行为，会区分代理人与被代理人，并用“谁是谁的代理”来描述二者的关系。\n\n",
+      "source_sha256": "8e9d80b3ba825cdf6c32dd7cc2e2586158b5cb85e1f836370e85e2cd4cf95652",
+      "explanation": "【本轮带读】法律代理把代理人、被代理人和谁是谁的代理分开，为符号、含义、指代关系提供三项结构类比；这里不要求把法律权限条件移植为语言规则。",
+      "source_citations": [
+        "14-s0002"
+      ],
+      "prior_source_sha256": "8e9d80b3ba825cdf6c32dd7cc2e2586158b5cb85e1f836370e85e2cd4cf95652",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 11,
+        "end_char": 71,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0003",
+      "original_text": "#t 替身演员\n\n在影视拍摄中，为了清晰描述<u>替身行为</u>，会区分“替身演员”与“被替的演员”，并用“谁是谁的替身”来描述二者的关系。\n\n",
+      "source_sha256": "b0e903048a35e02dc65ba3ecd657a00b739e066faf46a97623b99c585c96e1ce",
+      "explanation": "【本轮带读】替身演员与被替演员重复同一实施者/承受者结构，说明不能把替身与原演员的身份混合；类比只辅助认识代理关系，不证明两人的所有属性相同。",
+      "source_citations": [
+        "14-s0003"
+      ],
+      "prior_source_sha256": "b0e903048a35e02dc65ba3ecd657a00b739e066faf46a97623b99c585c96e1ce",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 71,
+        "end_char": 144,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0004",
+      "original_text": "#d 符号含义\n\n同样地，当我们讨论概念的代理时，也需要明确区分代理的<u>实施者</u>和<u>承受者</u>。\n\n为此，我们把<u>代理的实施者</u>称为“指代物”或“符号”，把<u>代理的承受者</u>称为“被指代物”或“含义”，而把二者之间的关系称为“指代关系”。\n\n为通俗易懂，本书采用了直白的“指代物”和“被指代物”作为称呼。如果你更偏好专业术语，也可以把指代物称为“能指”，把被指代物称为“所指”。\n\n",
+      "source_sha256": "1d3825d3aea15f176b61a9191e81975d6406db131a4f4c70d22d04394f7e47d9",
+      "explanation": "【本轮带读】代理实施者为指代物/符号/能指，承受者为被指代物/含义/所指，二者联系才是指代关系。六名归为两侧而非六种实体，书内用语不能冒充所有符号学的完整定义。",
+      "source_citations": [
+        "14-s0004"
+      ],
+      "prior_source_sha256": "c22f27fbec35eda68d2b7ea0bb8ae602fe12e95387701e4fd2741cce9378669d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 144,
+        "end_char": 353,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0005",
+      "original_text": "#c 说明 谁有资格\n\n那么，什么可以作为<u>指代物</u>和<u>被指代物</u>呢？\n\n",
+      "source_sha256": "33a94c031ee44a35693df80d62a36c4877abe580696f542c707a1cc6f5ea0190",
+      "explanation": "【本轮带读】问双方由什么充当，接着必须同时检查内容是否受限与形式是否需要类化；只读下一段无内容限制会漏掉后续必要条件。",
+      "source_citations": [
+        "14-s0005"
+      ],
+      "prior_source_sha256": "33a94c031ee44a35693df80d62a36c4877abe580696f542c707a1cc6f5ea0190",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 353,
+        "end_char": 400,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0006",
+      "original_text": "#d 指代物\n\n可能不少人以为，只有“声音”、“文字”和“动作”才能作为“指代物”，但实际上，指代物在内容上没有任何限制。\n\n",
+      "source_sha256": "586d21385cdb355f0214bcb0eb4b6f48484f541c1c3d9bb8db65a773caa0bce3",
+      "explanation": "【本轮带读】指代物内容不限声音文字动作，回答的是可选材料范围；14-s0009仍要求类化，因此不限内容不等于任何瞬间未经辨认的形状都可稳定复用。",
+      "source_citations": [
+        "14-s0006"
+      ],
+      "prior_source_sha256": "586d21385cdb355f0214bcb0eb4b6f48484f541c1c3d9bb8db65a773caa0bce3",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 400,
+        "end_char": 463,
+        "pdf_page": 123,
+        "pdf_end": 123,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0007",
+      "original_text": "#e 言外之意\n\n例如，对于“言外之意”，就是某人说话时的附属行为（措辞、说话时机、是\n\n\n\n否说话等）作为指代物。在不便拒绝和不便明说的场合中，人们会在用词上保持友好，而将真正意思由词语之外的指代物来传达。\n\n再如，日语中的“いいです”在字面上意为“好”，但人们也用它来拒绝他人的邀请。此时，真正的指代物就不是“いいです”，而是说“いいです”时的面部表情和语气、语调。\n\n",
+      "source_sha256": "2f3d3468b44316f70d6c5b40b8b7e5a4e663649a1d82839d52e5d3782050910b",
+      "explanation": "【本轮带读】言外之意将措辞、时机、是否说话等附属行为纳入线索；日语いいです拒绝例强调表情语气语调的代理作用。不要只据字面好推断接受，也不推出每次说该词都在拒绝。",
+      "source_citations": [
+        "14-s0007"
+      ],
+      "prior_source_sha256": "2f3d3468b44316f70d6c5b40b8b7e5a4e663649a1d82839d52e5d3782050910b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 463,
+        "end_char": 650,
+        "pdf_page": 123,
+        "pdf_end": 124,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 123,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0123.png",
+            "sha256": "6915efe1e6b0c0fe6f7357483f005dabe696ee34862bbd4d84c746d52ce25c7d"
+          },
+          {
+            "pdf_page": 124,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+            "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0124",
+            "pdf_page": 124,
+            "labels": [
+              "14-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+            "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+            "unit_id": "14",
+            "size_px": [
+              155,
+              174
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0008",
+      "original_text": "#e 表情\n\n人们日常说话中的指代物也并非全是词语，还有表情和语气等。这也是为何人们在微信等通信工具中交流时，常常会因为难以区分对方的真正意思而感到不安。\n\n",
+      "source_sha256": "60798369a40fdd427893d705e2e90f8e829527a49c55b24ccf2db33bafeaa565",
+      "explanation": "【本轮带读】表情与语气补足词语之外的指代；文字通信缺少这些线索可能增加意思不确定。原文用常常，不意味着所有文字交流都必然误解。",
+      "source_citations": [
+        "14-s0008"
+      ],
+      "prior_source_sha256": "60798369a40fdd427893d705e2e90f8e829527a49c55b24ccf2db33bafeaa565",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 650,
+        "end_char": 729,
+        "pdf_page": 124,
+        "pdf_end": 124,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 124,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+            "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0124",
+            "pdf_page": 124,
+            "labels": [
+              "14-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+            "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+            "unit_id": "14",
+            "size_px": [
+              155,
+              174
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0009",
+      "original_text": "#d 需要类化\n\n不过，<u>指代物</u>和<u>被指代物</u>一样，都有形式限制，那就是必须由<u>类化之后的事物</u>，即<u>概念（在绝对意义上）</u>来充当，不可以由未经类化的物质对象来充当。\n\n因为<u>未经类化的物质对象</u>各不相同，如果作为<u>指代物</u>或<u>被指代物</u>，就无法重复使用。\n\n",
+      "source_sha256": "7026b125e6726cdcb1b925e6760f20947cbac48ce0334bad2690cccecc564d04",
+      "explanation": "【本轮带读】内容自由之外，双方形式上必须是绝对意义已类化的概念；未经类化的物质对象各异无法复用。把识别某类字形与识别某类水果分别看作任务，勿把可见实物直接当抽象关系本身。",
+      "source_citations": [
+        "14-s0009"
+      ],
+      "prior_source_sha256": "7026b125e6726cdcb1b925e6760f20947cbac48ce0334bad2690cccecc564d04",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 729,
+        "end_char": 895,
+        "pdf_page": 124,
+        "pdf_end": 124,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 124,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+            "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0124",
+            "pdf_page": 124,
+            "labels": [
+              "14-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+            "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+            "unit_id": "14",
+            "size_px": [
+              155,
+              174
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0010",
+      "original_text": "#e 刹那指代\n\n例如，如果拿图14-1所示的具体图形作为指代物，由于没有经过抽象，一旦形状稍有不同，就不再是同一个事物了，因此不能作为指代物。\n\n![[Assets/Pages/page-0124.png]]\n\n图14-1\n\n只有经过类化后，该图形脱离了单一书写形态，成了一个类别，才可以作为指代物。这时，无论其形态是宋体、楷体、草书，还是电脑屏幕上的像素字，它们都属于<u>“猫”这个汉字（概念）</u>。\n\n",
+      "source_sha256": "bab80d1209a74f15f85902d364747bc448c620120d4b09d61634b822d4ff8be8",
+      "explanation": "【本轮带读】图14-1多色笔画的猫形若只按瞬时形状认同，一点改变就不同；类化后宋体楷体草书和像素字能同属猫字概念。该例说明字形判别的泛化，尚未说明读者已懂猫这种动物。",
+      "source_citations": [
+        "14-s0010"
+      ],
+      "prior_source_sha256": "bab80d1209a74f15f85902d364747bc448c620120d4b09d61634b822d4ff8be8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 895,
+        "end_char": 1102,
+        "pdf_page": 124,
+        "pdf_end": 124,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 124,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+            "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0124",
+            "pdf_page": 124,
+            "labels": [
+              "14-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+            "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+            "unit_id": "14",
+            "size_px": [
+              155,
+              174
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0011",
+      "original_text": "#d 模型先行\n\n指代物和被指代物都是概念，这意味着指代关系是大脑在抽象层面上所建立的一种对应关系。\n\n要在抽象层面上实现这种对应，大脑必须事先渐构两个判别模型：\n\n\n\n- 一个用于判别“什么可以被归为<u>指代物R</u>”。\n- 一个用于判别“什么可以被归为<u>被指代物E</u>”。\n\n",
+      "source_sha256": "d428fe7d62b616b913dc899f3168b35190ae0788fc60355e521c3bf0fbfdd61d",
+      "explanation": "【本轮带读】在抽象层建立指代前，需判别什么属于符号R和什么属于含义E的两个模型。认识符号侧不能替代含义侧；跨页的两条模型条件都须读全。",
+      "source_citations": [
+        "14-s0011"
+      ],
+      "prior_source_sha256": "d428fe7d62b616b913dc899f3168b35190ae0788fc60355e521c3bf0fbfdd61d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 1102,
+        "end_char": 1249,
+        "pdf_page": 124,
+        "pdf_end": 125,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 124,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+            "sha256": "05732a353618388e6350f6e470019f677b42ffd94ec42f0aabe45237bec6a279"
+          },
+          {
+            "pdf_page": 125,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0125.png",
+            "sha256": "4e43ad753b8ebc9782d4541d6ac962047116afa12147648f09160053af20e0a0"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0124",
+            "pdf_page": 124,
+            "labels": [
+              "14-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+            "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+            "unit_id": "14",
+            "size_px": [
+              155,
+              174
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0125",
+            "pdf_page": 125,
+            "labels": [
+              "14-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0125.png",
+            "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2",
+            "unit_id": "14",
+            "size_px": [
+              865,
+              456
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0012",
+      "original_text": "#d 视为对象\n\n当进入抽象层面后，指代物与被指代物又会被类对象化，被视为对象。指代关系则是在这两个对象之间建立的一种直接对应，而非像模型预测那样是两个概念外延之间的映射。\n\n",
+      "source_sha256": "40e7b6126c5ab4c73df0e9b667b3bdf8211a01e9605eda2bbd3f7b097fe57f70",
+      "explanation": "【本轮带读】两个概念类对象化后，指代是概念作为整体对象的直接对应；模型预测是两个外延的具体对象映射。区分靠正在处理的任务，不能见箭头就归为同一种关系。",
+      "source_citations": [
+        "14-s0012"
+      ],
+      "prior_source_sha256": "40e7b6126c5ab4c73df0e9b667b3bdf8211a01e9605eda2bbd3f7b097fe57f70",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 1249,
+        "end_char": 1337,
+        "pdf_page": 125,
+        "pdf_end": 125,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 125,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0125.png",
+            "sha256": "4e43ad753b8ebc9782d4541d6ac962047116afa12147648f09160053af20e0a0"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0125",
+            "pdf_page": 125,
+            "labels": [
+              "14-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0125.png",
+            "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2",
+            "unit_id": "14",
+            "size_px": [
+              865,
+              456
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0013",
+      "original_text": "#e 苹果指代\n\n为方便描述，我们将视觉感知层面设为对象层。\n\n如图14-2所示，在此层面上，我们对其中<u>一群不同的笔画组合</u>进行抽象，忽略其差异，提取共性后，划分出<u>“苹果”汉字的概念</u>，以及它的<u>负概念</u>（非“苹果”汉字）。\n\n![[Assets/Pages/page-0125.png]]\n\n图14-2\n\n同样地，我们再次抽象，划分出<u>一种特定水果</u>的概念。注意，图中虽然展示的是<u>水果的画像</u>，但这里想表达的是<u>可以吃的水果</u>。\n\n接着，我们让<u>“苹果”汉字</u>作为指代物，让<u>这种水果</u>作为被指代物，建立一个指代关系。当大脑见到<u>“苹果”汉字的任何一个具体现象</u>时，就直接联想到<u>这种水果</u>。\n\n此时，指代物和被指代物这两个概念都被视为了对象。\n\n倘若是模型预测，如图14-3所示，从<u>年号</u>到<u>年的天数</u>这两个概念之间的<u>映射关系</u>，\n\n\n\n则会考虑<u>具体的年号</u>对应<u>哪个具体的天数</u>。\n\n![[Assets/Pages/page-0126.png]]\n\n图14-3\n\n",
+      "source_sha256": "e8cc81c3156e70ea5e18439f3d5f25c745734be79ff4a46c0891012da2a6e599",
+      "explanation": "【本轮带读】视觉感知设为对象层，先把不同苹果字形归类，再把不同可食水果归类，右层让字概念指水果概念；水果照片只是示意，所指是可吃水果。年份到天数则逐个考虑1990等年份对应365或366的具体值。图14-3绿色箭头原标指代关系，与正文模型预测用途有张力，原图保留并单列待查。",
+      "source_citations": [
+        "14-s0013"
+      ],
+      "prior_source_sha256": "e8cc81c3156e70ea5e18439f3d5f25c745734be79ff4a46c0891012da2a6e599",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 1337,
+        "end_char": 1853,
+        "pdf_page": 125,
+        "pdf_end": 126,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 125,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0125.png",
+            "sha256": "4e43ad753b8ebc9782d4541d6ac962047116afa12147648f09160053af20e0a0"
+          },
+          {
+            "pdf_page": 126,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+            "sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0125",
+            "pdf_page": 125,
+            "labels": [
+              "14-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0125.png",
+            "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2",
+            "unit_id": "14",
+            "size_px": [
+              865,
+              456
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0126-part-1",
+            "pdf_page": 126,
+            "labels": [
+              "14-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png",
+            "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+            "unit_id": "14",
+            "size_px": [
+              841,
+              436
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0126-part-2",
+            "pdf_page": 126,
+            "labels": [
+              "14-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png",
+            "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+            "unit_id": "14",
+            "size_px": [
+              853,
+              457
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0014",
+      "original_text": "#d 多指代\n\n此外，同一个指代物可对应多个被指代物，同一个被指代物可对应多个指代物。\n\n",
+      "source_sha256": "6f4542e8041e12a06458366876f93ba8db212d1f24572f5badfd9ffc1c3b85f2",
+      "explanation": "【本轮带读】一个符号可有多个含义，一个含义也可有多个符号，两个方向分别提出。多对多允许不同语境选择，不意味着一次使用已自动确定所有所指。",
+      "source_citations": [
+        "14-s0014"
+      ],
+      "prior_source_sha256": "0dd09e5d68e661b024b8c45d2368e225ce8a1b5f0ccf36eb68a2a6854c26ae23",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 1853,
+        "end_char": 1898,
+        "pdf_page": 126,
+        "pdf_end": 126,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 126,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+            "sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0126-part-1",
+            "pdf_page": 126,
+            "labels": [
+              "14-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png",
+            "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+            "unit_id": "14",
+            "size_px": [
+              841,
+              436
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0126-part-2",
+            "pdf_page": 126,
+            "labels": [
+              "14-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png",
+            "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+            "unit_id": "14",
+            "size_px": [
+              853,
+              457
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0015",
+      "original_text": "#e 苹果手机\n\n如图14-4所示，这种水果可以有多个符号（指代物），比如<u>英文“apple”</u>。而<u>“苹果”文字</u>还可以有多个含义（被指代物），比如一种手机。\n\n![[Assets/Figures/figure-page-0126-part-2.png]]\n\n图14-4\n\n",
+      "source_sha256": "e21fc00e520985c70bc63656a0386bb734a62ac651758ac9dd55316289b137b8",
+      "explanation": "【本轮带读】图14-4把苹果与apple两字概念、手机与水果两含义概念分开；水果多名称、苹果可指手机说明前段两方向。原图有四条指代箭头，不应漏去apple通向手机的图示。",
+      "source_citations": [
+        "14-s0015"
+      ],
+      "prior_source_sha256": "ad3714ed2c237e76664cd78f0ccd41dba378b12fbec729a25562219ba394cb72",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 1898,
+        "end_char": 2046,
+        "pdf_page": 126,
+        "pdf_end": 126,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 126,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+            "sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0126-part-1",
+            "pdf_page": 126,
+            "labels": [
+              "14-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png",
+            "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+            "unit_id": "14",
+            "size_px": [
+              841,
+              436
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0126-part-2",
+            "pdf_page": 126,
+            "labels": [
+              "14-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png",
+            "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+            "unit_id": "14",
+            "size_px": [
+              853,
+              457
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0016",
+      "original_text": "#c 说明 天然规定\n\n那么，指代物和被指代物之间，有没有什么先天的必然规定呢？\n\n\n\n",
+      "source_sha256": "6c52882826d9038d931c80fe0a6021cac5ebcbdebeb5de3ef667409bd29b24c6",
+      "explanation": "【本轮带读】问搭配是否先天必然，为各国命名、变量和词源例组织共同问题。先辨自然强制与历史原因，才读否定答案。",
+      "source_citations": [
+        "14-s0016"
+      ],
+      "prior_source_sha256": "6c52882826d9038d931c80fe0a6021cac5ebcbdebeb5de3ef667409bd29b24c6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2046,
+        "end_char": 2090,
+        "pdf_page": 126,
+        "pdf_end": 126,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 126,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+            "sha256": "9b42a37785fa5cc534a0e7042953e5dc5eaf64958bda96efec594065d0d5846f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0126-part-1",
+            "pdf_page": 126,
+            "labels": [
+              "14-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png",
+            "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+            "unit_id": "14",
+            "size_px": [
+              841,
+              436
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0126-part-2",
+            "pdf_page": 126,
+            "labels": [
+              "14-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png",
+            "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+            "unit_id": "14",
+            "size_px": [
+              853,
+              457
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0017",
+      "original_text": "#d 非天定\n\n答案是：没有。指代物和被指代物之间的指代搭配，可以自由选择。\n\n",
+      "source_sha256": "a113adfa45d79f4ff9dbcc41296e483610cb058cf632d4ed1bd257ab1f03b185",
+      "explanation": "【本轮带读】没有先天必然搭配，符号可自由选择。自由在建立对应时；使用阶段仍受个人目标或群体约定约束，不能直接推出可在同一推理中随时换含义。",
+      "source_citations": [
+        "14-s0017"
+      ],
+      "prior_source_sha256": "a113adfa45d79f4ff9dbcc41296e483610cb058cf632d4ed1bd257ab1f03b185",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2090,
+        "end_char": 2130,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0018",
+      "original_text": "#e 各国苹果\n\n例如，对于<u>苹果</u>这个概念，物质世界中并没有某个先天规定说“非用某个特定的书写符号不可”。不管用哪个符号，都可以实现指代功能。这也是为什么汉语中的书写符号是“苹果”，英语中的书写符号是“apple”，日语中的书写符号是“りんご”。\n\n",
+      "source_sha256": "79982bd710ccbd06add3d8b1aa40dc56878ddfcc92308268b1de1c64b93ab2f3",
+      "explanation": "【本轮带读】同一水果在汉语苹果、英语apple、日语りんご用不同书写符号，显示物理对象未规定唯一名称。此例没有说跨语言表达的一切细微用法均相同。",
+      "source_citations": [
+        "14-s0018"
+      ],
+      "prior_source_sha256": "79982bd710ccbd06add3d8b1aa40dc56878ddfcc92308268b1de1c64b93ab2f3",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2130,
+        "end_char": 2261,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0019",
+      "original_text": "#e 变量命名\n\n又如，在程序编写和数学建模中，人们可以自由地给变量命名。尽管程序员不能使用“保留字”，但在一种编程语言建立之初，创始人也可以自由地选择“保留字”。\n\n",
+      "source_sha256": "bb88d3db97daa2b2a350749792a26f818e35a5746dd3f3fd14e7e10f997df72b",
+      "explanation": "【本轮带读】变量名字可选，程序员受已定保留字约束，而语言创始之初保留字也由人选。分清初始建制自由与既有规则，勿把本段当成编程命名完全无约束。",
+      "source_citations": [
+        "14-s0019"
+      ],
+      "prior_source_sha256": "bb88d3db97daa2b2a350749792a26f818e35a5746dd3f3fd14e7e10f997df72b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2261,
+        "end_char": 2345,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0020",
+      "original_text": "#e 为何叫它\n\n这也是为何，当家长面对“为什么苹果叫苹果”的提问时，可以给孩子讲述历史典故，可以给孩子介绍词源，但却无法像解释物理定律那样给出一个“天然规定”。\n\n",
+      "source_sha256": "64348c428d7efe37d40c36eb98cb4de34e75bfb7ad1bc3ab537eb3167b4b8206",
+      "explanation": "【本轮带读】为何叫苹果可以用词源历史解释，但不能给出物理规律式的天然必用规定。历史上某名形成的原因与逻辑上只能用该名是两种问题。",
+      "source_citations": [
+        "14-s0020"
+      ],
+      "prior_source_sha256": "64348c428d7efe37d40c36eb98cb4de34e75bfb7ad1bc3ab537eb3167b4b8206",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2345,
+        "end_char": 2428,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0021",
+      "original_text": "#c 说明 可有倾向\n\n注意，这并不是在否定“某些原因会使人们倾向某种指代搭配”。\n\n例如，出于便捷性考虑，人们倾向用<u>便于随时操控的事物</u>作为<u>难以随时操控的事物</u>的指代物，声音也因此成为了人们最常用的指代物。但不选用声音，人们一样可以实现指代效果，比如，运用手语符号。\n\n又如，出于易懂性考虑，人们倾向用<u>与被指代物在形象上相似的事物</u>作为指代物，例如<u>临摹的图画</u>和<u>模仿的声音</u>等。但不选用这种指代物，人们一样可以实现指代效果，只不过会牺牲易懂性。事实上，人们确实会为了便捷性而牺牲易懂性。人们的这种选择也反映了“非天定”这一特点。\n\n",
+      "source_sha256": "e5aac530420671d12f2f3e7f82b00f6872ff6945ea71555c9dc8ad3909180e9f",
+      "explanation": "【本轮带读】非天定不否定倾向：便捷可选声音或手语，易懂可选肖像拟声，也可为便捷牺牲相似性。倾向与唯一必然不同，符号材料选择需结合目标代价。",
+      "source_citations": [
+        "14-s0021"
+      ],
+      "prior_source_sha256": "e5aac530420671d12f2f3e7f82b00f6872ff6945ea71555c9dc8ad3909180e9f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2428,
+        "end_char": 2725,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0022",
+      "original_text": "#d 个人遵守\n\n当一个人建立了指代关系后，为了实现个人目标（如扩展记忆和辅助思考等），该人会自行遵守所建立的指代关系。此时，指代关系是稳固的。\n\n\n\n",
+      "source_sha256": "a8376cddd73cd071a06c89627ba8ea1054dc4e0be6b31b36cda25b36bbedcc00",
+      "explanation": "【本轮带读】个人为扩展记忆、辅助思考等目标建立并自行遵守对应，获得稳固关系。稳固来自持续使用规则与目的，不来自对象天然指定符号。",
+      "source_citations": [
+        "14-s0022"
+      ],
+      "prior_source_sha256": "a8376cddd73cd071a06c89627ba8ea1054dc4e0be6b31b36cda25b36bbedcc00",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2725,
+        "end_char": 2801,
+        "pdf_page": 127,
+        "pdf_end": 127,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 127,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0127.png",
+            "sha256": "da77d80003b6449e8af85bb06c02561c5e31c405556262e2867319ea059bb0cc"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0023",
+      "original_text": "#e 编程命名\n\n例如，当一个人给程序中的变量命名后，为了能让程序准确运行，该人会自行遵守自己所建的指代关系。\n\n",
+      "source_sha256": "9390abcac73619fb16aa6e47942ba925a5cac3f24d4412e772fcd4004c4a3886",
+      "explanation": "【本轮带读】程序变量命名之后须遵守对应才能准确运行，用来支持个人遵守。可改名但须同步使用位置，不能把同名不同所指造成的运行错误称自然自由。",
+      "source_citations": [
+        "14-s0023"
+      ],
+      "prior_source_sha256": "9390abcac73619fb16aa6e47942ba925a5cac3f24d4412e772fcd4004c4a3886",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2801,
+        "end_char": 2858,
+        "pdf_page": 128,
+        "pdf_end": 128,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0024",
+      "original_text": "#e 笔记规则\n\n又如，一个人发明了一套记笔记方法，用不同的颜色和标记来代表不同的意思。为了让笔记能有效辅助自己学习或工作，该人会遵守自己所建的指代关系。\n\n",
+      "source_sha256": "32b436986bf51e92177af6f15ef12c88ee5238009e3d51bb6012edb06f4d4a13",
+      "explanation": "【本轮带读】笔记颜色与标记由个人发明并一贯使用才能辅助回读。颜色相同不保证不同人的含义相同；本例仅说明个人规则稳定的收益。",
+      "source_citations": [
+        "14-s0024"
+      ],
+      "prior_source_sha256": "32b436986bf51e92177af6f15ef12c88ee5238009e3d51bb6012edb06f4d4a13",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2858,
+        "end_char": 2937,
+        "pdf_page": 128,
+        "pdf_end": 128,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0025",
+      "original_text": "#d 约定俗成\n\n但在群体使用的自然语言中，情况就复杂了。由于每个人都可以建立不同的指代关系，那么<u>自然语言中的指代关系</u>，就只能依靠人与人之间的约定俗成了。这种约定存在时期和地域的局限性。\n\n",
+      "source_sha256": "6f4b9fc1cb3184444501ed2b391bdd85d749e04486a6b3f96cb2d4eeb3ba60a5",
+      "explanation": "【本轮带读】群体自然语言依约定俗成，约定有时期地域局限。由个人可建不同对应转到群体共同协调，不能把约定当全球永久唯一。",
+      "source_citations": [
+        "14-s0025"
+      ],
+      "prior_source_sha256": "6f4b9fc1cb3184444501ed2b391bdd85d749e04486a6b3f96cb2d4eeb3ba60a5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 2937,
+        "end_char": 3039,
+        "pdf_page": 128,
+        "pdf_end": 128,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0026",
+      "original_text": "#e 蒜苗蒜薹\n\n例如，当听到“蒜苗”一词时，不同地区的人会联想到不同的被指代物。\n\n有人会联想到图14-5中左侧的植物，有人则会联想到图中右侧的植物。\n\n![[Assets/Pages/page-0128.png]]\n\n图14-5\n\n不同地区的人，对这两种植物有非常多的别名，而且还会相互重名。\n\n",
+      "source_sha256": "14da470e3785dcdd127e828920290e946148ddfba5e7b9720ae15821142c5cc2",
+      "explanation": "【本轮带读】蒜苗在不同地区可指左侧带白色基部的叶苗或右侧细长束状茎，图14-5呈现两个对象。原文强调别名与重名，不应代替各地区宣布一个名称永远正确。",
+      "source_citations": [
+        "14-s0026"
+      ],
+      "prior_source_sha256": "14da470e3785dcdd127e828920290e946148ddfba5e7b9720ae15821142c5cc2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3039,
+        "end_char": 3189,
+        "pdf_page": 128,
+        "pdf_end": 128,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0027",
+      "original_text": "#d 指代误解\n\n虽说是约定俗成，但由于每个人的成长经历、知识水平等背景不同，人们仍会频频误解别人的指代。\n\n",
+      "source_sha256": "e719125712745888d2ac9821d79290f169a0421798b19fa55150f8b5974030e4",
+      "explanation": "【本轮带读】成长经历与知识背景不同，群体有约定仍可能误解。它提出下一段争论的原因，未把每次意见差异都归结为同词异义。",
+      "source_citations": [
+        "14-s0027"
+      ],
+      "prior_source_sha256": "e719125712745888d2ac9821d79290f169a0421798b19fa55150f8b5974030e4",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3189,
+        "end_char": 3244,
+        "pdf_page": 128,
+        "pdf_end": 128,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0028",
+      "original_text": "#e 网络争论\n\n网络争论就是最好的例子之一。争论双方都以为彼此在讨论同一个问题，但其实各自对很多词汇的指代并不相同，常常是鸡同鸭讲。\n\n例如，在网络上对于“中医是不是科学”的讨论中，“科学”一词至少就有两\n\n\n\n种<u>含义（被指代物）</u>，一种是<u>从西方演化而来的、创造知识的方法论</u>，还有一种是<u>有效的知识</u>。网友们看似在讨论同一个问题，但有的在讨论“中医是不是西方的方法论”，有的在讨论“中医是不是有效的知识”。\n\n同样地，“情商是否比智商更重要”“语言是否影响思维”“选择是否大于努力”“AI是否具有意识”……大量的争论都存在“鸡同鸭讲”和“跨服聊天”的现象。\n\n",
+      "source_sha256": "00d80c45a816429a8d98ad53191fd0b5d14610b05b7bed6d7aed2d8dbb05b8b5",
+      "explanation": "【本轮带读】科学至少可指创造知识的方法论或有效知识，关于中医的同一句问题可能因所指不同而各答各的。其余情商/语言/努力/AI争论列为同类可能，消歧只是先让双方问同一问题，尚未解决实质真假。",
+      "source_citations": [
+        "14-s0028"
+      ],
+      "prior_source_sha256": "00d80c45a816429a8d98ad53191fd0b5d14610b05b7bed6d7aed2d8dbb05b8b5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3244,
+        "end_char": 3543,
+        "pdf_page": 128,
+        "pdf_end": 129,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 128,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+            "sha256": "f9d4459ee2292457aae7af72578ccc5e0fb40bcaf8b614c111338995de587ff1"
+          },
+          {
+            "pdf_page": 129,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+            "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0128",
+            "pdf_page": 128,
+            "labels": [
+              "14-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+            "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+            "unit_id": "14",
+            "size_px": [
+              659,
+              242
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "14-s0029",
+      "original_text": "#d 语义变迁\n\n同时，这种约定还经常会被打破，并建立起新的约定，使得一个词汇的含义发生显著变化。该现象也被称为“语义变迁”。\n\n",
+      "source_sha256": "1817d8de8837bb7c269ee85fc7c80f7b54e7539d4e72a06e5f8bbabf25881e38",
+      "explanation": "【本轮带读】语义变迁是旧约定被打破并形成新约定，使词义显著改变。它是群体使用层变化，不能仅因某人一次换说法就断言约定已更新。",
+      "source_citations": [
+        "14-s0029"
+      ],
+      "prior_source_sha256": "1817d8de8837bb7c269ee85fc7c80f7b54e7539d4e72a06e5f8bbabf25881e38",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3543,
+        "end_char": 3608,
+        "pdf_page": 129,
+        "pdf_end": 129,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 129,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+            "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0030",
+      "original_text": "#e 哈基咪\n\n例如，“哈基咪”是日语“はちみ”的音译，本义是“蜂蜜”，但经过机缘巧合的网络传播，最终在中文里变成了“猫咪”的意思。\n\n",
+      "source_sha256": "272954faf3cb999e76b24c35048fe5929a251bf997d43fe88c170c7699fab13e",
+      "explanation": "【本轮带读】哈基咪由本书所写日语はちみ/蜂蜜到中文猫咪展示传播后所指变化。扫描同样写はちみ，词源表述保持原样；本輪只核来源，不补作独立词源或最新用法证明。",
+      "source_citations": [
+        "14-s0030"
+      ],
+      "prior_source_sha256": "272954faf3cb999e76b24c35048fe5929a251bf997d43fe88c170c7699fab13e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3608,
+        "end_char": 3676,
+        "pdf_page": 129,
+        "pdf_end": 129,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 129,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+            "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0031",
+      "original_text": "#d 偷换概念\n\n此外，人们有时也会有意或无意地将<u>一个词约定的所指</u>，从一个概念偷换成另一个概念。这种行为叫作“偷换概念”。偷换概念中的“偷”是“隐蔽”的含义。\n\n不必认为偷换概念一定是负面的。因为语言除了有描述现实的用途，还有争夺权力的用途，也就是让他人按自己的意愿行事。在争夺权力的目标下，人们当然要打破约定的指代关系，不再遵守描述现实时的规则。在<u>以获胜为目的的辩论</u>中，<u>不被发现地偷换概念</u>对辩手而言，更是十分重要的技能。倘若真的完全按照科学结论来辩论，那拿到假命题的一方在开辩之前就该认输。\n\n之所以人们对“偷换概念”存在负面印象，是因为承受方一旦发现，就会指责实施方的偷换行为，但没被发现时，实施方却不会张扬，导致偷换概念的正面意义不常被人们讨论。\n\n",
+      "source_sha256": "836fb2cd77b42ea2d9b058398f43eaaafe6893453487b19b20f0f0d69406462a",
+      "explanation": "【本轮带读】偷换是对话中隐蔽改变既约定所指，可有意或无意。作者另论描述现实与争权目标，并给其策略性正面评价；须保留此作者观点，同时区分话术达到目标与沿同一含义得到可靠结论。",
+      "source_citations": [
+        "14-s0031"
+      ],
+      "prior_source_sha256": "836fb2cd77b42ea2d9b058398f43eaaafe6893453487b19b20f0f0d69406462a",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 3676,
+        "end_char": 4025,
+        "pdf_page": 129,
+        "pdf_end": 129,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 129,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+            "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0032",
+      "original_text": "#e 饭桌下玩\n\n这里举几个偷换概念的例子。\n\n一位妈妈说：“不许在饭桌上玩手机。”\n\n孩子回答：“好的，那我在饭桌下玩。”\n\n\n\n对话中，妈妈用“饭桌上”指代<u>用餐期间</u>，而孩子将这个所指替换成了<u>在饭桌的上方</u>。\n\n",
+      "source_sha256": "60d2682b1b643764c622e3cfd208c4e9df48d7368bb1d1ba89c05516b2b38897",
+      "explanation": "【本轮带读】饭桌上由妈妈所指用餐期间被孩子换为饭桌上方，所以下方玩并未满足原要求。跨页读到解释，才看见被换的是时间与空间而非单纯同一句玩笑。",
+      "source_citations": [
+        "14-s0032"
+      ],
+      "prior_source_sha256": "60d2682b1b643764c622e3cfd208c4e9df48d7368bb1d1ba89c05516b2b38897",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4025,
+        "end_char": 4145,
+        "pdf_page": 129,
+        "pdf_end": 130,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 129,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0129.png",
+            "sha256": "39c1e0e824deb5778c89501638c66814fa868224c2e134795b15ba30c47c6441"
+          },
+          {
+            "pdf_page": 130,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0130.png",
+            "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0033",
+      "original_text": "#e 外交回答\n\n还有一个民间流传的外交故事，虽不知真假，但却是非常好的正向例子。\n\n新中国成立之初，有西方记者问中国的领导人：“现在中国有6亿多人口，那么有多少个厕所来解决人们的生理问题？”领导人笑着回答：“两个，一个男厕所，一个女厕所。”\n\n在这个对话中，西方记者用“多少个”指代<u>总体数量</u>，试图通过询问中国的厕所总数来嘲讽中国卫生设施落后。领导人则将<u>“多少个”的指代含义</u>替换成<u>类别数量</u>，避免了直接回答可能令国家形象受损的问题。\n\n",
+      "source_sha256": "f331097f349f35f8ac93dcb72eec3b9756beeaafabb6442e39e3b15b6d7357f9",
+      "explanation": "【本轮带读】厕所多少个从总体数量换为男女类别数，说明策略回答回避原问题。原文明确民间故事真假未知、6亿多人口是故事设定，不能当已证实历史；作者称正向例属其用途评价。",
+      "source_citations": [
+        "14-s0033"
+      ],
+      "prior_source_sha256": "f331097f349f35f8ac93dcb72eec3b9756beeaafabb6442e39e3b15b6d7357f9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4145,
+        "end_char": 4383,
+        "pdf_page": 130,
+        "pdf_end": 130,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 130,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0130.png",
+            "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0034",
+      "original_text": "#e 没人说谎\n\n欧布利德斯也有一段论证：谁说谎，谁就是在说不存在的东西；不存在的东西是没办法说的，因此没有人说谎。\n\n在这段论证中，第一个“不存在的东西”所指的是<u>胡编乱造的东西</u>，但第二个“不存在的东西”的指代，被替换成了<u>未被创造的东西</u>。\n\n",
+      "source_sha256": "691f26ab37a70a0246f2aaae4e0966e268c5ed7e0988b04644bf5d71985e54e2",
+      "explanation": "【本轮带读】不存在的东西由胡编乱造换为未被创造，使没人说谎的结论不能沿原先含义推出。应标出两个所指的切换，勿因词形相同就接受推导。",
+      "source_citations": [
+        "14-s0034"
+      ],
+      "prior_source_sha256": "691f26ab37a70a0246f2aaae4e0966e268c5ed7e0988b04644bf5d71985e54e2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4383,
+        "end_char": 4518,
+        "pdf_page": 130,
+        "pdf_end": 130,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 130,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0130.png",
+            "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0035",
+      "original_text": "#d 含义不定\n\n在数学计算和编程中，为了确保准确，人们会<u>先定义、后描述</u>。各种指代关系是确定的。\n\n但在自然语言中，情况又变得复杂了，指代关系需要放置在语句中，才能确定。\n\n",
+      "source_sha256": "816945626e42418916315b8534eb2aa8a049f24a442c20fd211b1c9368a570bb",
+      "explanation": "【本轮带读】数学编程先定义后描述追求确定，自然语言要在语句中确定当前指代。该对比强调用法条件，不保证任何自然句子都无歧义或定义后的程序必然无错。",
+      "source_citations": [
+        "14-s0035"
+      ],
+      "prior_source_sha256": "816945626e42418916315b8534eb2aa8a049f24a442c20fd211b1c9368a570bb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4518,
+        "end_char": 4612,
+        "pdf_page": 130,
+        "pdf_end": 130,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 130,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0130.png",
+            "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0036",
+      "original_text": "#e light\n\n例如，我们无法仅靠“light”这个单词本身来确定其含义，只有放在句子中才能确定。\n\n- The room is filled with **light**.\n- This box is very **light**.\n- She prefers **light** colors.\n\n\n\n",
+      "source_sha256": "70e4d93f3e89b0fb10008bc4d1babb73ccc26eb31553759c7d56ce33ba9ec58b",
+      "explanation": "【本轮带读】light在三句中分别为光、重量轻、颜色浅；同一字形随语境取不同含义。判别需要句内修饰与位置，不只背一个词对应一个中文译名。",
+      "source_citations": [
+        "14-s0036"
+      ],
+      "prior_source_sha256": "70e4d93f3e89b0fb10008bc4d1babb73ccc26eb31553759c7d56ce33ba9ec58b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4612,
+        "end_char": 4767,
+        "pdf_page": 130,
+        "pdf_end": 130,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 130,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0130.png",
+            "sha256": "bee97930044b45e1133e0afe938b88aaacdeaf25b123c19cd6fe5ccabfa66032"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0037",
+      "original_text": "#e 意思意思\n\n网络上关于“意思”的一个中文考题段子，更能说明自然语言的含义只有放在语句中才能确定。\n\n> 局长：“你这是什么意思？”\n>\n> 小王：“没什么意思，就是意思意思。”\n>\n> 局长：“你这就不够意思了！”\n>\n> 小王：“小意思，小意思。”\n>\n> 局长：“你这人真有意思！”\n>\n> 小王：“其实也没有别的意思。”\n>\n> 局长：“那我就不好意思了。”\n>\n> 小王：“是我不好意思。”\n\n",
+      "source_sha256": "2b466558d61b2b09e1f1a848444b435a0c122d0e26e4b17b67868f4cb3a07140",
+      "explanation": "【本轮带读】意思段子八句保持相同字形却涉及意图、表示心意、够不够朋友、少量、趣味、另有目的与客气等用法。该段是网络段子材料，不据此证明某真实官员事件。",
+      "source_citations": [
+        "14-s0037"
+      ],
+      "prior_source_sha256": "2b466558d61b2b09e1f1a848444b435a0c122d0e26e4b17b67868f4cb3a07140",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4767,
+        "end_char": 4971,
+        "pdf_page": 131,
+        "pdf_end": 131,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 131,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0131.png",
+            "sha256": "8df383e993019cb0509525b33c1a3df3696d0f98c1e1ef9ff98582b7cdaad1d3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0038",
+      "original_text": "#c 说明 又一利器\n\n当我们建立好概念的代理机制后，我们对世界的认识能力便可以在概念世界的基础上，再加一把利刃。这把利刃就叫作“语言”。\n\n",
+      "source_sha256": "4169b807f040636befef7f82f0c0cda618cd36bd59228a13030edfa5a13a3216",
+      "explanation": "【本轮带读】代理机制使概念世界多了一种认识工具语言，承接前面的稳定与多义问题并引向下一章语言系统；单个代理已建立还须考察符号组织起来如何表达关系。",
+      "source_citations": [
+        "14-s0038"
+      ],
+      "prior_source_sha256": "4169b807f040636befef7f82f0c0cda618cd36bd59228a13030edfa5a13a3216",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 4971,
+        "end_char": 5042,
+        "pdf_page": 131,
+        "pdf_end": 131,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 131,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0131.png",
+            "sha256": "8df383e993019cb0509525b33c1a3df3696d0f98c1e1ef9ff98582b7cdaad1d3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0039",
+      "original_text": "### 主干提要\n\n1. 我们将代理的实施者称为指代物/能指/符号，将承受者称为被指代物/所指/含义。\n2. 指代物和被指代物必须是类化后的对象。\n3. 建立指代关系，要为指代物和被指代物都渐构判别模型。\n4. 同一个指代物可对应多个被指代物。\n5. 同一个被指代物可对应多个指代物。\n6. 指代搭配没有先天的规定。\n7. 自然语言中的指代关系是约定俗成的。\n8. 自然语言中的词语会发生语义变迁。\n9. 自然语言被用于争夺权力时，经常会出现偷换概念。\n10. 自然语言中的词语的指代，是在使用中确定的。\n\n\n\n",
+      "source_sha256": "b10295735c9b27e17e6bfcd70a039bf1c0c2f79fc132c527775e323ead8ddc70",
+      "explanation": "【本轮带读】十条主干按双方名称、类化/判模、多对多、非天定、约定、变迁、策略偷换和使用确定回收。回想时需同时说出指代整体对应与预测外延映射的不同，勿仅背十条。",
+      "source_citations": [
+        "14-s0039"
+      ],
+      "prior_source_sha256": "b10295735c9b27e17e6bfcd70a039bf1c0c2f79fc132c527775e323ead8ddc70",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 5042,
+        "end_char": 5298,
+        "pdf_page": 131,
+        "pdf_end": 131,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 131,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0131.png",
+            "sha256": "8df383e993019cb0509525b33c1a3df3696d0f98c1e1ef9ff98582b7cdaad1d3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "14-s0040",
+      "original_text": "### 概念提要\n\n- 能指：指代物。\n- 所指：被指代物。\n- 符号：指代物。\n- 含义：被指代物。\n- 指代关系：指代物与被指代物之间建立的关系。\n- 语义变迁：一个符号的所指，从一种约定俗成变成另一种约定俗成。\n- 偷换概念：在对话中隐蔽地改变符号的所指。\n\n",
+      "source_sha256": "3e1f5b3fec3d1d56554d54934d3bd5f9204b00de5ed8fb2a091d6ebe982dc084",
+      "explanation": "【本轮带读】七项概念提要回收两侧同义名、关系、变迁与偷换。变迁从一种群体约定到另一种，偷换在对话隐蔽改所指；二者同有变化却不能混同。",
+      "source_citations": [
+        "14-s0040"
+      ],
+      "prior_source_sha256": "3e1f5b3fec3d1d56554d54934d3bd5f9204b00de5ed8fb2a091d6ebe982dc084",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/14.md",
+        "start_char": 5298,
+        "end_char": 5431,
+        "pdf_page": 132,
+        "pdf_end": 132,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 132,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0132.png",
+            "sha256": "d8d953f321b211da3d3274934c400cd2e9e43ba68922f9ed973bc47fabe6d8e2"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "28ee0662fa29739443dbc98155f52f49ecd5d2c52a10089845deeb1ce24cae44",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/14.json",
+    "fields": {
+      "chapter_question": "14-s0002–0005把13-s0011概念代理具体化：谁代理谁、双方能由什么充当、怎样建立对应；0016及0025以后追问为何非天定搭配仍有稳定和误解。",
+      "definitions_and_distinctions": "14-s0004与0040规定指代物=能指=符号、被指代物=所指=含义；0006内容不限而0009形式须类化；0011两判别模型；0012指代是类对象直接对应、模型预测为外延映射；0029群体语义变迁与0031隐蔽偷换不同。",
+      "argument_in_source_order": "14-s0002–0004两类比命名；0005–0011不限内容/需类化/判模先行；0012–0015整体指代与逐项预测及多对多；0016–0021非天定与选择倾向；0022–0028个人规则、群体约定和误解；0029–0034变迁/偷换及三例；0035–0037语句确定；0038转语言，0039–0040提要。",
+      "examples_and_analogies": "14-s0002法律代理、0003替身仅移用三项角色；0007言外之意、0008表情说明非词线索；0010猫字字体；0013苹果字/可食水果对年份/天数；0015双名称双含义；0018各国语词、0019变量、0020词源；0023–0024程序/笔记遵守；0026植物地域；0028科学两义；0030哈基咪；0032–0034分别换时间/空间、总量/类别、虚构/未创造；0036三句light、0037八句意思。",
+      "figures_and_tables": "PDF123–132十页与五幅原PNG都实际打开。14-1彩色猫笔画；14-2左对象层字形/水果抽象到右共象层两点，绿色指代；14-3左具体年份映射天数，右绿色原标签指代关系须保留疑点；14-4四条符号到含义箭头显示多对多；14-5两束不同植物，无强制左右命名。无数据表。",
+      "conditions_and_limits": "14-s0009绝对意义概念限定；0013视觉层为当前对象层且画像示意可吃水果；0019已建保留字约束；0021倾向不等必然；0025时期地域；0028至少两义且消歧不解决实质判断；0031策略观点归作者；0033真假未知；0035语境不保证所有句子唯一。",
+      "links_to_previous_and_next": "实际补读02-s0021–0023判别模型、04-s0003–0005类对象化、04-s0018–0020相对层级、13-s0010–0012代理与跨时空整合。14-s0011–0012将这些机制合为指代建立条件，0038引到15章语言组织，不把用词熟练当模型已继承。",
+      "author_editor_new_separation": "原书层references/units/14.md及十页扫描/五PNG；完整旧批注含图14-3标签提示、策略用途与可靠推理分开及离线情境答案，属于前阶段编者。此文件逐段解释、两个新场景与判据属本轮；官网仅框架，不声明获得作者本章右栏。",
+      "unresolved_questions": "图14-3绿色箭头写指代关系而14-s0013正文明确模型预测/外延映射，原图不改；原图还列364/367这两个未被四个年份箭头命中的数，按图保留不当真实年长结论。14-s0030日语词源写はちみ，扫描相同，本轮不暗补字。独立审查与新情境作答pending；全局semantic_truth_certified=false。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0123-c01",
+        "pdf_page": 123,
+        "before": "同样地，当我们讨论概念的代理时，也需要明确区分<u>代理的实施者</u>和<u>承受者</u>。",
+        "after": "同样地，当我们讨论概念的代理时，也需要明确区分代理的<u>实施者</u>和<u>承受者</u>。",
+        "category": "markup",
+        "location": "符号含义首句",
+        "rationale": "3倍渲染局部实际查看，印刷下画线从“实施者”起，不包括其前“代理的”。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0126-c01",
+        "pdf_page": 126,
+        "before": "此外，同一个指代物可对应<u>多个</u>被指代物，同一个被指代物可对应<u>多个</u>指代物。",
+        "after": "此外，同一个指代物可对应多个被指代物，同一个被指代物可对应多个指代物。",
+        "category": "markup",
+        "location": "多指代正文",
+        "rationale": "原扫描本句两处“多个”均无下画线；转写多加强调。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0126-c02",
+        "pdf_page": 126,
+        "before": "图14-4\n\n#c 说明 天然规定",
+        "after": "![[Assets/Figures/figure-page-0126-part-2.png]]\n\n图14-4\n\n#c 说明 天然规定",
+        "category": "embedding",
+        "location": "苹果手机例段正文后、图14-4图号前",
+        "rationale": "印刷图在此段落位置；转写相邻仅图号，补已有原图裁切嵌入。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [
+      {
+        "pdf_page": 126,
+        "quote": "指代关系",
+        "location": "图14-3绿箭头",
+        "note": "原印术语如此，而邻页正文介绍模型预测及外延映射；记录图文疑点，保留原图。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 126,
+        "quote": "364、367",
+        "location": "图14-3天数集合",
+        "note": "原图确列这两个备选数，四个年份箭头实际指365或366；不将原印改成常识年长。",
+        "leave_unchanged": true
+      },
+      {
+        "pdf_page": 129,
+        "quote": "“はちみ”的音译，本义是“蜂蜜”",
+        "location": "哈基咪例段",
+        "note": "扫描确为はちみ，词源/假名完整性可能有原印疑点，不能暗补字。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/14.md",
+    "text": "## 第14章 能指所指\r\n\r\n### 本章脉络\r\n\r\n先借代理人与替身关系区分符号、含义、指代关系，再明确双方都需要类化。随后区分类对象之间的指代与外延之间的预测，最后解释任意搭配为何在个人和群体中仍需稳定约定，并由此分析歧义、变迁和偷换。\r\n\r\n### 法律代理·替身演员·符号含义\r\n\r\n原文：[原文·法律代理](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0002) · [原文·替身演员](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0003) · [原文·符号含义](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0004)\r\n\r\n两个类比都不是让读者研究诉讼或拍戏，而是帮助把“实施代理的东西”和“被代替的东西”分开。能指、符号、指代物在本书中指同一侧；所指、含义、被指代物指另一侧。指代关系属于两侧之间的连接，不应把符号的物理外观直接当作它的含义。\r\n\r\n### 谁有资格·指代物·言外之意·表情\r\n\r\n原文：[原文·谁有资格](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0005) · [原文·指代物](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0006) · [原文·言外之意](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0007) · [原文·表情](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0008)\r\n\r\n说话时机、沉默、表情和语调都可能承担代理，说明符号不限于词。拒绝邀请的例子要求结合场景确定到底是哪种线索在传达拒绝。文字聊天减少这类附属线索，便可能使相同词句被读成不同态度；这不是“文字一定误解”，而是共同约定和可用线索不足时更难确定所指。\r\n\r\n### 需要类化·刹那指代·模型先行\r\n\r\n原文：[原文·需要类化](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0009) · [原文·刹那指代](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0010) · [原文·模型先行](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0011)\r\n\r\n手写“猫”每次笔画都不同，若只认某一次的形状，符号便无法重复使用。能识别不同字体为同一个字，需要符号侧的判别模型；能识别不同猫为所说的猫，需要含义侧的判别模型。两者都成立后才有稳定指代，因此读得出一个字仍可能不懂它代理的概念。\r\n\r\n### 视为对象·苹果指代·多指代·苹果手机\r\n\r\n原文：[原文·视为对象](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0012) · [原文·苹果指代](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0013) · [原文·多指代](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0014) · [原文·苹果手机](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0015)\r\n\r\n汉字与水果之间的联系把两个概念各视为一个整体，建立“这个符号指这个含义”的对应；年份到天数则需确定每个年份对应几天，是外延之间的映射。这一区分靠当前用途，不能只看箭头形式。编者图注提示：原图14-3的上层绿色箭头标为“指代关系”，此标签按原图保留；邻近正文讨论的是年份→年天数的模型预测（外延映射）。阅读时应依据下层具体年份与天数的对应来辨别当前任务，不能单凭图中文字把这种逐对象映射当成整体符号的指代。苹果与apple可指同一水果，苹果一词又可指手机，说明符号与含义并非一一锁死。\r\n\r\n### 天然规定·非天定·各国苹果·变量命名·为何叫它\r\n\r\n原文：[原文·天然规定](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0016) · [原文·非天定](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0017) · [原文·各国苹果](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0018) · [原文·变量命名](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0019) · [原文·为何叫它](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0020)\r\n\r\n同一水果在不同语言中有不同名称，变量也能另取名，说明搭配不由对象的物理属性唯一规定。词源能解释某个历史选择，不能把历史原因变成自然法则。变量名称可选并不意味着使用期间可任意改变其含义；命名自由与规则一致是两个问题。\r\n\r\n### 可有倾向·个人遵守·编程命名·笔记规则\r\n\r\n原文：[原文·可有倾向](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0021) · [原文·个人遵守](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0022) · [原文·编程命名](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0023) · [原文·笔记规则](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0024)\r\n\r\n便于操控、容易理解会使某些代理更常被选中，但偏好不等于必然。个人为程序或笔记设定对应后，要持续遵守，才能运行或回读。于是“非天定”并不推出“怎么用都一样”：目标要求约定稳定，改名或改标记时必须同步更新所指和使用位置。\r\n\r\n### 约定俗成·蒜苗蒜薹·指代误解·网络争论\r\n\r\n原文：[原文·约定俗成](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0025) · [原文·蒜苗蒜薹](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0026) · [原文·指代误解](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0027) · [原文·网络争论](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0028)\r\n\r\n地域差异使同一个植物名称可能触发不同对象，网络争论则让这个问题扩展到抽象词。争论科学之前，应先确定是在讨论方法论还是有效知识。消除歧义并不会自动解决实质争论，但能防止双方回答不同问题却误以为意见相反。\r\n\r\n### 语义变迁·哈基咪·偷换概念\r\n\r\n原文：[原文·语义变迁](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0029) · [原文·哈基咪](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0030) · [原文·偷换概念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0031)\r\n\r\n语义变迁是群体形成新约定；偷换概念则是在当前论证里隐蔽换所指。两者不能只按“词变意思”混为一类。书中分析了语言的策略用途，编者在这里只保留认知判断：一项话术是否达到目标，与它是否提供可靠论证，须分别检验。\r\n\r\n### 饭桌下玩·外交回答·没人说谎\r\n\r\n原文：[原文·饭桌下玩](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0032) · [原文·外交回答](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0033) · [原文·没人说谎](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0034)\r\n\r\n三例依次替换时间与位置、总量与类别数、虚构内容与尚未创造的内容。字面词还在，前后所指已经改变，因此结论并非沿原含义推出。外交故事在原书中也注明真假未知，其价值在展示结构，不能当作已证实的历史事实；孩子的答话同样没有满足原先的用餐要求。\r\n\r\n### 含义不定·light·意思意思·又一利器\r\n\r\n原文：[原文·含义不定](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0035) · [原文·light](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0036) · [原文·意思意思](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0037) · [原文·又一利器](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0038)\r\n\r\nlight的意义由它在句中的角色及上下文约束，“意思”的对话又加入社会情境。所需能力不仅是背一个词的释义，还包括在此次使用中选对含义。结尾转向语言系统：孤立代理解决唤起，而符号组织起来才进一步表达关系。\r\n\r\n### 主干提要·概念提要\r\n\r\n原文：[原文·主干提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0039) · [原文·概念提要](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=14&segment=14-s0040)\r\n\r\n提要可归成三层：先分清代理双方，再检查双方的类化与指代条件，最后处理实际使用中的多义和约定变化。检验这些术语时，应让同一个符号进入不同语境，再指出具体所指；仅把能指和所指换成同义名称还不足以证明理解。\r\n\r\n### 消化后的判断\r\n\r\n在读论文、需求或制度条文时，我会先固定该段中的所指，再追踪推理。一个术语在不同领域的同名不能成为关系可迁移的证据；一个结论听起来机智，也不能说明它回答了原问题。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n**情境：**团队说“支持离线使用”，开发者理解为断网能看缓存，用户理解为断网能创建并保存新内容。谁的实现正确？\r\n\r\n**解析：**先把两个所指拆开：离线浏览与离线编辑。当前需求没有明确范围，不能单凭同一词判定双方说的是同一功能。确定约定后再验收具体操作；这同时要求能识别符号和能判别功能实例。\r\n\r\n"
+  }
+}

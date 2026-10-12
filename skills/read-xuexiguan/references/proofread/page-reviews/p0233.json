@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 233,
+  "print_page": 227,
+  "unit_id": "24",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0233.md",
+  "source_text_sha256": "4e2d1a6c0154616dcd55d549c6a7a07fbaa6e2b57acb89bd1186fd1e732ac04b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0233.png",
+  "scan_sha256": "1da15900b17dfb7d10ebcbceb5d85f955c54f2ec96ea1942974f6122093e6275",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "方法错位两次怎么学习下画线；动机错位先天/社会动机、言存义空和为什么要学习跨行下画线一致；三类孩子段文字相合。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学或外文符号；年龄数字另已核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "方法错位两次怎么学习下画线；动机错位先天/社会动机、言存义空和为什么要学习跨行下画线一致；三类孩子段文字相合。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首接232概念错位；末字由接234于方法错误。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "24 不适教育 | 227"
+    }
+  ],
+  "observations": [
+    "方法错位两次怎么学习下画线；动机错位先天/社会动机、言存义空和为什么要学习跨行下画线一致；三类孩子段文字相合。",
+    "页首接232概念错位；末字由接234于方法错误。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

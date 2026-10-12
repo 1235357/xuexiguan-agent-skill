@@ -1,0 +1,78 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 281,
+  "print_page": 275,
+  "unit_id": "29",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0281.md",
+  "source_text_sha256": "109a2e42c8317a69783a5bd3f8e6301434aa2481be6ec2b392319b8e4347acdd",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0281.png",
+  "scan_sha256": "f1a73b014da66cdae6009f60621b826ef9599beb7c08bbeab4d3b6cd77fedba7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "负概念续文、偶数分类展开、泛化目标五段及术语介绍熵引用开头全文一致；局部放大核对两处能被2整除下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "2和非偶数／奇数斜线核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "正概念定义/负概念描述、能被2整除/偶数/非偶数奇数、基础概念语法、可泛化模型/未见推测能力、下上结构等五术语、实操与无实操定义及熵下画线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首构接280渐；熵引用末卡诺与282的研究连续，保留跨页引文。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top right",
+      "text": "29 上料前提 | 275"
+    }
+  ],
+  "observations": [
+    "负概念续文、偶数分类展开、泛化目标五段及术语介绍熵引用开头全文一致；局部放大核对两处能被2整除下画线。",
+    "正概念定义/负概念描述、能被2整除/偶数/非偶数奇数、基础概念语法、可泛化模型/未见推测能力、下上结构等五术语、实操与无实操定义及熵下画线对应。",
+    "首构接280渐；熵引用末卡诺与282的研究连续，保留跨页引文。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "任何一个事物",
+      "location": "负概念偶数分类展开引句",
+      "note": "扫描原文范围为任何一个事物并以非偶数／奇数表示负类，整数定义论域未带入；保留不作数学修订。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

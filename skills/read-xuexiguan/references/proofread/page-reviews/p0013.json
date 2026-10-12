@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 13,
+  "print_page": 7,
+  "unit_id": "02",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0013.md",
+  "source_text_sha256": "ef07ac85f42e0d13f71a3601dde547f6aab49f46f0c8643490cfd339d471f88b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png",
+  "scan_sha256": "983c2316681dd97af388c9fd5259834691bd3a860d033d85e5b4b041d3eaacb9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "第02章标题、统一应对与适用判别全文核对到“都做”。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图号2-1与图内a/b/c/m/n逐字核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "两块蓝线#d与每个前兆现象怎么应对、通用应对法及适用范围等划线对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图2-1已见a/b/c、未见m/n、垂直省略点、总括虚线及右箭头由整页嵌入忠实保存。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末“都做”接p0014首“出这种判断”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "已查上下页边，本页没有独立印刷页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "图2-1已见现象a/b/c与未见m/n总括到通用应对法，小写字母及虚线箭头保存。",
+    "页末“都做”接p0014“出这种判断”，文字断点准确。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

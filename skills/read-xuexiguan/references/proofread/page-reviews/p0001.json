@@ -1,0 +1,65 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 1,
+  "print_page": null,
+  "unit_id": "front",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0001.md",
+  "source_text_sha256": "5eb064855242557927ab3b614df5f68a62220debe709efde28bcbfc0f7e09710",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0001.png",
+  "scan_sha256": "7a9c8f65a98738d4d8513f46edc48ddd61b5f07bd6afadee80d5f840e11120f9",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐行对照书名、副标题、作者中文名与YJango、出版社中英文及北京·BEIJING，未见漏字。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未印页脚注释或脚注序号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格或跨页续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "YJango、Publishing House of Electronics Industry及BEIJING逐字比对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": false,
+      "note": "封面没有正文角色颜色标记或下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "封面脑、神经网络及分层示意位于作者与出版社之间；page-0001整页嵌入保留该图形。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页书名/版权/目录条目均为完整独立内容，无跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "实际查看上下边缘，未印独立页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "封面主书名为“学习观”，副标题为“从感觉懂了到真正学会”。",
+    "作者署名和中英出版社三行均与转写一致；脑及网络层示意通过整页原扫描嵌入保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

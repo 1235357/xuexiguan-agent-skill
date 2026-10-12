@@ -1,0 +1,32 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 45,
+  "reviewer_identity": "/root/final_old_reviews",
+  "primary_reviewer_identity": "/root/visual_a",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "d849c9ade70278596f8e218560ebb9c0f22b79e74c8f048414b70c07572b8fb2",
+  "source_text_sha256": "d8eef64770d7cfcea312220bbf43c04f15c1487000dacb7b610f285d874aca51",
+  "checks": [
+    {
+      "correction_id": "p0045-c01",
+      "correction_sha256": "2d9f39c894b16d35cf5bbf741697effc4edc20c6f352781a8087bc1514580948",
+      "result": "confirmed",
+      "rationale": "300dpi两条件续项第一行的否定半句中映射关系四字下确有独立细线，补标忠实。"
+    },
+    {
+      "correction_id": "p0045-c02",
+      "correction_sha256": "e3622f149a692444339611f5290b25d8b80e3fa17794c839ffcfc61ea70b3263",
+      "result": "confirmed",
+      "rationale": "300dpi第二行的否定半句中归类的判别模型七字下确有连续细线，补标忠实。"
+    },
+    {
+      "correction_id": "p0045-c03",
+      "correction_sha256": "2afe54c6a1f361a67d25f27e6ed82c50c8cefd51d9cba10a340d912708d911e8",
+      "result": "confirmed",
+      "rationale": "300dpi寿命首问引号内只有嬴政二字有细线，的最大可能寿命无下画线；缩范围忠实。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

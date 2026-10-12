@@ -1,0 +1,90 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 179,
+  "print_page": 173,
+  "unit_id": "19",
+  "reviewer_identity": "remaining_166_180",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0179.md",
+  "source_text_sha256": "eec648e0f55fef01756f613161229a9ef8349912d837e662cf3ca1f93cec0dea",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0179.png",
+  "scan_sha256": "83eac9d2a1d35e0c9132ebdc22afcb374b3a6feb13dcafb84371d583964d2bfa",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "人手指数续文、反向推测、常量关系、人和男人全文逐字一致；首段手指数的联结模型中“的”漏标下画线。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对本页字母、集合或图中数字、变量和下标；无增添或修正原印数学含义。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "以当前corrections及独立高dpi复核为准，拒绝的初审判断保留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图19-3新增非残疾人变量与联结模型（知识），嬴政李清照孔子、手指数量及图例箭头核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "开头判别模型承178页残疾人的。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉独立记录，不混入正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "19 联结模型 | 173"
+    }
+  ],
+  "observations": [
+    "人手指数续文、反向推测、常量关系、人和男人全文逐字一致；首段手指数的联结模型中“的”漏标下画线。",
+    "当前提案已依据独立高dpi复核修订；与当前提案相冲突的初审观察只具有历史身份。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>手指数</u>的<u>联结模型</u>",
+      "after": "<u>手指数</u>的联结模型",
+      "category": "markup",
+      "location": "开头续段",
+      "rationale": "独立原PDF高分辨率复核确认范围，旧提案已保留history。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [
+    {
+      "quote": "所有非残疾人都对应10根手指",
+      "location": "开头续段",
+      "note": "扫描原印如此；这里只检转写，不认证该常识陈述在现实中普遍成立。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/final_new_reviews",
+    "history_path": "docs/proofreading/2026-10-12/history/p0179-root-rejected-review.json"
+  }
+}

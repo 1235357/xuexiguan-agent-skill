@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 299,
+  "print_page": 293,
+  "unit_id": "32",
+  "reviewer_identity": "/root/last_pages",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0299.md",
+  "source_text_sha256": "b5c01544b4013f554b305673c0489316746e9681b86492286965c76f0b50ca11",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0299.png",
+  "scan_sha256": "f76bb68402e49e005192e48568f65dfddcc9bc8dbe93b6c56ba2ded46a7641ff",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐字对照页首内涵描述续句、内涵用法全段、偶数定义与转换说明、三项验证以及遗漏细节开头，正文与标点相符。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无脚注或脚注标记。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格；偶数定义为浅色引文框，1623、苹果、8为三条列表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对某现象x、整除数2、数字1623与8；苹果例与非偶数输出原样保留。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核对页首接表达共有属性的材料、旧义重组与词络约束、一组属性、固定格式及正负输出等下画线；蓝栏知识、红栏偶数例及紫色定义引文与结构投影一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图、图号或箭头。浅色定义框的文字位置属于偶数定义例。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "另开298完整原PNG确认末字间与本页首接合成间接；本页末下画线词接300页首络约束，300原PNG已查看。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "顶右章名32 判别材料与页码293清晰；页脚无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "32 判别材料 | 293"
+    }
+  ],
+  "observations": [
+    "偶数引文为偶数是能被2整除的整数；说明把整数转换为属于整数，或具备整数所具备的属性，未改写原印。",
+    "三条未见情况依次为数字1623、苹果、数字8，前两条归非偶数、最后归偶数；对应下画线与原转写相符。",
+    "页首内涵描述续句的接与页末遗漏细节中的词均为实际跨页断字；全部正文已经与原PNG逐字核对。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

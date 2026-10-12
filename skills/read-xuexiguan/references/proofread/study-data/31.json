@@ -1,0 +1,700 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "31",
+  "original_unit_sha256": "5b320f7a9bddcea3029227e3f2c6d3cebcc014dbb84b70f5b7e850d182a9101e",
+  "segments": [
+    {
+      "segment_id": "31-s0001",
+      "original_text": "# 31 验证环节\n\n",
+      "source_sha256": "432dc37a765b4abda6fb9faab4655f268c0083b96ff6f76cf91a939b406be02e",
+      "explanation": "章题把阅读、理解之后的验证单列为学习的固有环节，承接第30章下上结合，准备回答缺少下料时如何继续学习。标题不是一项知识定义，但定下本章问题。",
+      "source_citations": [
+        "31-s0001"
+      ],
+      "prior_source_sha256": "432dc37a765b4abda6fb9faab4655f268c0083b96ff6f76cf91a939b406be02e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 292,
+        "pdf_end": 292,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 292,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0292.png",
+            "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0002",
+      "original_text": "#c 说明 残缺观念\n\n“有上缺下”固然有所缺失，但这并不意味着我们就束手无策了。很多人觉得“有上缺下”直接就学不了了，这其实源于<u>不完整的学习观念</u>。\n\n前面提到过，在工业革命之后，不少学生对“学习”的划分变成了<u>课堂听讲＋记忆讲解</u>，也就是<u>学</u>＋<u>思</u>＋<u>背</u>的组合，原本属于<u>学习</u>的<u>习</u>和<u>行</u>这两个环节被划分到了<u>学习</u>之外。如果一个人持有的是这样的学习观念，那么一旦遇到“有上缺下”的学习材料，确实就束手无策了。因为他只能处理现有的材料，<u>学习材料的缺失</u>会直接变成<u>学习结果的缺失</u>。\n\n",
+      "source_sha256": "da53ca343951f7d41aecdc70d65d9fcadf6fc203134fe9e30ca18f40381b405b",
+      "explanation": "作者先指出“有上缺下”不等于完全不能学：困难还来自只把课堂听讲、理解和背诵算作学习的观念。若把习与行排除，学习者只能处理现有材料，缺料便等于缺结果。工业革命后的历史说法是书中论断，本段并未提供史料论证。",
+      "source_citations": [
+        "31-s0002"
+      ],
+      "prior_source_sha256": "da53ca343951f7d41aecdc70d65d9fcadf6fc203134fe9e30ca18f40381b405b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 11,
+        "end_char": 319,
+        "pdf_page": 292,
+        "pdf_end": 292,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 292,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0292.png",
+            "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0003",
+      "original_text": "#c 说明 验证对策\n\n本书所定义的<u>学习</u>，在进行完<u>阅读材料</u>和<u>理解材料</u>之后并未结束，还有必不可少的<u>验证环节</u>。一旦将<u>学习</u>固有的<u>验证环节</u>加上，那么“有上缺下”的问题就不再那么可怕了。原因有下述两点。\n\n",
+      "source_sha256": "2d429b594ecda13bc320a6a459212e4e4d54f08cabcfbe7bf82d4b1401273f22",
+      "explanation": "解决方案是把阅读和理解之外的验证重新纳入学习；接下来的两条理由分别是反馈可调整理解、实践可生成下料。此处的“不再那么可怕”不是说缺料对所有目标都无害。",
+      "source_citations": [
+        "31-s0003"
+      ],
+      "prior_source_sha256": "2d429b594ecda13bc320a6a459212e4e4d54f08cabcfbe7bf82d4b1401273f22",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 319,
+        "end_char": 459,
+        "pdf_page": 292,
+        "pdf_end": 292,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 292,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0292.png",
+            "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0004",
+      "original_text": "#d 验证反馈\n\n学习者在验证时，需要根据对上层材料的理解，去寻找或联想若干<u>下层现象</u>，并加以处理。当然，他的解决方法多半不正确。但正是这种“不正确”可以作为<u>反馈信号</u>，指导他调整对上层材料的理解。\n\n我们将这种反馈信号称为“验证反馈”。\n\n",
+      "source_sha256": "bee5145caab408a896e8f5a1bda603d66cd8e25c5a85ad468cc90cf456a3f1ed",
+      "explanation": "验证反馈来自依照上层理解寻找或联想下层现象并实际处理，尤其是推测与结果不合的信号；它指导下一轮修改理解。不能把“觉得难”或他人泛泛鼓励直接当作这一用途的反馈。",
+      "source_citations": [
+        "31-s0004"
+      ],
+      "prior_source_sha256": "bee5145caab408a896e8f5a1bda603d66cd8e25c5a85ad468cc90cf456a3f1ed",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 459,
+        "end_char": 592,
+        "pdf_page": 292,
+        "pdf_end": 292,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 292,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0292.png",
+            "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0005",
+      "original_text": "#d 实践取经\n\n验证的过程就是实践／应用，而下层材料其实就是在实践／应用中产生的。所以，哪怕学习者一开始看上层材料时觉得晦涩，只要能基于它大致锁定一个应用场\n\n\n景，就能在验证中获得一个个下层材料，与上层材料形成互补。\r\n\r\n这也是为什么很多人原本看不懂上层材料，但在应用场景下乱试一通后却理解了。因为在乱试中，学习者能获得新的下层材料。\r\n\r\n",
+      "source_sha256": "fb75ddf9f0e5ae6187062e5db7e10504d0d502637cdb810df2f31b1c1160896b",
+      "explanation": "实践取经补上第二条理由：只要大致锁定应用场景，实践验证就可产出新的下层输入输出，补足晦涩规述。作者的“乱试”仍在应用场景内，不等于无对象、无结果的随意活动；本段“应用场景”跨292–293页，需合读。",
+      "source_citations": [
+        "31-s0005"
+      ],
+      "prior_source_sha256": "fb75ddf9f0e5ae6187062e5db7e10504d0d502637cdb810df2f31b1c1160896b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 592,
+        "end_char": 766,
+        "pdf_page": 292,
+        "pdf_end": 293,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 292,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0292.png",
+            "sha256": "725e690cc14648cd829ff5499f8de743686bd8a4f5947cd58838de34ac1ac95b"
+          },
+          {
+            "pdf_page": 293,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0293.png",
+            "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0006",
+      "original_text": "#d 必有验证\r\n\r\n这也引出了<u>学习</u>中不可或缺的一环：模型验证。\r\n\r\n无论是自下学习、自上学习，还是下上结合，或是任何方式的<u>学习</u>，都必须经历<u>新现象的验证</u>。原因有下述三点。\r\n\r\n",
+      "source_sha256": "e7cd8ec8e36983c060fc4a3a996240fcfe53fc9da799da0e1c87ed086f76c441",
+      "explanation": "模型验证被规定为任何学习方式都要经历的新现象检验；自下、自上和下上结合只是建模出发点不同。下文三条理由不是三种替代检验，分别涉及材料独立性、模型迭代、模型保存。",
+      "source_citations": [
+        "31-s0006"
+      ],
+      "prior_source_sha256": "e7cd8ec8e36983c060fc4a3a996240fcfe53fc9da799da0e1c87ed086f76c441",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 766,
+        "end_char": 877,
+        "pdf_page": 293,
+        "pdf_end": 293,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 293,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0293.png",
+            "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0007",
+      "original_text": "#d 材料之外\r\n\r\n第一点：验证材料在学习材料之外。\r\n\r\n我们的记忆所针对的对象是已见情况，所以记忆时所用的材料就可以被用作验证材料，以判断自己是否记忆成功了。但<u>学习所针对的对象</u>是<u>未见情况</u>，<u>学习时所用的材料</u>无法被用作<u>验证材料</u>来判断自己是否学习到位了。所以我们看完学习材料后，还必须经历验证过程，以<u>学习材料之外的未见情况</u>来判断自己的<u>学习程度</u>。\r\n\r\n",
+      "source_sha256": "6aa06ab82a4bac0a46162ccdeabb78526e49c96f067426be73e9966a64718c96",
+      "explanation": "第一理由紧扣学习/记忆对象的区别：记忆可用原材料检验重现，学习必须用学习材料之外的未见情况检验泛化。文件来自另一页并不自动成为未见；关键是对象层的新情况而非换一个载体。",
+      "source_citations": [
+        "31-s0007",
+        "03-s0016",
+        "03-s0018",
+        "05-s0031"
+      ],
+      "prior_source_sha256": "6aa06ab82a4bac0a46162ccdeabb78526e49c96f067426be73e9966a64718c96",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 877,
+        "end_char": 1095,
+        "pdf_page": 293,
+        "pdf_end": 293,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 293,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0293.png",
+            "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0008",
+      "original_text": "#d 迭代依据\r\n\r\n第二点：学习需要根据验证反馈来调整下一次建构。\r\n\r\n学习并不是在<u>塑造解决单一现象</u>的能力，而是要通过渐构一个模型，来应对<u>有限的已见＋无限的未见情况</u>。在渐构过程中，模型不可避免地会<u>仅适用于A、B，不适用于C、D</u>，更新后，又<u>仅适用于A、C，失效于B、D</u>……为提升模型的<u>可泛化性</u>，就必须通过<u>验证</u>获取<u>验证反馈</u>，作为<u>下一次调整模型的依据</u>。并且该过程并非单次建构，而是<u>验证—反馈—调整</u>这样不断循环的“渐构”。倘若缺少验证，大脑便无从知晓该如何修正模型。\r\n\r\n",
+      "source_sha256": "b655b2a215ef1bcfa10e2c211f1bed8e940674f80e344ce0d7b080284f75017c",
+      "explanation": "第二理由说明模型会在A、B、C、D之间反复失效，验证反馈提供下一轮调整依据，形成验证—反馈—调整循环。一次修正可能改善C却损坏B，所以不能将单题修正等同于最终普适。",
+      "source_citations": [
+        "31-s0008"
+      ],
+      "prior_source_sha256": "b655b2a215ef1bcfa10e2c211f1bed8e940674f80e344ce0d7b080284f75017c",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 1095,
+        "end_char": 1393,
+        "pdf_page": 293,
+        "pdf_end": 293,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 293,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0293.png",
+            "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0009",
+      "original_text": "#d 保存依赖\r\n\r\n第三点：模型的保存依赖于验证。\r\n\r\n大脑对学习和记忆有不同的保存机制。所记信息是否被保存，主要取决于<u>信息是否足够奇特</u>；但<u>所学模型</u>是否被保存，则取决于<u>模型是否足够通用</u>。而<u>模型的通用性</u>只能通过<u>新现象的验证</u>来判断。这就是为什么我们常常发现，一个知识，\r\n\n\n即使多次阅读其学习材料，脑中依然没有存住模型，可只要在生活中成功验证或应用了一次，就会被牢牢地保存下来。\n\n以上就是为什么<u>新现象的验证</u>是<u>学习</u>的固有环节。\n\n",
+      "source_sha256": "68fc781ea608b749b2294819c7b3f8d612aa4b4311604a4ca2b659477458c836",
+      "explanation": "第三理由是作者关于保存机制的说明：信息保存主要依赖奇特，模型保存依赖通用，而通用要由新现象验证。293–294跨页给出“读多次不存、成功应用一次存”的经验描述；它是书中解释，不足以独立保证任一读者长期保持。",
+      "source_citations": [
+        "31-s0009"
+      ],
+      "prior_source_sha256": "68fc781ea608b749b2294819c7b3f8d612aa4b4311604a4ca2b659477458c836",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 1393,
+        "end_char": 1658,
+        "pdf_page": 293,
+        "pdf_end": 294,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 293,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0293.png",
+            "sha256": "469727a79e4c48a0fcded4389ac1875508abdc0756c327c474ffab10734478ac"
+          },
+          {
+            "pdf_page": 294,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+            "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0010",
+      "original_text": "#d 验证模型\n\n验证的方式是从<u>输入空间</u>中随机挑选一个<u>未见的具体对象</u>，观察所建模型在预测该对象上的表现。由此得到的反馈，将被作为大脑后续更新模型的依据。\n\n在任何学习方式中，验证方式都是一样的。\n\n",
+      "source_sha256": "5a9498108fc6281d85d162d9672d989fa1a26cf2e96159eef5af9403d061a956",
+      "explanation": "操作上从输入空间随机选一个未见具体对象，用已建模型预测，再观察实际表现取得更新依据。未见、属于该输入空间、先预测后反馈缺一不可；一次对象上的结果只能说明这一次表现，不能穷尽无限情况。",
+      "source_citations": [
+        "31-s0010"
+      ],
+      "prior_source_sha256": "5a9498108fc6281d85d162d9672d989fa1a26cf2e96159eef5af9403d061a956",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 1658,
+        "end_char": 1771,
+        "pdf_page": 294,
+        "pdf_end": 294,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 294,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+            "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0011",
+      "original_text": "#e 找演讲\n\n例如，在上一章的“演讲青睐”中曾提到，<u>不同例规编排方式</u>可能会导致<u>不同观感</u>，其上层规律是：\n\n- “惯见现象＋新奇归纳”（陈下新上）的例规编排往往导致“熟悉→疑惑→明朗→有收获”的观感。\n- “惯见现象＋惯见归纳”（陈下陈上）的例规编排往往导致“熟悉→疑惑→废话→无收获”的观感。\n- “惯见现象＋牵强归纳”（陈下错上）的例规编排往往导致“熟悉→疑惑→困惑→不可信”的观感。\n\n对这个知识进行验证时，就可以去找几个自己最近读过的公众号文章或听过的公共演讲，看看它们都属于什么样的例规编排，再看看它们给人们的普遍观感是否如上层规律所描述的那样。\n\n",
+      "source_sha256": "c02514e79cf7541cbedda32ec00478e1fa4f0d5d390f990be7949bea82b7d52e",
+      "explanation": "找演讲把第30章例规观感关系变成验证目标：先判断新文章/演讲属于陈下新上、陈下陈上或陈下错上，再观察普遍观感。三条规律均写“往往”，而非对每个听众必然相同；个人熟悉程度与“人们的普遍观感”也要区别。",
+      "source_citations": [
+        "31-s0011",
+        "30-s0006"
+      ],
+      "prior_source_sha256": "c02514e79cf7541cbedda32ec00478e1fa4f0d5d390f990be7949bea82b7d52e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 1771,
+        "end_char": 2065,
+        "pdf_page": 294,
+        "pdf_end": 294,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 294,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+            "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0012",
+      "original_text": "#c 说明 可无意识\n\n需要注意的是，如何依据反馈来调整模型，并不总是一个有意识的过程。大脑先天具备一套自动调节机制，像骑车、游泳等技能的学习，就依赖这套机制来完成模型的自动渐构。学习者所要做的仅仅是提供<u>合适的学习材料</u>——例如，<u>不同动作导致的跌倒情况</u>，并不需要靠意识去控制模型的渐构过程，也控制不了。\n\n",
+      "source_sha256": "9b64eb362c82655fcd13366b7d9061f134c33ac7a273802181a8b52131ca78f2",
+      "explanation": "模型依据反馈调整不必都是有意识的：骑车、游泳的自动调节依赖合适材料与实际结果。作者要求提供不同动作导致的跌倒等材料，并未要求学习者口述或意识操控肌肉模型；这不免除验证环节。",
+      "source_citations": [
+        "31-s0012"
+      ],
+      "prior_source_sha256": "9b64eb362c82655fcd13366b7d9061f134c33ac7a273802181a8b52131ca78f2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2065,
+        "end_char": 2231,
+        "pdf_page": 294,
+        "pdf_end": 294,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 294,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+            "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0013",
+      "original_text": "#d 验证材料\n\n伴随<u>模型验证</u>一起出现的概念是<u>验证材料</u>。\n\n\n验证材料和<u>例子／示范</u>一样，都属于下层材料，也都有输入常量（推测依据）与对应的输出常量（推测目标）。之所以将其单独划分出来，并不是因为内容上有差异，而是因为用途不同。\r\n\r\n<u>例子的用途</u>是让学习者用来进行<u>抽象</u>、<u>编码</u>、<u>寻因</u>和<u>归纳</u>的，而<u>验证材料的用途</u>是让学习者用来<u>评估当前模型的表现</u>的。\r\n\r\n正因如此，验证材料中<u>输入</u>与<u>对应输出</u>的展现并非同时的，而是分先后的：先向学习者提供<u>输入</u>，并要求学习者用脑中的模型来推测<u>输出</u>，然后呈现<u>实际的输出</u>，以供学习者将<u>自己的模型的推测结果</u>和实际的输出进行比较。\r\n\r\n",
+      "source_sha256": "8c2e79b425cf6e617929bc5fee61694f4c1a03d417ead1079467356dfd27b2e1",
+      "explanation": "验证材料与例子/示范都含具体输入常量和对应输出常量，分界是用途。例子用于抽象、编码、寻因、归纳；验证用于评估当前模型，所以必须先给输入并产生预测，再揭示实际输出供比较。完整解答先出现会改变这一用途。",
+      "source_citations": [
+        "31-s0013"
+      ],
+      "prior_source_sha256": "8c2e79b425cf6e617929bc5fee61694f4c1a03d417ead1079467356dfd27b2e1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2231,
+        "end_char": 2619,
+        "pdf_page": 294,
+        "pdf_end": 295,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 294,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0294.png",
+            "sha256": "0d49fdad49853238e8f293958f62f3826b5be5071f0a1c18b603ebddfa751555"
+          },
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0014",
+      "original_text": "#d 习题\r\n\r\n对于输入和输出均可以被文字化的验证材料，我们又称其为<u>习题</u>。\r\n\r\n",
+      "source_sha256": "633828aeef26d195f8a2a0d524c63e226603bcc4a32200525da04080cdb26a12",
+      "explanation": "习题只是输入、输出均可文字化的验证材料，是验证材料的一个子类。不能以能否写出题目为所有技能设定唯一检验方式。",
+      "source_citations": [
+        "31-s0014"
+      ],
+      "prior_source_sha256": "633828aeef26d195f8a2a0d524c63e226603bcc4a32200525da04080cdb26a12",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2619,
+        "end_char": 2668,
+        "pdf_page": 295,
+        "pdf_end": 295,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0015",
+      "original_text": "#c 说明 非文字\r\n\r\n注意，不能被文字化的验证材料是存在的。例如，乒乓球运动中有关<u>特定发球的验证材料</u>，其输入是<u>发球的视觉信号</u>，其输出是<u>控制接球的肌肉信号</u>。\r\n\r\n之所以特别强调这一点，是因为“验证材料”这个名称容易让人误以为它一定是纸质化、书面化的。事实上，这里的“材料”指的是任何形式的信息，包括语言、影像、声音、动作，甚至人与环境交互中自然呈现的即时反馈。\r\n\r\n",
+      "source_sha256": "d8ea38ac5ff77cea225d6d42eb216bc65850ce3f724baa987f7b19cb16b44a67",
+      "explanation": "乒乓球发球视觉信号到接球肌肉信号说明有无法文字化的验证材料；材料包括语言、影像、声音、动作及即时反馈。这里的输入输出是技能处理过程，不能把讲解接球规则当作实际接球验证。",
+      "source_citations": [
+        "31-s0015"
+      ],
+      "prior_source_sha256": "d8ea38ac5ff77cea225d6d42eb216bc65850ce3f724baa987f7b19cb16b44a67",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2668,
+        "end_char": 2875,
+        "pdf_page": 295,
+        "pdf_end": 295,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0016",
+      "original_text": "#d 例习互转\r\n\r\n正因为<u>验证材料</u>和<u>例子</u>只在用途上有差异，在内容上没差异，所以根据学习者的用法，二者可以相互转变。\r\n\r\n",
+      "source_sha256": "3c3e895e4c7487958a15f2d4d514a2adfd852c736e1d355aed05d465ae11aea6",
+      "explanation": "例习互转沿用内容相同、用途不同的区别：同一材料可以先评估模型，再作为归纳素材，或者相反。转变发生在学习者如何使用材料，纸上标了“例”或“习”并不决定本轮行为。",
+      "source_citations": [
+        "31-s0016"
+      ],
+      "prior_source_sha256": "3c3e895e4c7487958a15f2d4d514a2adfd852c736e1d355aed05d465ae11aea6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2875,
+        "end_char": 2951,
+        "pdf_page": 295,
+        "pdf_end": 295,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0017",
+      "original_text": "#c 说明 无习题\r\n\r\n<u>例习互转</u>本来没什么好提的，但奈何有些人太实在了，拿到一套学习材料，上面说是例子，就真的无论什么时候都把它当成例子来用，然后为没有习题犯愁。明明可以把例子改成习题用。\r\n\r\n下面就介绍两个有关例习互转的应用技巧。\r\n\r\n",
+      "source_sha256": "c394267c57f438977074f561cb2215afd0405e922e023c6ed4a9a06e98d19d6f",
+      "explanation": "“无习题”的焦虑来自把教材标签当成固定用途；后续两个技巧说明可以改造用法。此段是应用过渡，不能据“例子可转习题”忽略已经看过答案所造成的记忆污染。",
+      "source_citations": [
+        "31-s0017"
+      ],
+      "prior_source_sha256": "c394267c57f438977074f561cb2215afd0405e922e023c6ed4a9a06e98d19d6f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 2951,
+        "end_char": 3080,
+        "pdf_page": 295,
+        "pdf_end": 295,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0018",
+      "original_text": "#d 例习循环\r\n\r\n很多教材都是一个<u>规述</u>配上多个<u>例述</u>，所以第一个技巧是：\r\n\n\n1. 初理解：先理解规述和1到2个例子。\r\n2. 例转习：把后续例子都当成习题，遮住答案，先凭借自己的理解去推测。\r\n3. 习转例：完成推测并核对完答案后，再将其改成例子用，和<u>前面的例子</u>一起进行归纳。\r\n\r\n",
+      "source_sha256": "102bf7a83c6202eb2fc4e47bf54481acc01d7526bcc66356472a1adec5e27093",
+      "explanation": "例习循环有明确次序：先理解规述与1–2例，再遮住后续未读例子的答案独立预测，核对后把它加入归纳。习转例发生在完成推测并核对之后，不能把还未预测的材料直接看答案却声称已循环验证。",
+      "source_citations": [
+        "31-s0018"
+      ],
+      "prior_source_sha256": "102bf7a83c6202eb2fc4e47bf54481acc01d7526bcc66356472a1adec5e27093",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 3080,
+        "end_char": 3246,
+        "pdf_page": 295,
+        "pdf_end": 296,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 295,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0295.png",
+            "sha256": "a06078cf03186b0ff01fe702c1c52556a5173b80926c1d60e3525c1a886facab"
+          },
+          {
+            "pdf_page": 296,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0296.png",
+            "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0019",
+      "original_text": "#d 遗例转习\r\n\r\n之所以不能用<u>已读的例子</u>作为习题，是因为我们的大脑可能会直接把例子作为信息记住，导致在进行验证时，无法区分自己是依靠<u>记忆</u>重现出答案，还是依靠<u>模型</u>推测出答案，从而无法保证验证的可靠性。\r\n\r\n不过，如果时间长了，学习者已经把某个例子的细节遗忘了，那么这个例子就可以作为习题使用了。所以，另一个可操作的技巧是：把曾经读过但后来<u>遗忘了的例子</u>当成<u>新的习题</u>来做。\r\n\r\n",
+      "source_sha256": "cb545ec38c72dca3b809464cea3a8610ea844fc6915d3cdd495eb0dceab352ef",
+      "explanation": "遗例转习的条件是旧例细节已经遗忘，以免答案由记忆重现而非模型推测。仅隔了时间并不必然满足；仍记得答案时，旧例无法可靠地区分两种能力。作者允许符合遗忘条件的旧例再次承担验证用途。",
+      "source_citations": [
+        "31-s0019"
+      ],
+      "prior_source_sha256": "cb545ec38c72dca3b809464cea3a8610ea844fc6915d3cdd495eb0dceab352ef",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 3246,
+        "end_char": 3471,
+        "pdf_page": 296,
+        "pdf_end": 296,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 296,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0296.png",
+            "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0020",
+      "original_text": "#c 说明 误转例\r\n\r\n有一种常见的误用情况需要注意：有些人在做习题时，看完题目就立刻去看答案。这样实际上是把<u>习题</u>当成了<u>例子</u>来使用。如果学习者没意识到这一点，就会以为自己完成了<u>验证环节</u>，但实际上并没有真正经历过。这属于<u>例习互转</u>的一种误用。\r\n\r\n",
+      "source_sha256": "59961a7e5b2afff089b87d11867bcca88d8be9045976227772ab4c53f9945f9e",
+      "explanation": "看题马上看答案是习题转成例子的常见误用：也许帮助理解，却没有产生反馈之前的独立模型表现。问题不是看答案本身，而是把这种阅读错误计为完成验证。",
+      "source_citations": [
+        "31-s0020"
+      ],
+      "prior_source_sha256": "59961a7e5b2afff089b87d11867bcca88d8be9045976227772ab4c53f9945f9e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 3471,
+        "end_char": 3623,
+        "pdf_page": 296,
+        "pdf_end": 296,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 296,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0296.png",
+            "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0021",
+      "original_text": "#c 说明 更加细分\r\n\r\n前面，我们讨论了下层材料和上层材料的用法：前者体现为“<u>现象：抽象→编码→寻因→归纳</u>”，后者则体现为“<u>符号：旧义重组＋词络约束</u>”。这可以被看作材料的一般性用法。\r\n\r\n再往前，我们还学习过判别模型与联结模型。如果将这两部分结合到一起，会怎样呢？\r\n\r\n",
+      "source_sha256": "10233c986457069a54d53e556f850833dc212992f41506a72096350a2d925d82",
+      "explanation": "过渡段回收下料的抽象→编码→寻因→归纳、上料的旧义重组＋词络约束，再提出按判别与联结模型细分材料的任务。它把本章一般材料用法与第32、33章的不同建模目标接起来。",
+      "source_citations": [
+        "31-s0021",
+        "28-s0007",
+        "28-s0014",
+        "19-s0003"
+      ],
+      "prior_source_sha256": "10233c986457069a54d53e556f850833dc212992f41506a72096350a2d925d82",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 3623,
+        "end_char": 3776,
+        "pdf_page": 296,
+        "pdf_end": 296,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 296,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0296.png",
+            "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0022",
+      "original_text": "### 主干提要\r\n\r\n1. 将学习视为课堂听讲＋记忆讲解难以解决“有上缺下”。\r\n2. 验证反馈可以帮助学习者调整对上层材料的理解。\r\n3. 在验证和实践中可以创造新的下层材料。\r\n4. 记忆的验证材料就是记忆材料。\r\n\n\n5. 学习的验证材料必须是学习材料之外的未见情况。\n6. 学习需要获取验证反馈以作为下一次建构的依据。\n7. 所记信息是否被保存主要取决于信息是否新奇。\n8. 所学模型是否被保存主要取决于模型是否普适。\n9. 成功地验证模型可让大脑更持久地保存所建模型。\n\n",
+      "source_sha256": "7cbec2f543cd3836fb5047a1d98843f2c7f85350892b8fbd672d451656c1cfee",
+      "explanation": "九项主干提要把缺料对策、验证的三条理由及保存结果回收起来；前四项在296页，后五项续297页。它是论证回想索引，保存机制仍是本书主张，不能把提要当外部实验证据。",
+      "source_citations": [
+        "31-s0022"
+      ],
+      "prior_source_sha256": "7cbec2f543cd3836fb5047a1d98843f2c7f85350892b8fbd672d451656c1cfee",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 3776,
+        "end_char": 4018,
+        "pdf_page": 296,
+        "pdf_end": 297,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 296,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0296.png",
+            "sha256": "824eb37a1b011e1c3ad294786d7bdd5276276f96b1f6276ad4bb4689695d9dbe"
+          },
+          {
+            "pdf_page": 297,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0297.png",
+            "sha256": "f82b26e9771f75955d6802174056b330a50a35c2e1d1c0ec0aec640cb8c6b98d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "31-s0023",
+      "original_text": "### 概念提要\n\n- 模型验证：用未见情况验证所建模型可泛化性的环节。\n- 验证材料：用于验证所建模型可泛化性的下层材料。\n- 验证反馈：验证模型的可泛化性时获得的用于指导下次学习的反馈。\n- 习题：可被文字化的验证材料。\n- 例习循环：将多余的例子看成习题，验完后再作为例子使用。\n- 遗例转习：将用过但遗忘了的例子作为习题使用。\n",
+      "source_sha256": "7c02cda04723279d9319b91fcfc3d84564913925690a0a979c5992b040de1071",
+      "explanation": "六项概念提要精确回收模型验证、验证材料、验证反馈、习题、例习循环、遗例转习。回想时应能分别指向“目的”“材料用途”“反馈作用”“文字化子类”“先验后归纳”“遗忘条件”，而不是仅背六个名词。",
+      "source_citations": [
+        "31-s0023"
+      ],
+      "prior_source_sha256": "7c02cda04723279d9319b91fcfc3d84564913925690a0a979c5992b040de1071",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/31.md",
+        "start_char": 4018,
+        "end_char": 4186,
+        "pdf_page": 297,
+        "pdf_end": 297,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 297,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0297.png",
+            "sha256": "f82b26e9771f75955d6802174056b330a50a35c2e1d1c0ec0aec640cb8c6b98d"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "5b320f7a9bddcea3029227e3f2c6d3cebcc014dbb84b70f5b7e850d182a9101e",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/31.json",
+    "fields": {
+      "chapter_question": "《学习观》31，31-s0002–0006（PDF292–293／书页286–287）：只有上层材料时，怎样继续学习，为什么阅读与理解之后还必须验证？把习与行纳入，反馈可调整上层理解，实践可产生下料。",
+      "definitions_and_distinctions": "31-s0004、0013–0020、0023：模型验证检验未见情况的泛化；验证反馈指导下一次学习；验证材料与例子内容同为常量对应，用途与先后呈现不同。习题限于可文字化者。例习循环须先预测再核对，遗例转习须已遗忘细节。",
+      "argument_in_source_order": "31-s0002–0005先拆残缺学习观，给反馈与取经两条对策；0006–0009给材料在外、迭代依据、保存依赖三条必有验证理由；0010–0012给操作、演讲实例及无意识边界；0013–0020区分材料并给互转技巧与误用；0021过渡到两种模型，0022–0023回收。",
+      "examples_and_analogies": "31-s0011的三类演讲把编排到观感关系用在新文章/演讲，保留“往往”；0012骑车游泳说明调整可无意识；0015乒乓球说明非文字输入输出。0018–0020是实际用法和误用，没有t段类比，不能编造习题标签。",
+      "figures_and_tables": "本章无独立原图或表。PDF292–297六页已全部view_image查看，跨页的实践取经、保存依赖、验证材料、例习循环与提要均连读。扫描中的灰色说明、蓝色知识、红色例子与原标签一致；正文颜色不是额外验证题。",
+      "conditions_and_limits": "31-s0005须大致锁定应用场景；0010须输入空间中的未见对象；0011规律为“往往”而非必然；0012调整可无意识；0019遗忘细节后旧例才可再检验。0009关于大脑保存机制未在本章独立证实，一次成功不证明长期或所有情况的掌握。",
+      "links_to_previous_and_next": "实际补读03-s0014/0016/0018/0023，05-s0031，17-s0027/0035/0049，19-s0003/0008，21-s0043，26-s0037，28-s0007/0014，30-s0003–0016及0024。31-s0007回扣记忆/学习；0011引用30-s0006演讲青睐；0021给32判别材料、33联结材料留下针对模型的细分任务。",
+      "author_editor_new_separation": "正文与扫描是31作者原书；官网31标题“做题最重要的作用，是检查你到底会不会”及intro是另一来源的框架，不能覆盖原章名。前阶段编者31全文已读，其“场景适当/观感背景/不能保证长期掌握”等评论明确归编者。逐段解释与新题为【本轮带读】。本章作者右栏未取得。",
+      "unresolved_questions": "31-s0009（PDF293–294）“成功应用一次牢牢保存”及保存机制是书中论断，未作独立科学核验；31-s0010没有展开随机选样如何覆盖输入空间。31-s0011用最近读过文章可作为未见编排—观感关系，但要确认尚未用它建模。六页未发现可确认的扫描/转录文字差异。独立复核和未见作答pending。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      292,
+      293,
+      294,
+      295,
+      296,
+      297
+    ],
+    "accepted_corrections": [],
+    "original_print_issues": [],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/31.md",
+    "text": "## 第31章 验证环节\r\n\r\n### 本章脉络\r\n\r\n有上缺下不等于只能停止，因为应用验证既可检验现有模型，也可产生新的下料。本章解释为什么学习必有未见情况的验证，再区分例子与验证材料，给出例习互转的做法及误用边界。\r\n\r\n### 残缺观念·验证对策·验证反馈·实践取经\r\n\r\n原文：[原文·残缺观念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0002) · [原文·验证对策](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0003) · [原文·验证反馈](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0004) · [原文·实践取经](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0005)\r\n\r\n若把学习限定成听讲、理解和背诵，材料缺少实例时确实只剩重复处理表述。把习与行纳入后，可以先锁定大致应用场景，试着处理具体对象。预测与实际结果不一致，就得到修改理解的反馈；实践过程还提供原先材料没有给出的输入输出。主动尝试需要选择适当、可取得结果的场景，不能以毫无目标的乱试代替验证。\r\n\r\n### 必有验证·材料之外·迭代依据·保存依赖\r\n\r\n原文：[原文·必有验证](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0006) · [原文·材料之外](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0007) · [原文·迭代依据](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0008) · [原文·保存依赖](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0009)\r\n\r\n三条理由各自承担不同工作：未见对象区分泛化与对旧答案的记忆；反馈为下一轮修改提供方向；成功应用则在本书的论述中帮助模型保存。前两条直接约束怎样收集掌握证据。关于记忆和模型保存的生理机制，本章给出的是书中的解释，不能据单次成功应用推断某个读者一定长期掌握。模型修正也可能使旧对象重新失效，因此需要保留并复查先前有区分力的情境。\r\n\r\n### 验证模型·找演讲·可无意识\r\n\r\n原文：[原文·验证模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0010) · [原文·找演讲](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0011) · [原文·可无意识](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0012)\r\n\r\n从输入空间选择尚未用于建模的对象，先用现有模型预测，再看实际表现。找其他演讲就是把上一章的编排与观感关系用到新的材料；实际观感还会受听者背景影响，因此应明确观察对象及反馈来源。骑车等技能则提醒，模型调整未必能被完整口述；无意识反馈也有学习作用，但仍需要适合的实践和真实结果。\r\n\r\n### 验证材料·习题·非文字\r\n\r\n原文：[原文·验证材料](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0013) · [原文·习题](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0014) · [原文·非文字](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0015)\r\n\r\n例子与验证材料都可以包含具体输入及对应输出，区别在用途和展现顺序。验证先给输入，让学习者实际作出预测，再给输出供比较；先看完整解答后说“我懂了”，没有产生同一种证据。文字只是材料的一种形式，运动中的视觉、肌肉反应和即时反馈也可以承担验证。不能把学习检验缩减成能写出多少段解释。\r\n\r\n### 例习互转·无习题·例习循环·遗例转习·误转例\r\n\r\n原文：[原文·例习互转](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0016) · [原文·无习题](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0017) · [原文·例习循环](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0018) · [原文·遗例转习](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0019) · [原文·误转例](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0020)\r\n\r\n未读的后续例子可以遮住结果，先作答作为习题，再在核对后加入归纳材料。遗忘细节的旧例也可能重新用于检验，但如果仍记得答案，就难以区分记忆与预测。看题立即看答案，实际把习题改成了例子；它可能帮助理解，却不能算已经完成验证。转换的是用法，不是文件标签，所以“做过一页习题”还需追问是否真正先预测、后核对。\r\n\r\n### 更加细分\r\n\r\n原文：[原文·更加细分](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=31&segment=31-s0021)\r\n\r\n本章完成了材料的一般使用与验证，接下来要把它们分别应用到判别模型和联结模型。细分的意义在于让检验目标明确：一种情况要检查是否正确归类，另一种情况要检查输入能否推出输出。\r\n\r\n### 消化后的判断\r\n\r\n我把新情境题和解析写入知识库，只是提供验证材料。读者先看解析后表示理解，与读者先独立预测再核对，是两种不同的经历；助手完成代码、测试或解说也不能证明用户掌握。同样，一组界面测试通过，只证明那些交互条件里的软件表现，不能用它代替全书转写的内容校对。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n读者第一次看到一个排序算法的示范，遮住后复述出每一步；第二次直接阅读另一个输入的完整解答。哪一步能证明它已经能够处理未见输入？\r\n\r\n解析：两步都不能单独提供充分证据。第一步可能是记忆重现，第二步仍是阅读例子。应给出尚未读过结果的新输入，先独立预测操作及输出，再核对并解释错在何处；核对后该材料可以用于继续归纳，下一次检验需要新的有区分力的输入。\r\n\r\n"
+  }
+}

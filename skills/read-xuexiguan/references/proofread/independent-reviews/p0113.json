@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 113,
+  "reviewer_identity": "/root/last_pages",
+  "primary_reviewer_identity": "remaining_86_120",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "52df3e4d47e6c05b38028eb4a465f3229e78586efd8be1b330dfdfacb87821eb",
+  "source_text_sha256": "35d0af22ef10480da984aca2a2deefbba9859f5d11a180f0bb436fee23f4eabc",
+  "checks": [
+    {
+      "correction_id": "p0113-c01",
+      "correction_sha256": "3601c93846ae243144198160ddc8d8659a9af8979bce1613896726a6f6e7bfb5",
+      "result": "confirmed",
+      "rationale": "独立实际打开完整原PNG、原PNG外部语言段放大及原PDF300dpi对应局部；跨行的“自上/而下”的学习整段有下画线，第二行线延伸至学习后，提案补入的学习正确。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

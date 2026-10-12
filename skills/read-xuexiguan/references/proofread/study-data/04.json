@@ -1,0 +1,1036 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "04",
+  "original_unit_sha256": "b922f6c8ebae84691c186b4774fb1bc19cd7240783c26cdb55b15593fd5ad5ca",
+  "segments": [
+    {
+      "segment_id": "04-s0001",
+      "original_text": "# 04 抽象层级\n\n",
+      "source_sha256": "a52fdb6232b927dec33f1692249eb575cb2410210b3bd4d6c5ed14df419365e6",
+      "explanation": "【本轮带读】章名承接03末问：物质世界经验预测失效，为何仍列为来源？本章把比较范围从原始状态转向概念层，并解释层级的使用。",
+      "source_citations": [
+        "04-s0001"
+      ],
+      "prior_source_sha256": "a52fdb6232b927dec33f1692249eb575cb2410210b3bd4d6c5ed14df419365e6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 32,
+        "pdf_end": 32,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 32,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0032.png",
+            "sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0002",
+      "original_text": "#d 同类可能\n\n在物质世界中，经验预测之所以无法发挥作用，是因为我们几乎无法遇到相同的现象。\n\n然而，当我们引入<u>类化应对</u>后，情况就发生了改变。\n\n在物质世界中，<u>所遇现象A</u>和<u>所遇现象B</u>不可能相同，但<u>现象A的类别</u>与<u>现象B的类别</u>却可以相同。也就是说，我们可以在<u>概念所处的抽象层面</u>遇到“相同”的现象。\n\n",
+      "source_sha256": "ee956d681c73bb4d8cede9d195a2d401d9ad9942d0088673f12e8c8bc6908e33",
+      "explanation": "【本轮带读】现象A与B即使原始状态不同，所属类别仍可相同，因此在概念所处的抽象层可重复遇到同一个代表。相同的是类化结果，不是宣称两件物质现象恢复完全同态。",
+      "source_citations": [
+        "04-s0002"
+      ],
+      "prior_source_sha256": "47ad8ece06487b9f2660a8e8f95848b09fc428b25868243fc0ff8a133fca3e1d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 11,
+        "end_char": 202,
+        "pdf_page": 32,
+        "pdf_end": 32,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 32,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0032.png",
+            "sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0003",
+      "original_text": "#e 同类数\n\n例如，把<u>无限正整数集合</u>——{1, 2, 3, …, ∞}，设为<u>具象层 / 现象层</u>，从中不断取数字，我们抽不到相同的正整数。\n\n但如果我们用判别模型在正整数集上构造出“<u>偶数</u>”和“<u>非偶数</u>”，那么在<u>这两个概念所处的抽象层面</u>就可以多次遇到<u>偶数</u>和<u>非偶数</u>。\n\n",
+      "source_sha256": "c013829586095b29830b9fc389e51d9e14398a1f7c1b4333698834d9fd8bc55e",
+      "explanation": "【本轮带读】以不同正整数为对象时，归偶数／非偶数的结果可反复出现，示范对象变而类别重复。原文“不断取数字，抽不到相同正整数”未交代是否不放回，不能扩成所有抽取过程都不重复；原集合记号含∞，本轮保留。",
+      "source_citations": [
+        "04-s0003"
+      ],
+      "prior_source_sha256": "c013829586095b29830b9fc389e51d9e14398a1f7c1b4333698834d9fd8bc55e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 202,
+        "end_char": 383,
+        "pdf_page": 32,
+        "pdf_end": 32,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 32,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0032.png",
+            "sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0004",
+      "original_text": "#d 类对象化\n\n如果我们将概念本身也视为一种对象 / 现象，并对其进行记忆与回忆，那么经验预测就能在<u>抽象层面</u>发挥作用。\n\n换句话说，如果把<u>类（概念）</u>进行<u>对象化</u>，就能够运用经验预测了。我们把这种操作称为“类对象化”。\n\n我们的确也在这么对待<u>概念</u>——将其视为一种“构造出来的现象 / 对象”，并让其拥有了自己的属性（也就是概念的内涵），以及一套应对法。\n\n\n",
+      "source_sha256": "10c51857be7e4653e4951563f45fb42e585a18d954514ea4b87ad1af2c1e52d9",
+      "explanation": "【本轮带读】把概念本身当对象记忆、回忆，即可在抽象层经验预测；它带内涵及应对法。这里的对象化是改变当前处理位置，不是在物质世界新造一个实物，也不要求此刻一定继续类化。",
+      "source_citations": [
+        "04-s0004"
+      ],
+      "prior_source_sha256": "10c51857be7e4653e4951563f45fb42e585a18d954514ea4b87ad1af2c1e52d9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 383,
+        "end_char": 589,
+        "pdf_page": 32,
+        "pdf_end": 32,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 32,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0032.png",
+            "sha256": "214ab17d69b3e139eb18ce3c9555b9c420932514bea8485998add0161c990d82"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0005",
+      "original_text": "#e 记中国人\n\n例如，在一座国际旅游城市中，商家很难重复遇到同一个人。此时，在个体层面上的经验预测几乎没用。\n\n不过，商家可以渐构一个判别模型，将<u>所有具体的人</u>划分为<u>中国人</u>和<u>非中国人</u>两个概念。接着，对<u>中国人</u>这一概念进行<u>对象化</u>，在抽象层面记忆和回忆该<u>如何应对中国人</u>。\n\n",
+      "source_sha256": "1e6c5880fb457716866e22d0bf5f07c6fedca87bbac4ffa3a015af26be72249e",
+      "explanation": "【本轮带读】旅游城市商家很难再遇同一个人，可先以判模把具体人分中国人／非中国人，再对象化中国人类，记其应对。例子仅示先归类再回忆；作者未给国籍判别条件或统一接待法，不可编造民族属性。",
+      "source_citations": [
+        "04-s0005"
+      ],
+      "prior_source_sha256": "1e6c5880fb457716866e22d0bf5f07c6fedca87bbac4ffa3a015af26be72249e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 589,
+        "end_char": 765,
+        "pdf_page": 33,
+        "pdf_end": 33,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 33,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+            "sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0033",
+            "pdf_page": 33,
+            "labels": [
+              "4-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png",
+            "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+            "unit_id": "04",
+            "size_px": [
+              648,
+              450
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0006",
+      "original_text": "#d 先判后化\n\n不过，进行<u>类对象化</u>的前提是已渐构判别模型。\n\n只有先运用判别模型将<u>各种现象</u>映射到<u>特定概念</u>，在<u>具象层</u>之上构造一个<u>抽象层</u>后，才能对这些<u>概念</u>进行<u>对象化</u>。\n\n类对象化等于把<u>原本的抽象层</u>设定为<u>新的具象层</u>。\n\n",
+      "source_sha256": "7e38566592c442a352e67de4cb639d2963d9f22d6cfaeb04c5e2d19a6eef5f4f",
+      "explanation": "【本轮带读】必要顺序是先渐构判模、把对象映射到概念形成抽象层，再将这层设新具象层。只记“偶数”或“中国人”名称并未完成通向各个对象的映射，不能把名称熟悉等同类对象化前提满足。",
+      "source_citations": [
+        "04-s0006"
+      ],
+      "prior_source_sha256": "dd3c9cab555898acc44e684c38a176dfa4ba90496e1e5a230f5ad521cf4fa6b1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 765,
+        "end_char": 936,
+        "pdf_page": 33,
+        "pdf_end": 33,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 33,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+            "sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0033",
+            "pdf_page": 33,
+            "labels": [
+              "4-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png",
+            "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+            "unit_id": "04",
+            "size_px": [
+              648,
+              450
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0007",
+      "original_text": "#e 先判偶数\n\n还用上面的例子来理解，只有渐构好<u>“偶数”和“非偶数”的判别模型</u>，将<u>正整数集</u>映射到<u>“偶数”和“非偶数”所处的抽象层</u>，才能对<u>偶数</u>和<u>非偶数</u>进行<u>对象化</u>，如图4-1所示。这等同于将原本的抽象层设定为新的具象层。\n\n![[Assets/Pages/page-0033.png]]\n\n图4-1\n\n",
+      "source_sha256": "8ecbe3837794258a80a9ffea8f6fef1d8ad74dd4984e62b21de9911fb940f9a5",
+      "explanation": "【本轮带读】图4-1从无限正整数集，经判模到偶数／非偶数；类对象化使上层改作新具象层。换层不撤销此前判模，也不让陌生整数自动可判，只说明类对象可再被处理。",
+      "source_citations": [
+        "04-s0007"
+      ],
+      "prior_source_sha256": "8ecbe3837794258a80a9ffea8f6fef1d8ad74dd4984e62b21de9911fb940f9a5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 936,
+        "end_char": 1128,
+        "pdf_page": 33,
+        "pdf_end": 33,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 33,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+            "sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0033",
+            "pdf_page": 33,
+            "labels": [
+              "4-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png",
+            "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+            "unit_id": "04",
+            "size_px": [
+              648,
+              450
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0008",
+      "original_text": "#d 对象现象\n\n在本书中，<u>对象</u>和<u>现象</u>都表示<u>对象层中的元素</u>，但侧重点不同：\n\n\n- <u>对象</u>更强调此乃<u>认识目标</u>。\n- <u>现象</u>更强调此乃<u>归类前的原始状态</u>。\n\n",
+      "source_sha256": "28d8b544db311d9272a43332e7a1bce5c94c5d3d6c8c08705c76a5f7ff582e1b",
+      "explanation": "【本轮带读】对象与现象都为当前对象层元素，前者强调认识目标，后者强调归类前原始状态。同一概念在另一次处理可成对象，不应把二词硬分物质／精神两种永恒实体。",
+      "source_citations": [
+        "04-s0008"
+      ],
+      "prior_source_sha256": "28d8b544db311d9272a43332e7a1bce5c94c5d3d6c8c08705c76a5f7ff582e1b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 1128,
+        "end_char": 1252,
+        "pdf_page": 33,
+        "pdf_end": 34,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 33,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+            "sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31"
+          },
+          {
+            "pdf_page": 34,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png",
+            "sha256": "f5a56d3de982026e4c11093fa9b8be5df63fccf18c7c80b68e1ba5283882034e"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0033",
+            "pdf_page": 33,
+            "labels": [
+              "4-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png",
+            "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+            "unit_id": "04",
+            "size_px": [
+              648,
+              450
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0034",
+            "pdf_page": 34,
+            "labels": [
+              "4-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png",
+            "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+            "unit_id": "04",
+            "size_px": [
+              880,
+              435
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0009",
+      "original_text": "#c 说明 能否加层\n\n既然原本的抽象层可被设为新的具象层，一个很自然的问题便出现了：\n\n我们能否像类化具象层那样，对这个新具象层也进行类化，构造出<u>更抽象的概念</u>，获得<u>更高的抽象层</u>？\n\n",
+      "source_sha256": "7b479ff4082bbea3130d63ac19ce88155170e8a00a39cadcf5ff5b7fb557b1c9",
+      "explanation": "【本轮带读】设问把可记忆概念推进到可再次类化概念群，准备构造更高层。需针对新具象层多个对象的属性操作，不能只沿熟悉名称向上跳。",
+      "source_citations": [
+        "04-s0009"
+      ],
+      "prior_source_sha256": "7b479ff4082bbea3130d63ac19ce88155170e8a00a39cadcf5ff5b7fb557b1c9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 1252,
+        "end_char": 1358,
+        "pdf_page": 34,
+        "pdf_end": 34,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 34,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png",
+            "sha256": "f5a56d3de982026e4c11093fa9b8be5df63fccf18c7c80b68e1ba5283882034e"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0034",
+            "pdf_page": 34,
+            "labels": [
+              "4-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png",
+            "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+            "unit_id": "04",
+            "size_px": [
+              880,
+              435
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0010",
+      "original_text": "#e 水果高层\n\n答案是：可以。\n\n用图4-2为例来说明，左侧具象层中的黑点都是形状、颜色、大小、味道等不一的现象。我们可以对<u>这些现象</u>进行类化，构造出<u>橘子</u>、<u>香蕉</u>、<u>核桃</u>、<u>杏子</u>、<u>杏仁</u>、<u>柠檬</u>的概念（图中省略了<u>非橘子</u>等负概念）。\n\n![[Assets/Pages/page-0034.png]]\n\n图4-2\n\n由于<u>橘子</u>、<u>香蕉</u>等概念也有属性（即概念的内涵），我们也可以对它们进行抽象——忽略这些概念的差异属性，提取共有属性，从而类化出<u>水果</u>与<u>非水果</u>这两个更抽象的概念，获得一个<u>更高的抽象层</u>。\n\n",
+      "source_sha256": "7682a3f82bc2257dc6afb5efe3e9095673ddc90172923142fd53aba825dbb945",
+      "explanation": "【本轮带读】图4-2先把不同原现象划为六种类别（负概念省略），再比较这些有内涵的概念形成水果／非水果，得到高层。中间绿圈实际将橘子、香蕉、杏子、柠檬与外侧核桃、杏仁区分；不以日常习惯替换图的类别安排。",
+      "source_citations": [
+        "04-s0010"
+      ],
+      "prior_source_sha256": "7682a3f82bc2257dc6afb5efe3e9095673ddc90172923142fd53aba825dbb945",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 1358,
+        "end_char": 1690,
+        "pdf_page": 34,
+        "pdf_end": 34,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 34,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png",
+            "sha256": "f5a56d3de982026e4c11093fa9b8be5df63fccf18c7c80b68e1ba5283882034e"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0034",
+            "pdf_page": 34,
+            "labels": [
+              "4-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png",
+            "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+            "unit_id": "04",
+            "size_px": [
+              880,
+              435
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0011",
+      "original_text": "#d 高层类化\n\n也就是说，<u>类化得到的一群概念</u>也可以被<u>类化</u>。\n\n但要注意，<u>抽象</u>和<u>类化</u>操作是针对<u>具象层</u>而言的，并非针对<u>单个对象</u>或<u>类对象</u>\n\n\n<u>化后的单个概念</u>而言。因为只有一群不同的对象才可以被提取共有属性、剔除差异性，单个对象无法进行抽象。\n\n",
+      "source_sha256": "7c9bfdbaabf563915dc4573a5c5adc24751293034aa5d247c71e8f77338196ce",
+      "explanation": "【本轮带读】概念群能继续类化，但抽象／类化在本书面向具象层的一群不同对象，非单个对象或单个概念；只有群体才谈共性与差异。已经对象化一个概念不等于凭它独自完成更高类化。",
+      "source_citations": [
+        "04-s0011"
+      ],
+      "prior_source_sha256": "7c9bfdbaabf563915dc4573a5c5adc24751293034aa5d247c71e8f77338196ce",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 1690,
+        "end_char": 1866,
+        "pdf_page": 34,
+        "pdf_end": 35,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 34,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png",
+            "sha256": "f5a56d3de982026e4c11093fa9b8be5df63fccf18c7c80b68e1ba5283882034e"
+          },
+          {
+            "pdf_page": 35,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+            "sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0034",
+            "pdf_page": 34,
+            "labels": [
+              "4-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png",
+            "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+            "unit_id": "04",
+            "size_px": [
+              880,
+              435
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0035",
+            "pdf_page": 35,
+            "labels": [
+              "4-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png",
+            "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+            "unit_id": "04",
+            "size_px": [
+              300,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0012",
+      "original_text": "#e 水果来源\n\n例如，我们不能对单个的<u>香蕉</u>概念进行抽象，类化得到<u>水果</u>，再抽象出<u>水果</u>，类化得到<u>食物</u>。\n\n我们只能对<u>香蕉、苹果、杏仁等多个概念</u>进行抽象，类化得到<u>水果</u>和<u>非水果</u>。同理，只有把<u>水果、蔬菜、肉类、汽车等概念</u>聚到一起，才能进行抽象，类化出<u>食物</u>和<u>非食物</u>。\n\n",
+      "source_sha256": "14fa4f2d96362037ed4ca4d9231fb82395baf05ccaa07204eabc4ba973bb4332",
+      "explanation": "【本轮带读】反例是不能从单个香蕉概念连续“抽象”成水果、食物；须把多个概念比较后分水果／非水果，再把水果蔬菜肉类汽车等分食物／非食物。此段列香蕉苹果杏仁，而图4-2将杏仁在水果组外，材料身份保留、具体内涵未明，记待审而不暗改。",
+      "source_citations": [
+        "04-s0012"
+      ],
+      "prior_source_sha256": "ec72189439ee6c38750f140b361709007ce32e0a1ea38c223231f65a251e91c3",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 1866,
+        "end_char": 2066,
+        "pdf_page": 35,
+        "pdf_end": 35,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 35,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+            "sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0035",
+            "pdf_page": 35,
+            "labels": [
+              "4-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png",
+            "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+            "unit_id": "04",
+            "size_px": [
+              300,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0013",
+      "original_text": "#t 嵌文件夹\n\n概念群可被<u>类化</u>，就好比在<u>一群文件夹之上</u>还可以创建<u>文件夹</u>。\n\n我们可以在<u>一群文件之上</u>，划分出<u>一级文件夹</u>，也可以在<u>一群一级文件夹之上</u>，划分出<u>二级文件夹</u>，还可以继续嵌套，形成三级、四级文件夹……\n\n",
+      "source_sha256": "8a9106d95f0783a693b2b835257e00d4f2e0c3f07c09b66cc5c4392bd366216f",
+      "explanation": "【本轮带读】嵌套文件夹类比表示多个一级夹可以成为二级夹划分的对象，再上三级四级。它帮助看多次操作的层数，但不代替每层共有属性与判别规则，也不宣称目录物理存储就是脑内机制。",
+      "source_citations": [
+        "04-s0013"
+      ],
+      "prior_source_sha256": "8a9106d95f0783a693b2b835257e00d4f2e0c3f07c09b66cc5c4392bd366216f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2066,
+        "end_char": 2220,
+        "pdf_page": 35,
+        "pdf_end": 35,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 35,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+            "sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0035",
+            "pdf_page": 35,
+            "labels": [
+              "4-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png",
+            "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+            "unit_id": "04",
+            "size_px": [
+              300,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0014",
+      "original_text": "#d 类金字塔\n\n大脑可以不断重复类化行为。每次类化都相当于在<u>既有的结构</u>之上加盖一层，形成一个“概念金字塔”。大脑对世界的认识，正是依靠“概念金字塔”进行的，如图4-3所示。\n\n![[Assets/Pages/page-0035.png]]\n\n图4-3\n\n\n",
+      "source_sha256": "409624282f7d63426fdea75f3a4b642928b6392f1a912849aff6bed7993ba9a7",
+      "explanation": "【本轮带读】每次类化可在已有认知结构上再加层，形成概念金字塔；图4-3区分第一次类化与之后“类对象化＋类化”。若仅对象化但不再类化，不应凭空说新增更高分类层。",
+      "source_citations": [
+        "04-s0014"
+      ],
+      "prior_source_sha256": "c62e7f3f9df372ab92223d142eb4c8a76b6575d9b80b244b20a08ff3a472840d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2220,
+        "end_char": 2356,
+        "pdf_page": 35,
+        "pdf_end": 35,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 35,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+            "sha256": "d950a58d05c72a16c7144b20a38a3da7265eebd72365fdd3c7fc325373a1888a"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0035",
+            "pdf_page": 35,
+            "labels": [
+              "4-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png",
+            "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+            "unit_id": "04",
+            "size_px": [
+              300,
+              510
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "04-s0015",
+      "original_text": "#c 说明 两可困扰\n\n然而，“概念金字塔”带来了一个困扰——对于任何概念，我们都可以说它是抽象的。\n\n我们可以说<u>动物</u>是抽象的，也可以说<u>人</u>是抽象的，还可以说<u>嬴政</u>是抽象的（因为嬴政可代表<u>不同年龄的一群嬴政</u>）。除了<u>底层的物质现象</u>，“抽象的”这个形容词适用于一切。“具象的”这个词变得多余了。\n\n如何解决这一困扰？\n\n",
+      "source_sha256": "b2fbebaa209910769c715d39f82cb3f5b0d61b6bc51ae90c2525fd3d4b5e04eb",
+      "explanation": "【本轮带读】若以物质底层为绝对参照，动物、人、嬴政都抽象，嬴政可代表不同年龄状态；具象描述便几乎失去区别力。此段诊断参照选择困扰，不是否认具体人可作当前研究对象。",
+      "source_citations": [
+        "04-s0015"
+      ],
+      "prior_source_sha256": "b2fbebaa209910769c715d39f82cb3f5b0d61b6bc51ae90c2525fd3d4b5e04eb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2356,
+        "end_char": 2547,
+        "pdf_page": 36,
+        "pdf_end": 36,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 36,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+            "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0016",
+      "original_text": "#d 绝对层级\n\n其实，这其中存在一个不易察觉的设定：我们默认以<u>绝对层级</u>的方式来对待概念金字塔——也就是说，将物质世界视为第一层，再依次向上数抽象层数。\n\n这种设定非常符合自然逻辑，但却存在致命缺陷。\n\n首先，它会导致<u>“抽象的”一词</u>适用于一切，<u>“具象的”一词</u>几乎没有使用空间。\n\n",
+      "source_sha256": "9dc242d9d9ce1fec8d6688e8866d7b355240451b42008a84679e01c7cd43ca6b",
+      "explanation": "【本轮带读】绝对层级固定物质世界第一层往上累计，导致几乎一切都叫抽象。作者提出这是隐含设定及缺陷，尚有下一段更关键的无法编号问题。",
+      "source_citations": [
+        "04-s0016"
+      ],
+      "prior_source_sha256": "9dc242d9d9ce1fec8d6688e8866d7b355240451b42008a84679e01c7cd43ca6b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2547,
+        "end_char": 2708,
+        "pdf_page": 36,
+        "pdf_end": 36,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 36,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+            "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0017",
+      "original_text": "#d 无法贯彻\n\n更关键的是，我们无法真正贯彻<u>绝对层级</u>这个设定。\n\n若采用绝对层级，意味着我们必须一路向下追溯到底层，来确定当前概念所处的绝对层数。\n\n然而在抽象时，忽略差异属性的幅度本身就是任意的——可以每次忽略很少差异，类化多次；也可以忽略大量差异，一步到位。这使得我们无从确定<u>绝对意义上的下一层</u>是什么，也无从判断<u>一个概念在绝对层级中位于第几层</u>。\n\n",
+      "source_sha256": "34fa8892370678d758db88913bb7dd864adbc701db0dd2c18cc1eee5e944e642",
+      "explanation": "【本轮带读】抽象一次忽略多少差异无固定步长，可多次小幅或一次大幅，因此不存在可在所有任务固定的绝对下一层与层数。困扰不仅是难调查，而是划分过程本身容许不同中间层。",
+      "source_citations": [
+        "04-s0017"
+      ],
+      "prior_source_sha256": "34fa8892370678d758db88913bb7dd864adbc701db0dd2c18cc1eee5e944e642",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2708,
+        "end_char": 2906,
+        "pdf_page": 36,
+        "pdf_end": 36,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 36,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+            "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0018",
+      "original_text": "#e 溯人\n\n例如，当我们要追溯人这一概念的下一层时，会想到嬴政、孔子、苏格拉底等个体层面；但二者之间，又能插入<u>女人、非女人</u>这个层级，还能插入<u>身高170cm的女人、非身高170cm的女人</u>这个层级。到底哪个是绝对意义上的下一层？\n\n",
+      "source_sha256": "02c3f605ac2e5a092d27351f3c5fc3b620ff81d649d2b5d7d4120b08760bbe3e",
+      "explanation": "【本轮带读】在人与嬴政、孔子等之间，可插女人／非女人、170cm女人／非此类等划分，显示下一层不唯一。170cm单位与两面分法须保留；不以这些例子证明所有概念必为一条全序链。",
+      "source_citations": [
+        "04-s0018"
+      ],
+      "prior_source_sha256": "02c3f605ac2e5a092d27351f3c5fc3b620ff81d649d2b5d7d4120b08760bbe3e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 2906,
+        "end_char": 3035,
+        "pdf_page": 36,
+        "pdf_end": 36,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 36,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+            "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0019",
+      "original_text": "#d 相对层级\n\n综上，我们必须以<u>相对层级</u>取代<u>绝对层级</u>来对待概念金字塔。\n\n\n所谓<u>相对层级</u>，就是只考虑<u>当前涉及的概念</u>之间形成的<u>层级关系</u>，对其进行层级排序，并将<u>相对最具象的那一层</u>设为第一层，再依次向上标记各层的层数。\r\n\r\n换言之，相对层级只服务于当前思考过程，而非全局的概念金字塔。\r\n\r\n",
+      "source_sha256": "a2c707073f3ed26bf451cab0e143097115c605579139997d0c04fb2d85d2de03",
+      "explanation": "【本轮带读】相对层级仅排序当前涉及的概念关系，以相对最具象层为第一层，服务当前思考而非全局金字塔。改参照后一个概念可作具象对象，不能把相对第一层误称物质世界。",
+      "source_citations": [
+        "04-s0019"
+      ],
+      "prior_source_sha256": "a2c707073f3ed26bf451cab0e143097115c605579139997d0c04fb2d85d2de03",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3035,
+        "end_char": 3222,
+        "pdf_page": 36,
+        "pdf_end": 37,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 36,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0036.png",
+            "sha256": "fd8f89576d0ca02aba6407fc4be452c01628f8486f9e9cdc51d971eeed0d6896"
+          },
+          {
+            "pdf_page": 37,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0037.png",
+            "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0020",
+      "original_text": "#e 人动物\r\n\r\n例如，当我们的讨论涉及“人”“动物”“生物”三个概念时，先梳理三者的层级关系，再把相对最具象的“人”置于第一层，“动物”和“生物”则依次被置于<u>第二、第三层</u>。如果我们的讨论还涉及哺乳动物、有机体，就再次梳理层级关系，重新排序和标记层数。\r\n\r\n",
+      "source_sha256": "073afa59a8435bdc6342c22c6716f677a622848c2950e124f8e16398fa9ca427",
+      "explanation": "【本轮带读】当前只谈人、动物、生物，则为第一、二、三层；加入哺乳动物、有机体后重排。不是随意换数字，必须先梳理涉及概念的层级关系；是否真正有不同层也由当前定义而定。",
+      "source_citations": [
+        "04-s0020"
+      ],
+      "prior_source_sha256": "073afa59a8435bdc6342c22c6716f677a622848c2950e124f8e16398fa9ca427",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3222,
+        "end_char": 3360,
+        "pdf_page": 37,
+        "pdf_end": 37,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 37,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0037.png",
+            "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0021",
+      "original_text": "#d 高层切入\r\n\r\n除了类对象化，还有一种情况也会用到经验预测，而且也只能使用经验预测。\r\n\r\n因为有了类对象化的能力，所以人类的思维可以在概念金字塔中自由地上下切换，直接思考高层概念。同时，人们还可以将自己思考的对象，通过语言符号传达给他人。\r\n\r\n那么，当一个已学过<u>概念A</u>的人，向一个没学过<u>概念A</u>的人谈起<u>概念A</u>时，对后者来说，<u>概念A</u>只是一个单一对象，没有外延。在他自己也学会<u>概念A</u>之前，这个没学过<u>概念A</u>的人对<u>概念A</u>的应对只能依靠经验预测。\r\n\r\n",
+      "source_sha256": "3e9df950c0a07256dd3bef9a02df6c4430ecf7d38584e805ad7f6013ccc81882",
+      "explanation": "【本轮带读】另一入口是听别人高层概念名：未学A的人，对他来说A只是单一对象、没有已建外延，只能回忆应对。这个“没有外延”是学习者尚未建立概念映射的视角，不是声称成熟概念在原书定义中没有外延。",
+      "source_citations": [
+        "04-s0021"
+      ],
+      "prior_source_sha256": "58b1ee5e98c7d77b66f57637e851109af49ef3104ea96784ddf3da0d9e016a09",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3360,
+        "end_char": 3635,
+        "pdf_page": 37,
+        "pdf_end": 37,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 37,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0037.png",
+            "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0022",
+      "original_text": "#e 嘉宾\r\n\r\n例如，一个员工接到通知，要接待10位嘉宾。该员工并不是靠脑中的判别模型将<u>10个不同的个体（现象）</u>归类到嘉宾概念下再去应对的，而是直接从<u>他人的语言中</u>，听到了“嘉宾”，那么只能直接回忆<u>嘉宾的应对法</u>，因此是经验预测。\r\n\r\n",
+      "source_sha256": "21aaaf5bab384e5d98b1f51c99f4344dcb2ba09579a8fb459eecf5059f8d498b",
+      "explanation": "【本轮带读】员工接到10嘉宾通知是直接从语言获分类，回忆嘉宾办法；在本例不需自己从10个体判为嘉宾。条件改变若员工要现场判断誰算嘉宾，就缺不能用回忆词名代替的判别任务。",
+      "source_citations": [
+        "04-s0022"
+      ],
+      "prior_source_sha256": "21aaaf5bab384e5d98b1f51c99f4344dcb2ba09579a8fb459eecf5059f8d498b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3635,
+        "end_char": 3774,
+        "pdf_page": 37,
+        "pdf_end": 37,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 37,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0037.png",
+            "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0023",
+      "original_text": "#e 背式子\r\n\r\n又如，<u>1</u>在绝对层级下是一个高度抽象的概念，可以代表<u>一滴水、一头牛、一首歌</u>等无数现象。但对于尚未渐构出<u>“1”的判别模型</u>的小孩子来说，大人让他背诵的“1+1=2”，就只能是一个<u>单一情况</u>，也只能运用<u>经验预测</u>应对——这意味着，他不能从<u>具体的生活现象</u>上升到1+1=2，只有再次通过试卷或从他人口中，看到或听到“1+1”的符号时，才能回答“=2”。\r\n\n\n",
+      "source_sha256": "7906ee82e2459b31604759e5069f1b170bf501bf34a507e07c43ba53782e30ff",
+      "explanation": "【本轮带读】孩子未渐构1的判模时只背1+1=2，能回忆符号答案却不能从一滴水、一头牛等现象上升到数量结构。高层符号背熟与建立具体映射分别检查，不把所有会答2的人都断为仅记忆。",
+      "source_citations": [
+        "04-s0023"
+      ],
+      "prior_source_sha256": "7906ee82e2459b31604759e5069f1b170bf501bf34a507e07c43ba53782e30ff",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3774,
+        "end_char": 3998,
+        "pdf_page": 37,
+        "pdf_end": 37,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 37,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0037.png",
+            "sha256": "a2da7c8a97226a977d62b38987abe7300f3490e083c596fc8a2d611503b514b3"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0024",
+      "original_text": "#c 说明 混淆经模\r\n\r\n类对象化让经验预测得以发挥，但也带来了新的疑问。\r\n\r\n既然<u>任何层级的概念</u>都可以被类对象化为对象，那么<u>任何模型预测</u>是否也都可以被视为<u>经验预测</u>呢？\r\n\r\n例如，当我们要预测<u>浆果能否永生</u>时，会将其归入“<u>人</u>”这个高层概念来预测——这显然属于模型预测；但如果我们将“<u>人</u>”这个概念类对象化为一个对象，那么这种模型预测不就可以看作经验预测了吗？\r\n\r\n我们要如何区分经验预测和模型预测呢？\r\n\r\n",
+      "source_sha256": "f6ada6a670dd840cdb4010780aff533ba10a2cab0f0069ba499e46eeeb46ed8e",
+      "explanation": "【本轮带读】章末不是宣布经验与模型同一，而提出换层会令二者混淆：预测浆果能否永生先归人，是模型；若把人当对象又像经验。下一章需固定目标层来判，避免为了改名而任意切换。",
+      "source_citations": [
+        "04-s0024"
+      ],
+      "prior_source_sha256": "33f3ba428db3045d19a02f66e06329dd681c95582cb46a29091d7530fa95c962",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 3998,
+        "end_char": 4246,
+        "pdf_page": 38,
+        "pdf_end": 38,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 38,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0038.png",
+            "sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0025",
+      "original_text": "### 主干提要\r\n\r\n1. 在物质世界中虽难遇相同现象，但能遇到同类现象。\r\n2. 类化出的概念可以被对象化。\r\n3. 概念被类对象化后，可以运用于经验预测。\r\n4. 类对象化的前提是已建有对应概念的判别模型。\r\n5. 类化出的概念也可被类化，进而形成金字塔式的层级结构。\r\n6. 绝对层级会让“具象”几乎没有使用空间，也无法判断绝对层数。\r\n7. 以相对层级代替绝对层级，可解决上述问题。\r\n8. 直接从高层切入时，需要用到经验预测。\r\n\r\n",
+      "source_sha256": "62c251cff28b003cd47ecd4d0be215c4be4dd1aee00ff1f97a32bff6c09834aa",
+      "explanation": "【本轮带读】八步提要回收同类重复、对象化与判模前提、概念群再类化、绝对层级缺陷、相对层级和高层切入。第4条前提仍需与第8条未学概念从符号切入的特殊入口区分。",
+      "source_citations": [
+        "04-s0025"
+      ],
+      "prior_source_sha256": "62c251cff28b003cd47ecd4d0be215c4be4dd1aee00ff1f97a32bff6c09834aa",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 4246,
+        "end_char": 4469,
+        "pdf_page": 38,
+        "pdf_end": 38,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 38,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0038.png",
+            "sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "04-s0026",
+      "original_text": "### 概念提要\r\n\r\n- 类对象化：将类化得到的概念视为对象进行类化的行为。\r\n- 概念金字塔：不断进行类对象化后得到的多层级认知结构。\r\n- 绝对层级：以物质世界为第一层，向上累计的层数。\r\n- 相对层级：以相对最具象的一层为第一层，向上累计的层数。\r\n",
+      "source_sha256": "9884055012984ed79689578e619eb5830449843e14a46de593971c3d0232029b",
+      "explanation": "【本轮带读】四项提要中类对象化写为把概念视为对象进行类化，较正文0004视为对象记忆／回忆更窄；不能只据提要否认正文对象化后的经验预测作用。概念金字塔须结合0014图中再类化动作，绝对／相对层级保留各自起点。",
+      "source_citations": [
+        "04-s0026"
+      ],
+      "prior_source_sha256": "9884055012984ed79689578e619eb5830449843e14a46de593971c3d0232029b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/04.md",
+        "start_char": 4469,
+        "end_char": 4598,
+        "pdf_page": 38,
+        "pdf_end": 38,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 38,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0038.png",
+            "sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "a70243e8ac99b8e80b84cc2b2899f619b61f4e38cc347fdf8c34d6de15aae8b4",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/04.json",
+    "fields": {
+      "chapter_question": "03-s0025留下物质世界经验预测失效与它仍有用的矛盾。04-s0002—0007以“对象不同但同类可重复”及类对象化解释经验预测重新生效；0009—0020再解决概念可叠层以及抽象／具象参照不明；0024提出经验／模型预测换层混淆，交给05。",
+      "definitions_and_distinctions": "正文类对象化将概念视为对象记忆／回忆，抽象层变新具象层（0004、0006），概念群再抽象类化可加更高层（0011—0014）。对象强调目标，现象强调归类前状态（0008）。绝对层级以物质第一层，相对层级以当前最具象第一层（0016—0020）。提要0026的类对象化含继续类化措辞，与正文宽窄差保留待审。",
+      "argument_in_source_order": "0002—0008由同类重复引类对象化并加判模前提；0009—0014从概念群形成高层及金字塔；0015—0018指出绝对参照让具象失用、任意抽象幅度使楼层不可唯一；0019—0020改为当前相对排序；0021—0023讲语言高层入口及只背式子缺具体映射；0024问预测类型如何判，0025—0026回收。",
+      "examples_and_analogies": "正整数偶数／非偶数显示同类重复（0003、0007）；旅游商家先判国籍再回忆（0005）。水果例示先六类再水果／非水果，嵌文件夹示概念群再作对象（0010—0013）。嬴政不同状态与插女人、170cm女人层示绝对楼层困难（0015、0018）。人—动物—生物相对排序（0020）；嘉宾与背1+1示语言切入的映射缺口（0022—0023）。",
+      "figures_and_tables": "三原图实际逐张打开。4-1下粉正整数集经判模到上蓝偶数／非偶数，并将抽象层标新具象层；4-2三圆从粉原对象群到绿六类到蓝水果／非水果，负低层概念省略；4-3第一次箭头为类化，随后箭头为类对象化＋类化。无数据表，杏仁在4-2绿色内圆外、随核桃归非水果侧需与0012列举一起保留（0007、0010、0014）。",
+      "conditions_and_limits": "要从对象形成概念先须建判模（0006），抽象须针对不同对象群（0011）。同类数未交代抽取机制，不推广为任意抽数不可重复（0003）。高层切入中“没有外延”属于未学者视角（0021）；相对层级服务当前目标并不创造固定全局编号（0019）。水果类别内涵未提供，不悄悄用外部分类替原图。",
+      "links_to_previous_and_next": "实际已读01经验／物质定义，02共性、内涵外延和具象抽象层，03已见／未见两预测与渐构。04解释01与03范围区别，并把0024混淆交给05固定对象层与下上结构。下一章联系在本轮继续实际读后以05来源复核，当前只标章节转问。",
+      "author_editor_new_separation": "26原段为作者书内材料；全部7扫描3原图实际查看。完整annotations/04.md为前阶段编者，其幂等接口应用不是作者原例。抽取机制的边界、杏仁图文对照、提要宽窄问题及本轮盲题为新增带读；第四章作者右栏未取得，未假称官网已逐段复核。",
+      "unresolved_questions": "PDF32／0003“抽不到相同整数”未说明不放回，保留原例条件缺口。PDF34图4-2杏仁归非水果侧，PDF35／0012比较群中含杏仁，需区分“参与被分群”与“正类成员”，不可擅自认定为果内涵。PDF38／0026类对象化窄表述与正文0004宽表述待独立复核。独立复核、盲答pending。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0032-c01",
+        "pdf_page": 32,
+        "before": "<u>现象A的类别与现象B的类别</u>",
+        "after": "<u>现象A的类别</u>与<u>现象B的类别</u>",
+        "category": "markup",
+        "location": "同类可能第三段",
+        "rationale": "原印两类别短语各划线，连接与字没有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0033-c01",
+        "pdf_page": 33,
+        "before": "<u>概念进行对象化</u>",
+        "after": "<u>概念</u>进行<u>对象化</u>",
+        "category": "markup",
+        "location": "先判后化第二段末",
+        "rationale": "原扫描下画线分列概念与对象化，未划中间进行。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0035-c01",
+        "pdf_page": 35,
+        "before": "<u>水果和非水果</u>",
+        "after": "<u>水果</u>和<u>非水果</u>",
+        "category": "markup",
+        "location": "水果来源第二段",
+        "rationale": "原印水果/非水果两词分别划线，和不在划线内。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0035-c02",
+        "pdf_page": 35,
+        "before": "<u>既有的结构之上</u>",
+        "after": "<u>既有的结构</u>之上",
+        "category": "markup",
+        "location": "类金字塔首段",
+        "rationale": "原印下画线只覆盖既有的结构，不包含之上。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0037-c01",
+        "pdf_page": 37,
+        "before": "一个已学过概念A的人，向一个没学过概念A的人谈起概念A时",
+        "after": "一个已学过<u>概念A</u>的人，向一个没学过<u>概念A</u>的人谈起<u>概念A</u>时",
+        "category": "markup",
+        "location": "高层切入第三段",
+        "rationale": "扫描三个概念A下均有下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0038-c01",
+        "pdf_page": 38,
+        "before": "例如，当我们要预测浆果能否永生时",
+        "after": "例如，当我们要预测<u>浆果能否永生</u>时",
+        "category": "markup",
+        "location": "混淆经模第三段",
+        "rationale": "root实际查看整页原PDF300dpi及局部，浆果能否永生全串有连续下画线；独立复核者亦实际查看。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [
+      {
+        "pdf_page": 32,
+        "quote": "{1, 2, 3, …, ∞}",
+        "location": "同类数第一段",
+        "note": "原印将∞列入所谓无限正整数集合表述；忠实保留原作者数学表述，不作转写更正。",
+        "leave_unchanged": true
+      }
+    ],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/04.md",
+    "text": "## 第04章 抽象层级\r\n\r\n> [!note] 编者解说\r\n> 本节为编者新增，沿用本书的相对层级与类对象化含义。\r\n\r\n### 本章脉络\r\n\r\n第一章说物质状态难以原样重现，第三章却仍承认经验预测有用。本章用“具体对象不同而类别相同”接起两者：形成判别模型后，可以把概念当对象记忆、回忆。概念还能继续类化，形成多层结构；为了避免一切都变成抽象又无法确定绝对层数，书中改用服务当前讨论的相对层级。章末的新问题则是，换层之后怎样还可区分经验预测与模型预测。\r\n\r\n### 对象不同，所属类别可以相同\r\n\r\n原文定位：[原文·同类可能](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0002)—[原文·对象现象](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0008)。\r\n\r\n“同类可能”把原始现象是否相同与归类结果是否相同分开。“同类数”用彼此不同的正整数说明：具体数值可以变，偶数、非偶数这两个结果却可再次出现。这一材料的作用是展示同类重复，不是断言任何抽数过程都绝不会抽到相同数字。\r\n\r\n“类对象化”使类别本身成为当前记忆和回忆的对象。“记中国人”示范商家面对新个体时，先完成归类，再回忆针对该类的应对方式。“先判后化”与“先判偶数”紧接着加上前提：要能从不同现象得到稳定的归类结果，必须先形成对应判别模型。直接记住“中国人”或“偶数”这个词，并不自动建立通向现实对象的判别能力。\r\n\r\n“对象现象”交代两词的侧重点：对象强调认识目标，现象强调归类前的状态。它们并非固定属于现实世界的两种不同东西，而是当前对象层中元素的不同表述视角。\r\n\r\n### 从概念群继续类化\r\n\r\n原文定位：[原文·能否加层](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0009)—[原文·类金字塔](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0014)。\r\n\r\n“能否加层”询问已有概念能否再成为类化材料。“水果高层”给出多个对象类别，然后从这些类别共同具有的属性形成更高层概念。“高层类化”与“水果来源”提醒，抽象仍面向一群不同对象：不是盯住一个香蕉名称，沿着熟悉的词串依次跳到水果和食物，而是比较多个概念，判断哪些共性可用于新划分。\r\n\r\n“嵌文件夹”把这种嵌套结构显示出来，“类金字塔”给多次类化的认知结构命名。类比能帮助看到层级，却不能替代每一层自己的判别依据。会画出“香蕉—水果—食物”三层，不等于能把每个陌生对象放到正确的位置，也不意味着各种目的都只需要这一条层级链。\r\n\r\n### 为什么采用相对层级\r\n\r\n原文定位：[原文·两可困扰](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0015)—[原文·人动物](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0020)。\r\n\r\n“两可困扰”指出，如果追到原始物质现象，连一个具体历史人物的名字也代表其众多状态，那么几乎一切都可叫抽象。“绝对层级”把物质世界固定为起点，却使具象一词难有用处。“无法贯彻”进一步指出，每次忽略多少属性并无统一步长，因此无法给全世界所有概念唯一编号。\r\n\r\n“溯人”通过在人与个体之间插入更多分类，展示绝对的下一层为何难定。“相对层级”因此只排序当前思考涉及的层面。“人动物”说明，加入哺乳动物等新层面后，应重新梳理相对位置，而不是维护一张所有概念永久固定的楼层表。这种选择服务明确讨论，不否定概念间已有的包含与抽象关系。\r\n\r\n### 高层名称怎样被当作单一对象\r\n\r\n原文定位：[原文·高层切入](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0021)—[原文·混淆经模](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=04&segment=04-s0024)。\r\n\r\n“高层切入”区分两种入口：从现实对象用判别模型上升到概念，或直接从他人的语言听到某个概念名。“嘉宾”示范后一种入口：收到接待嘉宾的通知后，可以回忆该符号对应的安排，而未必亲自判断每个来访者是否是嘉宾。“背式子”把缺口显示得更清楚：小孩可重现符号等式，却不能把生活中的数量关系映射到它。\r\n\r\n“混淆经模”随后提出真正的困难：同一次处理既可包含归类，又可包含回忆；若为了判断预测类型临时换到工具层，几乎什么都能被说成经验预测。这个反问推动下一章固定预测对象层。章末提要应与正文一起读：对象化便于当前操作，不表示概念永远失去外延；只是本次讨论不再向下展开。\r\n\r\n### 消化后的判断\r\n\r\n我吸收的是，把一个高层符号记牢，与建立它和实际对象之间的映射，需要分别检查。知识图谱中的节点层级可以帮助组织阅读，却不能自动补齐这种映射。解释专业概念时，我应让读者既能说出概念关系，也能拿一个新对象执行归类；否则图再整齐，也可能只是保存了一套符号。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n一个人会复述“幂等接口重复调用的预期系统效果不变”，却把重复创建多份订单的接口也叫作幂等。问题在哪一层？\r\n\r\n他能够回忆符号与定义，但尚未形成对具体调用行为的可靠判别模型。可先固定一组实际调用为对象，比较重复前后的系统效果，再判断其是否满足所用概念的条件。直接使用高层词汇，不证明已经建立从调用现象到概念的映射。\r\n\r\n"
+  }
+}

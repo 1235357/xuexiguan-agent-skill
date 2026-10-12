@@ -34,7 +34,7 @@
     "underlining_and_roles": {
       "checked": true,
       "applicable": true,
-      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+      "note": "以当前corrections及独立高dpi复核为准，初审误判留history。"
     },
     "figure_labels_and_placement": {
       "checked": true,
@@ -60,20 +60,25 @@
   ],
   "observations": [
     "核对学论更新续句、举例目的、科学范式及范式转换全文；托马斯·库恩、人们据以验证与筛选模型的方式、新主体框架和科学范式的转换相符。",
-    "另将举例目的局部放大2倍核查，上面的所有例子仅上字下有短线。"
+    "另将举例目的局部放大2倍核查，上面的所有例子仅上字下有短线。",
+    "现行范围去掉上面的所有例子整串多加的u标记；上字底横不是划线。"
   ],
   "corrections": [
     {
       "before": "<u>上面的所有例子</u>",
-      "after": "<u>上</u>面的所有例子",
+      "after": "上面的所有例子",
       "category": "markup",
       "location": "举例目的段首",
-      "rationale": "完整页及放大局部显示下画线仅位于上字下，转写扩大至整个短语。",
+      "rationale": "独立原PDF300dpi和原PNG放大确认整串无下画线，上字的底横属于字形。",
       "confidence": "confirmed_visual"
     }
   ],
   "printed_issues": [],
   "uncertain_readings": [],
   "result": "confirmed_differences",
-  "semantic_truth_certified": false
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/last_pages",
+    "history_path": "docs/proofreading/2026-10-12/history/p0115-root-rejected-review.json"
+  }
 }

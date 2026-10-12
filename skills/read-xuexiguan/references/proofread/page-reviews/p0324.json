@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 324,
+  "print_page": 318,
+  "unit_id": "33",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0324.md",
+  "source_text_sha256": "48118a0f69b78b09dde1a7b123fbc8a099ad46b092959dc91099a4e48a0274ba",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0324.png",
+  "scan_sha256": "1b19e5ee9c4ab76703ad2eff06fafbc0804558dc6f2667b7e2ecdb6664173c50",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；单人信息续句、其他都两子映射与集合补集说明全文逐字比对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "嬴政/李清照/孔子、{}集合与＋、两个——及低/高关系均核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红所有人都续/其他都、灰回到关系、蓝关系类型；对象/集合、原空间/子空间及关系本身/类型下画线均对齐。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图号、图形或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句续323人皆有一死；页末关系类型介绍续325两作用。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "318 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "单人信息续句、其他都两子映射与集合补集说明全文逐字比对。",
+    "回到关系与关系类型三段完整；先主旨后细节、其他补集及低/高方向未倒置。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

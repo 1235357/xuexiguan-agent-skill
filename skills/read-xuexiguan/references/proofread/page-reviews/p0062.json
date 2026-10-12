@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 62,
+  "print_page": 56,
+  "unit_id": "07",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0062.md",
+  "source_text_sha256": "2047a3779c8563202c419d2d378c101df3cba280704b543a3d7e1e815e8f646e",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0062.png",
+  "scan_sha256": "3643a45d583d790d506c8bb5f4431cb19e5d80b6eb8e72709d013e7ec1cb5da7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "表7-1标题及加工阶段/加工前/加工后/加工系统四列三行逐格核对，低层、高层括注完整。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "A、B拉丁字母与低层/高层括注已核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "下层依赖、自主处理为蓝定义，器官问题、感知问题、颜色判别为红例；自主处理和躲闪短语下画线一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图；文字图号引用已核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首认知阶段续PDF61，页末颜色判别引导下一页图7-4。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "56 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "表7-1四列三行全格比对：感觉的加工前确为“物理感觉信号”；感觉器官栏“眼睛、耳朵等器官”，感知系统栏“视觉、听觉等感知系统”。",
+    "器官问题、感知问题、自主处理、颜色判别四节正文全文核对；失读症与面盲症括注完整，页末A方块/B方块下画线完整。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

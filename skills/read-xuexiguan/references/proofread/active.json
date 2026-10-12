@@ -1,0 +1,7 @@
+{
+  "schema": "active-proofread-layer/1",
+  "complete": true,
+  "catalog": "references/proofread/catalog.json",
+  "report": "references/proofread/report.json",
+  "study_index": "references/proofread/study-index.json"
+}

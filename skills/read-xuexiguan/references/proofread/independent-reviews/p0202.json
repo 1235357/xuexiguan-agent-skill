@@ -1,0 +1,21 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 202,
+  "reviewer_identity": "/root/visual_d",
+  "primary_reviewer_identity": "/root/proof_pages_4",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "2725b79ddcf4bb4759c3f051b997c85e3f295e7a4055e9b4c3cdb08ae2f7fd88",
+  "source_text_sha256": "95b7a981ade6fb5f619fb3b8ecb3ddf6a41a11ed284496f2fb9f47c406de8bdd",
+  "checks": [
+    {
+      "correction_id": "p0202-c01",
+      "correction_sha256": "7e312225f78d6fe040e3b67135772ace3c7fb14a53f109965623090f060a876c",
+      "result": "confirmed",
+      "rationale": "末段明确印划为，字左侧刂清楚，确认归为→划为。"
+    }
+  ],
+  "explanation_update_proposals": [],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

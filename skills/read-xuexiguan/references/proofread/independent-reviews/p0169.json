@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 169,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "26d16defc6514779fe5b219967cfe5d0a39b38e273cdedfb6b5cf06a121754c3",
+  "source_text_sha256": "b92073ddc1d8ce3731cdb2f2e270448c27330902c180899eee4167059338ad2d",
+  "checks": [
+    {
+      "correction_id": "p0169-c01",
+      "correction_sha256": "d5028bd37a6d107b0b57b0e218cb9e5f468eaf98bcb5cc07ac7bfc07acd9a291",
+      "result": "confirmed",
+      "rationale": "已独立打开完整原页和原PDF 300 dpi首段裁切。首句“判别模型”只有字形底部笔画，无独立连续下画线；去掉此处u标签符合原印。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

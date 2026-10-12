@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 162,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_c",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "2652fee50f5d80072c21fdf38d581dea7911fb9ab2e3b109e923f519e923f0f5",
+  "source_text_sha256": "a660334258ead9084316c98f32965c859892f9f3b30c1ec648090538998795c0",
+  "checks": [
+    {
+      "correction_id": "p0162-c01",
+      "correction_sha256": "cf9ae68e4b944ea9285228504c8e56a5889d671eda6748089356a7cb25c69481",
+      "result": "confirmed",
+      "rationale": "输出的实际取值范围句中有限二字有细线。"
+    },
+    {
+      "correction_id": "p0162-c02",
+      "correction_sha256": "39d1210b06e928578ce3da5ca4a508a72067d217e2f9cee4214cd347668fa24e",
+      "result": "confirmed",
+      "rationale": "人和寿命是否有限分别有线，与及的关系无下画线。"
+    },
+    {
+      "correction_id": "p0162-c03",
+      "correction_sha256": "900df1c8e4292039314a487d812eff2b1cabe68cb403fec2935dfd9c10f7c729",
+      "result": "confirmed",
+      "rationale": "人和寿命有限分别有线，与及的关系无下画线。"
+    },
+    {
+      "correction_id": "p0162-c04",
+      "correction_sha256": "a7805b3e0b9edbfe96592db018e72afe5df892bc5a172514b2bdb76b23b7e5aa",
+      "result": "confirmed",
+      "rationale": "映射关系末句四段下画线，标点、在、都只能和一个之间有断开。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

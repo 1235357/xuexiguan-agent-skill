@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 216,
+  "print_page": 210,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0216.md",
+  "source_text_sha256": "a27cf4e9cc9856b970fd317b27f7e07dd14e598953b5b256ec759ff4d8f0424a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0216.png",
+  "scan_sha256": "c2acf537f9ecd8dbe2b635b6e9ea1990442e03e70c3f4901ade2a0f4dd4a1866",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对提要第9条及概念提要全部九项，特别E/T定义结尾与习得性无助长定义。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "E（Exhausted）/T（Talented）字母拼写及括注核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰色提要条，无额外下画线；概念一般/标准定义角色一致。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "第9条续PDF215的1–8；本章概念提要本页结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "210 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "E定义确为学习认识，已从原PDF放大局部确认；源文该处不应随211改为认知。",
+    "9项概念均完整，最下方T类学生定义没有被留白截断。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

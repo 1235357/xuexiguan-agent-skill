@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 227,
+  "print_page": 221,
+  "unit_id": "23",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0227.md",
+  "source_text_sha256": "66bcb4109ac5d871c761282f683e6bbc6d4756f8d5786554ff3bc465210b3429",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0227.png",
+  "scan_sha256": "6ea24fd4c78576130d76fedd677c6b606d24ff6896ae6be68981e22db5e4b18c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "娱乐和科研两处细下画线与u标记一致；读研任务、创继特点、创验劣势角色颜色对应c/c/d。末句引出次页四问题。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学或外文符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "娱乐和科研两处细下画线与u标记一致；读研任务、创继特点、创验劣势角色颜色对应c/c/d。末句引出次页四问题。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "承接226娱乐例，末尾冒号接228列表。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉与印刷页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "23 创继视角 | 221"
+    }
+  ],
+  "observations": [
+    "娱乐和科研两处细下画线与u标记一致；读研任务、创继特点、创验劣势角色颜色对应c/c/d。末句引出次页四问题。",
+    "承接226娱乐例，末尾冒号接228列表。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

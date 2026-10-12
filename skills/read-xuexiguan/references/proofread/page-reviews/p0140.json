@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 140,
+  "print_page": 134,
+  "unit_id": "15",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0140.md",
+  "source_text_sha256": "524e7bd9607ee8f5230d3860cc81a1cb3282c2161070b1a59c82bf0dc6e7a689",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0140.png",
+  "scan_sha256": "ae43a31932f63a2f8ecdfcc0ad90fc365cb28e2c08a94e0704f3cfd13e363774",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文、标题、提要/项目与标点逐字比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "两处vs、两组××与斜杠、双引号逐个核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "主干提要续项与概念提要灰色；仅第二个××下画线，与<u>标记相应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首编号5、6延续PDF139编号1–4，章末定义清单在本页结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际印刷页眉页码已单列，页底无页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "134 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "主干提要第5、6项接上页；十一项概念提要全部逐字校对，语言四子类、概念vs语言、两个××标识、两个同义世界及现象世界均准确，页下部空白实际看过。",
+    "主干提要续项与概念提要灰色；仅第二个××下画线，与<u>标记相应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 236,
+  "print_page": 230,
+  "unit_id": "24",
+  "reviewer_identity": "remaining_227_240",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0236.md",
+  "source_text_sha256": "78fefbfd869ee054f660e631830e8235b80885f7e9c8ec01d7229c2df8bf07f2",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0236.png",
+  "scan_sha256": "c6333746c096d2820c240bba41bfca428c434cc6a084e926610c4c5c8db5c70c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "放大对照考试/评价、做错了/做对了：首句考试与评价无下画线；第一处做错了无下画线而有时之后做错了及做对了有线；逃避考试中考试无下画线。知识描述/名称及语言材料各组标记相合。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无数学或外文符号；年龄数字另已核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "放大对照考试/评价、做错了/做对了：首句考试与评价无下画线；第一处做错了无下画线而有时之后做错了及做对了有线；逃避考试中考试无下画线。知识描述/名称及语言材料各组标记相合。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图与图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首承235第三混淆；概念语言段本页完整，237转入下上。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方页眉页码核对，页底无文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "230 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "放大对照考试/评价、做错了/做对了：首句考试与评价无下画线；第一处做错了无下画线而有时之后做错了及做对了有线；逃避考试中考试无下画线。知识描述/名称及语言材料各组标记相合。",
+    "页首承235第三混淆；概念语言段本页完整，237转入下上。"
+  ],
+  "corrections": [
+    {
+      "before": "在现有的社会视角下，<u>考试</u>会被用来<u>评价</u>学生",
+      "after": "在现有的社会视角下，考试会被用来评价学生",
+      "category": "markup",
+      "location": "页首第一句",
+      "rationale": "放大确认第一句考试、评价均未下画线，后句两词有线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "不论考试题目是<u>做错了</u>，还是没做错",
+      "after": "不论考试题目是做错了，还是没做错",
+      "category": "markup",
+      "location": "第二段",
+      "rationale": "第一处做错了无横线；后文两处做错了/做对了有线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "就会害怕犯错、逃避<u>考试</u>。",
+      "after": "就会害怕犯错、逃避考试。",
+      "category": "markup",
+      "location": "第三段",
+      "rationale": "逃避考试无下画线，该段前面的考试和评价有线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

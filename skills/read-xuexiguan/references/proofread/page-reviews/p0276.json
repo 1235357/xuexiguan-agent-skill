@@ -1,0 +1,71 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 276,
+  "print_page": 270,
+  "unit_id": "28",
+  "reviewer_identity": "remaining_269_300",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0276.md",
+  "source_text_sha256": "db0f6fd38908fea4e185258af2b9f8b1769e56cecff32826c2ef69af71db61ac",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0276.png",
+  "scan_sha256": "34cc9a16a2e653eacd1249aaffe53a2bef73c6b7551b70a8889138c6195000d7",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "初生儿余段正外部性原定义、牧羊犬三段、六条主干提要和五条概念提要全文标点一致。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "概念提要两处vs及双词妈妈抱/吃饼干引号相符。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "抓握/走路/正外部性下画线对应；初生儿和牧羊犬红例证，主干/概念提要灰说明。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页无图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首个月与275末5连续；本章末语料提要结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对页眉；无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top left",
+      "text": "270 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "初生儿余段正外部性原定义、牧羊犬三段、六条主干提要和五条概念提要全文标点一致。",
+    "抓握/走路/正外部性下画线对应；初生儿和牧羊犬红例证，主干/概念提要灰说明。",
+    "首个月与275末5连续；本章末语料提要结束。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

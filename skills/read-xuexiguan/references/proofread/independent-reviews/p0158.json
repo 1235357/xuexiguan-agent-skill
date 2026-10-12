@@ -1,0 +1,31 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 158,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_c",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "8e1e41ccf966df2a739f92516f5c9a974ccc71f3ddaa58dd9f16da84ac47ca08",
+  "source_text_sha256": "f8470f5e1f7e9201ffdedac8d15353a285d73d89855ad53844c95e9a814a94e0",
+  "checks": [
+    {
+      "correction_id": "p0158-c01",
+      "correction_sha256": "26f0d22b37ab9db9f1d20c77c6db320963c805dc15498910dff1dca8a10b9278",
+      "result": "confirmed",
+      "rationale": "重新打开已保存的4倍原扫描局部，多少个三字均无下画线；修订after删除多少的u忠实扫描。"
+    },
+    {
+      "correction_id": "p0158-c02",
+      "correction_sha256": "181ee3c8006faf4f6b4899391969dbf82f673faeb72d57bc2162cda77f222105",
+      "result": "confirmed",
+      "rationale": "一个输入的不同维度有连续下画线。",
+      "prior_correction_id": "p0158-c02"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false,
+  "adapted_to_current_proposal_set": {
+    "history_path": "docs/proofreading/2026-10-12/history/p0158-rejected-review.json",
+    "method": "Exact unchanged correction SHA-256 carries an existing confirmation; revised corrections remain pending."
+  }
+}

@@ -11,6 +11,8 @@
 
 以下命令相对于skill根目录；任何命令可以用脚本绝对路径从其他工作目录执行。Python 3.9+标准库即可运行。
 
+默认阅读使用已经验收的当前校对层。`book.py`、`study.py`、`understanding.py packet/path/template/check-evidence`与`reading_ledger.py`支持`--prior-transcription`复查历史转写。历史证据的哈希与当前版本不同，默认校验会拒绝混用；整章带读中保留的旧重构状态注明历史身份。
+
 ## 常用阅读命令
 
 ```bash
@@ -85,6 +87,7 @@ python scripts/build.py --archive /ABS/PATH/input.zip --supplement /ABS/PATH/cha
 python scripts/author_site.py rebuild --input-dir /ABS/PATH/author-html-snapshots
 python scripts/understanding.py rebuild
 python scripts/verify.py --source-archive /ABS/PATH/input.zip
+python scripts/verify_proofread.py
 python scripts/restore.py pdf --output /ABS/PATH/original.pdf
 python scripts/restore.py archive --output /ABS/PATH/original.zip
 python scripts/restore.py vault --output /ABS/PATH/restored

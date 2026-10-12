@@ -1,0 +1,82 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 25,
+  "print_page": 19,
+  "unit_id": "03",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0025.md",
+  "source_text_sha256": "dfa598f7bb74401239e81fe9df75b443beea28c4741869f12166b0453e323398",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0025.png",
+  "scan_sha256": "c49f91dcdbdad69a20990c431789b1b2198e4cf9d93fec2d6f0d587fe64aeb3b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "第03章标题、拾取决策、模型预测/模型/两种预测及实际加分首半句逐字核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图2-2引用、两处来源、原双破折号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "拾取决策红#e，三块蓝#d，实际加分红#e；两处漏划线提案，其余模型/非加分果/不拾取及已见/未见匹配。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末“进”与p0026“行成功预测”接合；实际加分红线延续。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "已查上下页边，本页没有独立印刷页眉或页脚。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "模型预测第二处来源、经验预测已见/模型预测未见两个分支完整；模型块全蓝，手工模型类比没有独立黄块，保留#d。",
+    "放大拾取决策确认共有属性“有若干圆圈图案的果子”及动词“判别”原印均有下画线，当前漏两处。"
+  ],
+  "corrections": [
+    {
+      "before": "并不满足“有若干圆圈图案的果子”这个属性",
+      "after": "并不满足“<u>有若干圆圈图案的果子</u>”这个属性",
+      "category": "markup",
+      "location": "拾取决策第二段前半",
+      "rationale": "扫描该共有属性短语带下画线，转写漏划线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "将其判别到了<u>非加分果</u>",
+      "after": "将其<u>判别</u>到了<u>非加分果</u>",
+      "category": "markup",
+      "location": "拾取决策第二段中间",
+      "rationale": "扫描的动词判别带下画线，转写仅标判别模型和非加分果，漏此处。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

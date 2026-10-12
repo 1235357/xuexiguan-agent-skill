@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 309,
+  "print_page": 303,
+  "unit_id": "32",
+  "reviewer_identity": "/root/proof_pages_6",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0309.md",
+  "source_text_sha256": "9cd75f8a99491e8aa5a36d8ff1b00626bb1e7866157d579416529ad8721a399c",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0309.png",
+  "scan_sha256": "5c3cf4a0d283c85db61578126e2d6e28afbf2813c04b384da461cdf95d6ce3a5",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已打开完整原页对照全部转写；概念提要余10条、综合应用两段说明全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注或脚注标号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "对比例组A/B两方向核对；本页无公式。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "灰提要及说明栏、負强化定义下画线、浅色引用框均对应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图号、图形或图中文字。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首10概念续308；页尾“人或”接310“动物”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉文字与页码另列；无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "32 判别材料 | 303"
+    }
+  ],
+  "observations": [
+    "概念提要余10条、综合应用两段说明全文核对。",
+    "网络学习材料引文前三段和第四段起首完整保留，没有把重复内容删掉。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

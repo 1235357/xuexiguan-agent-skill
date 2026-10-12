@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 120,
+  "print_page": 114,
+  "unit_id": "13",
+  "reviewer_identity": "remaining_86_120",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0120.md",
+  "source_text_sha256": "d5efd0b940288d0290e3a849377597272f9e71f1c4317400948f252381523c86",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0120.png",
+  "scan_sha256": "e3c3bddc52251b319412dea183cd050c413b8b61877ad4bdc51d25009598de4c",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对读书、汇成体系独立行、扩展记忆、竖式计算、书写算式、语音环及图与表开头；23乘47和代理线索下画线相符，汇成体系原印为普通独立行。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查23×47，乘号对应LaTeX\\times。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐项核查下画线及蓝色、红色或灰色段落角色，差异列于corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "扫描无插图或图号。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末尾一个重要原在121页接因；无图表本体。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核查顶端页眉和印刷页码，无页脚正文。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "114 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "核对读书、汇成体系独立行、扩展记忆、竖式计算、书写算式、语音环及图与表开头；23乘47和代理线索下画线相符，汇成体系原印为普通独立行。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

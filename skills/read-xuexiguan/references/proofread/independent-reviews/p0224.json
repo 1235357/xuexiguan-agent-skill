@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 224,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/visual_d",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "1e53ae0a008d761a07c0220742135ec37fdaceee5df18007203250e68513e238",
+  "source_text_sha256": "0e86e54f68372181b969437a8b714f3151e64da3bb89d1dc7ae9c7754751d702",
+  "checks": [
+    {
+      "correction_id": "p0224-c01",
+      "correction_sha256": "4b46e9e0472b4e09b070cf3d5809f2191b0b9f3e365842e74ecc3c2b7daafb42",
+      "result": "confirmed",
+      "rationale": "枯草继承第四步末句继承联结模型无下画线，前文输入与输出仍有线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

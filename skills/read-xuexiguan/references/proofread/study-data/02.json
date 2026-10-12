@@ -1,0 +1,1569 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "02",
+  "original_unit_sha256": "4420aeee7c32601ff9cdec5aaf91bffc5a0bacfcf3c8d2b593758404cea0f2dc",
+  "segments": [
+    {
+      "segment_id": "02-s0001",
+      "original_text": "# 02 类化应对\n\n",
+      "source_sha256": "4c611bdd196dca3e4860bdf8fb6aec5d597d1e3c8a5fc49d8e0476b07b34b9d1",
+      "explanation": "【本轮带读】章名承接上一章“处处未见”的难题，提示本章转向把不同现象归成类后统一处理；标题本身不是已完成的知识定义。",
+      "source_citations": [
+        "02-s0001"
+      ],
+      "prior_source_sha256": "4c611bdd196dca3e4860bdf8fb6aec5d597d1e3c8a5fc49d8e0476b07b34b9d1",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 13,
+        "pdf_end": 13,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 13,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png",
+            "sha256": "983c2316681dd97af388c9fd5259834691bd3a860d033d85e5b4b041d3eaacb9"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0013",
+            "pdf_page": 13,
+            "labels": [
+              "2-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0013.png",
+            "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1",
+            "unit_id": "02",
+            "size_px": [
+              470,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0002",
+      "original_text": "#d 统一应对\n\n由于物质世界中会出现数不清的新情况，大脑不可能把<u>每个前兆现象怎么应对</u>都记住，所以只能从过去的经验中总结出<u>一个通用应对法</u>，简称“应对法”，来应对<u>未见的前兆现象</u>，如图2-1所示。\n\n![[Assets/Pages/page-0013.png]]\n\n图2-1\n\n我们也把这种方式称为“类化应对”或“统一应对”。\n\n",
+      "source_sha256": "6191006f7baec92b1eeb4fb6bfa7a4d0808bf614a3c8148a945aa56c53883e7b",
+      "explanation": "【本轮带读】先抓住目的：不是逐个记住前兆的处置，而是从过去经验概括一个能用于未见前兆的通用应对法。图2-1把已见和未见汇入同一办法，类化应对与统一应对在这里同义；通用不等于任意现象都适用。",
+      "source_citations": [
+        "02-s0002"
+      ],
+      "prior_source_sha256": "6191006f7baec92b1eeb4fb6bfa7a4d0808bf614a3c8148a945aa56c53883e7b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 11,
+        "end_char": 195,
+        "pdf_page": 13,
+        "pdf_end": 13,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 13,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png",
+            "sha256": "983c2316681dd97af388c9fd5259834691bd3a860d033d85e5b4b041d3eaacb9"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0013",
+            "pdf_page": 13,
+            "labels": [
+              "2-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0013.png",
+            "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1",
+            "unit_id": "02",
+            "size_px": [
+              470,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0003",
+      "original_text": "#d 适用判别\n\n有一个问题：世间有无数个现象，大脑要怎么判断，<u>总结出的这个应对法</u>适用于<u>哪些现象</u>？\n\n大脑必须还能判断<u>眼前的现象</u>是否能采用<u>这个应对法</u>，并且能对<u>任何现象</u>都做\n\n\n出这种判断，而这本质上也是对<u>现象群</u>进行<u>类别划分</u>。我们称之为“对现象群的类化”，简称“类化”。\n\n换句话说，<u>类化应对</u>的条件是先对所有现象进行<u>类化</u>。\n\n为了进行类化，我们需要一个<u>万能判别法</u>（简称“判别法”），来判别<u>任意现象</u>是否能采用<u>这个应对法</u>，同时，也是将<u>所有现象</u>划分成“能应对”和“不能应对”两类。\n\n",
+      "source_sha256": "5ed9323f1ba117d1b0dd48b300a0e16b98a27c5fdad68d2e9f0152969f3d0366",
+      "explanation": "【本轮带读】通用办法必须配一个适用范围判断。作者把对任何现象作“能采用此办法／不能采用此办法”的区别称为类化；万能指规则能受理任意输入，不能直接理解为绝不误判。此段跨13—14页，结论是先类化才谈类化应对。",
+      "source_citations": [
+        "02-s0003"
+      ],
+      "prior_source_sha256": "5ed9323f1ba117d1b0dd48b300a0e16b98a27c5fdad68d2e9f0152969f3d0366",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 195,
+        "end_char": 524,
+        "pdf_page": 13,
+        "pdf_end": 14,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 13,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png",
+            "sha256": "983c2316681dd97af388c9fd5259834691bd3a860d033d85e5b4b041d3eaacb9"
+          },
+          {
+            "pdf_page": 14,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0014.png",
+            "sha256": "5f04018a84251771cab96313e8b17ca1f9b55b579260c1ec0c621e1704a9c52c"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0013",
+            "pdf_page": 13,
+            "labels": [
+              "2-1"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0013.png",
+            "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1",
+            "unit_id": "02",
+            "size_px": [
+              470,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0004",
+      "original_text": "#c 说明 如何获得\n\n如何获得万能判别法呢？\n\n",
+      "source_sha256": "1d31cd9f6434fe5102b75c093f83a2967f6897c45372903e7593a239e306e9b0",
+      "explanation": "【本轮带读】一句设问把“需要万能判别法”推进到“如何取得它”，后段将以已见适用对象的共性回答；不要把这一问当作方法已经建立。",
+      "source_citations": [
+        "02-s0004"
+      ],
+      "prior_source_sha256": "1d31cd9f6434fe5102b75c093f83a2967f6897c45372903e7593a239e306e9b0",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 524,
+        "end_char": 549,
+        "pdf_page": 14,
+        "pdf_end": 14,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 14,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0014.png",
+            "sha256": "5f04018a84251771cab96313e8b17ca1f9b55b579260c1ec0c621e1704a9c52c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0005",
+      "original_text": "#c 说明 提取共性\n\n可以肯定的是，如果对于<u>一个现象</u>能采用<u>某个应对法</u>，那该现象必须满足<u>某些条件</u>，或者说具备<u>特定的属性</u>。\n\n因此，我们可以先分析<u>能采用该应对法的所有已见现象</u>都有哪些<u>共有属性</u>，提取出这些共有属性作为判别的依据，来建构一个<u>万能判别法</u>：\n\n- 如果眼前的现象具备这些共有属性，就判别它“适用此应对法”。\n- 如果眼前的现象不具备这些共有属性，就判别它“不适用此应对法”。\n\n最后，用<u>万能判别法</u>搭配<u>通用应对法</u>，我们便能处理<u>未见情况</u>了。\n\n",
+      "source_sha256": "2fd4960b26c2cd42741d9c5f6ef532a0acb622564cc1ec279aeccc1392b65cfb",
+      "explanation": "【本轮带读】依次辨明：分析已见适用对象、提取共有属性、构造是否具备属性的两分支，再搭配应对法。满足属性归适用、不满足归不适用是候选规则；仅有几个已见对象的共性，尚不能担保对未见对象有效，后章再谈验证。",
+      "source_citations": [
+        "02-s0005"
+      ],
+      "prior_source_sha256": "2fd4960b26c2cd42741d9c5f6ef532a0acb622564cc1ec279aeccc1392b65cfb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 549,
+        "end_char": 842,
+        "pdf_page": 14,
+        "pdf_end": 14,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 14,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0014.png",
+            "sha256": "5f04018a84251771cab96313e8b17ca1f9b55b579260c1ec0c621e1704a9c52c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0006",
+      "original_text": "#e 拾取问题\n\n为更好地举例说明，下面设置一个简单的场景。想象你被传送到了一个仅有黑色、白色的二维异世界，你要通过拾果子积够100分来回到现实世界。\n\n这里的每个果子都不相同。你已经拾取了4个果子，它们分别为你+3分、+5分、−2分、+1分，如图2-2所示。\n\n\n![[Assets/Pages/page-0015.png]]\n\n图2-2\n\n现在眼前有一个未见果子，为尽快回到现实世界，你该不该拾取它？\n\n这里，<u>第1个果子的外观</u>是一个<u>前兆现象</u>，<u>+3分</u>是一个<u>后继现象</u>，二者合起来是一个<u>情况</u>，由于这是<u>已见情况</u>，因此也是一个<u>经验</u>。目前你共搜集到了四个经验。\n\n很自然地，你会先分析<u>所有适合拾取的果子</u>都具备哪些<u>共有属性</u>，然后根据<u>眼前的果子</u>是否具备这些<u>共有属性</u>来选择<u>是否拾取</u>。\n\n",
+      "source_sha256": "6711c9ffe83b3295682abe84d205eefaa5947d9d2074a27de54abafc893c5dbb",
+      "explanation": "【本轮带读】完整条件是黑白二维异世界、每果不同、积100分、四个经验依次+3、+5、−2、+1。外观是前兆，加减分是后继，组合是情况，已见组合是经验。请先按“尽快积分”理解是否拾取，再观察图中圆圈与波纹；不能从外观直接得出未见果精确扣几分。",
+      "source_citations": [
+        "02-s0006"
+      ],
+      "prior_source_sha256": "6711c9ffe83b3295682abe84d205eefaa5947d9d2074a27de54abafc893c5dbb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 842,
+        "end_char": 1262,
+        "pdf_page": 14,
+        "pdf_end": 15,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 14,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0014.png",
+            "sha256": "5f04018a84251771cab96313e8b17ca1f9b55b579260c1ec0c621e1704a9c52c"
+          },
+          {
+            "pdf_page": 15,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0015.png",
+            "sha256": "3f8105bf7d3ad6c6fe7bbcbdd96cca53338e2700288496d6e115c998f906b5e6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0015",
+            "pdf_page": 15,
+            "labels": [
+              "2-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0015.png",
+            "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa",
+            "unit_id": "02",
+            "size_px": [
+              720,
+              441
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0007",
+      "original_text": "#c 说明 梳理组成\n\n<u>类化应对</u>是刻在我们基因中的本能，我们会无意识地运用它。不要小瞧这种方式，我们对世界的认识，在底层依赖于此，其中更是包含丰富的内容。\n\n所以，接下来我们将逐一梳理类化中的各个环节与组成部分，从而深刻地把握以下概念：<u>抽象</u>、<u>概念</u>、<u>正负概念</u>、<u>判别模型</u>、<u>概念的外延</u>、<u>概念的内涵</u>、<u>具象层</u>、<u>抽象层</u>、<u>模型预测</u>。\n\n",
+      "source_sha256": "f355effacc32db9f37d7a6ef50e1c9d74efceee3eab43c70ff7985506f1296ae",
+      "explanation": "【本轮带读】作者从实际任务转入拆解组件，列出抽象、概念、正负概念、判别模型、内涵外延和两个层面，模型预测留待后章。基因、本能的表述是作者论断；本轮记录其论证作用，不凭这一句独立证明生物学因果。",
+      "source_citations": [
+        "02-s0007"
+      ],
+      "prior_source_sha256": "f355effacc32db9f37d7a6ef50e1c9d74efceee3eab43c70ff7985506f1296ae",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 1262,
+        "end_char": 1493,
+        "pdf_page": 15,
+        "pdf_end": 15,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 15,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0015.png",
+            "sha256": "3f8105bf7d3ad6c6fe7bbcbdd96cca53338e2700288496d6e115c998f906b5e6"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0015",
+            "pdf_page": 15,
+            "labels": [
+              "2-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0015.png",
+            "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa",
+            "unit_id": "02",
+            "size_px": [
+              720,
+              441
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0008",
+      "original_text": "#d 抽象\n\n我们知道，物质世界中的所有现象，实际上都是不同的，所以提取已见现象的共有属性时，同时也是在忽略它们的差异属性。\n\n这种从一群不同的现象中，忽略差异属性并提取共有属性的行为就是抽象，如图2-3所示。\n\n\n![[Assets/Pages/page-0016.png]]\n\n图2-3\n\n",
+      "source_sha256": "a8421f0c962b16d0b3cff40d255735251046d0126aa4d16f2a4cfb2da3162668",
+      "explanation": "【本轮带读】抽象同时做两件事：对一群不同现象忽略差异、提取共有属性。图2-3保留蓝色共性而丢弃粉色差异；产物首先是属性，尚不是概念，也不是一次归类结果。",
+      "source_citations": [
+        "02-s0008"
+      ],
+      "prior_source_sha256": "a8421f0c962b16d0b3cff40d255735251046d0126aa4d16f2a4cfb2da3162668",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 1493,
+        "end_char": 1640,
+        "pdf_page": 15,
+        "pdf_end": 16,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 15,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0015.png",
+            "sha256": "3f8105bf7d3ad6c6fe7bbcbdd96cca53338e2700288496d6e115c998f906b5e6"
+          },
+          {
+            "pdf_page": 16,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png",
+            "sha256": "54941bbf2fdf202c7f3f1d1f66355f98358a9c97d820cad2594184f2302e3528"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0015",
+            "pdf_page": 15,
+            "labels": [
+              "2-2"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0015.png",
+            "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa",
+            "unit_id": "02",
+            "size_px": [
+              720,
+              441
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0016",
+            "pdf_page": 16,
+            "labels": [
+              "2-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png",
+            "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+            "unit_id": "02",
+            "size_px": [
+              650,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0009",
+      "original_text": "#e 好果抽象\n\n例如，+3分的果子、+5分的果子、+1分的果子外观都是不一样的，若你忽略它们在<u>圆圈数量和大小</u>方面的差异，提取出“<u>有若干圆圈图案的果子</u>”这个共有属性，就是在<u>抽象</u>。\n\n",
+      "source_sha256": "c8ea5f522d200a1c76dc59e71aa21214995daa83304a3fcebf3f3b5b5b8082cb",
+      "explanation": "【本轮带读】输入端抽象：+3、+5、+1的果外观不同，忽略圆圈数量和大小，保留“有若干圆圈图案的果子”。这里仍保留“是果子”这个条件，不能简化成任何带圆圈的东西。",
+      "source_citations": [
+        "02-s0009"
+      ],
+      "prior_source_sha256": "c8ea5f522d200a1c76dc59e71aa21214995daa83304a3fcebf3f3b5b5b8082cb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 1640,
+        "end_char": 1752,
+        "pdf_page": 16,
+        "pdf_end": 16,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 16,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png",
+            "sha256": "54941bbf2fdf202c7f3f1d1f66355f98358a9c97d820cad2594184f2302e3528"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0016",
+            "pdf_page": 16,
+            "labels": [
+              "2-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png",
+            "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+            "unit_id": "02",
+            "size_px": [
+              650,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0010",
+      "original_text": "#e 加分抽象\n\n又如，+3分、+5分、+1分这三个后继现象也是不同的，若你忽略它们在<u>所加积分数值</u>上的差异，提取出<u>积分增加</u>这个共有属性，也是在<u>抽象</u>。\n\n",
+      "source_sha256": "50501e4f9a0e8b90c3a72f22289705baec826d7ef6d1d68e129bad01ac679e90",
+      "explanation": "【本轮带读】输出端同样抽象：忽略加分值1、3、5的区别，保留积分增加。若新任务要预测准确总分，这些被忽略的数值差异可能重获重要性；抽象的用途不是宣布差异永远无关。",
+      "source_citations": [
+        "02-s0010"
+      ],
+      "prior_source_sha256": "50501e4f9a0e8b90c3a72f22289705baec826d7ef6d1d68e129bad01ac679e90",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 1752,
+        "end_char": 1849,
+        "pdf_page": 16,
+        "pdf_end": 16,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 16,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png",
+            "sha256": "54941bbf2fdf202c7f3f1d1f66355f98358a9c97d820cad2594184f2302e3528"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0016",
+            "pdf_page": 16,
+            "labels": [
+              "2-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png",
+            "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+            "unit_id": "02",
+            "size_px": [
+              650,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0011",
+      "original_text": "#d 概念\n\n当抽象出共有属性后，我们就可以利用它建构一个万能判别法了。\n\n如图2-4所示，如果用这个万能判别法对世间所有现象都进行判别，就会把<u>世间所有现象</u>划分成两类：\n\n- 所有具备此共有属性的现象被划分到一类，姑且称其为“A”。\n- 所有不具备此共有属性的现象被划分到另一类，姑且称其为“非A”。\n\n\n![[Assets/Pages/page-0017.png]]\n\n图2-4\n\n尽管<u>A</u>并非现实现象，是一个<u>构造出来的类别</u>，但由于我们不再区别对待<u>被划分到A的各个现象</u>，而是将它们一视同仁、统一对待，因此我们可以将<u>A这个类别也视为一个对象 / 现象</u>，将<u>A</u>作为<u>这群现象的代表</u>。我们如何对待<u>A</u>，就如何对待<u>A所代表的每个现象</u>。\n\n同样地，我们也将<u>非A</u>这个类别视为<u>一个对象 / 现象</u>，将<u>非A</u>作为<u>余下所有现象的代表</u>。我们如何对待<u>非A</u>，就如何对待<u>非A所代表的所有现象</u>（不对待也是一种对待）。\n\n像<u>A</u>和<u>非A</u>这种<u>代表一群现象的类别</u>，就是我们通常所说的“概念”，也叫“范畴”。\n\n",
+      "source_sha256": "cca515c334d73d9f6cbd4dd14d0cf2d9fd7696d7ed7c67f1731b83e98c73de7c",
+      "explanation": "【本轮带读】对所有现象运行按共性判断的规则，产生A与非A两个类别；将构造出的类别当作现象群的代表，才能统一对待。这不是制造另一件物质对象。“不对待也是一种对待”保留了负类也有处理结果的意义。",
+      "source_citations": [
+        "02-s0011"
+      ],
+      "prior_source_sha256": "34081015115d25e179f818265f07cf0cdc1847e1ffcc078e5ba2666604a9fce9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 1849,
+        "end_char": 2406,
+        "pdf_page": 16,
+        "pdf_end": 17,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 16,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png",
+            "sha256": "54941bbf2fdf202c7f3f1d1f66355f98358a9c97d820cad2594184f2302e3528"
+          },
+          {
+            "pdf_page": 17,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0017.png",
+            "sha256": "439a54504b12ea900231da542c44993a202de1401f20d1b0a57e6956f5bf7959"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0016",
+            "pdf_page": 16,
+            "labels": [
+              "2-3"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png",
+            "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+            "unit_id": "02",
+            "size_px": [
+              650,
+              528
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0017",
+            "pdf_page": 17,
+            "labels": [
+              "2-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0017.png",
+            "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380",
+            "unit_id": "02",
+            "size_px": [
+              536,
+              476
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0012",
+      "original_text": "#e 加分果\n\n例如，当你抽象出“<u>有若干圆圈图案的果子</u>”这个共有属性后，就可以根据是否具有该共有属性，将<u>世间所有的现象</u>划分成两个类别：\n\n- <u>所有具备“有若干圆圈图案的果子”的现象</u>被划分到一类，姑且称其为“加分果”。\n- <u>余下的所有现象</u>被划分到另一类，姑且称其为“非加分果”。\n\n",
+      "source_sha256": "f3920d507c4fdd664c21393d152c3e74041710077d6f35a2f5a2c277e725e078",
+      "explanation": "【本轮带读】把一般框架代回果例：满足完整属性的归加分果，其余全部归非加分果。名称暂定、类别是规则的结果；名字叫加分果并不额外证明所有符合图案者必然加分。",
+      "source_citations": [
+        "02-s0012"
+      ],
+      "prior_source_sha256": "f3920d507c4fdd664c21393d152c3e74041710077d6f35a2f5a2c277e725e078",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 2406,
+        "end_char": 2574,
+        "pdf_page": 17,
+        "pdf_end": 17,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 17,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0017.png",
+            "sha256": "439a54504b12ea900231da542c44993a202de1401f20d1b0a57e6956f5bf7959"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0017",
+            "pdf_page": 17,
+            "labels": [
+              "2-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0017.png",
+            "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380",
+            "unit_id": "02",
+            "size_px": [
+              536,
+              476
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0013",
+      "original_text": "#e 你\n\n当我们在跟别人对话时，对话的对象各式各样，但我们都会用<u>你</u>这个概念来指代，\n\n\n因为大脑忽略了这群人的<u>身份、外貌、性格、年龄</u>等差异属性，提取出了一组共有属性，并把<u>所有具有此共有属性的现象 / 对象</u>都归为<u>你</u>这个概念，而把<u>所有不具有此共有属性的现象</u>归为了<u>非你</u>这个概念。\n\n",
+      "source_sha256": "589d8cdef766c645f101a25c6cf42fc2988cc9e34fbe270f460b2ec7a7022ee5",
+      "explanation": "【本轮带读】“你”说明跨不同对话对象的类化：忽略身份外貌等差异，保留当前指代所需共性，并隐含非你。它是有对话语境的例子，不能读成所有时间和说话者共享一个固定人员名单。",
+      "source_citations": [
+        "02-s0013"
+      ],
+      "prior_source_sha256": "589d8cdef766c645f101a25c6cf42fc2988cc9e34fbe270f460b2ec7a7022ee5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 2574,
+        "end_char": 2755,
+        "pdf_page": 17,
+        "pdf_end": 18,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 17,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0017.png",
+            "sha256": "439a54504b12ea900231da542c44993a202de1401f20d1b0a57e6956f5bf7959"
+          },
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0017",
+            "pdf_page": 17,
+            "labels": [
+              "2-4"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0017.png",
+            "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380",
+            "unit_id": "02",
+            "size_px": [
+              536,
+              476
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0014",
+      "original_text": "#e 我\n\n同样地，原本张口说话的<u>我</u>、不说话的<u>我</u>、翻书的<u>我</u>、7岁时的<u>我</u>、30岁时的<u>我</u>都不一样，但经过大脑的抽象和归类后，就都被划分到了<u>我</u>这个概念下。\n\n",
+      "source_sha256": "47e4361f32877db9ff7131f27bd9d33ce8def805666d38294b39782f135d17c8",
+      "explanation": "【本轮带读】“我”说明同一主体不同状态和年龄也可作为多个现象归到一类；不同现象不必是不同人。作者未在此给出我的完整判别条件，不应补造一份身份理论冒充原文。",
+      "source_citations": [
+        "02-s0014"
+      ],
+      "prior_source_sha256": "47e4361f32877db9ff7131f27bd9d33ce8def805666d38294b39782f135d17c8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 2755,
+        "end_char": 2873,
+        "pdf_page": 18,
+        "pdf_end": 18,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0015",
+      "original_text": "#d 概念要求\n\n一个概念可以代表的现象的数量是任意的，但最少要代表两个现象，否则就没有构造此概念的意义，直接讨论现象本身即可。\n\n",
+      "source_sha256": "7dbb889a57e318567731a12306a0238903d4c84a8e38fea3f468904ce1f3f2a7",
+      "explanation": "【本轮带读】作者规定概念至少代表两个现象，否则直接讨论单个现象即可。这是本书框架中的使用要求；不要用外部逻辑学对单元素概念的用法暗中改写它。",
+      "source_citations": [
+        "02-s0015"
+      ],
+      "prior_source_sha256": "7dbb889a57e318567731a12306a0238903d4c84a8e38fea3f468904ce1f3f2a7",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 2873,
+        "end_char": 2939,
+        "pdf_page": 18,
+        "pdf_end": 18,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0016",
+      "original_text": "#d 抽象类化\n\n注意，在类化的过程中必然包含抽象，但抽象本身并不等于类化。\n\n- 类化的产物是概念，它通过万能判别法把所有现象划分成了<u>A</u>和<u>非A</u>两个概念。\n- 抽象的产物是现象群的共有属性，它通过剔除差异、提取共性，为类化提供依据。\n\n",
+      "source_sha256": "cf17a431ec570b830bcaeebf50d622349fea08e84cdbcb366d2dc9d548666c70",
+      "explanation": "【本轮带读】区分两种动作和产物：抽象剔除差异取得共有属性；类化依规则把对象划成A、非A概念。类化包含抽象不表示二者同义，也不表示写一句共性就已经完成任意输入的归类规则。",
+      "source_citations": [
+        "02-s0016"
+      ],
+      "prior_source_sha256": "cf17a431ec570b830bcaeebf50d622349fea08e84cdbcb366d2dc9d548666c70",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 2939,
+        "end_char": 3071,
+        "pdf_page": 18,
+        "pdf_end": 18,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0017",
+      "original_text": "#e 果类化\n\n例如，对于图2-2中+3分的果子、+5分的果子、+1分的果子外观，我们对这三个现象进行抽象后，所得到的产物是“<u>有若干圆圈图案的果子</u>”这个共有属性，但类化后得到的产物是<u>加分果</u>和<u>非加分果</u>。同时，由于类化要用到万能判别法，而万能判别法又需要<u>抽象得到的共有属性</u>作为判别依据，所以在类化的过程中必然包含抽象。\n\n",
+      "source_sha256": "2436f01aa2ad9c2d2ee41208f060a9c249a8050fc8d10f8ac8fbe0ec04333d8f",
+      "explanation": "【本轮带读】同一组三果是对照材料：抽象产物为“有若干圆圈图案的果子”，类化产物为加分果／非加分果。将属性用于完整判别法是二者相连的一步，不可把属性本身说成两个概念。",
+      "source_citations": [
+        "02-s0017"
+      ],
+      "prior_source_sha256": "2436f01aa2ad9c2d2ee41208f060a9c249a8050fc8d10f8ac8fbe0ec04333d8f",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3071,
+        "end_char": 3258,
+        "pdf_page": 18,
+        "pdf_end": 18,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0018",
+      "original_text": "#d 正负概念\n\n尽管我们讨论概念A时，并不会提及非A，但当大脑构造概念A时，必然会同时构造出两个概念——A和非A，因为构造概念A，就是为了区别A和非A。\n\n其中，A也被称为“正概念”，而非A则被称为“负概念”。\n\n这种正负是相对于彼此而言的。如果把<u>非A</u>视为正概念，那么<u>非非A</u>（即<u>A</u>）便\n\n\n是负概念。\r\n\r\n有时，我们会为负概念额外取名，但很多时候不会，所以人们往往不会认为<u>非A</u>也是概念。\r\n\r\n",
+      "source_sha256": "b2d9a3ab3b05570ab9bc10cd9a6f64549d2343b43a5bc9eb4b6c7ef7c8e8cd05",
+      "explanation": "【本轮带读】正负指一次划分的相对两面，没有好坏评价。以非A为正类时，A成为负类；类别外延不因换称呼而交换内容。负类未另取名字不意味着不存在，跨页的非非A即A要连读。",
+      "source_citations": [
+        "02-s0018"
+      ],
+      "prior_source_sha256": "1f10defeaadd1f50735278a2bfb20f9b99c057ddb1f9bebfb70c40f8c0ae6c7d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3258,
+        "end_char": 3485,
+        "pdf_page": 18,
+        "pdf_end": 19,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 18,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0018.png",
+            "sha256": "56d591744ec54ca6bb09583e55eac3410aa91112fb4348dfb4c116477d2b6b5f"
+          },
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0019",
+      "original_text": "#e 真正的 X\r\n\r\n我们经常听到人们说“真正的爱情是……”和“真正的勤奋是……”之类的句式，但其实没有所谓的“真正的X”。这类话的作用是额外划分出来一个概念，和“大众通常所理解的X”相区别。\r\n\r\n这里，<u>真正的X</u>是正概念，<u>非真正的X</u>是负概念。\r\n\r\n",
+      "source_sha256": "2354a898d138e90008cb51f14c279ad4137800192f0d52a6f921f806708e3770",
+      "explanation": "【本轮带读】作者把“真正的X”看成额外划分出一个区别大众常用X的新概念，并以非真正的X为其另一面。这在本章用于说明定义边界，并非替作者列出真正爱情或勤奋的标准。原扫描标题确为“真正的 X”。",
+      "source_citations": [
+        "02-s0019"
+      ],
+      "prior_source_sha256": "2354a898d138e90008cb51f14c279ad4137800192f0d52a6f921f806708e3770",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3485,
+        "end_char": 3626,
+        "pdf_page": 19,
+        "pdf_end": 19,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0020",
+      "original_text": "#t 一刀两块\r\n\r\n<u>构造一个概念</u>就像切蛋糕，即使你只想切出<u>分给自己的那块</u>，一刀下去，也会不可避免地切出<u>不分给自己的那块</u>。切出来的那一块相当于正概念，留下来的那块相当于负概念。\r\n\r\n",
+      "source_sha256": "a383cdf613c4d0361f90b1ffb9c242dd0daa887ef0a296d1cc7c74c07877f7c2",
+      "explanation": "【本轮带读】蛋糕类比对应的是划分的同时性：切出想要的那块，也留下其余部分。它只说明正负两面同出，不证明一刀的边界适合预测，更不要求概念一定具有空间形状。",
+      "source_citations": [
+        "02-s0020"
+      ],
+      "prior_source_sha256": "a383cdf613c4d0361f90b1ffb9c242dd0daa887ef0a296d1cc7c74c07877f7c2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3626,
+        "end_char": 3739,
+        "pdf_page": 19,
+        "pdf_end": 19,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0021",
+      "original_text": "#t 俩文件夹\r\n\r\n构造一个概念又像创建文件夹。虽然你创建了一个文件夹，把<u>部分文件</u>放入其中，但<u>没被放到文件夹的剩余文件</u>其实也形成了一个“文件夹”。\r\n\r\n",
+      "source_sha256": "5a1a90fc61bc1111a47faa252b87dc987493c4b8dcdd8cd490c4fbfc9927af37",
+      "explanation": "【本轮带读】文件夹类比中，选中的文件形成一类，未选中的剩余文件也构成另一类，即使操作系统没有真的建第二个目录。不要把无名称的负类误解为不存在或空集。",
+      "source_citations": [
+        "02-s0021"
+      ],
+      "prior_source_sha256": "5a1a90fc61bc1111a47faa252b87dc987493c4b8dcdd8cd490c4fbfc9927af37",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3739,
+        "end_char": 3831,
+        "pdf_page": 19,
+        "pdf_end": 19,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0022",
+      "original_text": "#d 判别模型\r\n\r\n构造概念的关键是万能判别法，不过万能判别法只是我们临时拼凑出来的短语。这里为其正式命名，叫“概念判别模型”，简称“判别模型”。\r\n\r\n之所以不叫“判断”，而叫“判别”，是因为“别”具有“区别”的含义，刚好可以表达“<u>与其他概念相区别</u>”的意思。\r\n\r\n判别模型是专门用来判别任意现象属于正概念或负概念的一种模型。\r\n\r\n",
+      "source_sha256": "97b6525f3645a814e298f65826d0b61eab9d8f5ad5e6450db3c9f763b1e71800",
+      "explanation": "【本轮带读】给前面的万能判别法正式命名为概念判别模型，专门区别任意现象归正概念还是负概念。“别”强调区别，模型是一套规则；它与后面一次运用规则的“判别”行为不同。",
+      "source_citations": [
+        "02-s0022"
+      ],
+      "prior_source_sha256": "97b6525f3645a814e298f65826d0b61eab9d8f5ad5e6450db3c9f763b1e71800",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 3831,
+        "end_char": 4007,
+        "pdf_page": 19,
+        "pdf_end": 19,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0023",
+      "original_text": "#e 好果判模\r\n\r\n例如，下面的<u>整个条件分支</u>就是<u>“加分果”和“非加分果”的判别模型</u>：\r\n\r\n- 如果<u>当前现象</u>具备“有若干圆圈图案的果子”属性，就将其归为加分果概念。\r\n\n\n- 如果<u>当前现象</u>不具备“有若干圆圈图案的果子”属性，就将其归为<u>非加分果</u>概念。\r\n\r\n",
+      "source_sha256": "7dce60e1654cc6fa4d7923475e287fb953d9696f324a46810a17426e7e944ba1",
+      "explanation": "【本轮带读】此例要求读完整条件分支：具备“有若干圆圈图案的果子”归加分果，否则归非加分果。第二分支续到20页；缺它会把模型误写成只列正例的提示。",
+      "source_citations": [
+        "02-s0023"
+      ],
+      "prior_source_sha256": "a1174fefca1b357746dfd7eaac98077cf48e0e27e0e54ea8e919e71f77b8a8c9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4007,
+        "end_char": 4171,
+        "pdf_page": 19,
+        "pdf_end": 20,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 19,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0019.png",
+            "sha256": "a0cbd37b733fc87da32ddc935223a4431abebadce3ba0a35f751221f5d2c27e8"
+          },
+          {
+            "pdf_page": 20,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0020.png",
+            "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0024",
+      "original_text": "#d 判别\r\n\r\n有了判别模型，自然要运用，而运用判别模型的行为（也就是对一个现象进行概念归类的行为），叫“概念判别”或“概念识别”，简称“判别”。\r\n\r\n",
+      "source_sha256": "a7d773c6207269190d1da9def9fd326907c15bc9003cd40ab403bc0df9470bd7",
+      "explanation": "【本轮带读】判别是对一个现象执行概念归类的行为，也称概念判别或概念识别。判别模型提供可重复规则，判别则是一次应用；能说模型名称不能替代能执行。",
+      "source_citations": [
+        "02-s0024"
+      ],
+      "prior_source_sha256": "a7d773c6207269190d1da9def9fd326907c15bc9003cd40ab403bc0df9470bd7",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4171,
+        "end_char": 4249,
+        "pdf_page": 20,
+        "pdf_end": 20,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 20,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0020.png",
+            "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0025",
+      "original_text": "#d 学概念\r\n\r\n实际上，在学习任何概念时，都不是在记忆概念，而是在<u>建构概念的判别模型</u>，概念只是判别模型的<u>分类结果</u>。有了判别模型，自然就有了概念。\r\n\r\n并且，由于<u>一个判别模型</u>会同时控制<u>两个概念</u>——正概念和负概念，哪怕只想学习一个概念，也<u>不可避免地同时学习对应的负概念</u>。倘若没有学会其负概念，也就意味着没有真正学会这个概念。\r\n\r\n",
+      "source_sha256": "8f43c4b20090d4799b788c3ad1b30a75c2ea17006bfb49ba911d6ba08646e4bb",
+      "explanation": "【本轮带读】学习概念的目标是建构能把对象归到正负两面的判别模型，概念本身是分类结果。只会正面的名称而不能区别负面，不符合本章“真正学会”的要求；这一目标不是把所有现象先穷举一次。",
+      "source_citations": [
+        "02-s0025"
+      ],
+      "prior_source_sha256": "8f43c4b20090d4799b788c3ad1b30a75c2ea17006bfb49ba911d6ba08646e4bb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4249,
+        "end_char": 4451,
+        "pdf_page": 20,
+        "pdf_end": 20,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 20,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0020.png",
+            "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0026",
+      "original_text": "#e 学信息\r\n\r\n例如，学习<u>信息</u>这个概念时，并不是在记忆“信息是用于消除不确定性的事物”这句话，而是在建构一个能判别<u>任意现象</u>是<u>信息</u>还是<u>非信息</u>的<u>判别模型</u>。在学习<u>信息</u>这个概念的过程中，必然在同时学习<u>非信息</u>这个概念。\r\n\r\n如果一个人在学习之后，认为<u>任何现象</u>都可以被判别为<u>信息</u>，就相当于没有形成<u>非信息</u>的概念，那实际上他就并没有真正学会<u>信息</u>这个概念。\r\n\r\n",
+      "source_sha256": "554b12dc6c11248dfb36bb0f2a9c693b4bd0cf22c3bd83605299191dbc6b6a47",
+      "explanation": "【本轮带读】信息例对比背一句定义与具备任意现象的区分能力。把所有现象都算信息便丢失非信息边界。这里引用的是示例中的常见定义句，本章没有展开该句的完整内涵；第三章本书另规定信息，不能混作同一来源。",
+      "source_citations": [
+        "02-s0026"
+      ],
+      "prior_source_sha256": "4c3570e4f1ed7dcea70632884324e71eb89b1990a9cd48f1bc2bd6e1be5497f9",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4451,
+        "end_char": 4704,
+        "pdf_page": 20,
+        "pdf_end": 20,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 20,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0020.png",
+            "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0027",
+      "original_text": "#d 外延\r\n\r\n对于被概念所代表的那群现象的整体，也有个名称，叫“概念的外延”（如图2-5所示）：\r\n\r\n- 被划分到<u>A</u>之下的所有现象的整体是<u>A的外延</u>。\r\n- 被划分到<u>非A</u>之下的所有现象的整体是<u>非A的外延</u>。\r\n\n\n![[Assets/Pages/page-0021.png]]\r\n\r\n图2-5\r\n\r\n",
+      "source_sha256": "4c72e6a96bf66d3bd73261d98fcc9b51f0dbe5abca59ba4bd8a52464a40e71e8",
+      "explanation": "【本轮带读】外延指被一个概念代表的整体现象群；A与非A各有外延。它不是名称、不是共有属性，也不是仅已收集到的样本清单；图2-5将两群放在具象层，用上方概念代表它们。",
+      "source_citations": [
+        "02-s0027"
+      ],
+      "prior_source_sha256": "4c72e6a96bf66d3bd73261d98fcc9b51f0dbe5abca59ba4bd8a52464a40e71e8",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4704,
+        "end_char": 4883,
+        "pdf_page": 20,
+        "pdf_end": 21,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 20,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0020.png",
+            "sha256": "3982e121aaa95f45447a8471db7ff97c399a1af4a11829038a08c895ebbd942c"
+          },
+          {
+            "pdf_page": 21,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+            "sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0021-part-1",
+            "pdf_page": 21,
+            "labels": [
+              "2-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png",
+            "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+            "unit_id": "02",
+            "size_px": [
+              537,
+              519
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0021-part-2",
+            "pdf_page": 21,
+            "labels": [
+              "2-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png",
+            "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+            "unit_id": "02",
+            "size_px": [
+              841,
+              348
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0028",
+      "original_text": "#e 好果外延\r\n\r\n例如，<u>“加分果”的外延是具备“有若干圆圈图案的果子”属性的所有现象的整体</u>，其中也包括我们没见过但具备该共有属性的现象，如图2-6所示。\r\n\r\n图2-6（见本页原图）\r\n\r\n",
+      "source_sha256": "82c4c49365fd2d49e8d3f470c39e2dcbbc674b92f22235bfb886ec6ada51f255",
+      "explanation": "【本轮带读】加分果的外延包括已见三果，也包括未见但满足完整属性的所有果。图2-6用粉／蓝和省略号展示这一范围，不给蓝果具体分数；请将成员范围与预测正确性分别检查。",
+      "source_citations": [
+        "02-s0028"
+      ],
+      "prior_source_sha256": "1491b045985872fa62b803382d8dc50d9fe20dc22889e85e9d28d20086dd1888",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4883,
+        "end_char": 4987,
+        "pdf_page": 21,
+        "pdf_end": 21,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 21,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+            "sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0021-part-1",
+            "pdf_page": 21,
+            "labels": [
+              "2-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png",
+            "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+            "unit_id": "02",
+            "size_px": [
+              537,
+              519
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0021-part-2",
+            "pdf_page": 21,
+            "labels": [
+              "2-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png",
+            "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+            "unit_id": "02",
+            "size_px": [
+              841,
+              348
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0029",
+      "original_text": "#e 非好外延\r\n\r\n<u>“非加分果”的外延</u>则是<u>所有不具备“有若干圆圈图案的果子”属性的现象的集合</u>，不仅仅局限于果子，还包括卡车、面包、牛奶等<u>其他领域</u>的现象，因为<u>这些现象也都不具备</u>“有若干圆圈图案的果子”属性。\r\n\r\n",
+      "source_sha256": "78de4e61274bc16807608f8fff4e874ede9398290f0460bf778699b73ee438e6",
+      "explanation": "【本轮带读】负类范围是所有不满足属性的现象，不仅当前坏果，也包括卡车、面包、牛奶。带圆圈的卡车依然不满足“有若干圆圈图案的果子”整个条件；任意输入域不能悄悄缩成果篮。",
+      "source_citations": [
+        "02-s0029"
+      ],
+      "prior_source_sha256": "78de4e61274bc16807608f8fff4e874ede9398290f0460bf778699b73ee438e6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 4987,
+        "end_char": 5122,
+        "pdf_page": 21,
+        "pdf_end": 21,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 21,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+            "sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0021-part-1",
+            "pdf_page": 21,
+            "labels": [
+              "2-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png",
+            "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+            "unit_id": "02",
+            "size_px": [
+              537,
+              519
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0021-part-2",
+            "pdf_page": 21,
+            "labels": [
+              "2-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png",
+            "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+            "unit_id": "02",
+            "size_px": [
+              841,
+              348
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0030",
+      "original_text": "#d 内涵\r\n\r\n既然我们将<u>划分出来的概念</u>也视作一个<u>对象 / 现象</u>，那这个<u>构造出来的现象</u>也有\r\n\n\n自己的属性，而这个属性就是<u>抽象出来的共有属性</u>。对于概念而言，它叫作“概念的内涵”。\r\n\r\n共有属性和内涵在内容上是相同的，但我们在使用这两个词时有不同的视角：\r\n\r\n- 共有属性是一群现象的共有属性，意味着我们站在一群现象的位置来描述。\r\n- 内涵是概念的内涵，意味着我们站在概念的位置来描述。\r\n\r\n",
+      "source_sha256": "3a91cc66ea4b9744d26a735babb0b916f280997e571248cbd8881b5a4986de91",
+      "explanation": "【本轮带读】内涵从概念视角命名抽象出的共有属性；共有属性从多个现象视角说同一内容。两词视角不同而内容相同；别将内涵说成外延里的全部例子，也别以名字的日常含义替换当前模型的属性。",
+      "source_citations": [
+        "02-s0030"
+      ],
+      "prior_source_sha256": "3a91cc66ea4b9744d26a735babb0b916f280997e571248cbd8881b5a4986de91",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 5122,
+        "end_char": 5351,
+        "pdf_page": 21,
+        "pdf_end": 22,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 21,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+            "sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2"
+          },
+          {
+            "pdf_page": 22,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0022.png",
+            "sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb"
+          }
+        ],
+        "original_figures": [
+          {
+            "id": "figure-page-0021-part-1",
+            "pdf_page": 21,
+            "labels": [
+              "2-5"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png",
+            "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+            "unit_id": "02",
+            "size_px": [
+              537,
+              519
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          },
+          {
+            "id": "figure-page-0021-part-2",
+            "pdf_page": 21,
+            "labels": [
+              "2-6"
+            ],
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png",
+            "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+            "unit_id": "02",
+            "size_px": [
+              841,
+              348
+            ],
+            "content_layer": "original_figure_crop",
+            "prior_visual_pass": true
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": "02-s0031",
+      "original_text": "#e 好果内涵\r\n\r\n例如，对于“<u>加分果</u>”这个概念而言，它的内涵是“<u>有若干圆圈图案的果子</u>”这个属性。可对于<u>抽象时所用的众多现象</u>而言，“<u>有若干圆圈图案的果子</u>”则是<u>共有属性</u>。\r\n\r\n",
+      "source_sha256": "f328262ad5092def47e927af82922ce164a5618fd4694a69412cd07158937e2d",
+      "explanation": "【本轮带读】代回果例，站在加分果这个构造类别上说是内涵，站在三果上说是共有属性，二者内容均为完整果子图案条件。请用换观察位置的办法辨别，而非寻找两个不同属性。",
+      "source_citations": [
+        "02-s0031"
+      ],
+      "prior_source_sha256": "f3e4b22347cafbfa4fa30dfc859e6195bcf326dc22244cd3a040997b617aa616",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 5351,
+        "end_char": 5475,
+        "pdf_page": 22,
+        "pdf_end": 22,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 22,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0022.png",
+            "sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0032",
+      "original_text": "#d 具象层\r\n\r\n从图2-5中还可看出，对现象进行划分前后存在两个层面。\r\n\r\n这里的“层面”是指具有多个对象的集合。\r\n\r\n我们把划分前，所有现象所在的层面称为“具象层”或“现象层”。\r\n\r\n<u>具象层</u>中包含我们需要应对 / 处理 / 研究的对象（现象）。\r\n\r\n显然，物质世界也是一个具象层，并且是底层的具象层。\r\n\r\n如果将<u>A的外延</u>和<u>非A的外延</u>合并在一起，等同于撤销了<u>划分</u>，也就变回了<u>具象层</u>。\r\n\r\n",
+      "source_sha256": "8670b9fd2d78f0727e603dfddae563745c8f203156dd677b5266a2654f362181",
+      "explanation": "【本轮带读】具象层是类化前所处理的所有现象的集合；层面在这里是多个对象组成的集合。物质世界是最底层具象层；A和非A外延合并相当于撤销本次划分，不是概念名称A与非A相加。",
+      "source_citations": [
+        "02-s0032"
+      ],
+      "prior_source_sha256": "8670b9fd2d78f0727e603dfddae563745c8f203156dd677b5266a2654f362181",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 5475,
+        "end_char": 5712,
+        "pdf_page": 22,
+        "pdf_end": 22,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 22,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0022.png",
+            "sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0033",
+      "original_text": "#d 抽象层\r\n\r\n我们把划分后的所有概念所在的层面称为“抽象层”或“概念层”。\r\n\r\n<u>抽象层</u>中包含着<u>我们为了处理未见的研究对象而构造出来的“现象的代表”，也就是概念</u>。\r\n\r\n<u>抽象层</u>至少包含基于<u>一个判别模型所划分出的两个概念</u>，但也可以包含<u>基于多个判别模型所划分出的概念</u>。\r\n\n\n",
+      "source_sha256": "e099beff548d2bd773846afb1c244a753f3170466da5c62a925073e7030248d0",
+      "explanation": "【本轮带读】抽象层包含类化后的概念，作为处理未见对象的代表；至少有同一模型的正负两个，也可有多个模型形成的概念。不应把“至少两个”误读成整个抽象层永远只有两类。",
+      "source_citations": [
+        "02-s0033"
+      ],
+      "prior_source_sha256": "cb7c9d3d1071d76a4dbdbff178d8ebd0dd2f4130f4f8619001f9615eeaf7793b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 5712,
+        "end_char": 5886,
+        "pdf_page": 22,
+        "pdf_end": 22,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 22,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0022.png",
+            "sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0034",
+      "original_text": "#t 类比\n\n我们再为各个组成部分做类比：\n\n- 现象 / 对象相当于要处理的一个个文件。\n- 概念相当于文件夹（一种标签）。\n- 概念的内涵相当于文件夹的属性。\n- 概念的外延相当于文件夹内所有文件的整体。\n- 判别模型相当于针对任意文件选择该将其放入哪个文件夹而建构的万能分类器。\n- 具象层相当于划分前所有文件所处的层面。\n- 抽象层相当于划分后所有文件夹所处的层面。\n\n",
+      "source_sha256": "6838501da3ab9ec7582cfe2c29710743f86bca3549cf603479e8259f76ecad6d",
+      "explanation": "【本轮带读】逐一对应七项：文件—对象、文件夹—概念、夹属性—内涵、夹内文件整体—外延、分类器—判别模型、全文件所在层—具象层、全文件夹所在层—抽象层。文件夹与分类器尤其不能合并；类比支持组件区分，不证明现实目录行为等同认知机制。",
+      "source_citations": [
+        "02-s0034"
+      ],
+      "prior_source_sha256": "6838501da3ab9ec7582cfe2c29710743f86bca3549cf603479e8259f76ecad6d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 5886,
+        "end_char": 6075,
+        "pdf_page": 23,
+        "pdf_end": 23,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 23,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0023.png",
+            "sha256": "8b039cf98133b2612d2bb5b4d9498e789d704d8b7834f0a5a5187109a638b61b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0035",
+      "original_text": "#c 说明 框架理解\n\n很多人可能会觉得这些内容似曾相识：有人感觉在哲学书籍中见过，有人感觉在逻辑学文献中见过，也有人感觉在编程教材中见过。其实，在哪里见过都不足为奇，因为这些内容本就是人类认识世界的基础，几乎所有学科都会或多或少地呈现它们的影子，只是名称和表述方式略有不同。浆果[^p0023-f1]综合了这些领域的内容，改进出了一个实用版本。\n\n在这方面内容的讲解方式上，浆果也进行了相应调整。大多数人是在逻辑学中首次接触这些内容的，但不少人至今都没理解什么是概念，更别谈将它们应用于生活中了。可能是因为逻辑学强调形式和定义的精准性，反而容易让学习者孤立地去记概念的定义。所以浆果没有沿用传统逻辑学的讲解方式，而是从认知过程的角度出发，以<u>人脑在认识世界时遇到的障碍</u>为切入点，逐步解释<u>为什么必须创造概念</u>，并增加了真正控制概念的核心——<u>判别模型</u>，以及<u>抽象层</u>和<u>具象层</u>这两个框架性组件。\n\n在阅读本书时，请务必将这些组件放在同一个整体框架中去理解，不要孤立来看，就像要理解<u>左</u>，必须同时把<u>右</u>放在同一个整体框架中，才能理解。\n\n[^p0023-f1]: 浆果，本书作者的一个笔名，下同。\n\n\n",
+      "source_sha256": "11a1c20c85fac76b6aa5b29c56438f2a134ff7b3c5d26279a0135ea08d578a27",
+      "explanation": "【本轮带读】作者交代改编框架的教学理由：从认识障碍切入，加入判别模型和两个层面，要求在整体关系中理解。左右类比只是提醒概念相互制约；保留脚注“浆果”为作者笔名，不把编者的消化判断归于作者。",
+      "source_citations": [
+        "02-s0035"
+      ],
+      "prior_source_sha256": "55e5fcf65980187ca8cb1033972d9c3b75f150f38703985841b0bec6eb3a92ca",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 6075,
+        "end_char": 6616,
+        "pdf_page": 23,
+        "pdf_end": 23,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 23,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0023.png",
+            "sha256": "8b039cf98133b2612d2bb5b4d9498e789d704d8b7834f0a5a5187109a638b61b"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0036",
+      "original_text": "### 主干提要\n\n1. 为应对未见情况，需要从已有经验中总结一个统一应对法。\n2. 运用统一应对法时，需要建构一个能判断适用对象的万能判别法。\n3. 为建构万能判别法，需要从已有的适用对象中抽象出共有属性，以是否满足该共有属性为界，将万物分成两类。\n4. 构造一个概念，必然会同时造出两个概念——正概念和负概念。\n5. 学习概念实际上是在建构此概念及其负概念的判别模型。\n6. 每当遇到未见现象时，都先用判别模型（万能判别法）对其进行判别，若具备共有属性，则归为适用的一类，并运用统一应对法，否则不运用。这样便可应对未见情况。\n\n",
+      "source_sha256": "0660ac27d04317230cfe3b4e333d8149695cd20fade36e5ec934340712d774c5",
+      "explanation": "【本轮带读】六步提要回收全章链条：未见需要通用办法，办法需要适用判别，判别由共性和两分支形成，正负概念同出，概念学习建判模，遇未见先判别后应对。提要简化了细节，不能替代本轮前面各段及图的实际处理。",
+      "source_citations": [
+        "02-s0036"
+      ],
+      "prior_source_sha256": "0660ac27d04317230cfe3b4e333d8149695cd20fade36e5ec934340712d774c5",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 6616,
+        "end_char": 6882,
+        "pdf_page": 24,
+        "pdf_end": 24,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 24,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0024.png",
+            "sha256": "3d2d2978003d80b9738ddbdd320410ce3b5f70c51123428666349ce158acccfe"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "02-s0037",
+      "original_text": "### 概念提要\n\n- 类化应对：对一类情况采取的统一应对法。\n- 万能判别法：判断任意现象属于哪个类别的通用判别方法。\n- 类化：对现象群进行类别划分的过程。\n- 抽象：提取一群现象的共有属性的过程。\n- 共有属性：一群特定现象共有的一组属性。\n- 类化 vs 抽象：前者的产物是概念，后者的产物是共有属性。\n- 概念：代表一群特定现象的类别。\n- 正概念：对一群现象进行类化时必出两个概念中的一个。\n- 负概念：对一群现象进行类化时必出两个概念中的另一个。\n- 判别模型：万能判别法的正式称呼。\n- 判别：运用判别模型对一个现象进行归类的行为。\n- 概念的外延：一个概念所代表的现象群的整体。\n- 概念的内涵：概念所代表的所有现象的共有属性。\n- 具象层：类化前所有现象组成的集合。\n- 抽象层：类化后所有概念组成的集合。\n",
+      "source_sha256": "d9c40f4ed6c578679cef81ed9042c9f1cabc356d30feb733f54191899785ac47",
+      "explanation": "【本轮带读】十五项概念提要是回想与互相定位的入口；仍须把抽象、类化、判模、判别、内涵、外延和两层接回同一任务。它不单列本书“至少两个”的概念要求，故解释不能只依提要遗漏18页限定。",
+      "source_citations": [
+        "02-s0037"
+      ],
+      "prior_source_sha256": "d9c40f4ed6c578679cef81ed9042c9f1cabc356d30feb733f54191899785ac47",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/02.md",
+        "start_char": 6882,
+        "end_char": 7246,
+        "pdf_page": 24,
+        "pdf_end": 24,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 24,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0024.png",
+            "sha256": "3d2d2978003d80b9738ddbdd320410ce3b5f70c51123428666349ce158acccfe"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "3d956c566cc80e560bb374229bdcca8e8841c3906bba79d27790e101f2c63cbe",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/02.json",
+    "fields": {
+      "chapter_question": "上一章以物质现象几乎处处未见使经验预测失效（01-s0013、01-s0016、01-s0020），本章问如何用已见经验指导未见，以及一套办法如何知道适用谁。02-s0002—0005以应对法＋适用判别回答；02-s0035解释从认知障碍理解整体框架的讲法。",
+      "definitions_and_distinctions": "抽象产物是共有属性、类化产物是正负概念（02-s0008、0016—0018）；概念代表现象群，依作者要求至少代表两个（0011、0015）；判别模型是完整归类规则，判别是执行规则（0022—0024）。外延是对象群，内涵是从概念视角说共有属性（0027—0031）。具象／抽象层分别放类化前对象及类化后代表（0032—0033）；正负是相对称谓。",
+      "argument_in_source_order": "02-s0002—0005从通用应对的需要推至适用判别及共性；0006—0010设置拾果任务并拆输入输出抽象；0011—0017由分类结果构造代表，区分类化与抽象；0018—0026说明正负同时生成、判模及学习目标；0027—0033区分外延内涵与两层；0034—0035用文件夹类比与教学说明整合；0036—0037回收论证与名称。",
+      "examples_and_analogies": "拾果完整经验为+3、+5、−2、+1，目标积100分（0006）；好果抽象忽略图案数量大小、加分抽象忽略数值（0009—0010）。“你”跨对话对象、“我”跨状态年龄（0013—0014）。蛋糕与俩文件夹显示划分两面同出（0020—0021）；七项文件类比区别结果与分类器（0034）。本轮改变精确总分目标的推问是应用边界，不归作者例子。",
+      "figures_and_tables": "六张原图已逐张打开。2-1把已见a,b,c与未见m,n括入同一应对法；2-2上排从左到右第1、2、4个是圆圈果，分别对应+3、+5、+1；第3个是波纹果，对应−2；下排蓝色未见波纹果上方为问号；2-3示抽象与判别流程；2-4示两群上指A／非A；2-5增加两层、内涵与外延标签；2-6用粉色已见和蓝色未见圆圈果共同括成外延（0002、0006、0008、0011、0027—0028）。本章无另列数据表。",
+      "conditions_and_limits": "判别输入范围为任意现象，负类不局限果子（0003、0029）；图案属性保留“果子”条件（0009、0023）。本章给建模路径，却未证明有限已见共性能可靠泛化，03将检验（0005）。概念至少两现象是作者约定（0015）；本能／基因等为作者科学陈述（0007），本轮未做外部核验。“信息”定义句是示例，不应盖过第三章的专门规定（0026）。",
+      "links_to_previous_and_next": "已实际补读01全章，使用01-s0008情况、0009现象、0011经验、0012经验预测和0015物质世界。02以类化应对解决01末问，再将“候选共性能否处理未见”的问题交给03模型预测。02-s0032—0033两层与0011类别视作对象，为04多次类对象化留入口；后章联系只作已定位导航，待对应正文读后复核。",
+      "author_editor_new_separation": "02全部37原段来自书的逐页转写，全部12扫描和6原图实际查看；原页的蓝／粉／棕段型由扫描核对。完整读references/annotations/02.md，其中“候选模型尚未证明可靠”及学习笔记检验为前阶段编者解释，不冒作作者右栏。本轮逐段问法、边界提示及新盲题标本轮带读／本次应用。网站章节框架仅导航，本轮未取得第二章作者逐段右栏。",
+      "unresolved_questions": "未发现本次打开页中另需补字的转写缺漏；02-s0019扫描题名为“真正的 X”，与保留旧manifest短题名区别。02-s0005从已见共性跃至未见适用的可靠性待03专门检查；02-s0026所用信息示例定义与03书内规定需保持来源区别。作者基因论断及至少两个现象的约定记录为书中说法，不宣称外部普遍定理。独立复核与盲答均pending。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0017-c01",
+        "pdf_page": 17,
+        "before": "<u>不再区别对待被划分到A的各个现象</u>",
+        "after": "不再区别对待<u>被划分到A的各个现象</u>",
+        "category": "markup",
+        "location": "概念块第一段",
+        "rationale": "放大原图可见下画线只从被划开始，不包含不再区别对待。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0017-c02",
+        "pdf_page": 17,
+        "before": "<u>非A这个类别视为一个对象 / 现象</u>",
+        "after": "<u>非A</u>这个类别视为<u>一个对象 / 现象</u>",
+        "category": "markup",
+        "location": "概念块同样地段",
+        "rationale": "原印分别划非A与一个对象/现象，中间这个类别视为无下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0018-c01",
+        "pdf_page": 18,
+        "before": "<u>正概念</u>",
+        "after": "正概念",
+        "category": "markup",
+        "location": "正负概念末段",
+        "rationale": "页末原图非A、非非A、A有下画线，正概念无下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0019-c01",
+        "pdf_page": 19,
+        "before": "<u>加分果</u>概念",
+        "after": "加分果概念",
+        "category": "markup",
+        "location": "好果判模正分支末",
+        "rationale": "放大扫描底部，当前现象有下画线而归类结果加分果无下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0020-c01",
+        "pdf_page": 20,
+        "before": "<u>任意现象是信息还是非信息的判别模型</u>",
+        "after": "<u>任意现象</u>是<u>信息</u>还是<u>非信息</u>的<u>判别模型</u>",
+        "category": "markup",
+        "location": "学信息第一段判别模型句",
+        "rationale": "扫描分四段划线，不划是、还是、的等连接字。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0020-c02",
+        "pdf_page": 20,
+        "before": "<u>在学习信息</u>",
+        "after": "在学习<u>信息</u>",
+        "category": "markup",
+        "location": "学信息第一段后一句",
+        "rationale": "原印在学位于上一行、习位于下一行开头，只有信息二字带下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0021-c01",
+        "pdf_page": 21,
+        "before": "<u>没见过但具备该共有属性的现象</u>",
+        "after": "没见过但具备该共有属性的现象",
+        "category": "markup",
+        "location": "好果外延正文后半句",
+        "rationale": "原扫描该行没有下画线，而转写增加了整段下画线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0022-c01",
+        "pdf_page": 22,
+        "before": "可对于抽象时所用的<u>众多现象</u>而言",
+        "after": "可对于<u>抽象时所用的众多现象</u>而言",
+        "category": "markup",
+        "location": "好果内涵第二句前半",
+        "rationale": "扫描下画线从抽象开始，覆盖抽象时所用的众多现象，转写只划众多现象。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0022-c02",
+        "pdf_page": 22,
+        "before": "“有若干圆圈图案的果子”则是<u>共有属性</u>",
+        "after": "“<u>有若干圆圈图案的果子</u>”则是<u>共有属性</u>",
+        "category": "markup",
+        "location": "好果内涵第二句后半",
+        "rationale": "第二次共有属性表述在原印带下画线，转写漏该划线。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0022-c03",
+        "pdf_page": 22,
+        "before": "称为“<u>抽象层</u>”或“概念层”",
+        "after": "称为“抽象层”或“概念层”",
+        "category": "markup",
+        "location": "抽象层命名第一段",
+        "rationale": "原印命名句中的抽象层没有下画线，后两段抽象层才有。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0022-c04",
+        "pdf_page": 22,
+        "before": "<u>基于一个判别模型所划分出的两个概念</u>",
+        "after": "基于<u>一个判别模型所划分出的两个概念</u>",
+        "category": "markup",
+        "location": "抽象层最后一段",
+        "rationale": "原印下画线从一个开始，基于不在划线范围内。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0023-c01",
+        "pdf_page": 23,
+        "before": "<u>以人脑在认识世界时遇到的障碍为切入点</u>",
+        "after": "以<u>人脑在认识世界时遇到的障碍</u>为切入点",
+        "category": "markup",
+        "location": "框架理解第二段",
+        "rationale": "放大扫描下画线起于人脑、止于障碍；以和为切入点无下画线。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/02.md",
+    "text": "## 第02章 类化应对\r\n\r\n> [!note] 编者解说\r\n> 本节为编者新增，解释原文材料之间的关系，不冒作作者的配套解说。\r\n\r\n### 本章脉络\r\n\r\n上一章留下不断变化的输入，本章用“统一处理一类现象”来回应。但一个办法不能不分对象地使用，因此需要适用判别；适用判别又需要从经验里提取属性。全章以拾果子任务串起抽象、概念、判别模型、内涵外延与上下两层。应先抓住这个整体任务，再区分各组件，避免把十多个名称当成彼此无关的定义。\r\n\r\n### 应对办法必须配上适用判别\r\n\r\n原文定位：[原文·统一应对](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0002)—[原文·梳理组成](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0007)。\r\n\r\n“统一应对”提出把多个不同前兆交给一种通用办法。“适用判别”立即限制这一步：还须知道眼前现象能否用此办法。“如何获得”把问题推进到判别依据，“提取共性”给出候选路径，从已见的适用对象中提取属性，再按是否具备属性作分支。这套方法能产生候选模型，但本章此时尚未证明所提取的共性可靠，验证问题会在第三章出现。\r\n\r\n“拾取问题”把整体关系变得可观察。果子的外观是前兆，加减分是后继；目标是积够分数，因此果子是否适合拾取，要与结果方向相连。三个加分数值彼此不同，却可能都适合拾取。另一方面，外观共同之处也可用来预测结果。“梳理组成”由此切换到组件分析：后面定义不是脱离任务的新话题，而是拆解同一套判别与应对过程。\r\n\r\n### 抽象怎样同时保留共性、忽略差异\r\n\r\n原文定位：[原文·抽象](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0008)—[原文·加分抽象](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0010)。\r\n\r\n“抽象”所处理的是一群不同现象。它有两个同时发生的动作：保留共有属性，忽略差异属性。“好果抽象”忽略图案大小、数量等差异而保留圆圈图案；“加分抽象”忽略具体加几分而保留积分增加。前一个面向前兆，后一个面向后继。把二者分开，才能看到模型并非只在输入端抽象，预测结果本身也可能被归成一个类别。\r\n\r\n忽略差异是为某个应对目的服务，不能据此认为差异在任何任务中都不重要。例如要计算精确总分时，加一分和加五分的差别仍须保留；在只决定是否拾取的任务中，才可能先统一当作加分。\r\n\r\n### 概念是分类结果，抽象提供分类依据\r\n\r\n原文定位：[原文·概念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0011)—[原文·果类化](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0017)。\r\n\r\n“概念”把按属性划出的类别当作一群现象的代表。这里的 A 不是新增的一颗现实果子，而是可供统一处理的思维对象。“加分果”示范这一步：“你”示范不同对话对象可共用一个称呼，“我”示范同一人在不同时刻、不同状态下也能被归到一个概念。两个语言例子提醒我们，概念既可跨个体，也可跨状态，不只出现在教科书中。\r\n\r\n“概念要求”规定本书中概念至少代表两个现象，这是本书的使用约定。随后“抽象类化”与“果类化”区分产物：抽象得到共有属性，类化得到按属性划分的类别。会说“圆圈图案”不等于已经说明把任意现象放到哪个类别；构造分类仍需完整的判别办法。这一差别能防止把“提炼一句特征”当成完成了概念学习。\r\n\r\n### 正负概念来自同一次划分\r\n\r\n原文定位：[原文·正负概念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0018)—[原文·俩文件夹](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0021)。\r\n\r\n“正负概念”中的正、负没有褒贬意味，只表示一次划分的两面：A 与非 A。若改把非 A 视为正概念，非非 A（即 A）便成为负概念；观察起点改变了两面的称呼，A 与非 A 的划分本身并没有改变。“真正的 X”说明，新加的修饰实际上改变了划分条件；称某种行为为真正勤奋，需要同时能识别哪些行为不满足该条件，并非发现了天然唯一的“真勤奋”。\r\n\r\n“一刀两块”突出切出一块时同时留下另一块；“俩文件夹”突出被选中的文件与未选中文件同时分开。这两个类比只帮助理解划分的两面，不表示每套概念都只允许两个命名类别，也不说明文件夹内外的现实关系已经可靠。负概念没有名字，仍然是判别的另一种结果。\r\n\r\n### 判别模型怎样成为概念学习的核心\r\n\r\n原文定位：[原文·判别模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0022)—[原文·学信息](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0026)。\r\n\r\n“判别模型”给前面的万能判别法正式命名。“好果判模”强调模型是整个条件分支：满足属性归入加分果，不满足归入非加分果；仅列出一个共有属性，尚未完整交代怎么执行归类。“判别”是运用该模型的行为，模型与一次执行因此有别。\r\n\r\n“学概念”把学习目标从保存名称移到形成判别能力。“学信息”选了一个容易被无限扩张的词，提醒读者：如果所有现象都被叫作信息，就没有形成能区分信息与非信息的边界。这不是要求每个初学者一开始就把万物判对，而是要求所学的概念确实能区别对象，并且在新情况中持续检验和更新，而非只是为一切对象贴同一标签。\r\n\r\n### 外延、内涵分别指向对象群与判别属性\r\n\r\n原文定位：[原文·外延](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0027)—[原文·好果内涵](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0031)。\r\n\r\n“外延”是一个概念所代表的整个现象群。“好果外延”包括尚未遇到、但符合条件的果子，因此外延不是已收集例子的名单。“非好外延”进一步把范围拉开：不具备条件的卡车、面包等也属于非加分果，负概念不只指当前桌面上剩余的几颗果子。\r\n\r\n“内涵”与“好果内涵”则转向所保留的属性。对被抽象的多个现象而言，圆圈图案是共有属性；对抽象后的加分果概念而言，它是内涵。两词内容可相同，观察位置不同。混淆内涵与外延，就容易把判别条件误当例子清单，或把见过几个例子误当已覆盖整个概念。\r\n\r\n### 两个层面必须放回同一框架\r\n\r\n原文定位：[原文·具象层](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0032)—[原文·框架理解](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=02&segment=02-s0035)。\r\n\r\n“具象层”放置当前需处理的对象，“抽象层”放置为了统一处理而构造的概念。它们是当前一次类化前后的相对位置；之后还可把某层概念当作新对象再类化，这将在第四章展开。“类比”把文件、文件夹、属性、分类器逐一对应，帮助区分对象、类别、分类依据与执行工具。尤其应把文件夹和分类器分开：一个是结果，一个控制如何得到结果。\r\n\r\n“框架理解”解释本章为何从障碍切入，而不只列逻辑定义。左右要在同一个关系中才可理解，同样，概念也须与判别模型、对象群和应对目的一起理解。主干提要回收整个处理流程，概念提要整理各组件。真正的检查，是能否给一个新对象执行归类，再说出为何用或不用对应办法。\r\n\r\n### 消化后的判断\r\n\r\n我吸收的重点是：知识库中的概念入口应保留“适用对象—判别条件—应对方式”的关系。只有概念名与几个正例，读者容易产生熟悉感，却无法判断一个新对象是否属于它。负例能暴露边界；未见例能检验边界是否可复用。但负例与未见例也需要说明为什么不适用或适用，不能仅凭标签构成有效教学。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n要为学习笔记设一个“已掌握”标签，有人把“看完视频”作为判别条件。请指出概念、内涵、外延和负概念，并判断这个划分能否服务“独立解决新题”的目的。\r\n\r\n“已掌握”是所构造概念；看完视频是当前内涵；所有满足该条件的学习记录构成外延，其余记录属于非已掌握。组件可以辨明，但分类是否好用仍须检验：看完的人未必能解决新题，没看视频的人也可能会做。因此这个内涵可能与所需后继不匹配。给标签取一个肯定名称，不会自动使判别模型有效。\r\n\r\n"
+  }
+}

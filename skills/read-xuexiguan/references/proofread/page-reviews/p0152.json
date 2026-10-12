@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 152,
+  "print_page": 146,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0152.md",
+  "source_text_sha256": "8afe6844989b00f32449e10e4bcb10206883572385e52fcba739e23cf7b961f7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0152.png",
+  "scan_sha256": "894dad448ce5fecaca5583bdc803ca4ffffaa6ed81cd0a382d7426a9b2c3ec60",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文、标题、列表及标点全文逐字对原扫描比较。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学或外语字符。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "主干提要和概念提要均灰色竖线；有序编号与圆项目投影正确，本页无下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "独立章末提要，全部项目本页结束。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际印刷页眉页码已记录。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "146 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "十一条主干与九条概念提要逐条全字校；第5条只记名称/描述、第6条不必然遗忘知识、两种言/义状态与三种坍缩术语字序均对应。",
+    "主干提要和概念提要均灰色竖线；有序编号与圆项目投影正确，本页无下画线。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

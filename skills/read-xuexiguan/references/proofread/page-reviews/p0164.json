@@ -1,0 +1,76 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 164,
+  "print_page": 158,
+  "unit_id": "17",
+  "reviewer_identity": "/root/visual_c",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0164.md",
+  "source_text_sha256": "f5aa9f36694951538cebf5144b682a11a2ac5b964b8659626daa07d270442781",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0164.png",
+  "scan_sha256": "a78156fd1896614666f2ddba1cafd64980db9985a5daf9c812256b3072e00b5f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "知识三要点、三项数学描述与惯性四项说明逐项核对；原印输出示例含或静止，未作物理意义纠正。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐一核对本页字母、公式和符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句续通用规律；浮力定律末字物跨页续体受到的浮力。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际读取印刷页眉与页码。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "158 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "知识三要点、三项数学描述与惯性四项说明逐项核对；原印输出示例含或静止，未作物理意义纠正。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "或静止等",
+      "location": "惯性定律输出空间项",
+      "note": "加速度示例中的静止为原印文字，保留而不改为零。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

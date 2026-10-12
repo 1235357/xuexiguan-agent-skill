@@ -1,0 +1,94 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 45,
+  "print_page": 39,
+  "unit_id": "05",
+  "reviewer_identity": "/root/visual_a",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0045.md",
+  "source_text_sha256": "d8eef64770d7cfcea312220bbf43c04f15c1487000dacb7b610f285d874aca51",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0045.png",
+  "scan_sha256": "d849c9ade70278596f8e218560ebb9c0f22b79e74c8f048414b70c07572b8fb2",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐句核对本页全部印刷正文及提要。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照有色边栏、标题和下画线。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对本页开头结尾与相邻页衔接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉及印刷页码已核对。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "05 下上结构 | 39"
+    }
+  ],
+  "observations": [
+    "开头两个条件续项、高不好吗、一个尽量、寿命、大道理和工具选择全文核对。寿命例60/120/500岁一致；两条件的否定半句也有下画线，当前转写缺标。"
+  ],
+  "corrections": [
+    {
+      "before": "不具备映射关系，则无法应用。",
+      "after": "不具备<u>映射关系</u>，则无法应用。",
+      "category": "markup",
+      "location": "第一续项",
+      "rationale": "扫描映射关系带下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "不具备归类的判别模型，也无法应用。",
+      "after": "不具备<u>归类的判别模型</u>，也无法应用。",
+      "category": "markup",
+      "location": "第二续项",
+      "rationale": "扫描归类的判别模型带下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>嬴政的最大可能寿命</u>”",
+      "after": "“<u>嬴政</u>的最大可能寿命”",
+      "category": "markup",
+      "location": "寿命首句",
+      "rationale": "扫描只标嬴政。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

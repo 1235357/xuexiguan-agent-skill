@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 33,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "99c9bf029bd8cbc995a43b205f0a2dbd178838b7d70323def1d81974418e5c31",
+  "source_text_sha256": "5c775f9c06657b852899c3c7640d1c93b5ed86b5470bcc13b85508d2dbfbd434",
+  "checks": [
+    {
+      "correction_id": "p0033-c01",
+      "correction_sha256": "6b4ef7836ccd3d167110a04fe32b29162bcd5b45d8364227d940dbe9440f3512",
+      "result": "confirmed",
+      "rationale": "放大概念和对象化各有横线，中间进行无。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

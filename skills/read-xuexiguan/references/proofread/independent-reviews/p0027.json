@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 27,
+  "reviewer_identity": "/root/independent_finish",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "7df8cff69f45eb92a73fc1c38502d51cf98abf5af1d6b25a9a5de9f1fde2dab6",
+  "source_text_sha256": "b805b8107f400c10ff4ebac8a546126e7bbd18ac9f4b1939a667441465bb7f9c",
+  "checks": [
+    {
+      "correction_id": "p0027-c01",
+      "correction_sha256": "8fa8ab0c2e6ae4fe3d38e5783336b2138284c7deb2b63dc905bc3738fd28a581",
+      "result": "confirmed",
+      "rationale": "人非永生段的已知的过世之人整句放大后无横线，下方其他强调可辨，去除额外标记正确。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

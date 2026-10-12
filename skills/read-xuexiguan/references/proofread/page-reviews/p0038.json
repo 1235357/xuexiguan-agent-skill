@@ -1,0 +1,83 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 38,
+  "print_page": 32,
+  "unit_id": "04",
+  "reviewer_identity": "/root/visual_a",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0038.md",
+  "source_text_sha256": "9f220e50c8817fa3f8ffbacda7ea963480cbc2f865f483a454862b80c7f00b69",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0038.png",
+  "scan_sha256": "c6890e4fef93fa421d262af4eb0f11a724091d3dd9a0885437f1465eb470ae0d",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐句核对本页全部印刷正文及提要。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "以当前corrections及独立高dpi复核为准，初审误判留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见此项。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对本页开头结尾与相邻页衔接。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "页眉及印刷页码已核对。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top",
+      "text": "32 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "混淆经模四段、八主干和四概念条目完整核对；任何层级的概念全串原已有线，保持。",
+    "浆果能否永生全串原印下画线漏转；初审缩任何层级的提案拒绝保留history。"
+  ],
+  "corrections": [
+    {
+      "before": "例如，当我们要预测浆果能否永生时",
+      "after": "例如，当我们要预测<u>浆果能否永生</u>时",
+      "category": "markup",
+      "location": "混淆经模第三段",
+      "rationale": "root实际查看整页原PDF300dpi及局部，浆果能否永生全串有连续下画线；独立复核者亦实际查看。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/final_old_reviews",
+    "history_path": "docs/proofreading/2026-10-12/history/p0038-root-rejected-review.json"
+  }
+}

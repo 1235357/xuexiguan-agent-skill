@@ -9,7 +9,7 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 
 ## 最终逐字校对层的读取优先级
 
-先检查 `references/proofread/active.json`。仅当其 `complete:true` 且所指报告 `passed:true` 时，默认阅读入口才使用独立确认的增量校对转写；否则仍为历史转写，不据理解验收记录推断逐字校对已完成。`book.py` 的页、章、段、搜索和读图上下文、`study.py` 的原段带读、`understanding.py packet/path/template` 及 `reading_ledger.py` 使用同一当前版本。运行 `python scripts/verify_proofread.py` 验证已启用层的完整正文与读取一致性。
+先检查 `references/proofread/active.json`。仅当其 `complete:true` 且所指报告 `passed:true` 时，默认阅读入口才使用独立确认的增量校对转写。没有active文件时使用历史转写；存在但未通过时，默认入口拒绝读取，须先检查报告。不据理解验收记录推断逐字校对已完成。`book.py` 的页、章、段、搜索和读图上下文、`study.py` 的原段带读、`understanding.py packet/path/template` 及 `reading_ledger.py` 使用同一当前版本。运行 `python scripts/verify_proofread.py` 验证已启用层的完整正文与读取一致性。
 
 下方保留的固定 `references/pages/`、`references/units/` 路径及旧状态说明有历史身份。启用校对层后，直接读当前正文应从 `reading_catalog()` 或 `active.json` 指向的目录定位。复核历史原件或旧证据时，显式添加 `--prior-transcription`；不会改写原件。官网原文为独立版本，不由印刷转写勘误覆盖。
 
@@ -43,7 +43,7 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 
 调用工具的输出预算可能另外截断命令结果。发现工具报告截断时，改按页或较小段落继续读，不能将部分输出记为已完成整章阅读。当前完整链接索引为 `references/current-links.json`；`references/links.json` 是保留的历史snapshot。
 
-需要原文时直接读取 `references/pages/p0001.md` 到 `p0350.md`，或 `references/units/<unit-id>.md`。这些页面与前阶段逐页转写的 UTF-8 字节相同，包括 CRLF、续表表头、标点、下画线、脚注与材料标签。单元文件按页顺序完整拼接；只增加页间空行。
+复核历史转写时直接读取 `references/pages/p0001.md` 到 `p0350.md`，或 `references/units/<unit-id>.md`。这些页面与前阶段逐页转写的 UTF-8 字节相同，包括 CRLF、续表表头、标点、下画线、脚注与材料标签。单元文件按页顺序完整拼接；只增加页间空行。当前原文使用默认CLI，或从active指向的catalog取得页、章及段落路径；不要将历史文件混进当前正文。
 
 ## 理解材料编排与解说
 
@@ -99,3 +99,9 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 ## 2026-10-11：全书实际验收已执行
 
 37单元、1055原段已逐段解释并独立来源复核；350扫描页、83原图已实际查看；93个不同问题的真实未见回答完成独立评分。读取[严格实际报告](references/acceptance-final.json)及[过程与修正](references/acceptance/2026-10-10/FINAL.md)，不再把早期待审表格当作本轮未执行。原件与原指令字节继续保留；有限验收不担保新任务无需完整来源核对。
+
+## 2026-10-12：最终逐字校对已通过
+
+本轮350页逐字比较记录齐备，153项修正全部独立确认：7项文字、145项下画线等标记、1项原图嵌入。当前层保留37单元、1055段和83原图；没有缺页、待确认修正或未解决读数。原书印刷疑点保持原样。完整证据见[最终校对报告](references/proofread/report.json)，默认入口已统一读取校对层。
+
+`study.py chapter`按完整原段、独立标识的带读、整章重构组织材料。整章重构保留先前理解验收的记录，旧候选差异与pending具有历史身份；JSON中的`current_proofreading`给出本单元当前修正和原印疑点。复核历史证据时使用`--prior-transcription`，当前逐字复核与理解验收的范围分别判断。

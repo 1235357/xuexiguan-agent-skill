@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 23,
+  "print_page": 17,
+  "unit_id": "02",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0023.md",
+  "source_text_sha256": "eda70a536e64ec3f1d2c7b76cef3d4ea6a36b56dbca4f6f35a129eeffc49cfdd",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0023.png",
+  "scan_sha256": "8b039cf98133b2612d2bb5b4d9498e789d704d8b7834f0a5a5187109a638b61b",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "7项文件夹类比、框架理解三段及脚注1全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": true,
+      "note": "脚注1标记及页底全文已逐字核对：浆果，本书作者的一个笔名，下同。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "文件/对象斜线、脚注上标1核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "类比七项黄#t，框架理解灰#c；一处范围扩大另提，其余强调核过。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页开始及结束均完整句，未见跨页断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "02 类化应对 | 17"
+    }
+  ],
+  "observations": [
+    "脚注标记落在首次浆果之后，原页脚注全文“浆果，本书作者的一个笔名，下同。”准确转写。",
+    "框架理解障碍句原印只划“人脑在认识世界时遇到的障碍”，不含“以/为切入点”；其余为什么必须创造概念、判别模型、抽象层/具象层、左/右划线匹配。"
+  ],
+  "corrections": [
+    {
+      "before": "<u>以人脑在认识世界时遇到的障碍为切入点</u>",
+      "after": "以<u>人脑在认识世界时遇到的障碍</u>为切入点",
+      "category": "markup",
+      "location": "框架理解第二段",
+      "rationale": "放大扫描下画线起于人脑、止于障碍；以和为切入点无下画线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

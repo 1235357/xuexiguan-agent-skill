@@ -1,0 +1,743 @@
+{
+  "schema": "proofread-source-study/1",
+  "unit_id": "12",
+  "original_unit_sha256": "eb0c6395bdaf9b6278662b5be093e7f4eb3bee17019aaf88f95340c348c63669",
+  "segments": [
+    {
+      "segment_id": "12-s0001",
+      "original_text": "# 12 知识革新\n\n",
+      "source_sha256": "4e740bddb1bba5a48aa15cbb7ff2b43ac34a8fd4ffd3a3a8e2eede9a16d47141",
+      "explanation": "【本轮带读】章名把理论不唯一之后的任务转为知识为何及如何更新。读下文时分别追踪变化发生在被认识物还是认识者的划分方式。",
+      "source_citations": [
+        "12-s0001"
+      ],
+      "prior_source_sha256": "4e740bddb1bba5a48aa15cbb7ff2b43ac34a8fd4ffd3a3a8e2eede9a16d47141",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 0,
+        "end_char": 11,
+        "pdf_page": 107,
+        "pdf_end": 107,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 107,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0107.png",
+            "sha256": "439d1b63fcc7fbccde2dec086c01169eec9aa1b767b3dfc03fb69ca5f35e8f45"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0002",
+      "original_text": "#d 仅模型\n\n仔细思考一下，当我们建立科学理论时，究竟在追求什么，又在对抗什么？\n\n我们其实是在对抗<u>无限的未见</u>：从<u>有限的已见情况</u>出发，试图建立一套能够泛化<u>无限未见情况</u>的模型。\n\n这种追求和对抗，注定了科学理论不可能成为永远正确的真理。\n\n这就像拿着几张城市街道的照片，却要绘制整个世界的地图。我们可以确保地图准确反映已见的街道，但无法保证它能描绘那些从未见过的角落，也无法保证已见的街道在未来不会被拆除或改造。\n\n因此，只要一套理论是用来反映现实的，除非它所反映的现实本身是静止不变的，否则这套理论就必须随着现实的演变而更新，也就注定不会被冠以“永远正确的真理”之名。\n\n科学理论正是这样一种随着现实变化而持续迭代的模型，刚好也符合“渐构”二字的含义。\n\n在这个意义上，科学理论更应被理解为<u>尚未泛化失败的模型</u>，而非<u>永远正确的真理</u>。\n\n",
+      "source_sha256": "a68a9e1c19b72232705d057fa5a568b86e0fe089d2cf66a51e9d28339711ab32",
+      "explanation": "【本轮带读】有限已见要处理无限未见，地图照片例区分未覆盖角落与已见街道后来改变两项风险。作者据此把科学理论称为尚未泛化失败的模型，并保留现实静止不变的例外；这是本书的科学观，有限材料本身不独立证明任何具体理论必会失败。",
+      "source_citations": [
+        "12-s0002"
+      ],
+      "prior_source_sha256": "6c4820022c1edd7a7b2b5c17a2c1c6760897a06669139bad5379fd2fd8582675",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 11,
+        "end_char": 414,
+        "pdf_page": 107,
+        "pdf_end": 107,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 107,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0107.png",
+            "sha256": "439d1b63fcc7fbccde2dec086c01169eec9aa1b767b3dfc03fb69ca5f35e8f45"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0003",
+      "original_text": "#c 说明 真理执念\n\n然而，很多人在本能上都不愿接受科学的这种渐构本质。\n\n刘慈欣在《三体》中就描绘了一个情节：科学家发现“物理学不存在了”，纷纷选择结束自己的生命。这一情节精准捕捉了公众对科学的普遍想象——将科\n\n\n\n学理论视为不可动摇的真理支柱。\r\n\r\n但这种“真理执念”，其实源于人们非常了解科学知识，但对<u>科学知识是如何产生的</u>知之甚少。这跟我们从小接受的教育方式有很大关系。\r\n\r\n其实，如果真的出现“物理学不存在了”，科学家恰恰是最不可能崩溃的群体。因为他们比任何人都清楚，自己的工作并非发现永恒真理，而是渐构可泛化模型。当模型泛化失败时，他们会兴奋地更新模型。因此，“物理学不存在了”在他们眼中，不过意味着“可以发新论文了”。\r\n\r\n",
+      "source_sha256": "393f71cffdd04b20742e5da7b1d288bf0267c2af16b79666b7c33543decaf351",
+      "explanation": "【本轮带读】从《三体》情节转到真理执念：了解知识内容与了解知识生成、失败后更新是不同任务。跨页读完才能看见科学家可发论文的修辞对照；它引导态度调整，不提供公众或科学家必然心理反应的逐人证据。",
+      "source_citations": [
+        "12-s0003"
+      ],
+      "prior_source_sha256": "393f71cffdd04b20742e5da7b1d288bf0267c2af16b79666b7c33543decaf351",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 414,
+        "end_char": 744,
+        "pdf_page": 107,
+        "pdf_end": 108,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 107,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0107.png",
+            "sha256": "439d1b63fcc7fbccde2dec086c01169eec9aa1b767b3dfc03fb69ca5f35e8f45"
+          },
+          {
+            "pdf_page": 108,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+            "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0004",
+      "original_text": "#c 说明 受何影响\r\n\r\n那么，科学知识又在什么情况下会更新呢？\r\n\r\n",
+      "source_sha256": "87caf3b4afdec64240631393814fe19ebe80747bd2420b72a2dd5279bc9ba750",
+      "explanation": "【本轮带读】提出什么情况下更新，承接模型可修订观点，并将后文组织成知识产生的因素与相应更新入口。先保留这个问句，勿仅凭术语直接答世界变化。",
+      "source_citations": [
+        "12-s0004"
+      ],
+      "prior_source_sha256": "87caf3b4afdec64240631393814fe19ebe80747bd2420b72a2dd5279bc9ba750",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 744,
+        "end_char": 781,
+        "pdf_page": 108,
+        "pdf_end": 108,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 108,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+            "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0005",
+      "original_text": "#d 双因素\r\n\r\n要回答这个问题，我们首先要了解知识的创造受哪些因素影响。\r\n\r\n想必大家都能理解：<u>被认识的事物</u>会影响<u>知识的创造</u>。我们将这种影响称为“客体影响”。\r\n\r\n但很多人都不太理解的是：<u>认识者自身</u>也会影响<u>知识的创造</u>。我们将这种影响称为“主体影响”。\r\n\r\n此前讲过，知识的创造，始于<u>主体</u>。只有在主体根据<u>自身目标</u>或<u>感知习惯</u>来划分概念后，我们才能讨论<u>所划分的概念之间形成的关系能否反映现实对象间的普遍关系</u>。换言之，知识（一种规律）并不是物质世界自身的产物。它既包含<u>主体的方面</u>——将物质现象主观地划分为概念，又包含<u>客体的方面</u>——物质现象间的实际关系。\r\n\r\n由于科学知识的更新受主体与客体双重因素共同影响，所以脱离主体对物质世界的概念划分，去讨论<u>物质世界本身的规律</u>是没有意义的。\r\n\r\n",
+      "source_sha256": "b26fc222277781926dfa5c8db1621fc065b6a45922f6ee5ef5e34bdb3e25b40e",
+      "explanation": "【本轮带读】客体影响来自被认识事物，主体影响来自认识者。主体按目标或习惯划分概念，再检验概念关系能否反映实际对象关系；因此主观构造与客观关系共同进入知识，不能把参与构造理解为愿望决定现实。",
+      "source_citations": [
+        "12-s0005"
+      ],
+      "prior_source_sha256": "b26fc222277781926dfa5c8db1621fc065b6a45922f6ee5ef5e34bdb3e25b40e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 781,
+        "end_char": 1203,
+        "pdf_page": 108,
+        "pdf_end": 108,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 108,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+            "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0006",
+      "original_text": "#t 绘制地图\r\n\r\n这里用画地图来做类比。绘制地图前，首先要明确我们的主观目标——是想要宏观视角还是微观视角？是用来展示建筑分布，还是用来指挥交通？是供驾驶车辆时使用，还是为飞机提供导航？\r\n\r\n\n\n在确定目标（主体因素）后，我们才能根据道路的实际情况（客体因素）开始绘制。即便是针对相同的道路（客体因素），也会因主观目标（主体因素）的不同，而绘制出不同的地图。\n\n我们当然会遵照实际道路（客观方面）来绘制地图，但选择展现哪些信息以及如何组织、编排信息等主观因素，早在着手绘制之前就已经蕴含在地图之中了，所以这常常被人们忽略，也容易被误以为是“道路本身的东西”。\n\n",
+      "source_sha256": "70ada36b14d7abf54fe253f04688ae1b15df5408b992866fe6e40b7f77a04d9e",
+      "explanation": "【本轮带读】地图类比以宏微视角、建筑或交通用途、汽车或飞机导航改变信息选择。道路对应客体，地图目的与组织规则对应主体；同一道路可画不同地图，但仍须遵照实际道路，类比不能替任意编造背书。",
+      "source_citations": [
+        "12-s0006"
+      ],
+      "prior_source_sha256": "70ada36b14d7abf54fe253f04688ae1b15df5408b992866fe6e40b7f77a04d9e",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 1203,
+        "end_char": 1487,
+        "pdf_page": 108,
+        "pdf_end": 109,
+        "material_role": "t",
+        "scan_pages": [
+          {
+            "pdf_page": 108,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0108.png",
+            "sha256": "cfa5f4048a033ada3d150940e4f077e0226fed1d8f534f6f6f9d7cf378990cd5"
+          },
+          {
+            "pdf_page": 109,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0109.png",
+            "sha256": "5d3b40fb9742eda747ebb4198b777fdbc154cb7c5f63dbaf18af673939ef2f93"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0007",
+      "original_text": "#e 世界规律\n\n下面举一个例子来说明：<u>不同的概念划分，会导致我们渐构出不同的规律（理论）</u>。这个例子可能有些“套娃”，需要仔细理解。\n\n前面提到：“脱离<u>主体</u>对物质世界的概念划分，去讨论物质世界本身的规律是没有意义的。”这句话本身也是一个规律。这个规律之所以能成立，是因为我们先在书里划分好了<u>物质世界</u>和<u>规律</u>这两个概念。\n\n<u>物质世界</u>被定义为<u>无人类参与的纯自然世界</u>，意味着它本身就是一个<u>未被划分、无法言说的现象集合</u>。在这个定义下，<u>物质世界</u>不会自己给自己划分概念，除非我们将它拟人化，但即便如此，它也只会将自己划分为一个概念，即世界本身。基于这种划分，我们只能得到“世界是世界”这个结论。\n\n<u>规律</u>被定义为<u>多个“对象间关系”的共性</u>，意味着<u>单个对象</u>不能被归为<u>规律</u>，因为它形成不了关系；<u>一个“对象间关系”</u>也不能被归为<u>规律</u>，因为不构成共有。因此，“世界是世界”这个结论不能被归为<u>规律</u>。\n\n在这样定义<u>物质世界</u>和<u>规律</u>时，我们才能得出“脱离主体对物质世界的概念划分，去谈物质世界本身的规律没意义。”\n\n如果我们改变对<u>物质世界</u>的概念划分方式，将其定义为<u>既包含自然环境，又包含人的认识行为的世界</u>，那么<u>人的概念划分</u>就是<u>物质世界的概念划分</u>，而基于这种定义，我们就会得出另一个规律，即“物质世界会自己划分概念，并拥有自身的规律。”\n\n这两个结论其实并不矛盾，因为它们是基于不同的概念定义所渐构出的。这个例子恰好体现了：<u>不同的概念划分会导致我们渐构出不同的规律</u>。\n\n\n\n",
+      "source_sha256": "2fd4fdb209b37e01c025ea0054300ed6c0d14f79f853cac08e3488ab6bcedc5c",
+      "explanation": "【本轮带读】先逐项展开物质世界与规律的两套定义：不含认识者的纯自然集合没有自划分，世界是世界缺多个对象关系的共性；将人的认识行为纳入世界后，人的划分成为世界内部行为，得到另一说法。两结论所指不同而不矛盾，不能在一次论证中隐蔽换定义。",
+      "source_citations": [
+        "12-s0007"
+      ],
+      "prior_source_sha256": "2fd4fdb209b37e01c025ea0054300ed6c0d14f79f853cac08e3488ab6bcedc5c",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 1487,
+        "end_char": 2259,
+        "pdf_page": 109,
+        "pdf_end": 109,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 109,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0109.png",
+            "sha256": "5d3b40fb9742eda747ebb4198b777fdbc154cb7c5f63dbaf18af673939ef2f93"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0008",
+      "original_text": "#e 记忆划分\n\n此前所说的<u>内隐记忆</u>和<u>外显记忆</u>，也不是物质世界自己的概念。哪怕在解剖层面上，也不能划分出大脑的某片区域是<u>内隐记忆</u>，另一片区域是<u>外显记忆</u>。\n\n我们之所以如此划分这两个概念，是因为主观上习惯将<u>意识作为思维层面的自我</u>，于是以“能否被意识感知”为界，划分出来了内隐和外显，并在其基础上建立了一套理论。如果换一种划分方式，相应的理论也会大不相同。\n\n",
+      "source_sha256": "c48514980f26fffd6beb284c124009b643331abb457faa302e1f0c2f40008dbe",
+      "explanation": "【本轮带读】内隐与外显按意识能否感知划分，不是把解剖大脑简单切为两块。例子用于显示主体选择边界影响理论，不支持两类记忆不存在生理基础的推断。",
+      "source_citations": [
+        "12-s0008"
+      ],
+      "prior_source_sha256": "c48514980f26fffd6beb284c124009b643331abb457faa302e1f0c2f40008dbe",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 2259,
+        "end_char": 2472,
+        "pdf_page": 110,
+        "pdf_end": 110,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 110,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0110.png",
+            "sha256": "14c50f8bd1f40d86933c25773f56b85aa91970099b902d6db40a93268de3ccef"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0009",
+      "original_text": "#e 中西差异\n\n古代中西医的划分差异，也能体现<u>不同的概念划分会带来不同的理论体系</u>。\n\n古代中国人习惯将人体作为一个整体来理解，于是从整体状态上划分出了阴阳、脏腑等概念，发展出了中医，核心目标是通过调节平衡来维持健康。\n\n而古代西医则习惯从“组件拼装”的视角将人体划分成不同器官和系统，核心目标是针对这些“部件”进行单独修复，从而让人恢复健康。\n\n若把电脑比作人体，那么古代中医则习惯于将电脑划分成“关机”“开机”“休眠”等模式，整体调控，而古代西医则习惯于将电脑划分成“CPU”“GPU”“内存”“硬盘”等组件，分别维修。\n\n",
+      "source_sha256": "46d820f539fc35d89762ff231a735acca2e885dccf4ba459676e5ff7684fdbb2",
+      "explanation": "【本轮带读】以古代中西医学的整体状态与组件视角为两种划分，再用电脑模式与CPU等部件类比。其论证用途须受12-s0018约束，只展示划分如何影响体系；医学史概括与疗效比较在此未获独立验证。",
+      "source_citations": [
+        "12-s0009"
+      ],
+      "prior_source_sha256": "46d820f539fc35d89762ff231a735acca2e885dccf4ba459676e5ff7684fdbb2",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 2472,
+        "end_char": 2743,
+        "pdf_page": 110,
+        "pdf_end": 110,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 110,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0110.png",
+            "sha256": "14c50f8bd1f40d86933c25773f56b85aa91970099b902d6db40a93268de3ccef"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0010",
+      "original_text": "#e 人的定义\n\n我们对<u>人</u>的定义，也反映了主体的影响。\n\n当我们把<u>具体的人</u>作为<u>客体</u>来认识时，尽管客体都一样，但从教师、律师、刑警、艺术家、政治家、社会学家、经济学家等社会分工产生的不同职业出发，对<u>人</u>的定义却千差万别：\n\n- 企业HR人员的目的是招募和管控，倾向于将人抽象为一种“资源实体”，保留费用、经验、服从性、潜力等属性。\n- 外科医生的目的是手术治疗，倾向于将人抽象为一种“血肉实体”，保留骨骼、血液、器官等属性。\n- 心理医生的目的是心理和行为治疗，倾向于将人抽象为一种“思维实体”，保留情绪、认知、经历等属性。\n\n\n\n- 销售员的目的是推销产品，倾向于将人抽象为一种“需求实体”，保留购买力、兴趣喜好、消费习惯、决策过程等属性。\r\n- 演化生物学家的目的是理解演化历程，倾向于将人抽象为一种“基因实体”，保留基因、适应性、繁衍策略等属性。\r\n\r\n之所以会这样，是因为处于特定分工下的<u>人（主体）</u>都是以<u>特定的处理目的</u>与<u>他人（客体）</u>打交道的，由此抽象出各式各样的<u>人</u>。\r\n\r\n这里并不存在<u>先天固有的“人”的定义</u>，任何关于“人”的定义都是属于<u>特定的人与人关系</u>或者说<u>社会关系</u>中的。\r\n\r\n当<u>社会关系</u>改变时，人与人彼此打交道的方式就会改变，对“人”的定义亦随之改变。\r\n\r\n",
+      "source_sha256": "d7835963bb778b4bea8b9457f304bd3740e49f9a7b77cf10a8e09db976c56921",
+      "explanation": "【本轮带读】同一具体人作为客体，HR、外科、心理治疗、销售、演化研究各因任务保留费用服从性、骨骼血液、情绪经历、购买偏好、基因繁衍等不同属性。五例逐一说明抽象属于处理关系，社会关系改变可使定义改变，不是列出五个永久本质。",
+      "source_citations": [
+        "12-s0010"
+      ],
+      "prior_source_sha256": "d7835963bb778b4bea8b9457f304bd3740e49f9a7b77cf10a8e09db976c56921",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 2743,
+        "end_char": 3362,
+        "pdf_page": 110,
+        "pdf_end": 111,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 110,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0110.png",
+            "sha256": "14c50f8bd1f40d86933c25773f56b85aa91970099b902d6db40a93268de3ccef"
+          },
+          {
+            "pdf_page": 111,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0111.png",
+            "sha256": "34e815050fc9ebcbb8b96a36eefbc2628fbdf9f184e6bd1cc429f37f33f6f16c"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0011",
+      "original_text": "#c 说明 异化的人\r\n\r\n如果将<u>某个社会关系中的“人”的抽象误当成人先天本质的定义</u>，那<u>这个“人”的抽象</u>就可以被用来异化<u>处于不同社会关系中的具体的人</u>。\r\n\r\n注意，本书中的“异化”是指<u>要求某东西按照不属于它所处关系的类别进行转变</u>。\r\n\r\n例如，若将<u>演化生物学中的“人”的抽象误当成“人”先天的定义</u>，那就可以用它将<u>所有其他关系中的具体的人</u>都异化成一种剥离文化、道德和情感等属性的、只为留下基因而无所不用其极的机器。\r\n\r\n有人读到这里，可能会下意识地觉得“原来这种定义是错的”，然后继续去找那个最接近真理的<u>“人”的定义</u>，这就又陷入了类固有观，即相信存在一个<u>先天固有的、可以脱离社会关系而孤立存在的“人”的定义</u>。前面说过，任何客观概念都依存于其所处的关系中。<u>演化生物学中的“人”的抽象</u>在研究生物演化时是合理的，只是在其他社会关系中未必合理。\r\n\r\n再举个例子，若一个人将资本社会关系中的“人”的抽象当成<u>“人”先天固有的本性</u>，那就会认为这是<u>所有具体的人</u>的本性，并将<u>处于情感、家庭、民族等其他社会关系中的具体的人（包括他自己）</u>都异化成<u>单纯追求经济利益的机器</u>。当他遇到<u>违背这一本性的具体的人</u>时，便会认为这些人要么是伪装的、另有所图的，要么是幼稚的、理性不足的。他没能意识到，<u>自己推理时所用的“人”</u>\r\n\r\n\n\n<u>的抽象</u>是属于<u>资本社会关系</u>的，未必适用于其他社会关系。\n\n",
+      "source_sha256": "1456cd4fd62c3c362a502f4294768adf6c1eafd4612f805bfe40b77eaa664647",
+      "explanation": "【本轮带读】异化在本书特指让对象按不属于当前关系的类别转变。演化抽象移用到文化道德情感，经济抽象移用到家庭民族，都把局部研究角色当所有人的本性；原文保留演化研究中该抽象合理，不能从误用反推原定义全错。",
+      "source_citations": [
+        "12-s0011"
+      ],
+      "prior_source_sha256": "1456cd4fd62c3c362a502f4294768adf6c1eafd4612f805bfe40b77eaa664647",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 3362,
+        "end_char": 4058,
+        "pdf_page": 111,
+        "pdf_end": 112,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 111,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0111.png",
+            "sha256": "34e815050fc9ebcbb8b96a36eefbc2628fbdf9f184e6bd1cc429f37f33f6f16c"
+          },
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0012",
+      "original_text": "#c 说明 费的批判\n\n在《关于费尔巴哈的提纲》的第六条和第七条论纲中，马克思批判过费尔巴哈，说他“撇开历史的进程，……假定有一种抽象的——孤立的——人的个体”，而没有看到“他所分析的抽象的个人，是属于一定的社会形式的”，并指出“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和”。\n\n",
+      "source_sha256": "28c1f63645e2675a9f837fcdbe92496ce67d3dbb28007151673a15c537e11c63",
+      "explanation": "【本轮带读】马克思第六、七条论纲引文承接孤立个人抽象与社会形式关系，提供思想联系。注意引文中省略号，不把这里的节引当成原著全文或现实行为的统计证据。",
+      "source_citations": [
+        "12-s0012"
+      ],
+      "prior_source_sha256": "28c1f63645e2675a9f837fcdbe92496ce67d3dbb28007151673a15c537e11c63",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4058,
+        "end_char": 4212,
+        "pdf_page": 112,
+        "pdf_end": 112,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0013",
+      "original_text": "#d 两种推动\n\n现在，我们便能回答<u>知识在什么情况下会更新</u>了。\n\n由于所渐构的知识，既受主体的影响，又受客体的影响，所以不论是主体方面的改变，还是客体方面的变化，都会促使我们对既有理论进行革新。我们分别称其为“主体推动的知识革新”和“客体推动的知识革新”。\n\n",
+      "source_sha256": "a10a3b2c6785beae87dcebad8b61c26eb6c0cc8f5db1d2c461d51496e16bfd06",
+      "explanation": "【本轮带读】将前面的双因素转成两种革新推动：主体方面改变、客体方面变化。实际案例可同时出现二者，应说明各自怎样影响旧理论，而非强制只能选一个。",
+      "source_citations": [
+        "12-s0013"
+      ],
+      "prior_source_sha256": "a10a3b2c6785beae87dcebad8b61c26eb6c0cc8f5db1d2c461d51496e16bfd06",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4212,
+        "end_char": 4349,
+        "pdf_page": 112,
+        "pdf_end": 112,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0014",
+      "original_text": "#c 说明 客体含义\n\n注意，这里所说的“客体变化”指的是<u>被认识的事物</u>的变化，而不是物质世界的变化。\n\n例如，被认识的事物是蔬菜，当我们的计算工具从算盘变成电脑了，并不称其为“客体变了”，只有当蔬菜本身变了，才称其为“客体变了”。\n\n",
+      "source_sha256": "2cf4b2900d3381ab0ba5585f16d8979a7f22b7103fada50f74d47cb5e9e292fd",
+      "explanation": "【本轮带读】客体变化相对于当前认识任务确定；认识蔬菜时算盘换电脑是工具改变，蔬菜未变。若另把工具当研究对象，它才在那个任务中成客体；对象身份不能永久贴在某件物上。",
+      "source_citations": [
+        "12-s0014"
+      ],
+      "prior_source_sha256": "2cf4b2900d3381ab0ba5585f16d8979a7f22b7103fada50f74d47cb5e9e292fd",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4349,
+        "end_char": 4473,
+        "pdf_page": 112,
+        "pdf_end": 112,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0015",
+      "original_text": "#d 客体推动\n\n对于客体推动的知识革新，大家都能理解。\n\n正如现实道路发生了变化，地图App也需要跟着更新一样。\n\n我们也可以稍微细化一下，将其分为<u>已见情况的变化</u>和<u>未见情况的新增</u>。\n\n例如，地球环境的变化、社会环境的变化是已见情况的变化，微观量子的初见、新冠病毒的初见是未见情况的新增。\n\n",
+      "source_sha256": "ece900cb1af31357d41393db1cd6ee7cf831eaff2e545b1c420d54155cd1f9ed",
+      "explanation": "【本轮带读】客体推动进一步分已见改变与未见新增，地图道路变化说明前者，量子初见与新冠初见说明后者。新材料要求检查原关系的覆盖，不意味着所有旧模型一律作废。",
+      "source_citations": [
+        "12-s0015"
+      ],
+      "prior_source_sha256": "ece900cb1af31357d41393db1cd6ee7cf831eaff2e545b1c420d54155cd1f9ed",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4473,
+        "end_char": 4633,
+        "pdf_page": 112,
+        "pdf_end": 112,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0016",
+      "original_text": "#d 主体推动\n\n最难理解的是<u>主体推动的知识革新</u>，也就是<u>主体对概念的划分方式的改变所导致的更新</u>。\n\n\n\n由于主观目标、感知习惯、生理基础、宗教信仰等诸多方面，都会影响<u>主体如何划分概念</u>。个体的感知习惯和信仰也受成长经历所塑造。为方便表达，我们将<u>影响个人如何划分概念的感知习惯和信仰等因素整体</u>称为“主体框架”。\n\n之所以称为“框架”，是因为客体的因素就像是泥土和砖瓦等搭建模型的材料，而主体的因素就像模具或建筑蓝图一样，决定我们如何搭建模型的内外构造。\n\n",
+      "source_sha256": "dc0d371816a202c2034d0d0f825906fa86dd5bc71820a5a03ca8003f52971b69",
+      "explanation": "【本轮带读】主体推动是概念划分方式变化导致更新。主观目标、感知习惯、生理基础、信仰及经历汇成主体框架；泥土砖瓦对应客体材料，模具蓝图对应构造方式，改词却未改变划分不自动成为这种革新。",
+      "source_citations": [
+        "12-s0016"
+      ],
+      "prior_source_sha256": "dc0d371816a202c2034d0d0f825906fa86dd5bc71820a5a03ca8003f52971b69",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4633,
+        "end_char": 4887,
+        "pdf_page": 112,
+        "pdf_end": 113,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 112,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0112.png",
+            "sha256": "cf97016cfcd8f54cb6a54a577f5cd1abcf15994ad5ccaf66c50bbdc86ea5e1ad"
+          },
+          {
+            "pdf_page": 113,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0113.png",
+            "sha256": "52df3e4d47e6c05b38028eb4a465f3229e78586efd8be1b330dfdfacb87821eb"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0017",
+      "original_text": "#e 学论更新\n\n接下来，我们用<u>学习理论的更新</u>作为例子，来凸显<u>主体划分方式的改变会带来理论的更新</u>。\n\n早期人类祖先和其他生物一样，要面对生存挑战，因此他们会将<u>与自然的交互</u>划分为<u>学习</u>，也叫“向自然学习”。这种学习一定是自学和终身的，也一定是<u>先从具象层切入，再上升到抽象层</u>的。我们称之为<u>“自下而上”的学习</u>。基于这种<u>“学习”的概念划分</u>，人类祖先便形成了最早期的“学习理论”。不仅是人类，其他高等动物也都共享着这一“学习机制”，毕竟学习直接关乎生死。只不过这种“学习理论”并不是由我们今天熟悉的意识和语言所建成的，而是自然筛选出来的一种本能，并且只能表现为一种行为，而这个行为在今天被我们称为游戏。游戏包含了<u>早期“学习”概念的所有环节</u>，涉及经验探索、模型渐构、实践验证，并且是一个迭代过程，但其风险被降到了一个可承受的范围内，是一种被保护起来的学习，避免个体在真实的自然交互中死亡。动物的大脑甚至演化出了一种奖励系统，在<u>获取未见经验</u>和<u>模型预测成功</u>时分泌多巴胺，以便让个体持续学习。\n\n当人类发展出外部语言后，<u>先从抽象层切入、再下降到具象层</u>的学习，即<u>“自上而下”的学习</u>便成为了可能，也产生了<u>传授</u>和<u>师父</u>的概念。但由于早期语言并不精准，语言主要被用来<u>引导实践方向</u>，而非<u>抽象模型的精准描述</u>，后来慢慢发展出了师徒制。在这种模式中，<u>“学习”的概念</u>被划分成了<u>基于师父引导而实践</u>，在中国则形成了以<u>修</u>和<u>悟</u>为中心的“学习理念”。\n\n随着人们越来越重视传授者的语录，原有的“学习”概念被细分成了<u>学</u>、<u>思</u>、<u>习</u>、<u>行</u>四个步骤，起点也不再是<u>直接的经验探索</u>，而是<u>向老师请教</u>，也就是前面的“学”字所指代的含义，至于<u>思</u>、<u>习</u>、<u>行</u>则分别指代理解老师的讲解、练习和应用。对应的学习理论则是由这些概念之间的关系所构成的，如<u>学与思</u>、<u>学与习</u>之间的关系。同时，对经典语录的复述要求，又让<u>记</u>和<u>诵</u>的概念被并入了这四个步骤之中。\n\n\n\n到了工业革命时期，为经济、高效地普及教育，“自上而下”的教师讲授方式被广泛应用。但由于在义务教育阶段，所有学生不论是否自愿，都要接受一定年限的统一科目的教育，加上采用试卷的考核形式，导致多数学生对“学习”这一概念的划分，缩减到了<u>学</u>和<u>记</u>这两个步骤，也就是<u>课堂听讲＋记忆讲解</u>的组合。至于<u>习</u>和<u>行</u>这两个步骤，慢慢与<u>学习</u>相分离。然而，这种<u>在学校所形成的“学习”概念</u>，并不符合校外的实际情况，也不符合大脑演化出的生理特性，于是当学生尝试基于这样的概念划分来搭建“理论”时，必然会遭遇各种错乱。例如：\n\n当一些学生问“如何激发学习动机”时，实际上是在探求，如何在仅执行<u>听讲</u>和<u>记忆</u>的情况下，让大脑产生多巴胺奖励。然而，大脑对学习行为的多巴胺奖励，偏偏就集中发生在<u>习</u>和<u>行</u>的环节。\n\n当一些学生成绩不佳时，就会觉得自己“不擅长学习”。但实际上，学习是刻在生物基因中的本能，这些学生只是不适应缺乏<u>习</u>和<u>行</u>的不完整学习模式。\n\n当一些家长问“如何让孩子远离游戏、爱上学习”时，实际上是在探求，如何让孩子喜欢上一种残缺的学习模式，而远离那些能激发大脑产生多巴胺的完整学习模式。\n\n当人们基于这样错乱的“理论”来改造学生时，便会很容易将学生异化成一种老师讲解的“蓄水池”。\n\n当然，科学家们并不像大众这样划分“学习”概念。事实上，不同科学家对学生、教师、学习、知识等概念的划分各不相同。正是这些概念划分上的差异，催生出了不同流派的学习理论。受“唯一答案”的应试思维影响，通常学生们会想要从中找到“最正确”的理论，但正如前面所论述的，没有“最正确”的理论。科学理论之间的区别，主要体现在特定应用场景的便利性上。我们无法脱离应用场景去讨论什么是“最正确”的。\n\n如今，我们随时随地都能接触到优质的授课视频，甚至可以借助AI生成无限量的个性化讲解。这一现象表明授课资源的稀缺性正在下降，人们也因此开始重新关注学习的其他环节。另一方面，技术的迅猛发展也使得人们对学习的理解从<u>有年限的</u>回归到了<u>终生的</u>。你会发现，人们对“学习”概念的划分，正在悄然变化，而这将催生出新的学习理论。与此同时，人们还面临着<u>识别伪装成知</u>\n\n\n\n<u>识的消费诱导和虚假消息</u>以及<u>海量信息难以筛选</u>的新挑战。我们要一并应对这些挑战，重新划分<u>信息</u>、<u>知识</u>、<u>记忆</u>、<u>学习</u>概念，还要能够精准区分<u>假信息</u>和<u>伪知识</u>，并进行<u>能兼顾人与AI的双主体学习</u>，以便让AI协助人类进行知识管理。想必你也猜到了，本书的主要内容正是这种应用场景催生出的学习理论。\r\n\r\n",
+      "source_sha256": "a61e85f5a22da989e48411996e952dece6bc9447762b94ca68639952d234b83e",
+      "explanation": "【本轮带读】长例按自然交互与游戏、自下而上、语言引导师徒、自上而下、学思习行并入记诵、学校缩减听讲记忆、新技术与终身学习的顺序追踪学习边界。动机、低成绩、远离游戏三问被重新放回被删掉的习行与反馈环节，说明概念缩减如何制造理论问题。AI讲解增加后还需真假与海量筛选、人与AI双主体知识管理。此为作者的历史和生理概括，不能扩成每个低成绩只由一个原因、一切游戏都有效学习的定律。",
+      "source_citations": [
+        "12-s0017"
+      ],
+      "prior_source_sha256": "b614c43b005fb34520e16ee7b701f0e62d9ad03a0b7036d005b901a8532a8dcb",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 4887,
+        "end_char": 7108,
+        "pdf_page": 113,
+        "pdf_end": 115,
+        "material_role": "e",
+        "scan_pages": [
+          {
+            "pdf_page": 113,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0113.png",
+            "sha256": "52df3e4d47e6c05b38028eb4a465f3229e78586efd8be1b330dfdfacb87821eb"
+          },
+          {
+            "pdf_page": 114,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0114.png",
+            "sha256": "ff06aa4be8f197ec847a1320e0d34648d83e22ba76bea5e66b7c7fffa9360bf7"
+          },
+          {
+            "pdf_page": 115,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0115.png",
+            "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0018",
+      "original_text": "#c 说明 举例目的\r\n\r\n上面的所有例子，不论是中西医、人的抽象，还是学习理论，都不是在讨论哪个理论更好，而是希望通过<u>不同理论在概念划分方式上的差异</u>，让大家体会<u>主体划分方式的改变如何带来理论的更新</u>。\r\n\r\n",
+      "source_sha256": "74c5329aa10a5b0d5c214b1b3feab709bc92bd9d00ad10e73a3cff67cd6a4d3e",
+      "explanation": "【本轮带读】作者明确医学、人的抽象、学习理论诸例都在说明主体划分差异如何带来理论更新，未比较哪个理论更好。该限定反向约束前面长例，勿借电脑类比推出实际治疗优劣。",
+      "source_citations": [
+        "12-s0018"
+      ],
+      "prior_source_sha256": "285a3e5a36c6cc6747a51e11405f659bac9f123266c781ee5af6a2255825e283",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 7108,
+        "end_char": 7226,
+        "pdf_page": 115,
+        "pdf_end": 115,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 115,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0115.png",
+            "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0019",
+      "original_text": "#d 科学范式\r\n\r\n当你理解了<u>主体的划分方式同样会影响科学理论的形成</u>时，便会意识到，科学家的工作（科研）并非人们通常以为的那种“不带主观性、由谁进行都一样的寻宝过程”。科研工作者更像是对大自然进行“二次创作”的剪辑师，而每位剪辑师都有自己独特的主体框架和“风格”。\r\n\r\n当某个建立在特定主体框架之上的理论被广泛接受后，其中所隐含的主体框架、人们据以验证与筛选模型的方式，以及理论内部所构建的核心概念，都会逐渐形成一种规范，并约束着该理论此后的发展与延伸。这种规范，也被科学哲学家托马斯·库恩称为“科学范式”。\r\n\r\n",
+      "source_sha256": "57b3f1727525a6b2b502bb0ac742571a14486ac3ce8f929b583002d44271ad7b",
+      "explanation": "【本轮带读】科学范式从个人风格推进到群体规范：被接受理论隐含的框架、验证筛选方式、核心概念形成后续约束。剪辑师类比突出构造选择，不授权剪掉不利材料；库恩称谓是书中概述。",
+      "source_citations": [
+        "12-s0019"
+      ],
+      "prior_source_sha256": "57b3f1727525a6b2b502bb0ac742571a14486ac3ce8f929b583002d44271ad7b",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 7226,
+        "end_char": 7493,
+        "pdf_page": 115,
+        "pdf_end": 115,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 115,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0115.png",
+            "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0020",
+      "original_text": "#d 范式转换\r\n\r\n科学范式既是一种规范，也是一种束缚。一个科学结论之所以不被接受，有时并非因为它无法用于解释或预测现实事件，而是因为它不符合当时主流的科学范式。\r\n\r\n然而，随着时间的推移，人们会出于种种原因逐渐放弃某些既有的理论体系。此时，原本施加在理论渐构上的束缚被解除，<u>同一组研究对象便会在新的主体框架</u>下被重新理解与渐构，从而诞生出更契合时代的新理论。\r\n\r\n当越来越多的人接受这一新理论后，新的规范与约束又会逐渐形成，科学也就从一个范式过渡到另一个范式。\r\n\r\n这种<u>科学范式的转换</u>，被托马斯·库恩称为“范式转换”。\r\n\r\n\n\n库恩认为，科学的进步并非知识的线性积累，而是通过“范式转换”实现的革命性跃迁。\n\n",
+      "source_sha256": "81fbc4ded8c5e7861a225a1065e191e4683026af62c1bf8479eb8ac9941c1aa6",
+      "explanation": "【本轮带读】范式有时使能解释预测的结论仍未被接受；旧体系被放弃，同一研究对象按新框架重组，群体接受后又产生新规范。跨页尾句把革命性跃迁归为库恩观点；不合主流并非自身有效性证据。",
+      "source_citations": [
+        "12-s0020"
+      ],
+      "prior_source_sha256": "81fbc4ded8c5e7861a225a1065e191e4683026af62c1bf8479eb8ac9941c1aa6",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 7493,
+        "end_char": 7817,
+        "pdf_page": 115,
+        "pdf_end": 116,
+        "material_role": "d",
+        "scan_pages": [
+          {
+            "pdf_page": 115,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0115.png",
+            "sha256": "a3652e3b42d1eac3662ca784aa156fc1b366a587e2b5378c169213d0d92752bd"
+          },
+          {
+            "pdf_page": 116,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+            "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0021",
+      "original_text": "#c 说明 新的挑战\n\n在最近四章中，我们讨论了<u>概念的合理性来自何处</u>、<u>理论并不唯一</u>，以及<u>什么会推动知识革新</u>。这些内容会让我们更深刻地理解<u>如何塑造和维护自己的概念世界</u>，进而更好地指导我们的现实活动。\n\n然而，仅仅依靠概念世界，生存依旧困难重重。接下来，你将看到概念世界无法独自应对的三大挑战。\n\n",
+      "source_sha256": "2b0535530bd9996e08da26e01cbf25372fe5c5f90ce124aaf1bb7a5fb47504cc",
+      "explanation": "【本轮带读】回收最近四章的合理性、不唯一和革新，用于维护概念世界；随后指出它仍不能独自应对生存挑战，交给下一章三大挑战，不能把概念网络完备当全部行动条件齐备。",
+      "source_citations": [
+        "12-s0021"
+      ],
+      "prior_source_sha256": "2b0535530bd9996e08da26e01cbf25372fe5c5f90ce124aaf1bb7a5fb47504cc",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 7817,
+        "end_char": 7992,
+        "pdf_page": 116,
+        "pdf_end": 116,
+        "material_role": "c",
+        "scan_pages": [
+          {
+            "pdf_page": 116,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+            "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0022",
+      "original_text": "### 主干提要\n\n1. 科学知识不是永远正确的真理，而是尚可接受的可泛化模型。\n2. 知识的产生由被认识的事物（客体）和认识者（主体）共同决定。\n3. 人与人打交道的方式改变时，人（主体）对人（客体）的定义也会改变，使得任何“人”的定义都仅成立于特定的社会关系中。\n4. 被认识物的变化，会推动既有知识的革新。\n5. 主体框架（认识者的主观目的、感知方式等）的变化，会推动既有知识的革新。\n6. 在已建理论体系等因素的作用下，会逐渐形成一个群体的科研规范，约束后续理论的搭建。\n7. 库恩认为科学的进步不是线性积累，而是靠范式转换实现跃迁。\n\n",
+      "source_sha256": "1ee9bf667d0eee640128067de45e9a5ca39cc9fdafccdd314d2d37faebcdfa8d",
+      "explanation": "【本轮带读】七点主干依次回收可泛化模型、双因素、社会关系中的人、两类推动、群体规范和库恩转换观点。提要帮助按段名回想，须同时回想地图的两种风险和举例目的的限定。",
+      "source_citations": [
+        "12-s0022"
+      ],
+      "prior_source_sha256": "1ee9bf667d0eee640128067de45e9a5ca39cc9fdafccdd314d2d37faebcdfa8d",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 7992,
+        "end_char": 8265,
+        "pdf_page": 116,
+        "pdf_end": 116,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 116,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+            "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+          }
+        ],
+        "original_figures": []
+      }
+    },
+    {
+      "segment_id": "12-s0023",
+      "original_text": "### 概念提要\n\n- 主体：认识行为的实施者。\n- 客体：被主体认识的事物。\n- 规律：多个对象间关系所共享的关系。\n- 异化：要求事物按照不属于它所处关系的类别进行转变。\n- 主体框架：影响个人如何划分概念的习惯和信仰等因素的组合。\n- 科学范式：由已建理论体系和特定时期的方法论所形成的群体科研约束。\n- 范式转换：科学范式的更换。\n\n",
+      "source_sha256": "a607bae8fad12ab7b208e6748121c20391cabc3da8a96f43d368430c25fbc748",
+      "explanation": "【本轮带读】七项概念提要固定本书主体、客体、规律、异化、主体框架、科学范式、范式转换的用语。规律在此是多个对象间关系共享的关系；异化须按书内关系错置解释，勿把日常同词含义默默搬入。",
+      "source_citations": [
+        "12-s0023"
+      ],
+      "prior_source_sha256": "a607bae8fad12ab7b208e6748121c20391cabc3da8a96f43d368430c25fbc748",
+      "content_layer": "visually_proofread_transcription",
+      "source_navigation": {
+        "unit_text_path": "references/proofread/units/12.md",
+        "start_char": 8265,
+        "end_char": 8436,
+        "pdf_page": 116,
+        "pdf_end": 116,
+        "material_role": "h",
+        "scan_pages": [
+          {
+            "pdf_page": 116,
+            "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0116.png",
+            "sha256": "bffcbf3396dfbe22d975ccbdb25a8f2144fa414349946b36179a3447fb4c8494"
+          }
+        ],
+        "original_figures": []
+      }
+    }
+  ],
+  "prior_original_unit_sha256": "91c1252d3505566b77fa12cfc33eeafc85d9a36557f436e7cc5887a5f0e1c5ff",
+  "proofreading_report": "references/proofread/report.json",
+  "chapter_reconstruction": {
+    "content_layer": "prior_source_based_interpretation",
+    "source_evidence_path": "references/study-evidence/12.json",
+    "fields": {
+      "chapter_question": "12-s0002–0004：既然知识是面对无限未见的模型，为什么要更新、什么条件推动更新？承接11-s0003理论不一，不能只说外界变了。",
+      "definitions_and_distinctions": "12-s0005、0013–0016、0023区分主体/客体、主体与客体推动、已见变化/未见新增、主体框架；0007在规定语境区分单一对象、单一关系与多个关系共性；0011异化是跨关系强加类别，0019–0020区分个体框架与群体范式。",
+      "argument_in_source_order": "12-s0002模型风险；0003真理执念；0004问更新条件；0005双因素；0006–0012地图、定义、社会关系展示主体参与；0013–0016两类推动及相对客体；0017长例；0018限制例子用途；0019–0020群体范式；0021交下一章，0022–0023回收。",
+      "examples_and_analogies": "12-s0002地图照片表现未见与未来变化；0006道路/地图目的对应客体/主体；0007两套定义改变结论；0008意识界限；0009电脑模式/组件；0010五职业目的属性；0011演化与资本抽象误迁；0014蔬菜/计算工具；0017六阶段学习划分及三种学生家长问题；0019科研剪辑师。每例都须保留应用关系。",
+      "figures_and_tables": "本章没有原图或表格；PDF107–116所有原扫描已逐页实际查看。PDF110–111五职业例跨页，113–115学习理论长例跨三页，115–116范式尾句跨页；材料色栏分隔定义、说明、例子和类比，不误把t绘制地图作练习。",
+      "conditions_and_limits": "12-s0002保留现实静止不变例外；0003心理对照为作者修辞概括；0011演化抽象在其研究关系合理、他处未必；0014客体相对当前任务；0018明确诸例不评优劣；0020有时与库恩认为限定保留。历史、医学、生理概括本轮未作外部事实核验。",
+      "links_to_previous_and_next": "实际补读01-s0014–0016物质世界、03-s0010–0014泛化与知识、10-s0003–0005关系囊括、11-s0002–0004理论不一及11-s0012–0014多联约束。12-s0005将主体划分与对象关系检验合并，0019连群体约束；0021给13章三大挑战设题，未将其未读内容当已掌握。",
+      "author_editor_new_separation": "原作者层为references/units/12.md及PDF107–116扫描。完整references/annotations/12.md已读，是前阶段编者；其中新情境与答案不能冒充原书。官网仅章节框架。本文件逐段解释、新题与判据为本轮新增，未取得全章作者右栏。",
+      "unresolved_questions": "12-s0007物质世界表述为无人类参与纯自然世界，01-s0015为未经大脑加工的自然现象集合；扫描支持各自原词，应记录措辞范围差异而不暗改。12-s0002尚未泛化失败与03-s0012允许成功率可接受的知识标准也须结合语境，不能偷换成零失败要求。独立复核与未见验证pending，semantic_truth_certified=false。"
+    },
+    "status_note": "保留首次理解验收的重构文字；其中当时的候选差异和pending不代表本轮逐字复核状态。当前原文及已确认修正见current_proofreading，原印疑点与外部论述有效性另行区分。"
+  },
+  "current_proofreading": {
+    "complete": true,
+    "text_layer": "visually_proofread_transcription",
+    "pdf_pages": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "accepted_corrections": [
+      {
+        "correction_id": "p0107-c01",
+        "pdf_page": 107,
+        "before": "<u>无限未见情况的模型</u>",
+        "after": "<u>无限未见情况</u>的模型",
+        "category": "markup",
+        "location": "仅模型第2段",
+        "rationale": "扫描下画线止于情况，的模型不在范围内。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0113-c01",
+        "pdf_page": 113,
+        "before": "<u>“自上而下”</u>的学习",
+        "after": "<u>“自上而下”的学习</u>",
+        "category": "markup",
+        "location": "学论更新外部语言段",
+        "rationale": "扫描下画线延伸覆盖的学习。",
+        "confidence": "confirmed_visual"
+      },
+      {
+        "correction_id": "p0115-c01",
+        "pdf_page": 115,
+        "before": "<u>上面的所有例子</u>",
+        "after": "上面的所有例子",
+        "category": "markup",
+        "location": "举例目的段首",
+        "rationale": "独立原PDF300dpi和原PNG放大确认整串无下画线，上字的底横属于字形。",
+        "confidence": "confirmed_visual"
+      }
+    ],
+    "original_print_issues": [],
+    "unresolved_readings": [],
+    "report_path": "references/proofread/report.json",
+    "semantic_truth_certified": false
+  },
+  "previous_editor_annotation": {
+    "content_layer": "prior_editor_annotation",
+    "path": "references/annotations/12.md",
+    "text": "## 第12章 知识革新\r\n\r\n> [!note] 编者解说\r\n> 本节为编者新增。说明本章的模型观与革新机制；书中概括性历史叙述、哲学主张和具体经验结论分别对待。\r\n\r\n### 本章脉络\r\n\r\n第十章提供合理性判准，第十一章说明体系不唯一，本章继续追问为什么知识要更新。开头从有限已见与无限未见之间的张力，说明模型应接受持续检验；中段以地图、定义和社会角色展示认识者也参与构造；后段区分客体与主体推动的革新，并以学习观念和科学范式收束。阅读时应找每项改变发生在哪里，避免把一切变化都含混叫成“世界变了”。\r\n\r\n### 仅模型：已有成功不能担保全部未见\r\n\r\n原文定位：[原文·仅模型](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0002)。\r\n\r\n本段把科学理论放回泛化任务：依据有限材料构造模型，处理尚未见过的情况。地图的说明突出两种风险，一是未覆盖的地方，一是已有地方后来改变；两者都要求保留更新能力。作者据此采用“尚未泛化失败”的表述，提醒不把目前接受的关系当成无限保证。\r\n\r\n此处的关键操作是明确适用范围、失败条件和更新证据，不能把模型可修订误读成已有检验毫无价值，也不能以未来可能失效为由，对当前所有模型一律不作判断。\r\n\r\n### 真理执念：知识内容与知识产生过程分开\r\n\r\n原文定位：[原文·真理执念](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0003)。\r\n\r\n《三体》情节在这里承担说明性材料的作用，用一种面对基础动摇的反应引出“把科学视为永恒支柱”的观念。随后作者强调科学知识如何产生及修订，意在把失败转成研究问题。关于公众想象与科学家反应的措辞是本章的概括和修辞性对照，不能直接当成每个人都会怎样行动的经验定律。应带走的是可检验、可更新的工作方向，而非对任何群体心理的绝对预测。\r\n\r\n### 受何影响：先分析产生，才解释更新\r\n\r\n原文定位：[原文·受何影响](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0004)。\r\n\r\n这一问将讨论从“需要更新”推进到“什么改变会推动更新”。它在结构上的作用是引出双因素，要求把知识产生时已参与的条件展开。若只关注外部事物，容易漏掉研究目标和划分方式；若只关注主观选择，又会漏掉现实关系的约束。后文分别给这两个方面命名。\r\n\r\n### 双因素：目的与实际关系共同参与\r\n\r\n原文定位：[原文·双因素](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0005)。\r\n\r\n主体是实施认识者，客体是被认识的事物。作者指出先由主体依据目标或习惯划分概念，再检查概念关系能否反映客体关系；这把前两章的构造自由与客观约束合在一起。此处“规律”的讨论须按本书定义理解，不能只拿词的日常含义来争论。说认识包含主体因素，并不是说主体能凭愿望改变客体关系。\r\n\r\n### 绘制地图：信息选择早已包含目标\r\n\r\n原文定位：[原文·绘制地图](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0006)。\r\n\r\n地图类比让读者看到，同一批道路可以为驾驶、导航、建筑展示等不同目标而选取不同信息。道路准确性并不取消绘制前的取舍；选择展现什么与实际道路怎样，分别承担主体和客体的作用。此例支持的是目标参与表征，不是地图内容可任意编造。评价地图应同时问它面向什么用途、是否准确保存该用途所需关系。\r\n\r\n### 世界规律：先核对定义，再判断结论是否冲突\r\n\r\n原文定位：[原文·世界规律](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0007)。\r\n\r\n本段用本书自己的命题做例子，同时依赖“物质世界”和“规律”两个定义。前一个定义不含人的认识行为，将纯自然世界看作未被主体划分的现象集合；后一个定义把规律看作多个对象间关系的共性。只有“世界”一个对象，没有区分出的多个对象及关系，“世界是世界”就不满足这里的规律定义。再把物质世界改为包含人的认识行为，人的概念划分也成了世界内部的行为，便能表达“物质世界会自己划分概念并拥有规律”。表面上同一个词出现相反结论，实质上讨论的对象范围已经不同。\r\n\r\n读这段的练习是把两套定义逐项展开，不能只比较句子正反。它也不许可用任意改定义逃避一套固定命题的检验：一旦用于某次判断，就应保持所用定义一致，说明由何种关系得出结果。\r\n\r\n### 记忆划分：按意识可感知性构造区分\r\n\r\n原文定位：[原文·记忆划分](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0008)。\r\n\r\n内隐与外显记忆回接前文，显示一个认识上的分类依据不必等同于将大脑解剖成两个单独区域。此材料的作用是突出主体所选边界：以意识能否感知来组织所讨论现象。不能据此断言这两类记忆没有任何生理基础；本段区分的是分类标准与简单空间切分。换标准后得到的理论，仍需检验是否适合自己的任务。\r\n\r\n### 中西差异：用划分视角说明体系差异\r\n\r\n原文定位：[原文·中西差异](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0009)。\r\n\r\n作者把整体状态与组件视角相对照，再借电脑模式和部件的类比帮助辨别两种组织。例子的目的，是展示选取概念的视角可能影响形成的体系；后面“举例目的”会再次明确这一点。这里是高度概括的历史和体系材料，不足以独立证明全部医学发展史、各体系效果或具体治疗方案，读者不应把类比当成这些问题的检验证据。\r\n\r\n### 人的定义：同一个人进入不同任务关系\r\n\r\n原文定位：[原文·人的定义](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0010)。\r\n\r\n职业例子逐一改变认识者的任务：招募、手术、心理治疗、销售、演化研究各保留不同属性。被认识的人可以相同，所构造的抽象却随任务改变。这一材料将主体影响从地图带到社会关系，帮助理解为何不能把某一用途中的定义当成完整人的本貌。某个抽象是否合适，还要看它在相应任务中保留了哪些关系、漏掉什么，不是只要有用途就充分合理。\r\n\r\n### 异化的人：把局部角色跨关系强加\r\n\r\n原文定位：[原文·异化的人](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0011)。\r\n\r\n本段采用书内特定含义，把异化解释为要求事物按不属于它当前关系的类别转变。演化和资本关系的两个例子，显示把局部抽象当成人的全情境本性，会怎样影响理解和对待具体人。批评错误迁移并不要求彻底取消该抽象；它在原本研究关系中仍可能有作用。检验时应指出原关系和新关系哪里不同，不能只是换另一种自称全面的定义。\r\n\r\n### 费的批判：引入关于社会关系的思想材料\r\n\r\n原文定位：[原文·费的批判](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0012)。\r\n\r\n马克思论纲的引文在此支持上一段“人的抽象依赖社会形式”的讨论，承担思想来源和论证联系的作用。它不是另一份关于每个具体人行为的经验数据，也没有仅凭引文完成全部哲学争论。读者应回看本段怎样连接“孤立个体”的抽象与其被忽略的社会关系，避免只记住一句名言而删去它针对的问题。\r\n\r\n### 两种推动：更新可能来自两个方面\r\n\r\n原文定位：[原文·两种推动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0013)。\r\n\r\n本段回到章初的问题，由双因素推出两个更新入口：被认识的事物改变，或认识者的划分方式改变。名称的作用是帮助定位变化发生在哪一侧，而不是把现实革新都拆成互不影响的单一原因。一次更新可以同时受到两侧影响，应分别说明各自怎样改变模型，而非强迫只能选择一个标签。\r\n\r\n### 客体含义：参照当前认识任务确定变化\r\n\r\n原文定位：[原文·客体含义](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0014)。\r\n\r\n蔬菜与计算工具的例子防止把“外部世界有任何变化”都叫客体变化。在当前以蔬菜为被认识事物的任务中，计算工具更新不等于蔬菜改变。反过来，若某次研究的对象就是计算工具，它又可以成为客体。角色随正在分析的认识关系确定，不能将一件东西永久贴为主体侧或客体侧。\r\n\r\n### 客体推动：已见改变与新增未见\r\n\r\n原文定位：[原文·客体推动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0015)。\r\n\r\n这段进一步分成已见情况发生变化和首次遇到新情况，分别呼应开头地图中的道路变动与未见角落。两者都可能使原模型需要修订，但新现象的出现本身，不说明必须抛弃全部已有效关系。应找出原来的哪项判别或预测无法覆盖它，再决定扩充、限制范围或重建什么。这样“革新”才有可检查的内容。\r\n\r\n### 主体推动：改变划分方式也会改变知识\r\n\r\n原文定位：[原文·主体推动](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0016)。\r\n\r\n这里将目标、感知习惯和信仰等因素统称主体框架，用模具或蓝图说明它们如何影响材料的组织。材料相同并不保证模型相同，因为构造规则已经不同。主体框架的改变也须说明怎样影响概念和关系，不能只换一套说法便宣称革新完成。新的组织仍需要接受客体关系检验，这是与前面主观任意化区分的关键。\r\n\r\n### 学论更新：追踪“学习”边界如何变化\r\n\r\n原文定位：[原文·学论更新](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0017)。\r\n\r\n这一长例按本书提出的概括路线，展示自然交互、语言引导、师徒实践、学思习行、课堂听讲与记忆，以及新技术情境中的学习划分。阅读时应每次写清“学习”保留了哪些环节、哪些被排除，继而看相应理论如何变化。它支持主体划分改变能带来理论更新，不是一份在此已经独立考证完的完整教育史。\r\n\r\n中段把三个问题放回被删去的习行环节中重看。问如何激发动机，若实际只保留听讲和记忆，就可能把完整学习中通过探索、预测、练习与应用得到的反馈也删掉，再要求残留环节提供同样体验。由成绩不佳推出不擅长学习，则把对这种缩减模式的不适应扩大成对全部学习的判断。要求孩子远离游戏、爱上学习，在书中这个比较里，是让有探索、建模、验证与反馈的活动退场，而让只剩听记的活动取代它。三者用于解释定义缩减怎样改变提问及判断；关于奖励和生理机制的概括，不能扩成每个人只要练习就必然产生相同奖励、成绩不佳仅有一个原因，或一切游戏都完成有效学习。\r\n\r\n后段转到课程视频与 AI 讲解丰富的环境，指出信息筛选、真假辨别和双主体学习的新任务。对本项目的直接要求是：模型、练习、应用和检验应在知识管理中有实际入口。增加解说数量不能代替这些环节，AI 生成内容也须通过来源与新情境检验。\r\n\r\n### 举例目的：差异说明不等于效果排名\r\n\r\n原文定位：[原文·举例目的](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0018)。\r\n\r\n这段明确收紧前面材料的用途：医学、人的定义和学习理论的例子，都用于显示概念划分如何影响体系，而不是凭这些段落判定哪个体系最好。它应反向约束阅读和解说，防止把容易引发争论的材料带离本章任务。具体效果比较需要另行固定应用场景、评价指标与证据，不能由这里的组织差异直接得出。\r\n\r\n### 科学范式：共享规范影响后续构造\r\n\r\n原文定位：[原文·科学范式](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0019)。\r\n\r\n本段将主体框架从个体推进到研究群体：广泛接受的理论、核心概念以及验证和筛选方式，逐渐形成科研规范。剪辑师比喻说明研究包含构造选择，不意味着可以随意剪去不利证据。书中对库恩概念的介绍应作为本章的概括理解，不代替其完整论著；当前要把握的是共享规范既组织研究，也会限制后续如何提问和建模。\r\n\r\n### 范式转换：重组框架，而非只增添结论\r\n\r\n原文定位：[原文·范式转换](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0020)。\r\n\r\n本段讨论既有规范松动后，同一组研究对象可以在新框架下重建关系，新的规范又随接受而形成。它与第十一章已有网络的约束互相承接，显示革新有时涉及整套概念与方法的重组。这里给出的是书中呈现的库恩观点；不能仅因某结果不合主流，就认定它有效或必然代表下一范式。关系是否成立与群体是否接受，仍是需分别检查的问题。\r\n\r\n### 新的挑战：由维护模型转到模型以外的问题\r\n\r\n原文定位：[原文·新的挑战](obsidian://jiangou-reader?book=%5BCourse%5D%2FREADME_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD%2F%E5%AD%A6%E4%B9%A0%E8%A7%82&unit=12&segment=12-s0021)。\r\n\r\n结尾回顾最近四章的整体作用：理解概念合理性、不同体系和革新条件，以便维护自己的概念世界。随后指出这还不解决全部生存困难，引到下一章的三大挑战。主干与概念提要可帮助回忆两种推动和主体框架，但不应把一个完整概念网络当成全部行动条件已经齐备；接下来还须检查网络之外有什么会妨碍有效应用。\r\n\r\n### 消化后的判断\r\n\r\n我吸收的是，更新知识时先记录“什么变了”，再记录“因此改了哪项模型”。新增材料、对象变化、目标变化和定义调整，不能混写成一次含糊升级。对本知识库而言，来源准确与表述清晰只完成认识材料的整理；用户是否形成模型、是否能迁移到未见任务，仍需实际检验。AI 批注应公开自己的解释位置和边界，让后续反馈能具体修订，而不是把生成结果包装成最终权威。\r\n\r\n### 新情境检验（编者新增）\r\n\r\n团队原来按“材料是否齐全”评价项目，后来转为按“用户能否完成任务”评价。同一批项目资料没有变化，但原先评分结论需要调整。这属于哪种更新？怎样检验调整是否有效？\r\n\r\n在这个设定中，主要是主体目标与分类依据改变，推动评价模型更新；不能仅因得到不同分数就说客体已经改变。应明确新的“完成任务”判别规则，记录具体使用过程能否支持预测，再比较哪些旧指标仍有作用、哪些不再充分。若同时发现项目实际功能变化，则另记客体因素。只有把改变、模型和验证对应起来，更新才具备可追踪依据。\r\n\r\n"
+  }
+}

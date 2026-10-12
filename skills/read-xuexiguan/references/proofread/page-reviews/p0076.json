@@ -1,0 +1,93 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 76,
+  "print_page": 70,
+  "unit_id": "08",
+  "reviewer_identity": "/root/proof_pages_2",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0076.md",
+  "source_text_sha256": "dd2bb30cc713d5909b985132bd612e2947e8b85c607b6b1dc001cc9ad0d11853",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0076.png",
+  "scan_sha256": "17a6319b88957eeef7475bfb8485315069fd81b21f01a7e6b81dbb1fa0e7956a",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页正文从首字至末标点逐字对照原扫描；页特定重点见observations。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页原扫描无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "图中现象x与8-3图号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "下画线范围以现行corrections及独立复核为准，初审误判另保留history。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图8-3图号、现象还原/重新归类标题、不当/适当概念、现象x、模型和当前编码标签、向下/向上虚箭头核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首续PDF75回撤转码；末关系回撤在PDF77继续重新归类为交换/交易。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "上方印刷页眉及页码已抄录，本页无页脚文字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "70 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "现象还原/编码回撤及重新归类/编码转换两组命名、回到归类前抽象层级且只能逼近的限定全部核对。",
+    "图8-3左不当概念向下现象x恢复关键细节，右现象x向上适当概念剔除非关键细节，图号及当前编码/模型右标完整。",
+    "放大关系回撤末段确认其中自私/奉献不划线，老板称员工自私后的的行为是仍划线；标记与转写有差异。",
+    "当前提案已依据独立高倍复核修订，初审中的不同判断属于history，不作为当前结论。"
+  ],
+  "corrections": [
+    {
+      "before": "”不能被归为<u>自私</u>，两个人的关系也不存在可被归为<u>奉献</u>的成分",
+      "after": "”不能被归为自私，两个人的关系也不存在可被归为奉献的成分",
+      "category": "markup",
+      "location": "关系回撤末段第一句",
+      "rationale": "原扫描此段这两处自私/奉献均无下画线。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "“<u>老板称员工自私</u>”的行为是",
+      "after": "“<u>老板称员工自私”的行为</u>是",
+      "category": "markup",
+      "location": "关系回撤末段后半句",
+      "rationale": "依据独立原扫描复核修正下画线范围；旧提案及拒绝结果保留history。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false,
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root/independent_finish",
+    "history_path": "docs/proofreading/2026-10-12/history/p0076-rejected-review.json"
+  }
+}

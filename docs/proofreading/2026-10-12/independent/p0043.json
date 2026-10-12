@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 43,
+  "reviewer_identity": "/root/final_old_reviews",
+  "primary_reviewer_identity": "/root/visual_a",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "90ae148c5310393bd7e867863905348e33c36ff5c0915deb3543de11eb48a1e2",
+  "source_text_sha256": "ca61744943e6014914a7d39c3bf7205c187cb0f9879c2cbc1e8f21cd69d29d75",
+  "checks": [
+    {
+      "correction_id": "p0043-c01",
+      "correction_sha256": "d6f3b3cafd0b725a8b0cd7fde118b5f2c5f8a6fe410d3e6e21d6ac1c47141c01",
+      "result": "confirmed",
+      "rationale": "300dpi区分未见第二段引号内仅浆果二字带线，能否永生无线。"
+    },
+    {
+      "correction_id": "p0043-c02",
+      "correction_sha256": "a2ddfa466af175b58b17d658891c1692aa6ca05a735c8bab6ea5e0868a640dfa",
+      "result": "confirmed",
+      "rationale": "同段第二问只有人字下有线，能否永生无线。"
+    },
+    {
+      "correction_id": "p0043-c03",
+      "correction_sha256": "7484b5500cbbfe7ea57b66406d9e89af9c1699d0213b9254b96cc2fcd06bf502",
+      "result": "confirmed",
+      "rationale": "300dpi笔者未见段第一问只有浆果二字带线，能否永生无线。"
+    },
+    {
+      "correction_id": "p0043-c04",
+      "correction_sha256": "e6ad497e318d72c42b9bc598a4687f60903a65ac1e108e1592426197418abfae",
+      "result": "confirmed",
+      "rationale": "同段第二问只有人字下有线，能否永生无线。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

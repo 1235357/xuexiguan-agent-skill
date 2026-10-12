@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 179,
+  "reviewer_identity": "/root/final_new_reviews",
+  "primary_reviewer_identity": "remaining_166_180",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "83eac9d2a1d35e0c9132ebdc22afcb374b3a6feb13dcafb84371d583964d2bfa",
+  "source_text_sha256": "eec648e0f55fef01756f613161229a9ef8349912d837e662cf3ca1f93cec0dea",
+  "checks": [
+    {
+      "correction_id": "p0179-c01",
+      "correction_sha256": "b1d4f30e1af3a2717b93a750d6eb2b7a6cdf7e22cae217df4e53f4ee797324f8",
+      "result": "rejected",
+      "rationale": "独立打开完整原页、原PDF 300 dpi首段裁切及600 dpi第二行裁切。跨行手指数有线，但的联结模型下方无独立细线；型字底横属于字形，不应连入下画线。应以相同before改为<u>手指数</u>的联结模型，删除联结模型的多余u标签。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

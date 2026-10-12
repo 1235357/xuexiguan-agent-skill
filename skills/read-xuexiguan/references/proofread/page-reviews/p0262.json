@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 262,
+  "print_page": 256,
+  "unit_id": "26",
+  "reviewer_identity": "/root/visual_e",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0262.md",
+  "source_text_sha256": "e2a400adbee568990652ba3f2af7d287ee9b9574eb51c74c8349dde0ba95c262",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0262.png",
+  "scan_sha256": "018b4716514c8fad640bf38750d9d6a9bb97ebef36e5d34431cb4371e687da67",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已对照本页全部正文与标题。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "数字、字母及标点随正文核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "提要无下画线；引出用法投影为说明。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "第26章结束；无跨页残句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对印刷页眉。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top",
+      "text": "256 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "主干提要7项及概念提要12项逐条核对；第6项印刷确为介于上层和下层，忠实保留。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

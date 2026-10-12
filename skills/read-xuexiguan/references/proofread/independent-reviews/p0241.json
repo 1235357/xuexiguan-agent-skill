@@ -1,0 +1,26 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 241,
+  "reviewer_identity": "/root/independent_remaining",
+  "primary_reviewer_identity": "/root/proof_pages_5",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "a14d8e8d6999facacfe32cd7bf2d6db1d1637c24d3e71112173d295c7f133aaa",
+  "source_text_sha256": "110c88f37a70c3b265aacb4006968de9405d131bab06026d3f819fbf27d8cd69",
+  "checks": [
+    {
+      "correction_id": "p0241-c01",
+      "correction_sha256": "67586386203576375427596fb84d9461ea58bf0a977b8ea3bbe17b6bfd8eb681",
+      "result": "confirmed",
+      "rationale": "也有下层第二段仅没学会下画线，前半没有下层意味着无。"
+    },
+    {
+      "correction_id": "p0241-c02",
+      "correction_sha256": "44656a181ece662096f4d6c7196c0f662a8e6c37720c05fd6a91452b326bfafe",
+      "result": "confirmed",
+      "rationale": "龙例括号内未见过的无下画线，龙及下层仍有。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

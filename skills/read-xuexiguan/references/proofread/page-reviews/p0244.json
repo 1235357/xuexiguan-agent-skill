@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 244,
+  "print_page": 238,
+  "unit_id": "25",
+  "reviewer_identity": "/root/proof_pages_5",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0244.md",
+  "source_text_sha256": "5cbe5d66fdbaa128143873c74116fa05403b0b44794b03751244dbd2c4087605",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0244.png",
+  "scan_sha256": "3e36075b129c5b800725c9a7f176da62db439979391a2cb14862101034979a77",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "重新核对B两项、公理定理和三方面。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "B项/三方面为列表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "知识A/B/C及归纳/演绎A/B。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "公理、知识A/B/C、凭空构思公理下画线准确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首B项接243，末列表接245脱节性。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上238及书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "238 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "完整原页与全页MD重新核对，非归纳公理例外完整保留。",
+    "三方面只前两项在本页。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "semantic_truth_certified": false,
+  "result": "matches_scan"
+}
