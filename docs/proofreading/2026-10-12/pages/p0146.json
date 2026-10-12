@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 146,
+  "print_page": 140,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0146.md",
+  "source_text_sha256": "8a1e3dd28a46b446b1ad18838677f280c6c80af34c56b51525d3ddc4bc1f7776",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0146.png",
+  "scan_sha256": "c9e02bc59c55753cc85d0318cc9a242a3b882fbb8fdb2103df075bb0e7f74d87",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文、标题、引文与标点实际逐字比較。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "LLM、YJango、GPT4及嵌套引号内白日依山尽/黄/河/黄河入海流核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首图续蓝色言存义空，LLM模型蓝色，接龙回答红色；两说明灰色，单字接龙/前文等下画线相应。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图16-1物质世界、概念世界、意义世界（含义世界）、语言世界（符号世界）、空缺、归类、指代物（符号）及虚线箭头实际核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首图16-1接PDF145言存义空正文；末问“必要前提”在PDF147说明歧义。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已独立记录，无底部页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_left",
+      "text": "140 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "图16-1及LLM模型两段、接龙回答两段、单字接龙、必记言吗问句已全文比较。YJango、GPT4、LLM和双层诗句引号逐个核对；不改作者对LLM的概括。",
+    "页首图续蓝色言存义空，LLM模型蓝色，接龙回答红色；两说明灰色，单字接龙/前文等下画线相应。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

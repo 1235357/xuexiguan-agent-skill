@@ -1,0 +1,38 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 22,
+  "reviewer_identity": "/root",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "36777458dbb933255ad6d38b0b05da5db193f834e0d21267dc308c24d7d8dccb",
+  "source_text_sha256": "2fdaac6f289c6ca0319777678483fafd303d892f8ab9a681178243c71485fd23",
+  "checks": [
+    {
+      "correction_id": "p0022-c01",
+      "correction_sha256": "0915d34d185b35bb84da2946f1b9c7b52395af341247e8d34ad7362cabe97667",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页：好果内涵第二句的抽象时所用的众多现象全部划线，第二次果子共有属性表述也划线；抽象层命名句无划线，末段第一处划线从一个起、不含基于。四项符合原印，第二处基于多个划线保留。"
+    },
+    {
+      "correction_id": "p0022-c02",
+      "correction_sha256": "7fa296489d8309367ec5a098681a94fa109bf8587695bf0876996225a9ac290b",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页：好果内涵第二句的抽象时所用的众多现象全部划线，第二次果子共有属性表述也划线；抽象层命名句无划线，末段第一处划线从一个起、不含基于。四项符合原印，第二处基于多个划线保留。"
+    },
+    {
+      "correction_id": "p0022-c03",
+      "correction_sha256": "a1bd690aeffb9f10e0e7d78c84ed9a116096e4069bda2a765b58f2abbc3d9ac9",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页：好果内涵第二句的抽象时所用的众多现象全部划线，第二次果子共有属性表述也划线；抽象层命名句无划线，末段第一处划线从一个起、不含基于。四项符合原印，第二处基于多个划线保留。"
+    },
+    {
+      "correction_id": "p0022-c04",
+      "correction_sha256": "d94760f0c0f5de8deb76f1e504fbecdba854c4744100852033cc7ba538b9ce0b",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页：好果内涵第二句的抽象时所用的众多现象全部划线，第二次果子共有属性表述也划线；抽象层命名句无划线，末段第一处划线从一个起、不含基于。四项符合原印，第二处基于多个划线保留。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

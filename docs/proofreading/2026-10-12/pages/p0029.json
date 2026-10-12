@@ -1,0 +1,87 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 29,
+  "print_page": 23,
+  "unit_id": "03",
+  "reviewer_identity": "/root/proof_pages_1",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0029.md",
+  "source_text_sha256": "565905ee1f74b7184343156789d14ef53ed6bc4ee9d38e64974f7c55d69f053b",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0029.png",
+  "scan_sha256": "7f1230ba24a9b761454842a5f958e3a910ea0caca81069d22f318038bec5f074",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "定义不同续五段与渐构三段全文核对；仅两处下画线差异。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有脚注序号、注释文字或脚注栏。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "全页未见表格或续表。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "三次100%、建与渐引号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "页上定义不同全灰续，渐构蓝#d；两处划线提案，其余学习现象/一个现象是否属于学习/两记忆例/未见情况匹配。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页未见插图、图号、图内标注。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首接p0028专业定义，末渐构“渐”，接p0030意为逐步迭代；跨页蓝角色完整。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉文字和页码已另行记录，底边没有页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "03 模型预测 | 23"
+    }
+  ],
+  "observations": [
+    "社会互动定义、身份证与名人例、游戏纳入高考例、三次100%及建→渐说明忠实，不替换作者定义。",
+    "放大明确“这两种行为都不属于学习”中学习有下画线；渐构段只划基于已见情况所建构的模型，不划没人能确保。"
+  ],
+  "corrections": [
+    {
+      "before": "这两种行为都不属于学习，而属于<u>记忆</u>",
+      "after": "这两种行为都不属于<u>学习</u>，而属于<u>记忆</u>",
+      "category": "markup",
+      "location": "定义不同身份证/名人比较段末",
+      "rationale": "原印学习与记忆均带下画线，当前只标记忆。",
+      "confidence": "confirmed_visual"
+    },
+    {
+      "before": "<u>没人能确保基于已见情况所建构的模型</u>",
+      "after": "没人能确保<u>基于已见情况所建构的模型</u>",
+      "category": "markup",
+      "location": "渐构第二段",
+      "rationale": "放大原印下画线从基于开始，没人能确保未划线。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

@@ -140,6 +140,7 @@ def compile_layer(catalog, records, all_edits, corrections, report):
     if not report['passed']:
         raise ValueError('Refusing to compile an incomplete or unresolved proofreading layer')
     corrected_catalog = copy.deepcopy(catalog)
+    corrected_catalog['text_layer'] = 'visually_proofread_transcription'
     texts = {}
     for page in corrected_catalog['pages']:
         n = page['pdf_page']; original = (SKILL/page['text_path']).read_bytes().decode('utf-8')

@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 214,
+  "print_page": 208,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0214.md",
+  "source_text_sha256": "c8747b3a429a73505f3fd35c12c8636e3dcc0bb8dc8a868bfeb299d15c729940",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0214.png",
+  "scan_sha256": "a1db90a8aa8a377abe3099a27a55dd0ac0c0991a3b1872a08787ba0afb9ef2f0",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对T习惯续两段、T转E三段与文理两项、优劣概括两段和六优势列项。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "T转E标题及所有E/T大写核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "红T例、蓝优劣概括；无另图表，列表角色完整。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首语字承PDF213英；六优势后PDF215继续劣势段。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "208 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "六优势为目标、手段、验证、成果、适用现象、消除遮蔽，顺序原样。",
+    "文科会提升、理科不变甚至下降原印概括保留，不改成普遍正确结论。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

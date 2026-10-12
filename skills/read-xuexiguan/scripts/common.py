@@ -29,6 +29,18 @@ def catalog():
     return load_json(ROOT / "references/catalog.json")
 
 
+def reading_catalog():
+    """Select only a completely accepted additive proofreading layer."""
+    active = ROOT / "references/proofread/active.json"
+    if not active.is_file():
+        return catalog()
+    state = load_json(active)
+    report = load_json(checked_path(state["report"]))
+    if state.get("complete") is not True or report.get("passed") is not True:
+        raise ValueError("Active proofreading layer is incomplete; inspect its report")
+    return load_json(checked_path(state["catalog"]))
+
+
 def read_utf8(relative):
     return checked_path(relative).read_bytes().decode("utf-8")
 

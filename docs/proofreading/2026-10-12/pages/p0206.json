@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 206,
+  "print_page": 200,
+  "unit_id": "21",
+  "reviewer_identity": "/root/proof_pages_4",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0206.md",
+  "source_text_sha256": "95a44662fcc57a415d3c5c9019751d4d996a2764ccf8bb873c0a3de2f20cc841",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0206.png",
+  "scan_sha256": "92655ed19a3c4e3de8e21b1d341fb9f6f56738886aaf2745d3b9eb7c1d99b986",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对二者独立两段、记不住题段、病人HM全部叙述到页末闭上。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页检查无印刷脚注或脚注号。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "整页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "H.M.字母和点、27岁及十分钟表述逐一核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "蓝二者独立，红记不住题/HM；标题病人HM与正文H.M.原印差别保留。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页没有图；若有图号引句，已与正文同时核对。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页末“但闭上”接PDF207“眼后却无法回忆出脸的细节一样”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "已实际检查页眉、页码与页脚；仅记录实际印刷字。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "200 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "模型建成是否保存经验不影响使用完整；未把二者独立改成禁止同时发生。",
+    "镜描五角星、姓名选择及熟面孔的全部叙述与扫描一致，作者医学概括照录。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

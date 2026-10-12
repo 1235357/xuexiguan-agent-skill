@@ -1,0 +1,20 @@
+{
+  "schema": "independent-visual-correction-review/1",
+  "pdf_page": 21,
+  "reviewer_identity": "/root",
+  "primary_reviewer_identity": "/root/proof_pages_1",
+  "independent": true,
+  "actually_viewed": true,
+  "scan_sha256": "134227d8b012546c94d621b7d8bfeeb0254cd11ca97baba0a842dc375ecad6e2",
+  "source_text_sha256": "eb685ba6e76c70d6dd9f7e7d53528b23a7e0f861abdf36721dcf4da12affc43f",
+  "checks": [
+    {
+      "correction_id": "p0021-c01",
+      "correction_sha256": "0263f41d0a2b1c9cbef89e552c7d72df41f09fe05055580ec8c2c14f22e943ed",
+      "result": "confirmed",
+      "rationale": "重新独立查看完整页与图2-5/2-6间文字：第一句外延定义有划线，没见过但具备该共有属性的现象无划线；移除多加的u符合扫描。"
+    }
+  ],
+  "unresolved": [],
+  "semantic_truth_certified": false
+}

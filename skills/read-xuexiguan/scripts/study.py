@@ -3,7 +3,14 @@
 import argparse,json
 from common import ROOT,load_json,checked_path,read_utf8
 def main():
- p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True);sub.add_parser('status');ch=sub.add_parser('chapter');ch.add_argument('unit_id');ch.add_argument('--json',action='store_true');s=sub.add_parser('segment');s.add_argument('segment_id');s.add_argument('--json',action='store_true');a=p.parse_args();index=load_json(ROOT/'references/study-index.json')
+ p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True);status=sub.add_parser('status');ch=sub.add_parser('chapter');ch.add_argument('unit_id');ch.add_argument('--json',action='store_true');s=sub.add_parser('segment');s.add_argument('segment_id');s.add_argument('--json',action='store_true')
+ for command in (status,ch,s):command.add_argument('--prior-transcription',action='store_true')
+ a=p.parse_args();active=ROOT/'references/proofread/active.json';index_path='references/study-index.json'
+ if active.is_file() and not a.prior_transcription:
+  state=load_json(active);report=load_json(checked_path(state['report']))
+  if state.get('complete') is not True or report.get('passed') is not True:raise ValueError('Active proofreading layer is incomplete')
+  index_path=state['study_index']
+ index=load_json(checked_path(index_path))
  if a.command=='status':print(json.dumps(index,ensure_ascii=False,indent=2));return
  uid=a.unit_id if a.command=='chapter' else a.segment_id.split('-s')[0];row=next((r for r in index['units'] if r['unit_id']==uid),None)
  if not row:raise ValueError('Unit not actually completed: '+uid)

@@ -9,7 +9,7 @@ import json
 import re
 import sys
 from urllib.parse import parse_qs, unquote, urlsplit
-from common import ROOT, absolute, catalog, checked_path, load_json, read_utf8
+from common import ROOT, absolute, catalog, reading_catalog, checked_path, load_json, read_utf8
 
 
 def unit_lookup(data, value):
@@ -96,7 +96,7 @@ def execute(args, data):
         return page_record(data, args.number)
     if args.command == "chapter":
         unit = unit_lookup(data, args.unit)
-        result = {"unit": unit, "content_layer": "prior_page_transcription", "pages": [page_record(data, n) for n in range(unit["pdf_start"], unit["pdf_end"]+1)]}
+        result = {"unit": unit, "content_layer": data.get("text_layer", "prior_page_transcription"), "pages": [page_record(data, n) for n in range(unit["pdf_start"], unit["pdf_end"]+1)]}
         if args.include_annotations:
             result["annotation"] = {"content_layer": "prior_editor_annotation", "source": unit["annotation_source"], "text": read_utf8(unit["annotation_path"])}
         return result
@@ -111,7 +111,7 @@ def execute(args, data):
         selected = [s for s in data["segments"][max(0, index-args.context):index+args.context+1] if s["unit_id"] == data["segments"][index]["unit_id"]]
         start, end = selected[0]["start_char"], selected[-1]["end_char"]
         source = read_utf8(selected[0]["unit_text_path"])
-        return {"requested": args.segment, "content_layer": "prior_page_transcription", "segments": selected,
+        return {"requested": args.segment, "content_layer": data.get("text_layer", "prior_page_transcription"), "segments": selected,
                 "pdf_start": selected[0]["pdf_page"], "pdf_end": selected[-1]["pdf_end"],
                 "text": source[start:end], "scan_paths": [absolute(p["scan_path"]) for p in data["pages"] if selected[0]["pdf_page"] <= p["pdf_page"] <= selected[-1]["pdf_end"]]}
     if args.command == "figure":
@@ -162,7 +162,7 @@ def execute(args, data):
         pattern = re.compile(args.query if args.regex else re.escape(args.query), re.IGNORECASE)
         sources = []
         if args.scope in ("author", "all"):
-            sources.extend((p["text_path"], "prior_page_transcription", p["pdf_page"], p["unit_id"]) for p in data["pages"])
+            sources.extend((p["text_path"], p.get("text_layer", "prior_page_transcription"), p["pdf_page"], p["unit_id"]) for p in data["pages"])
         if args.scope in ("editor", "all"):
             sources.extend((u["annotation_path"], "prior_editor_annotation", None, u["id"]) for u in data["units"])
             sources.extend((n["path"], n["content_layer"], None, None) for n in data["notes"] if n["book_path"].startswith(("知识网络/", "练习/")))
@@ -185,7 +185,8 @@ def render(result, args):
         return json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     if args.command == "page":
         figures = "\n".join(f"原图 {', '.join(f['labels'])}: {f['absolute_path']}" for f in result["figures"])
-        return f"[{result['citation']}; 前阶段逐页转写]\n原页图: {result['scan_absolute_path']}\n{figures}\n\n" + result["text"]
+        layer = "本轮逐页视觉复核转写" if result.get("text_layer") == "visually_proofread_transcription" else "前阶段逐页转写"
+        return f"[{result['citation']}; {layer}]\n原页图: {result['scan_absolute_path']}\n{figures}\n\n" + result["text"]
     if args.command == "chapter":
         blocks = [f"# {result['unit']['title']} · 完整逐页原文\n"]
         for page in result["pages"]:
@@ -215,6 +216,7 @@ def main():
     for name in ["index", "page", "chapter", "annotation", "segment", "figure", "drawing", "note", "resolve", "concept", "search"]:
         commands[name] = sub.add_parser(name)
         commands[name].add_argument("--json", action="store_true")
+        commands[name].add_argument("--prior-transcription", action="store_true", help="Read the unchanged historical transcription rather than the accepted proofreading layer")
     commands["page"].add_argument("number", type=int)
     for name in ["chapter", "annotation"]:
         commands[name].add_argument("unit")
@@ -237,7 +239,7 @@ def main():
     if args.command == "search" and (args.limit < 1 or args.offset < 0 or args.context < 0):
         parser.error("limit must be positive; offset and context must be nonnegative")
     try:
-        result = execute(args, catalog())
+        result = execute(args, catalog() if args.prior_transcription else reading_catalog())
         sys.stdout.write(render(result, args))
     except (ValueError, OSError, KeyError, re.error) as exc:
         parser.exit(2, f"Error: {exc}\n")

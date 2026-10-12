@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 149,
+  "print_page": 143,
+  "unit_id": "16",
+  "reviewer_identity": "/root/proof_pages_3",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0149.md",
+  "source_text_sha256": "c4bdb11db1c5bffb19a072820c67149e1344b39b7c4a9cdb0d648132dac87243",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0149.png",
+  "scan_sha256": "35802baa45b39a1ec4811646d553c0c15a23401d129274f9e666176311774a65",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "本页全部正文、标题、引文与标点实际逐字比較。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无数学外语字符。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "期望/坍缩/下层丢失蓝色，不如不看红色，还有吗灰色；记/用、两层与三个坍缩类的下画线准确。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首字“识到”接PDF148“意”；末行“干”接PDF150“货”。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际页眉页码已独立记录，无底部页脚。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top_right",
+      "text": "16 脱离现实 | 143"
+    }
+  ],
+  "observations": [
+    "期望偏颇续段、不如不看、还有吗、知识坍缩三段、下层丢失至末行全部比较，正文与扫描一致。局部放大确认知识坍缩首句的下层/上层及模型强调均实际存在。",
+    "期望/坍缩/下层丢失蓝色，不如不看红色，还有吗灰色；记/用、两层与三个坍缩类的下画线准确。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
