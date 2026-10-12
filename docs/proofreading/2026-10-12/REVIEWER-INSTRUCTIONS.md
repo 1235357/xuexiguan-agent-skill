@@ -1,6 +1,6 @@
 # 原扫描逐字最终校对：复核者指令
 
-用户要求本轮真实逐页对照原扫描与转写，并给出Obsidian可直接打开的最终校对包。先完整读所负责页所属章节原文、当前逐段带读及必要上下文，再逐页全文比对。已有全书理解验收和350页查看记录是历史，不能当作本轮逐字校对已执行。
+用户最新明确本轮只验收Skill的准确性、全书覆盖、重新组织后是否适合Agent阅读。Obsidian和旧Release保持原样，不再制作阅读器或新Vault。逐页对照仍用于确认Skill原文准确。先完整读所负责页所属章节原文、当前逐段带读及必要上下文，再逐页全文比对。已有全书理解验收和350页查看记录是历史，不能当作本轮逐字校对已执行。当前已保存32页的本轮逐字记录可保留，其他页必须真实执行。
 
 仓库根：`/workspace/scratch/c233b54e0430/output/xuexiguan-agent-skill`。Skill根：`skills/read-xuexiguan`。机器目录：`references/catalog.json`。原PDF已精确还原到`/workspace/scratch/c233b54e0430/tmp/pdfs/original.pdf`。所有原文件只读，不运行源插件。不操作Git；root统一checkpoint。
 
