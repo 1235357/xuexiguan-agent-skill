@@ -29,7 +29,7 @@
     "math_and_foreign_symbols": {
       "checked": true,
       "applicable": true,
-      "note": "i、j、i+j−1、10和1逐个核对，原引文确作和。"
+      "note": "i、j、i+j−1、10和1核对；紫框原印积，框后解释原印和，两者分别保留。"
     },
     "underlining_and_roles": {
       "checked": true,
@@ -59,18 +59,10 @@
     }
   ],
   "observations": [
-    "原印引文为“就应该加在和的第i+j−1位上”；现转写在此处使用积字，属实字差异。",
+    "原印紫框为就应该加在积的第i+j−1位上；原转写此处正确。初审误作和的提案经独立放大拒绝并保留history。",
     "原算法“若和超过10，则向前进1”照录；说明中的独立“和”原印有下画线。"
   ],
   "corrections": [
-    {
-      "before": "就应该加在积的第$i+j-1$位上",
-      "after": "就应该加在和的第$i+j-1$位上",
-      "category": "transcription",
-      "location": "竖式表述引文",
-      "rationale": "原扫描字形为和而非积。",
-      "confidence": "confirmed_visual"
-    },
     {
       "before": "<u>和的第$i+j-1$位</u>、和等概念",
       "after": "<u>和的第$i+j-1$位</u>、<u>和</u>等概念",
@@ -84,11 +76,15 @@
     {
       "quote": "若和超过10，则向前进1",
       "location": "竖式引文末句",
-      "note": "原印超过10和进1有算法边界疑点，且原引文用和，校对层均照录，不能按数学常识修正。",
+      "note": "原印超过10和进1的算法边界照录；紫框用积，解释用和，两处原字分别保留。",
       "leave_unchanged": true
     }
   ],
   "uncertain_readings": [],
   "semantic_truth_certified": false,
-  "result": "confirmed_differences"
+  "result": "confirmed_differences",
+  "revised_after_independent_review": {
+    "reviewer_identity": "/root",
+    "history_path": "docs/proofreading/2026-10-12/history/p0246-rejected-review.json"
+  }
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile only actual, independently confirmed visual corrections; preserve originals."""
 from pathlib import Path
-import argparse, collections, copy, difflib, hashlib, json
+import argparse, collections, copy, difflib, hashlib, json, sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / 'skills/read-xuexiguan'
@@ -109,6 +109,7 @@ def inspect():
         review = load(review_file) if review_file.exists() else {}
         if corrections and review and (review.get('actually_viewed') is not True
             or review.get('independent') is not True
+            or not review.get('reviewer_identity') or review.get('pdf_page') != n
             or review.get('reviewer_identity') == record['reviewer_identity']
             or review.get('source_text_sha256') != page['text_sha256']
             or review.get('scan_sha256') != page['scan_sha256'] or review.get('unresolved')):
@@ -142,6 +143,21 @@ def compile_layer(catalog, records, all_edits, corrections, report):
     corrected_catalog = copy.deepcopy(catalog)
     corrected_catalog['text_layer'] = 'visually_proofread_transcription'
     texts = {}
+    interpretation_updates = {}
+    for n, record in records.items():
+        file = AUDIT/f'independent/p{n:04d}.json'
+        if not file.exists():
+            continue
+        review = load(file)
+        for proposal in review.get('explanation_update_proposals', []):
+            if (review.get('related_explanations_checked') is not True or review.get('independent') is not True
+                or review.get('reviewer_identity') == record['reviewer_identity']):
+                raise ValueError('Interpretation update lacks independent source review')
+            sid = proposal['segment_id']
+            if sid in interpretation_updates:
+                raise ValueError('Duplicate interpretation update: '+sid)
+            interpretation_updates[sid] = {**proposal, 'review_path': file.relative_to(ROOT).as_posix(),
+                                           'review_sha256': sha(file.read_bytes())}
     for page in corrected_catalog['pages']:
         n = page['pdf_page']; original = (SKILL/page['text_path']).read_bytes().decode('utf-8')
         text = apply_edits(original, all_edits[n]); texts[n] = text
@@ -186,6 +202,14 @@ def compile_layer(catalog, records, all_edits, corrections, report):
                 'scan_pages': [{'pdf_page': p['pdf_page'], 'path': p['scan_path'], 'sha256': p['scan_sha256']}
                                for p in catalog['pages'] if old['pdf_page'] <= p['pdf_page'] <= old['pdf_end']],
                 'original_figures': [f for f in catalog['figures'] if old['pdf_page'] <= f['pdf_page'] <= old['pdf_end']]}
+            update = interpretation_updates.get(old['id'])
+            if update:
+                if row['explanation'] != update['before'] or not update['after'] or old_rendered.count(update['before']) != 1:
+                    raise ValueError('Interpretation update anchor differs: '+old['id'])
+                row['prior_explanation'] = row['explanation']
+                row['explanation'] = update['after']
+                row['explanation_update_review'] = update
+                old_rendered = old_rendered.replace(update['before'], update['after'], 1)
             if raw_chunk != chunk:
                 changed_segments.append(old['id'])
                 anchor='【书籍原文 · 完整原段】\n\n'+raw_chunk
@@ -209,8 +233,12 @@ def compile_layer(catalog, records, all_edits, corrections, report):
     report.update(corrected_units=37, corrected_segments=1055, original_figures_preserved=83,
                   changed_segments=changed_segments, original_files_overwritten=0,
                   text_layer='visually_proofread_transcription')
+    report['interpretation_updates'] = list(interpretation_updates)
     study_index.update(content_layer='visually_proofread_transcription', proofreading_report='references/proofread/report.json')
     save_json(OUT/'catalog.json',corrected_catalog);save_json(OUT/'study-index.json',study_index)
+    sys.path.insert(0,str(SKILL/'scripts'))
+    from understanding import make_plan
+    save_json(OUT/'understanding-plan.json',make_plan(corrected_catalog))
     save_json(OUT/'patches.json',corrections);save_json(OUT/'report.json',report)
     for source in (AUDIT/'pages').glob('*.json'):
         save(OUT/'page-reviews'/source.name,source.read_bytes())

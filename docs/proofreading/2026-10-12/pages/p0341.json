@@ -1,0 +1,79 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 341,
+  "print_page": 335,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0341.md",
+  "source_text_sha256": "c32d64db545690cae1befc444a7432375983097a77b8689c3cc77a6ff562718d",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0341.png",
+  "scan_sha256": "63eaa428dd4214b0188f351b9db46a5c148848abc0e8089991207a3403242fae",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "验证模型、靶图作用、靶图要素全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "四环节箭头循环及图34-3数字核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "验证材料、记忆学习信息知识、接下来该怎么学、基本要素与跨页短语下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "图34-3在下一页。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "末若干个从输入常量到输出常量的续342具体推测。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上34渐构靶图335。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "34 渐构靶图 | 335"
+    }
+  ],
+  "observations": [
+    "验证模型五条核对，最后知识塌缩应为原印知识坍缩。",
+    "靶图作用脑子会了手没会、命名说明及基本要素连续完整，末具体推测跨342续。"
+  ],
+  "corrections": [
+    {
+      "before": "知识塌缩。",
+      "after": "知识坍缩。",
+      "category": "transcription",
+      "location": "验证模型最后一条",
+      "rationale": "原扫描土旁丹字为坍，不是塌。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 263,
+  "print_page": 257,
+  "unit_id": "27",
+  "reviewer_identity": "/root/visual_e",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0263.md",
+  "source_text_sha256": "b7c6ffb1832489b23a9084063ef9bc027c024646980c042232d66d52ba1584e2",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0263.png",
+  "scan_sha256": "e7e090627fbe8d61108b9cb3b4ae610a54a8309a23d6d087b63ec96697d6ac66",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "已对照本页全部正文与标题。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "数字、字母及标点随正文核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "具体的下层材料有下画线；两个紫底故事块为引用。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "购买数据分析系统分跨263—264；此页停在购买。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": false,
+      "note": "章首页无印刷页眉。"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "章名下料用法和故事A全文已对照；故事B第一、第二段完整，最后一句购买在下页继续。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

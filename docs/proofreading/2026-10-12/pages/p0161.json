@@ -1,0 +1,85 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 161,
+  "print_page": 155,
+  "unit_id": "17",
+  "reviewer_identity": "/root/visual_c",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0161.md",
+  "source_text_sha256": "f5cb80ff07e78a4f33e864ee55a989e5210dcbb7d4343124e35604ad015d177e",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+  "scan_sha256": "ec78d0c5de95e050594e7f81364361731926814852def66f677251a8a0c35f39",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐句核对模型推测变量、溶液酸碱性和空间；图17-4四条对应关系含两输入汇入输出常量c，原图题确印如图17-4，忠实保留。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无特殊公式或外语符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对原图箭头、文字、图号及正文嵌入位置。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首句续上一页从输入；空间说明续下一页。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际读取印刷页眉与页码。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "17 信息推测 | 155"
+    }
+  ],
+  "observations": [
+    "逐句核对模型推测变量、溶液酸碱性和空间；图17-4四条对应关系含两输入汇入输出常量c，原图题确印如图17-4，忠实保留。"
+  ],
+  "corrections": [
+    {
+      "before": "而空间实际上就是",
+      "after": "而<u>空间</u>实际上就是",
+      "category": "markup",
+      "location": "空间末段",
+      "rationale": "原扫描空间二字亦有下画线，转写漏标。",
+      "confidence": "confirmed_visual"
+    }
+  ],
+  "printed_issues": [
+    {
+      "quote": "如图17-4",
+      "location": "图17-4图题",
+      "note": "图题原印有如字，不删。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "confirmed_differences",
+  "semantic_truth_certified": false
+}

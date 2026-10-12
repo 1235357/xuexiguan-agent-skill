@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 348,
+  "print_page": 342,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0348.md",
+  "source_text_sha256": "603f71be42b2f1de9b8caca8696ee7b32c764205b8e73ccdf37bcdf9bfa3bf1f",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0348.png",
+  "scan_sha256": "528a0f2004dd6a2489fc2644fbca2b7e65b35a7bc97b07af75b4aa4c331008cd",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "四规则、表后段落名说明和线上编辑全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "表34-1四列五行内容逐格核对，整页图也保留。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "#d/#e/#t/#v/#c两个汉字、英文含义、#+空格+段名符号核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "段落、学习材料、单个字母、颜色、段落首行等下画线逐处核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "整页嵌图保留表内原颜色及版面，不只依赖文本表。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首四规则接347；末线索接349它不占用语言理解通道。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上342和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "342 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "四条段落组织规则完整，表34-1五行字母颜色类型及Description/Experience/Example/Transfer/Verification/Custom逐格核对。",
+    "四汉字段名建议、#c过渡和历史的结构用法齐全；线上编辑末句续349类型预判。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

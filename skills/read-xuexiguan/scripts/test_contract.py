@@ -16,6 +16,8 @@ from common import ROOT, catalog, checked_path, digest, load_json, read_utf8
 
 
 def cli(script, *arguments, cwd=None, good=True):
+    if script in ("book.py","reading_ledger.py","understanding.py"):
+        arguments = (*arguments,"--prior-transcription")
     result = subprocess.run([sys.executable,str(ROOT/"scripts"/script),*map(str,arguments)],
                             cwd=cwd,capture_output=True,text=True,encoding="utf-8")
     if good and result.returncode:

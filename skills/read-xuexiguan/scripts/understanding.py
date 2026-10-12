@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import re
 from book import unit_lookup
-from common import ROOT, absolute, catalog, checked_path, load_json, read_utf8
+from common import ROOT, absolute, catalog, reading_catalog, checked_path, load_json, read_utf8
 
 TASKS = {
     "c": "说明这段提出或回应什么问题、连接哪两段论证；列出文中限定和未解决的问题。",
@@ -25,8 +25,8 @@ RECONSTRUCTION = ["chapter_question", "definitions_and_distinctions", "argument_
                   "links_to_previous_and_next", "author_editor_new_separation", "unresolved_questions"]
 
 
-def make_plan():
-    data = catalog()
+def make_plan(data=None):
+    data = catalog() if data is None else data
     atlas = load_json(ROOT / "references/author-site/atlas.json")
     units = []
     occurrences = []
@@ -98,10 +98,16 @@ def verify_plan():
             "meaning_boundary": "Exact source coverage and evidence organization, not proof of semantic understanding."}
 
 
-def packet(unit_id, include_annotations=False, with_prior_definitions=False):
-    data = catalog()
+def reading_plan(prior_transcription=False):
+    data = catalog() if prior_transcription else reading_catalog()
+    path = "references/proofread/understanding-plan.json" if data.get("text_layer") == "visually_proofread_transcription" else "references/understanding/plan.json"
+    return load_json(ROOT/path)
+
+
+def packet(unit_id, include_annotations=False, with_prior_definitions=False, prior_transcription=False):
+    data = catalog() if prior_transcription else reading_catalog()
     unit = unit_lookup(data,unit_id)
-    plan = load_json(ROOT/"references/understanding/plan.json")
+    plan = reading_plan(prior_transcription)
     route = next(u for u in plan["units"] if u["unit_id"] == unit["id"])
     body = read_utf8(unit["text_path"])
     segments = [s for s in data["segments"] if s["unit_id"] == unit["id"]]
@@ -109,7 +115,7 @@ def packet(unit_id, include_annotations=False, with_prior_definitions=False):
                "understanding_task": TASKS[s["type"]]} for s in segments]
     if "".join(b["complete_original_text"] for b in blocks) != body:
         raise ValueError("Chapter packet drops or changes source text")
-    result = {"route": route, "source_layer": "prior_page_transcription", "complete_original_text": body,
+    result = {"route": route, "source_layer": data.get("text_layer", "prior_page_transcription"), "complete_original_text": body,
               "source_blocks": blocks,
               "scan_pages": [{"pdf_page": p["pdf_page"], "absolute_path": absolute(p["scan_path"])} for p in data["pages"] if p["unit_id"] == unit["id"]],
               "original_figures": [dict(f,absolute_path=absolute(f["path"])) for f in data["figures"] if f["id"] in route["figure_ids"]],
@@ -129,8 +135,8 @@ def packet(unit_id, include_annotations=False, with_prior_definitions=False):
     return result
 
 
-def template(unit_id):
-    data = packet(unit_id)
+def template(unit_id, prior_transcription=False):
+    data = packet(unit_id, prior_transcription=prior_transcription)
     return {"schema":"xuexiguan-understanding-evidence/1", "unit_id":data["route"]["unit_id"],
             "source_sha256":data["route"]["text_sha256"], "attempt_identity":"",
             "source_reconstruction":{key:"" for key in RECONSTRUCTION},
@@ -144,9 +150,9 @@ def template(unit_id):
             "meaning_limit":"Evidence declarations require substantive review. File coverage and self-assessment do not certify complete author intent."}
 
 
-def check_evidence(path):
+def check_evidence(path, prior_transcription=False):
     evidence = load_json(path)
-    expected = template(evidence["unit_id"])
+    expected = template(evidence["unit_id"], prior_transcription)
     if evidence["source_sha256"] != expected["source_sha256"]:
         raise ValueError("Evidence was recorded against another source version")
     rows = evidence["segment_checks"]
@@ -188,26 +194,27 @@ def check_evidence(path):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest="command",required=True)
-    sub.add_parser("rebuild");sub.add_parser("verify");sub.add_parser("path")
+    sub.add_parser("rebuild");sub.add_parser("verify");route=sub.add_parser("path");route.add_argument("--prior-transcription",action="store_true")
     reading=sub.add_parser("packet");reading.add_argument("unit")
     reading.add_argument("--json",action="store_true")
     reading.add_argument("--include-annotations",action="store_true")
     reading.add_argument("--with-prior-definitions",action="store_true")
     form=sub.add_parser("template");form.add_argument("unit");form.add_argument("--output",type=Path,required=True)
     evidence=sub.add_parser("check-evidence");evidence.add_argument("file",type=Path)
+    for command in (reading,form,evidence):command.add_argument("--prior-transcription",action="store_true")
     args=parser.parse_args()
     try:
         if args.command=="rebuild":result=rebuild()
         elif args.command=="verify":result=verify_plan()
-        elif args.command=="path":result=load_json(ROOT/"references/understanding/plan.json")["units"]
+        elif args.command=="path":result=reading_plan(args.prior_transcription)["units"]
         elif args.command=="template":
             if args.output.exists():raise ValueError("Refusing to overwrite an existing evidence file")
             args.output.parent.mkdir(parents=True,exist_ok=True)
-            with args.output.open("x",encoding="utf-8") as stream:json.dump(template(args.unit),stream,ensure_ascii=False,indent=2);stream.write("\n")
+            with args.output.open("x",encoding="utf-8") as stream:json.dump(template(args.unit,args.prior_transcription),stream,ensure_ascii=False,indent=2);stream.write("\n")
             result={"status":"created-pending-template","path":str(args.output.resolve()),"mastery_claim":False}
-        elif args.command=="check-evidence":result=check_evidence(args.file)
+        elif args.command=="check-evidence":result=check_evidence(args.file,args.prior_transcription)
         else:
-            result=packet(args.unit,args.include_annotations,args.with_prior_definitions)
+            result=packet(args.unit,args.include_annotations,args.with_prior_definitions,args.prior_transcription)
             if not args.json:
                 print(f"# {result['route']['title']} · 完整原文\n\n{result['complete_original_text']}")
                 print("\n--- 以下是本次增量理解任务与完整资源定位，独立于作者原文 ---\n")

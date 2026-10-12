@@ -6,7 +6,7 @@ Keep the output outside the immutable skill package.
 import argparse
 import json
 from pathlib import Path
-from common import catalog, digest, load_json, checked_path
+from common import catalog, reading_catalog, digest, load_json, checked_path
 
 
 def parse_pages(value):
@@ -34,6 +34,7 @@ def main():
     parser.add_argument("--text-read", action="store_true")
     parser.add_argument("--scan-viewed", action="store_true")
     parser.add_argument("--note", default="")
+    parser.add_argument("--prior-transcription",action="store_true")
     args = parser.parse_args()
     try:
         if args.command == "init":
@@ -46,7 +47,7 @@ def main():
         if args.command == "mark":
             if not args.pages or not (args.text_read or args.scan_viewed):
                 raise ValueError("Provide pages and at least one actual reading activity")
-            data = catalog()
+            data = catalog() if args.prior_transcription else reading_catalog()
             for page in parse_pages(args.pages):
                 resource = next(p for p in data["pages"] if p["pdf_page"] == page)
                 record = ledger["pages"].setdefault(str(page), {})
@@ -57,7 +58,7 @@ def main():
             if args.note:
                 ledger["notes"].append({"pages": args.pages, "note": args.note})
             args.file.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        data = catalog()
+        data = catalog() if args.prior_transcription else reading_catalog()
         current_text, current_scan, stale = set(), set(), []
         for p in data["pages"]:
             record = ledger["pages"].get(str(p["pdf_page"]), {})

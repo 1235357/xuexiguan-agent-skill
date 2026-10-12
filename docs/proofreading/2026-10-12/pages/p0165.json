@@ -1,0 +1,69 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 165,
+  "print_page": 159,
+  "unit_id": "17",
+  "reviewer_identity": "/root/visual_c",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0165.md",
+  "source_text_sha256": "261c9e047e1a8880c68166b264d372fbec996fc617fb9eec5b84e9102ec270a7",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0165.png",
+  "scan_sha256": "1f9a3fd0f6605d613ce565de37601b4ab4287115253946958bf1be173f263400",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "浮力五条与F=ρ液V排g下标一致；表17-1两列13行逐格核对，含有序对和可泛化模型；明确入出末段完整。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "已核对表头与各格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "逐一核对本页字母、公式和符号。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "对照彩色段落角色和下画线；明确差异见corrections。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "本页无插图。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "页首体受到的浮力续上一页物。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "实际读取印刷页眉与页码。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "17 信息推测 | 159"
+    }
+  ],
+  "observations": [
+    "浮力五条与F=ρ液V排g下标一致；表17-1两列13行逐格核对，含有序对和可泛化模型；明确入出末段完整。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

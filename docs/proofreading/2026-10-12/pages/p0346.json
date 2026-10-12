@@ -1,0 +1,70 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 346,
+  "print_page": 340,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0346.md",
+  "source_text_sha256": "3278e6e0ca72797483ef1faa74ca392fa43c5765bb9d0411a2527401760b8a7a",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0346.png",
+  "scan_sha256": "def15d5b83e07a66491f3215651a7b8cb8c4ba7dd92c55a98a4f228058d38e96",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "牛一示例末段及概念靶图定义全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "原速度0、合外力0、A或非A及三个常量推测1/2/3核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "后续运动状态、具体推测过程、特定语言讲解、判别模型、A或非A与内涵等下画线核对。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "图34-7三条横线具体推测与上下层虚线圈实际查看。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首书架验证续345示例；页末完整图34-7无断句。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "左上340和书名。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-left",
+      "text": "340 | 学习观：从感觉懂了到真正学会"
+    }
+  ],
+  "observations": [
+    "书架上的书作为新验证例，支撑力和重力合力0，静止反馈加入靶图全过程全文核对。",
+    "图34-7输入万物、输出A/非A，常量1和3指向A，2指向非A；判别固定格式与正文一致。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

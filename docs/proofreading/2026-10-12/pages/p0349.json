@@ -1,0 +1,77 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 349,
+  "print_page": 343,
+  "unit_id": "34",
+  "reviewer_identity": "/root",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0349.md",
+  "source_text_sha256": "102ba6453d9adcf5aa06d9b4a4ee57cae8aaa2f5bfdea50fddd262a5d993e103",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0349.png",
+  "scan_sha256": "9cb449c541c8c9d52febee12e6f0dc87c37064a76fd54fbf067dfa5a2a63f82f",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "线上编辑续段及偶数材料正文全文核对。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注。"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": true,
+      "note": "表34-2源字符与右侧效果五组逐格比对。"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": true,
+      "note": "Markdown、LaTex、AI、#d/#e/#c/#t/#v和2/4/7核对。"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "四整数下画线、五色材料符号通过原页图保留。"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": true,
+      "note": "表右源截图图标和五个颜色块由整页嵌图保留，文本表为明示投影。"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": true,
+      "note": "首它不占用续348最后线索句；表34-2完整止于本页。"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "右上34渐构靶图343。"
+    }
+  },
+  "printed_header_footer": [
+    {
+      "position": "top-right",
+      "text": "34 渐构靶图 | 343"
+    }
+  ],
+  "observations": [
+    "线上编辑字符解析、Markdown/LaTex和AI七类功能逐字齐全。",
+    "表34-2五例源字符与解析效果核对，4是整数的原印用词保留，不按偶数定义改写为4是偶数。"
+  ],
+  "corrections": [],
+  "printed_issues": [
+    {
+      "quote": "4是整数，因为4能被2整除",
+      "location": "表34-2例述行",
+      "note": "原印用整数，忠实保留；不为使示例数学判断更规范改为偶数。",
+      "leave_unchanged": true
+    }
+  ],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "visual-page-proofreading/1",
+  "pdf_page": 336,
+  "print_page": 330,
+  "unit_id": "34",
+  "reviewer_identity": "/root/visual_f",
+  "source_text_path": "skills/read-xuexiguan/references/pages/p0336.md",
+  "source_text_sha256": "418f4c79d7eb73c4113ef643bddd1cc34fedb5388b5b01e7186302779a3cacec",
+  "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0336.png",
+  "scan_sha256": "7c87ba9585dbfd32c316a2cb6a14e9d0a93683827af113f6b0d95b603347a59d",
+  "actually_viewed": true,
+  "whole_text_compared": true,
+  "coverage": {
+    "body": {
+      "checked": true,
+      "applicable": true,
+      "note": "第34章首页四项本章目标与学习诊断三段全文一致；下画线学习材料、验证反馈均对应，无页眉页码。"
+    },
+    "footnotes": {
+      "checked": true,
+      "applicable": false,
+      "note": "无脚注"
+    },
+    "tables": {
+      "checked": true,
+      "applicable": false,
+      "note": "无表格"
+    },
+    "math_and_foreign_symbols": {
+      "checked": true,
+      "applicable": false,
+      "note": "无公式或外文符号"
+    },
+    "underlining_and_roles": {
+      "checked": true,
+      "applicable": true,
+      "note": "核对有色段落标题与细下画线范围"
+    },
+    "figure_labels_and_placement": {
+      "checked": true,
+      "applicable": false,
+      "note": "无图"
+    },
+    "cross_page_continuation": {
+      "checked": true,
+      "applicable": false,
+      "note": "无跨页断句"
+    },
+    "headers_footers": {
+      "checked": true,
+      "applicable": true,
+      "note": "印刷页眉单独记录；章节首页没有页码页眉"
+    }
+  },
+  "printed_header_footer": [],
+  "observations": [
+    "第34章首页四项本章目标与学习诊断三段全文一致；下画线学习材料、验证反馈均对应，无页眉页码。"
+  ],
+  "corrections": [],
+  "printed_issues": [],
+  "uncertain_readings": [],
+  "result": "matches_scan",
+  "semantic_truth_certified": false
+}
