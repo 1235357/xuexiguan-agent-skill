@@ -1,0 +1,93 @@
+{
+  "schema": "current-interpretation-review/1",
+  "date": "2026-10-13",
+  "passed": true,
+  "meaning_of_passed": "Three narrowly scoped derived corrections source-reviewed; not a software release approval, a full historical corpus reading claim, or proof of universal semantic truth.",
+  "source_base_commit": "9113ae1d36ea6820687d35fdfeee7910bd844ea1",
+  "source_tree": "ea40edd74c3afc666d4470c7c1e9dfee5c9b7500",
+  "changes": [
+    {
+      "id": "study23-overlap-attribution",
+      "unit_id": "23",
+      "segment_id": "23-s0023",
+      "classification": "source-attribution/application-boundary",
+      "source_pages": [
+        228
+      ],
+      "base_data_path": "references/proofread/study-data/23.json",
+      "base_data_sha256": "74e64b033d134186480316cd021ff1a57cac5a6d7119aa5f1518173a217ef54e",
+      "base_text_path": "references/proofread/study/23.md",
+      "base_text_sha256": "68c1ebcd33797f706425086f20dd0afc351440169907d1e021a5a61a9f975fef",
+      "new_data_path": "references/current-review/study-data/23.json",
+      "new_data_sha256": "f3a88b169d2316ff3afec6d309a26883e1a74c8f9e2a83889c05d888b7140727",
+      "new_text_path": "references/current-review/study/23.md",
+      "new_text_sha256": "8eb739512e0d073436428f0b87540512304bc815a9c3aa318d95c78cc9b27c9d",
+      "patches": [
+        {
+          "pointer": "/segments/22/explanation",
+          "before": "【本轮带读】成功故事把成功设输出、努力与选择设输入，但每天看书可同时落入两输入，说明未建立明确判别；继续争哪个词重要不能补此缺口。故事已由讲述者筛选抽象，还可能缺少需要的原始数据，因此应允许回搜而非只改结论。",
+          "after": "【2026-10-13复核带读】作者在这个成功故事中把成功设为输出、努力与选择设为备选输入，并把每天看书可被两种说法归类、两种单因素结论都未能泛化的情况诊断为判别模型不明确。应据此回查研究者究竟怎样界定两个输入及其与成功的关系，而不是继续只争哪个词更重要。本轮补充适用边界：不能仅凭两个概念外延有交集就断言它们不明确，第32章明确允许相交和包含关系；仍需实际检验定义、归类依据和预测任务。故事已由讲述者筛选抽象，可能缺少建模所需原始数据，应允许回到材料重新搜集。"
+        }
+      ]
+    },
+    {
+      "id": "study25-stale-scan-claim",
+      "unit_id": "25",
+      "segment_id": "25-s0021",
+      "classification": "withdrawn-derived-scan-misreading",
+      "source_pages": [
+        246
+      ],
+      "base_data_path": "references/proofread/study-data/25.json",
+      "base_data_sha256": "08f98b8905ce8f2410bf179f91fbff9eb836117cd067e1ef7b69b62f4075186a",
+      "base_text_path": "references/proofread/study/25.md",
+      "base_text_sha256": "0103679a130e93af2b016e6442a77deebb53732c973c165ed3e1ce48595e6110",
+      "new_data_path": "references/current-review/study-data/25.json",
+      "new_data_sha256": "b2adb200cadb6a89c0b70b67490e34becaf9f646d8f4e783243878b1de4242e1",
+      "new_text_path": "references/current-review/study/25.md",
+      "new_text_sha256": "5a7cf9e910f3579d43520e04bacf42a633fcb313134377f1f1443a0dec2d09ba",
+      "patches": [
+        {
+          "pointer": "/segments/20/explanation",
+          "before": "【本轮带读】i位、j位、第i+j−1位及和作为变量，展示文字熟而无具体位数对象的理解难度。扫描原句确作“若和超过10，则向前进1”，在恰好10和多十进位边界有运算范围疑点；保留原字并记录，不把此例作完整通用乘法算法。 实际对照PDF246，原扫描引文印为“就应该加在和的第 i+j−1 位上”，前阶段保存转写的引文写“积的第 i+j−1 位上”；其后说明两版均写“和的第 i+j−1 位”。这是可定位的来源差异，扫描与转写全文均保留，不把转写的数学措辞默认为作者原印。",
+          "after": "【2026-10-13复核带读】i位、j位、第i+j−1位及和作为变量，展示文字熟而无具体位数对象的理解难度。原扫描引文与当前转写均为“就应该加在积的第 i+j−1 位上”；随后解释句原印则为“和的第 i+j−1 位”，两处措辞分别照录。旧带读曾误称扫描引文为“和”，本次实际重新查看原图后撤销该判断，历史记录保留。扫描原句“若和超过10，则向前进1”在恰好10和多十进位边界有运算范围疑点；保留原字，不把此例当完整通用乘法算法。"
+        },
+        {
+          "pointer": "/chapter_reconstruction/fields/unresolved_questions",
+          "before": "PDF246/25-s0021“若和超过10，则向前进1”扫描一致：恰10及多十进位未覆盖，保留原式，待作者意图复核；PDF243/0015大前提追根归纳的概括与PDF244/0016非归纳公理例外要限定而不悄改；PDF242—243/0014无法证明却“一定程度上证明”用词范围保留。本轮又明确定位PDF246引文原扫描“和”、前阶段转写“积”的差异，其后说明均为“和”；原扫描与转写完整保留，作者是否意在修正算术措辞尚待确认。独立复核与未见应用的当前执行状态以相应结构化证据为准；semantic_truth_certified=false。",
+          "after": "PDF246/25-s0021“若和超过10，则向前进1”扫描一致：恰10及多十进位未覆盖，保留原式，待作者意图复核；PDF243/0015大前提追根归纳的概括与PDF244/0016非归纳公理例外要限定而不悄改；PDF242—243/0014无法证明却“一定程度上证明”用词范围保留。2026-10-13重新查看原页确认：PDF246引文原印与当前转写均为“积”，随后解释句为“和”。撤销旧带读所谓扫描与转写在此不同的判断；旧说法作为历史误读保留，不再作为当前疑点。独立复核与未见应用的当前执行状态以相应结构化证据为准；semantic_truth_certified=false。"
+        }
+      ]
+    }
+  ],
+  "figure_review": "references/current-review/figure-overrides.json",
+  "historical_withdrawals": "references/current-review/superseded-p246-claims.json",
+  "review_basis": [
+    "PDF246 original pixels independently rechecked by page reader, book reviewer and coordinating reader; current original text already says积.",
+    "PDF264 original crop and full PDF enlarged independently checked; output label e, not c.",
+    "Chapter23 author inference retained and attributed; chapter32 intersecting/nested extensions support the explicitly labelled applicability qualification."
+  ],
+  "fresh_reading_scope": {
+    "current_units": 37,
+    "scan_pages_actually_viewed": 350,
+    "original_figure_crops_actually_viewed": 83,
+    "current_study_units_read": 37,
+    "new_body_transcription_errors_confirmed": 0,
+    "all_repository_history_semantically_reread": false,
+    "entire_git_history_available": false
+  },
+  "fresh_open_book_tests": {
+    "first_attempt_cases": 68,
+    "supported": 61,
+    "needs_supplement_or_partial": 6,
+    "failed": 1,
+    "feedback_informed_new_transfer_cases": 7,
+    "transfer_core_requirements_supported": 7,
+    "nonblocking_caveat": "One transfer answer unnecessarily assumed a station-only domain; preserve this ambiguity rather than treat it as a prompt condition.",
+    "boundary": "Finite source-grounded newly authored cases, open-book; not lifetime novelty or complete understanding certification."
+  },
+  "preservation": "All original assets, current proofread text and prior study/history remain byte-identical. New copies supersede only listed derived fields.",
+  "semantic_truth_certified": false,
+  "figure_review_sha256": "c6d738c92c550c6e43db6a2f4db0ad805bfcbbc5dd02f6470bdc4e1d70da1c8f",
+  "historical_withdrawals_sha256": "9f8b562fd86d5924d0959c993af57300aa1026ad9affcd97a4761bb64413cf1d"
+}

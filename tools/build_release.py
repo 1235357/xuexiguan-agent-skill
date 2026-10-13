@@ -121,7 +121,12 @@ def write_archive(output: Path, top: str, entries: list[dict], metadata: dict) -
     try:
         with zipfile.ZipFile(temporary, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6, allowZip64=True) as z:
             for e, row in zip(entries, rows):
-                info = zip_info(f"{top}/{row['path']}", row["mode"], row["size"] >= 2 * 1024 * 1024 or row["path"].endswith((".png", ".jpg", ".gz", ".zip", ".pdf")))
+                # A caller may request lossless ZIP compression for large plain-text
+                # resources. Default behavior for existing full/cloud builds is unchanged.
+                stored = row["size"] >= 2 * 1024 * 1024 or row["path"].endswith((".png", ".jpg", ".gz", ".zip", ".pdf"))
+                if e.get("compress") is True:
+                    stored = False
+                info = zip_info(f"{top}/{row['path']}", row["mode"], stored)
                 if "source" in e:
                     with Path(e["source"]).open("rb") as source, z.open(info, "w", force_zip64=True) as target:
                         shutil.copyfileobj(source, target, length=1024 * 1024)

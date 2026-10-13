@@ -99,3 +99,12 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 npm 现提供仅含离线安装器的构建目标，完整书籍仍由源仓库及完整 Release 保存。安装须使用 `--source` 指向已授权的完整 clone；不再建议让 npm 打包整部书。详情见 [安装说明](docs/INSTALLATION.md)。安装器在写入前验证源 package.json，避免错误源产生无回执的半成品安装。平台保存或上传错误另行验证，不归因于未证实的容量阈值。
 
 2026-10-13 所有者最新要求：完整书籍仓库及 Release 保持私有，继续个人阅读用途的校对与升级；npm 构建仅含安装器。
+
+
+## 2.0.3：单一网页全书技能与来源复核
+
+本版新增`read-xuexiguan-v2.0.3-web.zip`构建：全37单元完整校对文字、37份带读、旧批注／校对历史及83张原图，内部MD/JSON可直接读取，不依赖gzip解码或Obsidian协议。ZIP必须实际小于账户界面所示25MB；普通聊天附件不等于技能安装，本地通过不等于托管导入成功。完整约1GB原PDF、350扫描及交付二进制继续保存在私有[v2.0.2 Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.2)，旧80附件不替换。
+
+新增[当前派生复核层](skills/read-xuexiguan/references/current-review/README.md)：23章作者推论的适用边界、25章旧扫描误读撤回、27图e/c误读撤回。全部作者／原件／旧校对历史原字节保留。37单元当前正文和带读、350页、83图已实际复读；其余独特历史内容审读仍有待处理项，不声称全仓库语义已审完。版本更新不证明平台每轮自动调用。
+
+构建要求干净已提交的当前源：`python tools/build_text_skill.py --output /absolute/path/outside-repository`；有经认证的同树远端提交元数据时同样支持`--verified-remote-commit`。单网页发行使用单独ZIP/清单/审计报告，不向旧37章节包组装索引混入新资产。根npm包继续private，书籍内容不发布到公共npm。

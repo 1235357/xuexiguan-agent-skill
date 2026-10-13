@@ -1,5 +1,7 @@
 # 原文与本轮逐段带读
 
+> 当前导航：见[current-review/README.md](current-review/README.md)和[最新带读索引](current-review/study-index.json)。作者扫描／原图、当前校对原文、最新明确标识的复核带读、旧带读／历史记录分层判断。下文旧固定路径及旧日期验收记录保留其历史身份。23/25新带读及27图复核优先于已撤回的旧解释；不是改写作者原文。
+
 完整原书在 `references/units/`、`references/pages/` 和原件资产中，原件不改。使用 `python scripts/study.py chapter 01` 或 `segment 01-s0007` 按“完整原段 → 【本轮带读】”顺序阅读。`--json` 返回完整原段及独立解释；按段源哈希和连续原段拼接可以核对没有内删减。
 
 `references/study-index.json` 报告实际完成范围；`study-evidence/` 保存每段、每页、每图、九项整章重构、独立复核和未见验证。只有实际执行的结果才计入完成。原书索引、待审模板或结构通过不证明吸收全部作者本意。

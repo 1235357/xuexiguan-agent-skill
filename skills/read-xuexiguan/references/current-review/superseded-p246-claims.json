@@ -1,0 +1,552 @@
+{
+  "schema": "historical-false-assertion-crosswalk/1",
+  "source_commit": "9113ae1d36ea6820687d35fdfeee7910bd844ea1",
+  "source_tree": "ea40edd74c3afc666d4470c7c1e9dfee5c9b7500",
+  "finding": "PDF246 quotation box reads 积; following explanatory prose reads 和. Historical review/correction claims of a scan=和 versus transcription=积 difference are false, and propagated into active chapter25 study layers.",
+  "primary_evidence": {
+    "scan_path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0246.png",
+    "scan_sha256": "e5eca1a0e7af83acabd42f4d74550452549a47dc9ffcbe5f692ea53afc0eb755",
+    "pdf_page": 246,
+    "printed_page": 240,
+    "observed_quote": "就应该加在积的第 i+j−1 位上",
+    "observed_following_prose": "和的第 i+j−1 位",
+    "boundary": "Fresh original-pixel review supersedes listed historical assertions; already rejected proposals remain classified separately."
+  },
+  "false_assertion_unique_strings": 16,
+  "false_assertion_occurrences": 56,
+  "false_assertion_occurrences_by_state": {
+    "active_study_dependency_at_audit_start": 4,
+    "preserved_historical_assertion": 47,
+    "rejected_or_superseded_historical_proposal": 5
+  },
+  "false_assertion_groups": [
+    {
+      "id": "177740c4ea90851c124a0e14a599951afc866f086e47d10542417e4c427c4c99",
+      "before": "【本轮带读】i位、j位、第i+j−1位及和作为变量，展示文字熟而无具体位数对象的理解难度。扫描原句确作“若和超过10，则向前进1”，在恰好10和多十进位边界有运算范围疑点；保留原字并记录，不把此例作完整通用乘法算法。 实际对照PDF246，原扫描引文印为“就应该加在和的第 i+j−1 位上”，前阶段保存转写的引文写“积的第 i+j−1 位上”；其后说明两版均写“和的第 i+j−1 位”。这是可定位的来源差异，扫描与转写全文均保留，不把转写的数学措辞默认为作者原印。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/corrections/25.json",
+          "pointer": "/segments/25-s0021/explanation",
+          "file_sha256": "a69615e3a27f48f1345178540428d35cddca000b790f3f4369cff46934caaf7b",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/corrections/25.json",
+          "pointer": "/segments/25-s0021/explanation",
+          "file_sha256": "a69615e3a27f48f1345178540428d35cddca000b790f3f4369cff46934caaf7b",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/proofread/study-data/25.json",
+          "pointer": "/segments/20/explanation",
+          "file_sha256": "08f98b8905ce8f2410bf179f91fbff9eb836117cd067e1ef7b69b62f4075186a",
+          "scope": "active_study_dependency_at_audit_start"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/proofread/study/25.md",
+          "line": 512,
+          "start_char": 10103,
+          "end_char": 10337,
+          "file_sha256": "0103679a130e93af2b016e6442a77deebb53732c973c165ed3e1ce48595e6110",
+          "scope": "active_study_dependency_at_audit_start"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-data/25.json",
+          "pointer": "/segments/20/explanation",
+          "file_sha256": "d6f2818ffb021338ea1dbcaa5ccc373b1d57062491118ed4b2f4a1b03b7444c2",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/segment_checks/20/explanation",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study/25.md",
+          "line": 509,
+          "start_char": 9924,
+          "end_char": 10158,
+          "file_sha256": "ae76f695147c80164117482274c328f5607591b701f2929a43c6a7c6c116e11c",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "45359954c3b67426a93fb3152ba1e3dc59698c5926f3a99c938c842ef513a5b8",
+      "before": "PDF246/25-s0021“若和超过10，则向前进1”扫描一致：恰10及多十进位未覆盖，保留原式，待作者意图复核；PDF243/0015大前提追根归纳的概括与PDF244/0016非归纳公理例外要限定而不悄改；PDF242—243/0014无法证明却“一定程度上证明”用词范围保留。本轮又明确定位PDF246引文原扫描“和”、前阶段转写“积”的差异，其后说明均为“和”；原扫描与转写完整保留，作者是否意在修正算术措辞尚待确认。独立复核与未见应用的当前执行状态以相应结构化证据为准；semantic_truth_certified=false。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/corrections/25.json",
+          "pointer": "/source_reconstruction/unresolved_questions",
+          "file_sha256": "a69615e3a27f48f1345178540428d35cddca000b790f3f4369cff46934caaf7b",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/corrections/25.json",
+          "pointer": "/source_reconstruction/unresolved_questions",
+          "file_sha256": "a69615e3a27f48f1345178540428d35cddca000b790f3f4369cff46934caaf7b",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/proofread/study-data/25.json",
+          "pointer": "/chapter_reconstruction/fields/unresolved_questions",
+          "file_sha256": "08f98b8905ce8f2410bf179f91fbff9eb836117cd067e1ef7b69b62f4075186a",
+          "scope": "active_study_dependency_at_audit_start"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/source_reconstruction/unresolved_questions",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "2db4efb4da2b4bb86b26e628a5d6a23018e937f4467a0bde0287e93fe1674398",
+      "before": "实际查看PDF246，原扫描首段引文写就应该加在和的第i+j−1位上，而25-s0021保存引文写积的第i+j−1位上。新解释直接沿用积字，仅记录超过10/进1的算法边界，漏掉确定的和/积版本差异。须在新增来源说明层同时标出原扫描和转写原字，不修改任何原件；变量示缺对象的论证仍成立。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "f98fc17f5f227431c9072fa961f1a6f27fadf4d4055cf50cbe4b6a4a98eb4a35",
+      "before": "进位边界、公理例外及证明措辞疑点已保留，但遗漏本次确认的PDF246和的第i+j−1位与转写积的第i+j−1位的确定版本差异。需新增清楚来源记录后再审此项；不得悄改扫描或原转写。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "0fc1c972965b74e15e26e2a53cd2c57e543117461edf38a784664d8c5e908e8f",
+      "before": "竖式引文原印加在和的第i+j−1位上，保存转写引文为积的；后面的解释句仍印和的。另原印若和超过10，则向前进1。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/scan_checks/0/observation",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/scan_checks/0/observation",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/scan_checks/0/observation",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/scan_checks/0/observation",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "bc70cfb665548eedeeb33019aa85cc0993034a3ae46a98e1273a196e0a75ac75",
+      "before": "25-s0021 / PDF246：原扫描引文“和的第i+j−1位”与保存转写“积的第i+j−1位”差异未在本轮解释及unresolved_questions中标出。要求新增来源差异说明层，保留全部原字与原件。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/missing_or_distorted_content/0",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/missing_or_distorted_content/0",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/review-history/25-first-changes-required.json",
+          "pointer": "/missing_or_distorted_content/0",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-24/reviews/25.json",
+          "pointer": "/missing_or_distorted_content/0",
+          "file_sha256": "b23e185197b40e39103a6409e83e15163e88f481ca00f71aa31c0b9eb6e3b94a",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "5b0bbd5bf4da0a9038fecb2d71d10509076caae304bda1e3eca9488095c79da4",
+      "before": "本次独立实际打开PDF246：扫描引文印和的第i+j−1位，保存原转写印积的第i+j−1位；后说明两版均为和。当前带读已明确分开版本且未改原字；超过10/进1的运算边界疑点仍保留，未把例子当完整算法。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/source_support_findings/20/finding",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/independent_review/source_support_findings/20/finding",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "cef6c300916738f06d2816b794fd4b33e8f831530097cc0fb3e3c9711734ddd3",
+      "before": "修订现在明确记录PDF246扫描和与保存转写积的确定差异，和/积两版原件保留；恰10及多十进位、公理来源概括与例外、证明措辞张力均诚实保留。未把作者算术原意宣告已解决。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/independent_review/chapter_reconstruction_findings/8/finding",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "4f1ebb5609af656c30467bc2e3a414967971ccdec5fba8883baa1c6503a08cf2",
+      "before": "抽象变量缺对象、竖式引文确印和的第i+j−1位，后说明亦为和；超过10/进1原印。概念图只有说明，无新图，脱节两方向在页。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/scan_checks/8/observation",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/scan_checks/8/observation",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/scan_checks/8/observation",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/scan_checks/8/observation",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/independent_review/scan_checks/8/observation",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "9824b23d547a197683e23eea6b0a00f2e0a24399168a96015714ca558aadc5d5",
+      "before": "25原扫描和/保存转写积的确定差异已记录，原件不改；算法进位、公理概括例外和证明措辞疑点仍未消除。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/shard-28/checkpoint.json",
+          "pointer": "/caveats_retained/2",
+          "file_sha256": "9c8ce330277838d45653797254176299de71a46fccb33607fda085eeca94ec57",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-28/checkpoint.json",
+          "pointer": "/caveats_retained/2",
+          "file_sha256": "9c8ce330277838d45653797254176299de71a46fccb33607fda085eeca94ec57",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "64277c41a6ad8d4cd52ef5282582375e7bfc8907814f830e9e4fdefe1062d573",
+      "before": "原扫描字形为和而非积。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/CHECKPOINT-structural-audit.json",
+          "pointer": "/corrections/56/rationale",
+          "file_sha256": "227641f84d97229469e9379af2613f53222b864254801dc0f21cf49a1c675a86",
+          "scope": "rejected_or_superseded_historical_proposal"
+        },
+        {
+          "path": "docs/proofreading/2026-10-12/history/p0246-initial.json",
+          "pointer": "/corrections/0/rationale",
+          "file_sha256": "0d6eb9a5484ec2ee2dd6a62dfbf28ca89b306feb9971f322fae47cf19fd95f03",
+          "scope": "rejected_or_superseded_historical_proposal"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "f664a1934b71ad2a45777f3c47cf16bd633b25bbfd929c43481ae6052eb028e1",
+      "before": "原印引文为“就应该加在和的第i+j−1位上”；现转写在此处使用积字，属实字差异。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/history/p0246-initial.json",
+          "pointer": "/observations/0",
+          "file_sha256": "0d6eb9a5484ec2ee2dd6a62dfbf28ca89b306feb9971f322fae47cf19fd95f03",
+          "scope": "rejected_or_superseded_historical_proposal"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "0a849a13c7ac259760dedd55da2e0cd30879e6eacab3f1c946199108053d8ca6",
+      "before": "【本轮重构】PDF246/25-s0021“若和超过10，则向前进1”扫描一致：恰10及多十进位未覆盖，保留原式，待作者意图复核；PDF243/0015大前提追根归纳的概括与PDF244/0016非归纳公理例外要限定而不悄改；PDF242—243/0014无法证明却“一定程度上证明”用词范围保留。本轮又明确定位PDF246引文原扫描“和”、前阶段转写“积”的差异，其后说明均为“和”；原扫描与转写完整保留，作者是否意在修正算术措辞尚待确认。独立复核与未见应用的当前执行状态以相应结构化证据为准；semantic_truth_certified=false。",
+      "aliases": [
+        {
+          "path": "skills/read-xuexiguan/references/proofread/study/25.md",
+          "line": 794,
+          "start_char": 15641,
+          "end_char": 15920,
+          "file_sha256": "0103679a130e93af2b016e6442a77deebb53732c973c165ed3e1ce48595e6110",
+          "scope": "active_study_dependency_at_audit_start"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study/25.md",
+          "line": 791,
+          "start_char": 15455,
+          "end_char": 15734,
+          "file_sha256": "ae76f695147c80164117482274c328f5607591b701f2929a43c6a7c6c116e11c",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "2cc60c44f86f591095a1caad7962da58e2ae299eedb0bb83c81d8633effdf069",
+      "before": "PDF246原扫描引文和、保存转写引文积；后说明两版均和。此确定版本差异已新增解释，作者是否意在完整乘法算法仍未确定。",
+      "aliases": [
+        {
+          "path": "docs/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/retained_source_uncertainties/0",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "docs/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/retained_source_uncertainties/0",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/reviews/25.json",
+          "pointer": "/retained_source_uncertainties/0",
+          "file_sha256": "6242fcf782dbf5cb50ba6260b1fb07f621c76ec3578ae7bea61456b7a8ae8398",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/acceptance/2026-10-10/shard-28/reviews/25.json",
+          "pointer": "/retained_source_uncertainties/0",
+          "file_sha256": "a2b28e28dcd00efd7c9f306f406b8695ae32a293cb3448248f3dffcd666e515a",
+          "scope": "preserved_historical_assertion"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/study-evidence/25.json",
+          "pointer": "/independent_review/retained_source_uncertainties/0",
+          "file_sha256": "c1cb764d4d49ba738c85ea9b03eb2f5ded54fd6ba0f19ac27e5dae432da3af19",
+          "scope": "preserved_historical_assertion"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "d39e977e472c0bf96e353985f7946b196c48ddfe1edc0720b4ff05ba3108b8fe",
+      "before": "i、j、i+j−1、10和1逐个核对，原引文确作和。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/history/p0246-initial.json",
+          "pointer": "/coverage/math_and_foreign_symbols/note",
+          "file_sha256": "0d6eb9a5484ec2ee2dd6a62dfbf28ca89b306feb9971f322fae47cf19fd95f03",
+          "scope": "rejected_or_superseded_historical_proposal"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    },
+    {
+      "id": "7d32c35d40fda2865db624cdb6702c0982581ce8adc35ed3542881748d5266ad",
+      "before": "原印超过10和进1有算法边界疑点，且原引文用和，校对层均照录，不能按数学常识修正。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/history/p0246-initial.json",
+          "pointer": "/printed_issues/0/note",
+          "file_sha256": "0d6eb9a5484ec2ee2dd6a62dfbf28ca89b306feb9971f322fae47cf19fd95f03",
+          "scope": "rejected_or_superseded_historical_proposal"
+        }
+      ],
+      "classification": "false_scan_reading_in_historical_assertion"
+    }
+  ],
+  "already_rejected_proposed_replacement_groups": [
+    {
+      "id": "2d81bff5d55eeab6cb09a243b3adf5cf37ee6409fbfbaad7e5340e809224fe3a",
+      "before": "就应该加在和的第$i+j-1$位上",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/CHECKPOINT-structural-audit.json",
+          "pointer": "/corrections/56/after",
+          "file_sha256": "227641f84d97229469e9379af2613f53222b864254801dc0f21cf49a1c675a86",
+          "scope": "rejected_or_superseded_historical_proposal"
+        },
+        {
+          "path": "docs/proofreading/2026-10-12/history/p0246-initial.json",
+          "pointer": "/corrections/0/after",
+          "file_sha256": "0d6eb9a5484ec2ee2dd6a62dfbf28ca89b306feb9971f322fae47cf19fd95f03",
+          "scope": "rejected_or_superseded_historical_proposal"
+        }
+      ],
+      "classification": "rejected_proposed_replacement_not_author_text"
+    }
+  ],
+  "already_rejected_proposed_replacement_occurrences": 2,
+  "earlier_accurate_record": {
+    "path": "skills/read-xuexiguan/assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/校对记录.md",
+    "file_sha256": "76d0c82ecfd9d3a14ccf3a4ef45be72c3157d61b1bf6c739e77757df61cb5266",
+    "line": 45,
+    "start_char": 3438,
+    "end_char": 3592,
+    "exact_text": "| [[[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/原页索引#^pdf-0246\\|PDF 246／书 240]] | 原书示例框“若和超过10，则向前进1”按原书完整保留，不将其改成另一个算法规则；框内“积的”与框后“和的”措辞不同，照录两处原字 |",
+    "text_sha256": "a0aac69439dcec23849ffa6b6d5b3ba971a2af7fa03037885f40ba79cb1466e8",
+    "status": "earlier_record_consistent_with_fresh_pixels_not_independent_pixel_verification_in_this_subtask"
+  },
+  "subsequent_rejection_records": [
+    {
+      "id": "87e207b6a089eb197b63f8f34343400ec83c0e8856ce2b8ee7214559c3ab7477",
+      "before": "完整扫描和高倍局部均支持保留紫框积；解释中独立和字有下画线，确认仅补充该格式。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/independent/p0246.json",
+          "pointer": "/checks/0/rationale",
+          "file_sha256": "9150e19eebea14cec126208c6d7e17c40ef66926f4c7d1942c6c10be88ce61f3"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/proofread/independent-reviews/p0246.json",
+          "pointer": "/checks/0/rationale",
+          "file_sha256": "9150e19eebea14cec126208c6d7e17c40ef66926f4c7d1942c6c10be88ce61f3"
+        }
+      ]
+    },
+    {
+      "id": "af00b6e97279fc1cec3ed614fef56b0729d915674e4256fad74a29f6d280dfb0",
+      "before": "原印紫框为就应该加在积的第i+j−1位上；原转写此处正确。初审误作和的提案经独立放大拒绝并保留history。",
+      "aliases": [
+        {
+          "path": "docs/proofreading/2026-10-12/pages/p0246.json",
+          "pointer": "/observations/0",
+          "file_sha256": "69bbc0040e3b50488f4fbbcad275634260623a7ebf3d651437069151c4a7858e"
+        },
+        {
+          "path": "skills/read-xuexiguan/references/proofread/page-reviews/p0246.json",
+          "pointer": "/observations/0",
+          "file_sha256": "69bbc0040e3b50488f4fbbcad275634260623a7ebf3d651437069151c4a7858e"
+        }
+      ]
+    }
+  ],
+  "required_action": "Preserve all originals and historical records. Add an active supersession crosswalk covering the exact hashes/pointers; route current study25 explanation and reconstruction away from the false version-difference claim. Do not infer proofread passage replacement from acceptance PASS.",
+  "limits": [
+    "All listed before strings were read in full. Aliases are exact decoded-string duplicates, not independent corroboration.",
+    "This is a known-assertion crosswalk of JSON leaves and Markdown lines in the current tracked corpus, not a proof that every possible paraphrase or executable string was found.",
+    "Source files are unchanged."
+  ]
+}

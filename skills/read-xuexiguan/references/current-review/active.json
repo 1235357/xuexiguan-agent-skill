@@ -1,0 +1,11 @@
+{
+  "schema": "active-interpretation-review/1",
+  "complete": true,
+  "scope": "Three specifically reviewed derived corrections only",
+  "base_study_index": "references/proofread/study-index.json",
+  "base_study_index_sha256": "f8d16fce39d7d90d7e28fa74aad0569ee5b471a277a48b221365e70f87c713a7",
+  "study_index": "references/current-review/study-index.json",
+  "study_index_sha256": "70271332b9230d2df563243ee7fee9206a9fd33fe1c5ea48ff9f0796bc5bf863",
+  "report": "references/current-review/report.json",
+  "report_sha256": "2f24b10b426af90f8ad444341935aee4443108bf1d8ae149ea7f8225337dfd8b"
+}

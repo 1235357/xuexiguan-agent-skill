@@ -7,6 +7,12 @@ description: "读取和运用于建国《学习观：从感觉懂了到真正学
 
 版本：1.1.0。将本 skill 根目录作为相对路径基准。运行辅助命令时切换到此目录；脚本自身也能从任意工作目录定位资源。使用 Python 3.9+；阅读、检索、还原和验证均不依赖第三方库或在线服务。
 
+## 2026-10-13：当前带读复核层
+
+先读 [最新复核说明](references/current-review/README.md) 和 [当前带读索引](references/current-review/study-index.json)。作者原扫描／原图是印刷内容证据；当前校对正文不变；23、25单元的新带读副本优先于旧解释，27图的最新复核撤回旧c误读。`study.py`默认核验此索引和来源哈希后读取；`--prior-transcription`保留历史入口。无CLI时按索引的`path`直接读取普通Markdown，不把旧固定路径当作最新解释。历史PASS与旧视觉断言不能推翻实际原图；完整历史仍保存。
+
+原书第34章的流程是继承知识的可调整循环，不是每条回复的固定仪式。按用户的默认使用要求，先判断本次任务是否涉及模型／记忆，再读相关完整原段、定义和必要图像；不强行塞入术语。平台是否实际自动加载仍需账户验证，文档不能保证每轮加载。
+
 ## 最终逐字校对层的读取优先级
 
 先检查 `references/proofread/active.json`。仅当其 `complete:true` 且所指报告 `passed:true` 时，默认阅读入口才使用独立确认的增量校对转写。没有active文件时使用历史转写；存在但未通过时，默认入口拒绝读取，须先检查报告。不据理解验收记录推断逐字校对已完成。`book.py` 的页、章、段、搜索和读图上下文、`study.py` 的原段带读、`understanding.py packet/path/template` 及 `reading_ledger.py` 使用同一当前版本。运行 `python scripts/verify_proofread.py` 验证已启用层的完整正文与读取一致性。

@@ -1,0 +1,24 @@
+{
+  "schema": "reviewed-figure-overrides/1",
+  "figures": [
+    {
+      "figure_id": "figure-page-0264",
+      "labels": [
+        "27-1"
+      ],
+      "pdf_page": 264,
+      "printed_page": 258,
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0264.png",
+      "sha256": "fea63f78d5b4085b3faf5ee8f5cafeb47a3701b8f33485be8886aeef7d01666c",
+      "supersedes": {
+        "path": "references/study-evidence/27.json",
+        "pointer": "/visual_checks/0/observation",
+        "file_sha256": "5130fd780382600edf50bcdce3d789ccb59427743dd43748214527df12c19425",
+        "before": "图27-1上蓝框共象层：粉色输入概念变量→绿色输出概念变量，箭头下映射规律；下粉框对象层，输入常量1/2/n分别连到输出b/a/b，输出c仍在输出群中。两侧虚线内涵把概念连接常量群，中间虚线括罩提示共享对应；不能把例示的箭头当成穷尽输入空间。"
+      },
+      "observation": "图27-1上层为输入概念变量→输出概念变量，箭头标映射规律；下层输入常量1、2、n分别连到输出b、a、b。输出标签为a、b、e，其中e没有示范入边但仍属于输出概念的陪域。两侧的内涵关系连接概念和常量群；上层规律统摄下层具体关系。旧记录把e误读成c，本次据原图及完整PDF放大复核撤回；原PNG、正文与历史记录均未改。",
+      "source_review_status": "supported",
+      "boundary": "Actual pixel reading supports these labels/topology; does not certify all author intent."
+    }
+  ]
+}
