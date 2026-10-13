@@ -1,0 +1,47 @@
+{"agent": "codex", "source_kind": "final-plugin-zip-offline", "passed": true}
+{"agent": "claude-code", "source_kind": "final-plugin-zip-offline", "passed": true}
+{"agent": "codex", "source_kind": "final-plugin-zip-community-local", "passed": true}
+{"agent": "claude-code", "source_kind": "final-plugin-zip-community-local", "passed": true}
+{
+  "schema": "final-release-installation-executed/1",
+  "passed": true,
+  "tested_at_utc": "2026-10-13T04:49:41.922850+00:00",
+  "source_commit": "34f42b75dbfe6993798c4c54eda8edb78247f175",
+  "final_skill_asset": {
+    "file": "read-xuexiguan-v2.0.1-skill-full.zip",
+    "sha256": "908d5ed4e6afe88b3275ec43050b00c2defe1a737abe6427f6eb959fc9d0a93e"
+  },
+  "final_plugin_asset": {
+    "file": "xuexiguan-agent-skill-v2.0.1-plugin.zip",
+    "sha256": "cd2ac8813d1a719e0a949b848c8d1fa9d9278904bae01a790a2428d7becacd2c"
+  },
+  "community_cli": "skills@1.7.2",
+  "telemetry_disabled": true,
+  "npm_audit_and_lifecycle_scripts_disabled": true,
+  "actual_final_offline_installations": 2,
+  "actual_final_community_local_installations": 2,
+  "previous_private_git_checks": [
+    {
+      "source_kind": "private-git",
+      "agent": "codex",
+      "installed_files": 1264,
+      "all_original_assets_match": true,
+      "original_asset_count": 704,
+      "original_asset_bytes": 978028380,
+      "installed_study_completed_units": 29
+    },
+    {
+      "source_kind": "private-git",
+      "agent": "claude-code",
+      "installed_files": 1264,
+      "all_original_assets_match": true,
+      "original_asset_count": 704,
+      "original_asset_bytes": 978028380,
+      "installed_study_completed_units": 29
+    }
+  ],
+  "previous_private_git_checks_are_final_release_validation": false,
+  "hosted_account_import_tested": false,
+  "semantic_truth_certified": false,
+  "scope": "Final plugin ZIP extracted locally; actual complete installations match every source entry of the final full Skill ZIP. Historical private Git checks retain their earlier checkpoint scope."
+}

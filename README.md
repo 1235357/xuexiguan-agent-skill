@@ -6,6 +6,8 @@
 
 **当前最终校对通过（2026-10-12）：**350页实际逐字比较完成，153项修正全部独立确认；37单元、1055段、83原图完整保留，111次完整章节读取一致。默认Skill入口已使用新增校对层，原件与历史记录保留。查看[最终报告](docs/proofreading/2026-10-12/FINAL.md)及[当前来源层](skills/read-xuexiguan/references/proofread/README.md)。当前校对版发行入口为[v2.0.1](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.1)；历史v2.0.0附件保持原版。
 
+**2.0.1正式发行验证完成（2026-10-13 UTC）：**42个附件已重新实际下载并核对SHA-256；37个Cloud包各运行全书37单元，4份完整安装各2724文件逐字节一致。main中的Skill与正式发行包保持相同内容，新增最终证据见[发行验证报告](docs/RELEASE-VERIFICATION-2.0.1.md)。
+
 ## 完整内容与增量组织
 
 | 内容 | 保存与Agent入口 |
@@ -85,7 +87,7 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 `python scripts/study.py chapter 01`按“完整原段 → 明确标签 → 新增带读”读取。37章/前置单元的完整解释、旧批注、真实答案与初次复核缺陷均可追溯，有限验收不承诺所有可能作者意图。正式发布提供完整Skill、完整插件和37份Cloud包；平台入口与实际容量见[安装说明](docs/INSTALLATION.md)。
 
 
-## 正式发行验收（2026-10-12 UTC）
+## 正式发行验收（历史 v2.0.0，2026-10-12 UTC）
 
 [v2.0.0 Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0)已正式发布，42个明确附件全部实际下载校验通过；37个Cloud包已逐包完整实跑，4次最终完整安装均逐字节通过。当前27个自有仓库完整核对，只有本书和论文指南两个Skill，均已升级并发布。查看[最终证据](docs/RELEASE-VERIFICATION-2.0.0.md)与[下载/安装选择](docs/INSTALLATION.md)。
 

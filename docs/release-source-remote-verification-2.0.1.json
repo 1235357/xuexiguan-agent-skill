@@ -1,0 +1,16 @@
+{
+  "schema": "xuexiguan-remote-verification/1",
+  "status": "PASS",
+  "repository": "1235357/xuexiguan-agent-skill",
+  "ref": "34f42b75dbfe6993798c4c54eda8edb78247f175",
+  "verified_commit": "34f42b75dbfe6993798c4c54eda8edb78247f175",
+  "verified_tree": "d06eb0b2c1f6b58f1226936be4810d2d0ebd9fbc",
+  "verified_at_utc": "2026-10-13T04:53:44.645544+00:00",
+  "files_verified": 3836,
+  "raw_bytes_verified": 1021290182,
+  "largest_file_bytes": 33554432,
+  "complete_remote_tree": true,
+  "raw_local_equals_committed_equals_remote": true,
+  "method": "Every raw file's Git blob SHA-1, size and mode equals the local commit and GitHub complete tree. Source SHA-256 verification and restoration tests are separate bundled reports.",
+  "boundary": "Remote delivery integrity, not visual proofreading or semantic mastery."
+}

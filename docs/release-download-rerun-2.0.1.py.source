@@ -1,0 +1,97 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import sys
+import time
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, build_opener
+
+sys.path.insert(0, '/workspace/scratch/c233b54e0430/xuexiguan-agent-skill/tools')
+from publish_release import API, HEADERS, SafeRedirect, api, credential, save
+
+repository = '1235357/xuexiguan-agent-skill'
+source_commit = '34f42b75dbfe6993798c4c54eda8edb78247f175'
+out = Path('/workspace/scratch/c233b54e0430/release-v2.0.1-published')
+report = Path('/workspace/scratch/c233b54e0430/published-release-verification-2.0.1.json')
+token = credential(Path('/tmp/xg-auth/token'))
+release = api('/repos/' + repository + '/releases/tags/v2.0.1', token)
+assert not release['draft'] and release['target_commitish'] == source_commit
+assets = release['assets']
+assert len(assets) == 42 and len({a['name'] for a in assets}) == 42
+assert all(a.get('digest', '').startswith('sha256:') for a in assets)
+out.mkdir(parents=True, exist_ok=False)
+record = {'schema': 'verified-published-skill-release/1', 'repository': repository,
+          'tag_name': 'v2.0.1', 'packaged_source_commit': source_commit,
+          'release_id': release['id'], 'release_url': release['html_url'],
+          'published': True, 'published_at': release['published_at'],
+          'verification_kind': 'fresh physical download after interruption; original lost receipts are not reconstructed',
+          'started_at_utc': datetime.now(timezone.utc).isoformat(),
+          'assets': [], 'all_explicit_assets_downloaded_and_sha256_verified': False,
+          'boundary': 'Actual downloaded bytes compared to release metadata and downloaded explicit manifests; hosted account import is separate.'}
+save(report, record)
+
+def download(asset):
+    name = asset['name']
+    assert Path(name).name == name and not name.startswith('.')
+    partial = out / (name + '.partial')
+    for attempt in range(3):
+        try:
+            url = API + '/repos/' + repository + '/releases/assets/' + str(asset['id']) + '?fresh=' + str(time.time_ns())
+            request = Request(url, headers={**HEADERS, 'Accept': 'application/octet-stream', 'Authorization': 'Bearer ' + token})
+            h = hashlib.sha256()
+            size = 0
+            with build_opener(SafeRedirect()).open(request, timeout=180) as response, partial.open('wb') as target:
+                if response.headers.get_content_type() == 'application/json':
+                    raise ValueError('Metadata was returned instead of artifact bytes')
+                for block in iter(lambda: response.read(1024 * 1024), b''):
+                    target.write(block)
+                    h.update(block)
+                    size += len(block)
+            if size != asset['size'] or 'sha256:' + h.hexdigest() != asset['digest']:
+                raise ValueError('Downloaded size or digest differs for ' + name)
+            partial.replace(out / name)
+            return {'file': name, 'asset_id': asset['id'], 'size': asset['size'],
+                    'sha256': h.hexdigest(), 'server_digest': asset['digest'],
+                    'browser_download_url': asset['browser_download_url'],
+                    'downloaded_bytes': size, 'downloaded_sha256': h.hexdigest(),
+                    'downloaded_at_utc': datetime.now(timezone.utc).isoformat()}
+        except (HTTPError, URLError, TimeoutError, OSError, ValueError):
+            partial.unlink(missing_ok=True)
+            if attempt == 2:
+                raise ValueError('Physical download could not be verified: ' + name) from None
+    raise AssertionError('unreachable')
+
+with ThreadPoolExecutor(max_workers=4) as pool:
+    futures = [pool.submit(download, a) for a in sorted(assets, key=lambda a: -a['size'])]
+    for future in as_completed(futures):
+        row = future.result()
+        record['assets'].append(row)
+        save(report, record)
+        print(json.dumps({'download_verified': row['file'], 'bytes': row['size'], 'completed': len(record['assets'])}), flush=True)
+
+observed = {row['file']: row for row in record['assets']}
+index = json.loads((out / 'release-assets.json').read_bytes())
+cloud = json.loads((out / 'cloud-release-assets.json').read_bytes())
+assert index['source_commit'] == cloud['source_commit'] == source_commit
+assert index['total_zip_packages'] == 39 and len(cloud['packages']) == 37
+assert set(observed) == {r['file'] for r in index['assets']} | {'release-assets.json', 'SHA256SUMS.txt'}
+for row in index['assets']:
+    actual = observed[row['file']]
+    assert (actual['size'], actual['sha256']) == (row['size'], row['sha256'])
+for row in cloud['packages']:
+    assert (observed[row['file']]['size'], observed[row['file']]['sha256']) == (row['size'], row['sha256'])
+checksum_lines = (out / 'SHA256SUMS.txt').read_text().splitlines()
+assert len(checksum_lines) == len(index['assets'])
+for line in checksum_lines:
+    sha, name = line.split('  ', 1)
+    assert observed[name]['sha256'] == sha
+record['assets'].sort(key=lambda row: row['file'])
+record.update({'verified_at_utc': datetime.now(timezone.utc).isoformat(),
+               'all_explicit_assets_downloaded_and_sha256_verified': True,
+               'downloaded_release_and_cloud_manifests_agree': True,
+               'downloaded_SHA256SUMS_matches_all_listed_assets': True})
+save(report, record)
+print(json.dumps({'passed': True, 'actual_assets_downloaded': len(record['assets']),
+                  'all_manifest_and_checksum_links_match': True}), flush=True)

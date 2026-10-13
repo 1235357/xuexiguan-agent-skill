@@ -1,0 +1,67 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+import hashlib
+import inspect
+import json
+from pathlib import Path
+import sys
+
+sys.path.insert(0, '/workspace/scratch/c233b54e0430/xuexiguan-agent-skill/tools')
+import verify_cloud_release as original
+from publish_release import save
+
+root = Path('/workspace/scratch/c233b54e0430/xuexiguan-agent-skill')
+assets = Path('/workspace/scratch/c233b54e0430/release-v2.0.1-published')
+report_path = Path('/workspace/scratch/c233b54e0430/cloud-release-execution-2.0.1.json')
+collection = json.loads((assets / 'cloud-release-assets.json').read_bytes())
+uids = [row['unit_id'] for row in collection['packages']]
+assert len(uids) == len(set(uids)) == 37
+source = inspect.getsource(original.check)
+outer_loop = '    for unit in catalog["units"]:\n'
+assert source.count(outer_loop) == 1
+# Only partition the outer package loop. The entire shipped check body and
+# its inner 37-unit loops execute without modification for every package.
+filtered = source.replace(outer_loop,
+    '    for unit in [u for u in catalog["units"] if u["id"] in selected_unit_ids]:\n')
+started = datetime.now(timezone.utc).isoformat()
+
+def worker(partition):
+    namespace = {**original.__dict__, 'selected_unit_ids': set(partition)}
+    exec(compile(filtered, str(root / 'tools/verify_cloud_release.py'), 'exec'), namespace)
+    return namespace['check'](root, assets)
+
+groups = [uids[i::4] for i in range(4)]
+parts = []
+with ThreadPoolExecutor(max_workers=4) as executor:
+    for future in as_completed([executor.submit(worker, group) for group in groups]):
+        parts.append(future.result())
+
+results = [row for part in parts for row in part['results']]
+assert len(results) == 37 and {row['unit_id'] for row in results} == set(uids)
+for part in parts:
+    assert part['passed'] and part['source_commit'] == collection['source_commit']
+    assert part['acceptance_evidence'] == parts[0]['acceptance_evidence']
+for row in results:
+    for key in ('actual_complete_original_study_units_passed',
+                'actual_current_plain_text_study_units_passed',
+                'actual_old_annotation_units_passed',
+                'actual_prior_definitions_packet_units_passed',
+                'actual_evidence_units_checked'):
+        assert row[key] == 37
+merged = {**parts[0], 'results': sorted(results, key=lambda row: uids.index(row['unit_id'])),
+          'packages_actually_extracted_and_executed': len(results),
+          'maximum_actual_uncompressed_bytes': max(row['uncompressed_bytes'] for row in results),
+          'started_at_utc': started, 'tested_at_utc': datetime.now(timezone.utc).isoformat(),
+          'verification_runner': {
+              'workers': 4,
+              'source': 'tools/verify_cloud_release.py',
+              'source_sha256': hashlib.sha256((root / 'tools/verify_cloud_release.py').read_bytes()).hexdigest(),
+              'only_runner_adaptation': 'The outer package loop is filtered into four disjoint groups in memory. All original per-package and inner all-37-unit checks remain unchanged.',
+              'all_37_unit_checks_in_every_package': True,
+              'inputs': '42 actual downloaded Release assets, with all downloaded manifest and SHA256SUMS links verified',
+              'earlier_sequential_partial_run': 'Stopped solely to parallelize; retained progress log, never counted as a complete run.'}}
+save(report_path, merged)
+print(json.dumps({'passed': True, 'packages_actually_extracted_and_executed': len(results),
+                  'all_37_units_in_every_package': True,
+                  'unit_package_combinations': 37 * 37,
+                  'maximum_actual_uncompressed_bytes': merged['maximum_actual_uncompressed_bytes']}), flush=True)
