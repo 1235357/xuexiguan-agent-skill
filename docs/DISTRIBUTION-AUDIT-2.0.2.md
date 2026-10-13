@@ -25,3 +25,12 @@ npm 本地安装不会注册账户的 ChatGPT Skill。完整 Skill 为约1 GB；
 此前完整账户保存返回服务错误，官方第34章Cloud保存返回422，但响应未提供具体字段原因。不能据此宣称文件数、gzip或大小是根因；本轮离线验证通过也不表示ChatGPT账户注册成功。实际上传仍需在支持该导入方式的账户入口验证。
 
 按所有者最新要求，完整书库和Release应保持私有。审计时GitHub曾返回public，外部发布应在确认private后才继续。本报告不声称可见性已修改，也不声称npm或新Release已发布。
+
+
+## 随后核实的 OpenAI 插件入口缺陷
+
+官方插件ZIP入口上限为压缩100 MB、解压512 MiB、5000条目、单文件100 MiB。完整书籍插件超过其容量限制；原Cloud单技能包虽小，但没有plugin.json及skills/插件层级，不可直接当插件导入。这些问题与此前未知字段的standalone Skill保存422分别记录。
+
+新增 build_openai_plugins.py 为每个章节添加独立OpenAI插件外壳，保留其原Skill的每个字节；包含短插件名及原Skill名，预检组合长度≤64。实际第34章外壳验证及3项包格式/预算/字节回归通过。完整本地档案保留。新包仍需要用户在实际账户插件导入入口验证，未宣称已安装。
+
+来源：https://developers.openai.com/plugins/deploy/submission-errors 与 https://developers.openai.com/plugins/build/plugins （2026-10-13读取）。

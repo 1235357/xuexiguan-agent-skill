@@ -13,6 +13,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 STAMP = (1980, 1, 1, 0, 0, 0)
+VERIFIED_REMOTE_COMMIT = None
 
 def digest(path: Path) -> str:
     h = hashlib.sha256()
@@ -32,12 +33,41 @@ def tracked(root: Path) -> list[str]:
             raise ValueError("Git internals cannot enter a release")
     return names
 
-def committed_checkpoint(root: Path) -> str:
-    """A recorded source commit must identify the bytes actually being packaged."""
+def configure_remote_checkpoint(path: Path | None) -> None:
+    """Caller supplies metadata obtained from the authenticated GitHub commit API."""
+    global VERIFIED_REMOTE_COMMIT
+    VERIFIED_REMOTE_COMMIT = json.loads(path.read_text()) if path else None
+
+
+def source_provenance(root: Path) -> dict:
     status = subprocess.check_output(["git", "status", "--porcelain=v1", "-z", "--untracked-files=all"], cwd=root)
     if status:
         raise ValueError("Release construction requires a clean committed source checkpoint; commit all final files before building")
-    return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    local = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    tree = subprocess.check_output(["git", "write-tree"], cwd=root, text=True).strip()
+    remote = VERIFIED_REMOTE_COMMIT
+    if remote is None:
+        return {"source_commit": local, "local_checkout_commit": local, "source_tree": tree,
+                "remote_identity_supplied": False}
+    import re
+    sha, remote_tree = remote.get("sha", ""), remote.get("tree", {}).get("sha", "")
+    if not re.fullmatch(r"[0-9a-f]{40}", sha) or not re.fullmatch(r"[0-9a-f]{40}", remote_tree):
+        raise ValueError("Invalid supplied remote commit/tree identity")
+    repository = json.loads((root / "package.json").read_text())["repository"]["url"]
+    repository = repository.removeprefix("git+").removesuffix(".git").rstrip("/")
+    expected_url = repository.replace("https://github.com/", "https://api.github.com/repos/") + "/git/commits/" + sha
+    if remote.get("url") != expected_url:
+        raise ValueError("Remote metadata must identify this exact repository and commit API URL")
+    if tree != remote_tree:
+        raise ValueError("Local source tree differs from supplied remote commit tree")
+    return {"source_commit": sha, "local_checkout_commit": local, "source_tree": tree,
+            "remote_identity_supplied": True, "remote_commit_api_url": expected_url,
+            "remote_tree": remote_tree, "local_and_remote_trees_identical": True}
+
+
+def committed_checkpoint(root: Path) -> str:
+    """Return the actual local commit, or separately verified same-tree remote identity."""
+    return source_provenance(root)["source_commit"]
 
 def atomic_text(path: Path, value: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -185,28 +215,30 @@ def build(root: Path, output: Path, kind: str, skill_name: str | None = None) ->
             if prefix + "SKILL.md" not in selected or prefix + "references/installation.md" not in selected:
                 raise ValueError("Skill entry/installation file is untracked; stage all release files before building")
             entries = [{"path": n[len(prefix):], "source": root / n, "source_relative": n} for n in selected]
-            result.append(write_archive(output / f"{name}-v{package['version']}-skill-full.zip", name, entries, {"kind": "skill", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit}))
+            result.append(write_archive(output / f"{name}-v{package['version']}-skill-full.zip", name, entries, {"kind": "skill", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit, "source_provenance": source_provenance(root)}))
     if kind in ("plugin", "all"):
         required = {"plugin.json", ".claude-plugin/plugin.json", ".agents/plugins/marketplace.json", ".claude-plugin/marketplace.json", "package.json", "bin/install.mjs"}
         if not required.issubset(names):
             raise ValueError(f"Required distribution files are untracked: {sorted(required - set(names))}")
         entries = [{"path": n, "source": root / n, "source_relative": n} for n in names]
-        result.append(write_archive(output / f"{package['name']}-v{package['version']}-plugin.zip", package["name"], entries, {"kind": "plugin", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit}))
+        result.append(write_archive(output / f"{package['name']}-v{package['version']}-plugin.zip", package["name"], entries, {"kind": "plugin", "version": package["version"], "source_repository": package["repository"]["url"], "source_commit": commit, "source_provenance": source_provenance(root)}))
     if committed_checkpoint(root) != commit:
         raise ValueError("The committed source changed during release construction")
     output.mkdir(parents=True, exist_ok=True)
-    atomic_text(output / "release-assets.json", json.dumps({"schema": "release-assets/1", "source_commit": commit, "assets": result}, ensure_ascii=False, indent=2) + "\n")
+    atomic_text(output / "release-assets.json", json.dumps({"schema": "release-assets/1", "source_commit": commit, "source_provenance": source_provenance(root), "assets": result}, ensure_ascii=False, indent=2) + "\n")
     atomic_text(output / "SHA256SUMS.txt", "".join(f"{r['sha256']}  {r['file']}\n" for r in result))
     return result
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--verified-remote-commit", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--kind", choices=["skill", "plugin", "all"], default="all")
     parser.add_argument("--skill")
     parser.add_argument("--verify", type=Path)
     args = parser.parse_args()
+    configure_remote_checkpoint(args.verified_remote_commit)
     root = args.root.resolve()
     if args.verify:
         print(json.dumps(verify_archive(args.verify, root=root), ensure_ascii=False))

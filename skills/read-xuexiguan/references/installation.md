@@ -9,10 +9,11 @@
 | 文件类型 | 解压后入口 | 用途 |
 | --- | --- | --- |
 | `*-skill-full.zip` | `read-xuexiguan/SKILL.md` | 本地完整技能安装；云端导入选Cloud包 |
-| `*-plugin.zip` | `xuexiguan-agent-skill/plugin.json` 与 `.claude-plugin/plugin.json` | Agent Plugins / Claude Code 插件入口 |
-| `read-xuexiguan-<unit>-cloud-skill.zip`（仅学习观） | 同名单根目录里的 `SKILL.md` | 有容量限制的云端技能导入入口 |
+| `xuexiguan-agent-skill-*-plugin.zip` | `xuexiguan-agent-skill/plugin.json` 与 `.claude-plugin/plugin.json` | 完整本地插件；超出 OpenAI 插件 ZIP 上传限额，不要上传 |
+| `read-xuexiguan-<unit>-cloud-skill.zip` | 同名单根目录里的 `SKILL.md` | 独立 Skill 格式；仅用于明确支持这种格式的技能入口 |
+| `xuexiguan-<unit>-openai-plugin.zip` | `plugin.json` + `skills/read-xuexiguan-<unit>/SKILL.md` | OpenAI 插件 ZIP 入口的章节版；账户导入需实际验证 |
 
-ZIP包含一个顶层文件夹；文件夹名与Skill YAML `name`相同。Claude Custom Skills支持从其技能管理入口上传Skill ZIP；Codex使用本地技能目录或插件安装入口。ChatGPT Work的插件入口与普通聊天附件不同，当前公开文档未提供适用于所有ChatGPT账户的通用Skill ZIP导入方式，因此不承诺把ZIP附在普通聊天中就注册为系统Skill。格式兼容、目录审核、账户功能和实际客户端导入分别验证。本仓库离线验证包结构，不能据此宣称已经通过所有平台的商店审核或登录后上传。
+独立 Skill ZIP 包含一个顶层文件夹，文件夹名与 Skill YAML `name`相同。插件 ZIP 的顶层为插件目录，内部 skills/<skill-name>/ 才与 Skill YAML 名称对应。Claude Custom Skills支持从其技能管理入口上传Skill ZIP；Codex使用本地技能目录或插件安装入口。ChatGPT Work的插件入口与普通聊天附件不同，当前公开文档未提供适用于所有ChatGPT账户的通用Skill ZIP导入方式，因此不承诺把ZIP附在普通聊天中就注册为系统Skill。格式兼容、目录审核、账户功能和实际客户端导入分别验证。本仓库离线验证包结构，不能据此宣称已经通过所有平台的商店审核或登录后上传。
 
 《学习观》提供完整版 Skill ZIP、完整插件 ZIP 和37份 Cloud Skill ZIP。完整版保留全部225 MB PDF原始字节分片、原始交付ZIP分片、350原扫描、83原图、Obsidian插件、字体及所有文字。Cloud每包保留全书350页文字、37单元正文和旧批注、本轮全部逐段带读与证据、官网来源、56份原始Markdown笔记和4场景；只附该单元扫描和原图。37包合起来覆盖全部350扫描和83原图。PDF、原ZIP及阅读器二进制资源继续完整保存在完整版，Cloud不是原始交付包的替代品。
 
@@ -96,4 +97,24 @@ Cloud执行核验器实际解压37份ZIP，在每一包中运行全37单元原�
 
 ## 2.0.2 实测状态与上传边界
 
-见完整仓库 `docs/DISTRIBUTION-AUDIT-2.0.2.md`。npm 安装器只向本地Agent技能目录完整复制文件，不会替账户注册 ChatGPT Skill。完整版约1 GB；需要云端导入时使用对应 Cloud ZIP。现有第34章官方包曾在账户保存时返回422，未得到具体字段原因；因此不能将离线结构通过描述为上传已成功，也不能把未知错误归因于文件数或gzip。按自己的账户实际支持的导入入口验证。
+见完整仓库 `docs/DISTRIBUTION-AUDIT-2.0.2.md`。npm 安装器只向本地Agent技能目录完整复制文件，不会替账户注册 ChatGPT Skill。完整版约1 GB，仅供本地使用；OpenAI 插件 ZIP 入口应使用新增的 `*-openai-plugin.zip`，独立 Skill 入口使用 `*-cloud-skill.zip`，两者不可互换。现有第34章官方包曾在账户保存时返回422，未得到具体字段原因；因此不能将离线结构通过描述为上传已成功，也不能把未知错误归因于文件数或gzip。按自己的账户实际支持的导入入口验证。
+
+
+## OpenAI 插件 ZIP 的独立标准
+
+2026-10-13 核对官方 [插件错误参考](https://developers.openai.com/plugins/deploy/submission-errors) 和 [插件结构](https://developers.openai.com/plugins/build/plugins)：压缩 ZIP 不超过100 MB，解压不超过512 MiB，条目不超过5000，单条目不超过100 MiB；插件名与技能名组合不超过64字符。新本地校验器按这些已文档化要求做预检，不冒充平台服务端校验或公开目录审核。
+
+完整书籍插件实测约981 MB压缩、1.02 GB解压，明确不适合此上传入口；仍完整保留为本地归档。此前 standalone Cloud ZIP 没有插件清单，不能原样投递插件 ZIP 入口。新增37个章节插件外壳只增加短名 plugin.json 和 skills/ 层级，逐文件核对原Cloud包全部字节不变；每个包保留全书文本、校对、历史与本章图像。全书图像由37个包共同覆盖，按需要选择章节，不能把未安装章节的图像说成已看过。
+
+这些是已确认的目标入口兼容性问题，不是对先前 standalone Skill 保存422响应的根因判定。Claude Cloud包29MB预算来自Claude API要求，不能转述成ChatGPT官方限制。
+
+```bash
+python tools/build_openai_plugins.py --assets /absolute/path/cloud-assets --output /absolute/path/openai-plugins
+python tools/build_openai_plugins.py --verify /absolute/path/xuexiguan-34-openai-plugin.zip
+python -m unittest discover -s tools -p 'test_openai_plugins.py'
+```
+
+不要把全书原始资产放进公共npm。本轮每个新插件包仍仅用于所有者的私有Release与个人安装。
+
+
+若构建使用连接器提交的远端版本而本地 commit header 不同，可向三个构建器传入 `--verified-remote-commit /absolute/path/commit-api.json`。该文件必须来自已认证 GitHub commit API 的实际读取；构建器校验准确仓库URL、SHA格式、干净本地工作区与完整 Git tree 完全相同，记录真实本地checkout SHA、远端SHA和树一致证明，不伪装Git HEAD。元数据不包含凭据。树不同或来源URL不符立即拒绝。

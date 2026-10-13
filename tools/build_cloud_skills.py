@@ -15,7 +15,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from build_release import atomic_text, committed_checkpoint, tracked, write_archive
+from build_release import atomic_text, committed_checkpoint, tracked, write_archive, configure_remote_checkpoint, source_provenance
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = "skills/read-xuexiguan"
@@ -361,7 +361,7 @@ def build(root: Path, output: Path) -> dict:
             {"kind": "cloud-skill", "version": version,
              "max_uncompressed_bytes": BUDGET,
              "source_repository": "https://github.com/1235357/xuexiguan-agent-skill",
-             "source_commit": commit, "unit_id": unit["id"],
+             "source_commit": commit, "source_provenance": source_provenance(root), "unit_id": unit["id"],
              "gzip_is_reversible_source_storage": True})
         row["unit_id"] = unit["id"]
         row["scan_pages"] = metadata["original_visual_scope"]["pdf_pages"]
@@ -376,7 +376,7 @@ def build(root: Path, output: Path) -> dict:
     if committed_checkpoint(root) != commit:
         raise ValueError("The committed source changed during cloud release construction")
     report = {"schema": "cloud-skill-collection/1", "version": version,
-              "source_commit": commit, "packages": result, "package_count": 37,
+              "source_commit": commit, "source_provenance": source_provenance(root), "packages": result, "package_count": 37,
               "every_package_contains_complete_book_text": True,
               "all_original_scans_covered_once": 350,
               "all_original_figure_crops_covered_once": 83,
@@ -414,8 +414,10 @@ def proofreading_gate(skill: Path) -> dict:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--verified-remote-commit", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    configure_remote_checkpoint(args.verified_remote_commit)
     root, output = args.root.resolve(), args.output.resolve()
     if output == root or root in output.parents:
         raise ValueError("Release output must remain outside the repository")

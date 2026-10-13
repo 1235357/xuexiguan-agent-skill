@@ -20,10 +20,15 @@ def assemble(directory):
  full=json.loads((directory/'release-assets.json').read_bytes())
  cloud=json.loads((directory/'cloud-release-assets.json').read_bytes())
  if full.get('schema')=='book-release-assets/1':
-  return full
+  raise ValueError('Index is already assembled; build into a fresh output directory to avoid stale or omitted assets')
+ openai_path=directory/'openai-plugin-assets.json'
+ openai=json.loads(openai_path.read_bytes()) if openai_path.is_file() else None
  packages=full['assets']+cloud['packages']
  if len(full['assets'])!=2 or len(cloud['packages'])!=37 or len({r['file'] for r in packages})!=39:
   raise ValueError('Expected exactly two canonical and 37 Cloud ZIP packages')
+ if openai:
+  if openai.get('source_commit')!=cloud['source_commit'] or len(openai.get('packages',[]))!=37:raise ValueError('OpenAI plugin collection differs')
+  packages+=openai['packages']
  commits=set()
  for row in packages:
   path=directory/row['file']
@@ -40,13 +45,15 @@ def assemble(directory):
  metadata={'file':cloud_meta.name,'kind':'cloud-collection-metadata','size':cloud_meta.stat().st_size,'sha256':digest(cloud_meta)}
  index={'schema':'book-release-assets/1','source_commit':cloud['source_commit'],
   'version':cloud['version'],'canonical_packages':2,'cloud_packages':37,
-  'total_zip_packages':39,'complete_original_delivery_in':'*-skill-full.zip and *-plugin.zip',
+  'total_zip_packages':len(packages),'openai_plugin_packages':37 if openai else 0,'complete_original_delivery_in':'*-skill-full.zip and *-plugin.zip',
   'cloud_scope':'Every Cloud Skill contains complete book text and interpretations. The 37-pack collection covers all 350 scan PNGs and 83 figure PNGs; PDF/archive/font/plugin binaries remain in the canonical complete packages.',
   'all_original_scans_covered_once':cloud['all_original_scans_covered_once'],
   'all_original_figure_crops_covered_once':cloud['all_original_figure_crops_covered_once'],
   'maximum_cloud_uncompressed_bytes':cloud['maximum_actual_uncompressed_bytes'],
   'acceptance_evidence':cloud['acceptance_evidence'],'assets':packages+[metadata],
   'hosted_import_tested':False,'semantic_truth_certified':False}
+ if openai:
+  index['assets'].append({'file':openai_path.name,'kind':'openai-collection-metadata','size':openai_path.stat().st_size,'sha256':digest(openai_path)})
  save(directory/'release-assets.json',(json.dumps(index,ensure_ascii=False,indent=2)+'\n').encode())
  save(directory/'SHA256SUMS.txt',''.join(f"{r['sha256']}  {r['file']}\n" for r in index['assets']).encode())
  return index
