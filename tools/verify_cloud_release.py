@@ -11,7 +11,7 @@ import sys
 import tempfile
 import zipfile
 
-from build_cloud_skills import acceptance_gate
+from build_cloud_skills import acceptance_gate, proofreading_gate
 from build_release import digest, verify_archive
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +29,13 @@ def run(package: Path, script: str, *args: str):
     if result.returncode:
         raise ValueError(f"Actual cloud CLI failed: {script}: {result.stderr[-1500:]}")
     return json.loads(result.stdout)
+
+
+def run_text(package: Path, script: str, *args: str) -> str:
+    result = subprocess.run([sys.executable, str(package / "scripts" / script), *args], capture_output=True)
+    if result.returncode:
+        raise ValueError("Actual plain-text cloud CLI failed: " + result.stderr.decode("utf-8")[-1500:])
+    return result.stdout.decode("utf-8")
 
 
 def check_packet_original(packet: dict, original: str) -> None:
@@ -63,7 +70,10 @@ def evidence_sources(package: Path, evidence: dict) -> dict:
 def check(root: Path, assets: Path) -> dict:
     skill = root / "skills/read-xuexiguan"
     acceptance = acceptance_gate(skill)
-    catalog = json.loads((skill / "references/catalog.json").read_bytes())
+    acceptance["visual_proofreading"] = proofreading_gate(skill)
+    active = json.loads((skill / "references/proofread/active.json").read_bytes())
+    catalog = json.loads((skill / active["catalog"]).read_bytes())
+    study_index = json.loads((skill / active["study_index"]).read_bytes())
     collection = json.loads((assets / "cloud-release-assets.json").read_bytes())
     if collection.get("package_count") != 37 or len(collection["packages"]) != 37:
         raise ValueError("Expected exactly 37 cloud Skills")
@@ -108,17 +118,29 @@ def check(root: Path, assets: Path) -> dict:
                 study = run(package, "study.py", "chapter", uid, "--json")
                 if "".join(segment["original_text"] for segment in study["segments"]) != original:
                     raise ValueError("Cloud study omits or changes original paragraphs: " + uid)
+                if study.get("current_proofreading", {}).get("complete") is not True:
+                    raise ValueError("Cloud study did not activate the current proofreading layer")
+                source_study = next(s for s in study_index["units"] if s["unit_id"] == uid)
+                if run_text(package, "study.py", "chapter", uid) != (skill / source_study["path"]).read_bytes().decode("utf-8") + "\n":
+                    raise ValueError("Actual plain-text study omits or changes current source: " + uid)
                 old_annotation = (skill / source_unit["annotation_path"]).read_bytes().decode("utf-8")
                 annotations = run(package, "book.py", "annotation", uid, "--json")
                 if annotations.get("text") != old_annotation:
                     raise ValueError("Cloud package old annotation differs: " + uid)
                 packet = run(package, "understanding.py", "packet", uid, "--json", "--with-prior-definitions", "--include-annotations")
                 check_packet_original(packet, original)
+                if packet.get("source_layer") != "visually_proofread_transcription":
+                    raise ValueError("Cloud packet is reading a historical source by default")
+                for earlier in packet["earlier_definition_source_blocks"]:
+                    s = earlier["source"]
+                    full = (skill / s["unit_text_path"]).read_bytes().decode("utf-8")
+                    if earlier["complete_original_text"] != full[s["start_char"]:s["end_char"]]:
+                        raise ValueError("Cloud prior definition differs from the current source")
                 if packet.get("previous_editor_annotation", {}).get("text") != old_annotation or "earlier_definition_source_blocks" not in packet:
                     raise ValueError("Cloud prior-definition or old annotation packet is incomplete: " + uid)
                 evidence_path = package / f"references/study-evidence/{uid}.json"
                 evidence = json.loads(packaged_bytes(package, f"references/study-evidence/{uid}.json"))
-                structure = run(package, "understanding.py", "check-evidence", str(evidence_path))
+                structure = run(package, "understanding.py", "check-evidence", str(evidence_path), "--prior-transcription")
                 if not structure.get("structure_valid") or structure.get("semantic_truth_certified") is not False:
                     raise ValueError("Cloud evidence structure or boundary changed: " + uid)
                 if structure.get("segments_pending") or structure.get("reconstruction_fields_pending") or structure.get("figures_pending") or not structure.get("independent_review_declared"):
@@ -202,6 +224,7 @@ def check(root: Path, assets: Path) -> dict:
                 "actual_platform_verify_passed": integrity["passed"],
                 "actual_book_index_passed": True,
                 "actual_complete_original_study_units_passed": 37,
+                "actual_current_plain_text_study_units_passed": 37,
                 "actual_old_annotation_units_passed": 37,
                 "actual_prior_definitions_packet_units_passed": 37,
                 "actual_evidence_units_checked": 37, "evidence_checks": evidence_checks,

@@ -1,10 +1,10 @@
 # 学习观完整原书与 Agent 带读：安装与发布
 
-当前发布层版本：2.0.0。原有课程、书籍和说明原字节完整保留；旧文档中的历史版本号表示相应内容的历史版本。
+当前发布层版本：2.0.1。原有课程、书籍和说明原字节完整保留；旧文档中的历史版本号表示相应内容的历史版本。
 
 ## 选择下载文件
 
-下载 [GitHub Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0) 的显式附件，而非GitHub自动生成的 Source code ZIP。
+下载 [GitHub Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.1) 的显式附件，而非GitHub自动生成的 Source code ZIP。
 
 | 文件类型 | 解压后入口 | 用途 |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ ZIP包含一个顶层文件夹；文件夹名与Skill YAML `name`相同。Claude
 
 《学习观》提供完整版 Skill ZIP、完整插件 ZIP 和37份 Cloud Skill ZIP。完整版保留全部225 MB PDF原始字节分片、原始交付ZIP分片、350原扫描、83原图、Obsidian插件、字体及所有文字。Cloud每包保留全书350页文字、37单元正文和旧批注、本轮全部逐段带读与证据、官网来源、56份原始Markdown笔记和4场景；只附该单元扫描和原图。37包合起来覆盖全部350扫描和83原图。PDF、原ZIP及阅读器二进制资源继续完整保存在完整版，Cloud不是原始交付包的替代品。
 
-Cloud不重压缩原PNG；大结构JSON仅做可逆gzip，脚本可直接读取，`platform_package.py expand-json` 可还原精确原字节。每包解压文件总量严格小于29,000,000字节，为Claude API的30 MB上限留出余量。当前API每请求最多20个Skill，代码容器无网络、不能临时安装软件包；按当前单元选择包，不能依赖运行时下载补齐缺图。
+Cloud不重压缩原PNG；JSON及较长的完整单元／带读Markdown使用可逆gzip，脚本直接读取解码后的完整源。`platform_package.py expand-sources`可在包外还原精确原字节，旧expand-json入口仍可用。默认正文、原段带读与理解包使用同一最终校对层；旧理解证据使用--prior-transcription校验。每包解压文件总量严格小于29,000,000字节，为Claude API的30 MB上限留出余量。当前API每请求最多20个Skill，代码容器无网络、不能临时安装软件包；按当前单元选择包，不能依赖运行时下载补齐缺图。
 
 《学习观》仓库保持私有。下载Release、Git克隆和社区安装器需要已有的GitHub账户访问权及Git凭证。不要把令牌写进命令行、ZIP或仓库。
 
@@ -27,7 +27,7 @@ Node.js 18+，Python辅助阅读脚本需要3.9+；安装器不依赖第三方np
 ```bash
 git clone https://github.com/1235357/xuexiguan-agent-skill.git
 cd xuexiguan-agent-skill
-git checkout v2.0.0
+git checkout v2.0.1
 node bin/install.mjs --agent codex --project /absolute/path/to/project
 node bin/install.mjs --agent claude-code --project /absolute/path/to/project
 ```
@@ -50,7 +50,7 @@ node bin/install.mjs --agent claude-code --project /absolute/path/to/project
 仓库含标准`package.json`和`bin`，可从Git来源运行；尚未在npm公共registry发布，也不需要把书籍二进制发布成npm依赖。
 
 ```bash
-npx --yes --package=github:1235357/xuexiguan-agent-skill#v2.0.0 xuexiguan-skill-install --agent codex --project /absolute/path/to/project
+npx --yes --package=github:1235357/xuexiguan-agent-skill#v2.0.1 xuexiguan-skill-install --agent codex --project /absolute/path/to/project
 ```
 
 完整大书在Git/npm缓存及最终目录各占空间；也可直接使用上一节的本地安装器。社区`skills` CLI支持多个Agent及已认证私有Git来源：

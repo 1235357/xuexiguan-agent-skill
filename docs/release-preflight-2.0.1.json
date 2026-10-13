@@ -1,0 +1,24 @@
+{
+  "schema": "release-preflight/1",
+  "version": "2.0.1",
+  "passed": true,
+  "cloud_regression_tests": {
+    "run": 9,
+    "passed": 9,
+    "new_current_layer_and_lossless_markdown_test": true
+  },
+  "installer_regression_tests": {
+    "run": 3,
+    "passed": 3
+  },
+  "original_cli_and_restore_contracts": {
+    "run": 13,
+    "passed": 13
+  },
+  "actual_current_chapter_cli_calls": 111,
+  "original_source_verification": "docs/source-verification-2.0.1.json",
+  "schema_and_history_validation": "docs/distribution-validation-2.0.1.json",
+  "visual_and_understanding_gates": "docs/release-acceptance-gates-2.0.1.json",
+  "boundary": "Prebuild validation; final archive execution, installation and remote download results are recorded separately.",
+  "skill_creator_quick_validation_passed": true
+}

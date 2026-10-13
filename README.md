@@ -4,7 +4,7 @@
 
 技能入口：[skills/read-xuexiguan/SKILL.md](skills/read-xuexiguan/SKILL.md)。严格目标与后续验收：[docs/GOALS.md](docs/GOALS.md)。研究依据：[research-basis.md](skills/read-xuexiguan/references/research-basis.md)。
 
-**当前最终校对通过（2026-10-12）：**350页实际逐字比较完成，153项修正全部独立确认；37单元、1055段、83原图完整保留，111次完整章节读取一致。默认Skill入口已使用新增校对层，原件与历史记录保留。查看[最终报告](docs/proofreading/2026-10-12/FINAL.md)及[当前来源层](skills/read-xuexiguan/references/proofread/README.md)。旧v2.0.0下载附件保持原版，本次校对以main为准。
+**当前最终校对通过（2026-10-12）：**350页实际逐字比较完成，153项修正全部独立确认；37单元、1055段、83原图完整保留，111次完整章节读取一致。默认Skill入口已使用新增校对层，原件与历史记录保留。查看[最终报告](docs/proofreading/2026-10-12/FINAL.md)及[当前来源层](skills/read-xuexiguan/references/proofread/README.md)。当前校对版发行入口为[v2.0.1](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.1)；历史v2.0.0附件保持原版。
 
 ## 完整内容与增量组织
 

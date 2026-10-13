@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = "skills/read-xuexiguan"
 BUDGET = 29_000_000
 # Keep room for the final raw acceptance/review trail without removing any source.
-JSON_THRESHOLD = 8_192
+JSON_THRESHOLD = 1_024
 
 
 def load(path: Path):
@@ -101,7 +101,9 @@ def encoded_entry(skill: Path, relative: str, *, archive_path: str | None = None
     source = skill / relative
     path = archive_path or relative
     provenance = source_relative or SKILL_REL + "/" + relative
-    if relative.endswith(".json") and source.stat().st_size >= JSON_THRESHOLD:
+    long_reading_text = relative.startswith(("references/units/", "references/study/",
+        "references/proofread/units/", "references/proofread/study/")) and relative.endswith(".md") and source.stat().st_size >= 8_192
+    if (relative.endswith(".json") and source.stat().st_size >= JSON_THRESHOLD) or long_reading_text:
         original = source.read_bytes()
         return {"path": path + ".gz", "data": gzip.compress(original, compresslevel=9, mtime=0),
                 "source_relative": provenance,
@@ -134,7 +136,9 @@ def load_json(path):
 
 def digest(path):
     sha = hashlib.sha256()
-    with Path(path).open("rb") as stream:
+    path = Path(path)
+    stream = path.open("rb") if path.is_file() else gzip.open(str(path) + ".gz", "rb")
+    with stream:
         for block in iter(lambda: stream.read(1024 * 1024), b""):
             sha.update(block)
     return sha.hexdigest()
@@ -147,6 +151,16 @@ def checked_path(relative):
 
 def catalog():
     return load_json(ROOT / "references/catalog.json")
+
+def reading_catalog():
+    active = ROOT / "references/proofread/active.json"
+    if not active.is_file():
+        return catalog()
+    state = load_json(active)
+    report = load_json(checked_path(state["report"]))
+    if state.get("complete") is not True or report.get("passed") is not True:
+        raise ValueError("Active proofreading layer is incomplete; inspect its report")
+    return load_json(checked_path(state["catalog"]))
 
 def read_utf8(relative):
     path = checked_path(relative)
@@ -172,12 +186,12 @@ def sha(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", nargs="?", choices=["status", "expand-json"], default="status")
+    parser.add_argument("command", nargs="?", choices=["status", "expand-json", "expand-sources"], default="status")
     parser.add_argument("--verify", action="store_true")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     scope = json.loads((ROOT / "platform-package.json").read_bytes())
-    if not args.verify and args.command != "expand-json":
+    if not args.verify and args.command not in ("expand-json", "expand-sources"):
         print(json.dumps(scope, ensure_ascii=False, indent=2))
         return
     manifest = json.loads((ROOT / "release-manifest.json").read_bytes())
@@ -200,9 +214,9 @@ def main():
     if total >= 29_000_000:
         raise ValueError("Cloud upload exceeds conservative uncompressed byte budget")
     expanded = None
-    if args.command == "expand-json":
+    if args.command in ("expand-json", "expand-sources"):
         if not args.output:
-            parser.error("expand-json requires --output outside the uploaded Skill")
+            parser.error("Source expansion requires --output outside the uploaded Skill")
         target = args.output.resolve()
         if target == ROOT or ROOT in target.parents or target in ROOT.parents:
             raise ValueError("Expansion output must not contain or be inside the uploaded Skill")
@@ -250,6 +264,8 @@ description: Read and apply the complete original Chinese book 学习观 by 于�
 
 先执行 `python scripts/platform_package.py --verify` 核对全部包内源字节及可逆gzip内容，再读 [包范围](platform-package.json) 与 [全书理解协议](references/understanding-protocol.md)。网络和运行时安装依赖均非必要条件，脚本只用Python标准库。
 
+默认入口使用完整的最终逐字校对层，页、章、原段带读与前章定义保持同一版本。当前修正和原印疑点见 `references/proofread/report.json`；旧理解证据使用 `--prior-transcription` 核验，不能混入当前正文。
+
 1. 执行 `python scripts/book.py index` 和 `python scripts/understanding.py path`，识别本章的前后依赖。
 2. 执行 `python scripts/book.py chapter {uid} --include-annotations` 读取完整原文与明确标识的前阶段编者批注。
 3. 执行 `python scripts/study.py chapter {uid}`，逐段按“完整原段 → 本轮带读”阅读。参照 [本轮带读协议](references/study-protocol.md)，保留定义、条件、反例、限定以及推理顺序。
@@ -258,7 +274,7 @@ description: Read and apply the complete original Chinese book 学习观 by 于�
 6. 作者网站包含两份原HTML及SVG属性完整版本；用 `python scripts/author_site.py preread`、`guide g1 --include-original` 和 `atlas` 读取作者带读以及34章296概念的配套网站导航，按 [网站来源边界](references/author-site.md) 区分它与书籍原文。
 7. 实际回答新情境时，先写答案和原段定位，再给反馈。依据 [学习诊断](references/apply-learning-diagnosis.md) 分辨模型与代理、材料与测试，保持 `semantic_truth_certified=false`；37单元（34章及前置／分部文字）的有限源复核和未见应用不能承诺吸收所有可能作者意图。
 
-书内56份原Markdown（包括4份Excalidraw文件）、四个完整场景、原SVG/HTML、审校数据与所有新阅读证据均可读取。大型JSON仅使用标准gzip可逆存储；`common.py`自动读取同名`.json.gz`。完整原`common.py`另存 `scripts/canonical-common.py`。
+书内56份原Markdown（包括4份Excalidraw文件）、四个完整场景、原SVG/HTML、审校数据与所有新阅读证据均可读取。JSON及较长的完整单元／带读Markdown使用标准gzip可逆存储；`common.py`自动读取同名`.gz`，解码后字节与完整源相同。直接读取被压缩的文档时使用阅读CLI，或执行 `platform_package.py expand-sources --output /ABS/PATH` 到包外还原。完整原`common.py`另存 `scripts/canonical-common.py`。
 
 完整原SKILL说明保存在 [canonical-skill.md](references/canonical-skill.md)，对应完整包，供审计与原工作流参考。里面的PDF/ZIP恢复、完整679资产核对和Obsidian插件操作需要完整包，不能在本受限包中宣称这些资产存在。其余阅读命令和原全书文字保持可用。本包不含原PDF/交付ZIP分块、字体及Obsidian插件二进制，完整包逐字节保存它们。安装入口与平台限制见 [安装说明](references/installation.md)。
 '''
@@ -311,7 +327,8 @@ def entries_for_unit(root: Path, unit: dict, acceptance: dict) -> tuple[list[dic
                   "figure_ids": [f["id"] for f in figures],
                   "figure_files": [f["path"] for f in figures]},
                 "canonical_only_binary_resources": ["original complete PDF parts", "original complete delivery ZIP parts", "original fonts", "Obsidian plugin files and vault configuration"],
-                "full_release_url": "https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0",
+                "full_release_url": "https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v" + load(root / "package.json")["version"],
+                "current_text_layer": "visually_proofread_transcription",
                 "gzip_is_reversible_source_storage": True,
                 "max_uncompressed_bytes": BUDGET,
                 "request_selection": "Each uploaded Skill is below the official 30 MB uncompressed upload limit. Claude API allows at most 20 Skills per request; select only needed units. The official upload limit is per Skill, not a documented combined-request byte limit. Do not load all 37 image packages into one request.",
@@ -333,6 +350,7 @@ def build(root: Path, output: Path) -> dict:
     commit = committed_checkpoint(root)
     skill = root / SKILL_REL
     acceptance = acceptance_gate(skill)
+    acceptance["visual_proofreading"] = proofreading_gate(skill)
     catalog = load(skill / "references/catalog.json")
     version = load(root / "package.json")["version"]
     result, page_ids, figure_ids = [], [], []
@@ -370,6 +388,27 @@ def build(root: Path, output: Path) -> dict:
     atomic_text(output / "cloud-release-assets.json", json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     atomic_text(output / "CLOUD-SHA256SUMS.txt", "".join(f"{r['sha256']}  {r['file']}\n" for r in result))
     return report
+
+
+def proofreading_gate(skill: Path) -> dict:
+    """Require actual page/patch evidence and its complete activated projection."""
+    active = skill / "references/proofread/active.json"
+    if not active.is_file() or load(active).get("complete") is not True:
+        raise ValueError("A complete current proofreading layer is required for release")
+    source_repository = skill.parents[1]
+    result = subprocess.run([sys.executable, str(source_repository / "tools/compile_proofread.py"),
+        "--require-complete"], capture_output=True, text=True, check=False)
+    if result.returncode:
+        raise ValueError("Actual visual proofreading source gate failed: " + result.stdout + result.stderr)
+    observed = json.loads(result.stdout)
+    saved = load(skill / load(active)["report"])
+    for key in ("passed", "pages_actually_compared", "missing_pages", "correction_counts", "corrections",
+                "independent_reviews_pending", "unresolved_readings", "errors"):
+        if observed.get(key) != saved.get(key):
+            raise ValueError("Activated proofreading evidence is stale: " + key)
+    if observed.get("passed") is not True or observed.get("pages_actually_compared") != 350:
+        raise ValueError("Full current visual acceptance is absent")
+    return observed
 
 
 def main():

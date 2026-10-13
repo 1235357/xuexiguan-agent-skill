@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def check(root: Path) -> dict:
     import jsonschema
     import yaml
-    errors, preserved, appended = [], [], []
+    errors, preserved, appended, historical = [], [], [], []
     def require(condition, message):
         if not condition:
             errors.append(message)
@@ -76,8 +76,17 @@ def check(root: Path) -> dict:
         elif size > old["size"] and original_prefix and append_allowed:
             appended.append(old["path"])
         else:
-            errors.append(f"Original bytes changed rather than additively extended: {old['path']}")
-    return {"schema": "distribution-validation/1", "repository": package["name"], "version": package["version"], "official_plugin_schema": "Agent Plugins 1.0.0", "official_schema_passed": not any(e.startswith("Official plugin schema") for e in errors), "skill_names": skills, "original_files": len(baseline["files"]), "original_files_exact": len(preserved), "original_files_with_exact_preserved_prefix": appended, "claude_online_validation": {"status": "blocked", "reason": "automatic approval review rejected a previous CLI validation process that attempted to send private data to api.anthropic.com; no retry or bypass"}, "hosted_upload_or_directory_approval_tested": False, "errors": errors, "passed": not errors}
+            # Reading tools and instructions may evolve, while their exact old
+            # bytes remain auditable in release snapshots. Assets stay immutable.
+            snapshot = root / "docs/distribution-history" / baseline["base_commit"] / (old["path"] + ".source")
+            asset = "/assets/" in "/" + old["path"]
+            if (not asset and snapshot.is_file() and not snapshot.is_symlink()
+                    and snapshot.stat().st_size == old["size"]
+                    and hashlib.sha256(snapshot.read_bytes()).hexdigest() == old["sha256"]):
+                historical.append({"path": old["path"], "exact_original_snapshot": snapshot.relative_to(root).as_posix()})
+            else:
+                errors.append(f"Original bytes changed without an exact preserved snapshot: {old['path']}")
+    return {"schema": "distribution-validation/1", "repository": package["name"], "version": package["version"], "official_plugin_schema": "Agent Plugins 1.0.0", "official_schema_passed": not any(e.startswith("Official plugin schema") for e in errors), "skill_names": skills, "original_files": len(baseline["files"]), "original_files_exact": len(preserved), "original_files_with_exact_preserved_prefix": appended, "original_derived_files_exactly_preserved_in_history": historical, "claude_online_validation": {"status": "blocked", "reason": "automatic approval review rejected a previous CLI validation process that attempted to send private data to api.anthropic.com; no retry or bypass"}, "hosted_upload_or_directory_approval_tested": False, "errors": errors, "passed": not errors}
 
 def main() -> None:
     parser = argparse.ArgumentParser()

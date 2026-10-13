@@ -10,7 +10,7 @@ import subprocess
 HERE = Path(__file__).resolve().parents[1]
 SPECS = {
     "xuexiguan-agent-skill": {
-        "version": "2.0.0", "skill": "read-xuexiguan", "bin": "xuexiguan-skill-install",
+        "version": "2.0.1", "skill": "read-xuexiguan", "bin": "xuexiguan-skill-install",
         "display": "学习观完整原书与 Agent 带读", "marketplace": "szsdt-xuexiguan",
         "description": "完整保存《学习观》350页原文与扫描、83原图、原交付包、作者官网来源及独立标识的逐段带读；按来源证据阅读、应用和复核。",
         "short": "完整原书、来源定位与逐段带读", "private": True,

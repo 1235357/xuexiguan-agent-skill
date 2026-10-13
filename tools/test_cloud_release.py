@@ -16,6 +16,38 @@ from verify_cloud_release import check_packet_original, evidence_sources
 
 
 class CloudReleaseTests(unittest.TestCase):
+    def test_current_cloud_catalog_and_lossless_markdown_use_accepted_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'scripts').mkdir()
+            (root / 'references/proofread/units').mkdir(parents=True)
+            (root / 'scripts/common.py').write_text(CLOUD_COMMON)
+            (root / 'references/catalog.json').write_text('{"layer":"historical"}')
+            current = b'{"layer":"visually_proofread_transcription"}'
+            (root / 'references/proofread/catalog.json.gz').write_bytes(gzip.compress(current, mtime=0))
+            (root / 'references/proofread/report.json.gz').write_bytes(gzip.compress(b'{"passed":true}', mtime=0))
+            active = {'complete':True,'catalog':'references/proofread/catalog.json','report':'references/proofread/report.json'}
+            (root / 'references/proofread/active.json').write_text(json.dumps(active))
+            raw = ('完整原文\r\n' * 3000).encode('utf-8')
+            path = 'references/proofread/units/21.md'
+            (root / path).write_bytes(raw)
+            entry = encoded_entry(root, path)
+            self.assertEqual(entry['encoding'], 'gzip')
+            self.assertEqual(gzip.decompress(entry['data']), raw)
+            (root / (path + '.gz')).write_bytes(entry['data'])
+            (root / path).unlink()
+            code = "from common import catalog,reading_catalog,digest,read_utf8,checked_path; import json; p='" + path + "'; print(json.dumps([catalog(),reading_catalog(),digest(checked_path(p)),read_utf8(p)],ensure_ascii=False))"
+            result = subprocess.run(['python','-c',code],cwd=root/'scripts',capture_output=True,text=True)
+            self.assertEqual(result.returncode,0,result.stderr)
+            values = json.loads(result.stdout)
+            self.assertEqual(values[:2],[{'layer':'historical'},json.loads(current)])
+            self.assertEqual(values[2],hashlib.sha256(raw).hexdigest())
+            self.assertEqual(values[3].encode('utf-8'),raw)
+            (root / 'references/proofread/report.json.gz').write_bytes(gzip.compress(b'{"passed":false}',mtime=0))
+            result = subprocess.run(['python','-c',code],cwd=root/'scripts',capture_output=True,text=True)
+            self.assertNotEqual(result.returncode,0)
+            self.assertIn('proofreading layer is incomplete',result.stderr)
+
     def test_actual_packet_cli_contract_preserves_full_source_without_duplicate_body(self):
         root = Path(__file__).resolve().parents[1]
         skill = root / "skills/read-xuexiguan"

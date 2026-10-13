@@ -1,0 +1,47 @@
+{
+  "understanding": {
+    "completed_units": 37,
+    "paragraphs_explained": 1055,
+    "scan_pages_actually_viewed": 350,
+    "original_figures_actually_viewed": 83,
+    "independently_reviewed_units": 37,
+    "held_out_cases": 93,
+    "recorded_case_attempts": 93,
+    "retained_nonaccepted_attempts": 0,
+    "semantic_truth_certified": false,
+    "full_source_and_saved_answer_acceptance": {
+      "schema": "actual-book-acceptance/1",
+      "complete_required": true,
+      "source_units": 37,
+      "source_paragraphs": 1055,
+      "independently_reviewed_units": 37,
+      "independently_reviewed_paragraphs": 1055,
+      "accepted_unseen_cases": 93,
+      "scan_pages_actually_viewed": 350,
+      "original_figures_actually_viewed": 83,
+      "errors": [],
+      "passed": true,
+      "semantic_truth_certified": false,
+      "boundary": "Finite documented reading, independent review and held-out applications. No unconditional author-intent or future-performance guarantee."
+    },
+    "boundary": "Recorded actual reading, independent review and finite applications; no guarantee of every possible interpretation of author intent."
+  },
+  "visual_proofreading": {
+    "schema": "final-visual-proofreading/1",
+    "pages_actually_compared": 350,
+    "expected_pages": 350,
+    "missing_pages": [],
+    "correction_counts": {
+      "markup": 145,
+      "embedding": 1,
+      "transcription": 7
+    },
+    "corrections": 153,
+    "independent_reviews_pending": [],
+    "unresolved_readings": [],
+    "errors": [],
+    "passed": true,
+    "semantic_truth_certified": false,
+    "boundary": "Actual documented page/word/markup comparisons plus independent correction reviews; original print issues remain faithful to scans. Finite review is not unconditional certification of all author intent."
+  }
+}

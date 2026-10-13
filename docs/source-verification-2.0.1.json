@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "schema": "xuexiguan-verification/1",
+  "author_site_sources": {
+    "status": "PASS",
+    "snapshot_bytes_verified": 4,
+    "guide_versions": [
+      {
+        "version": "current",
+        "complete_passages": 21,
+        "complete_guides": 12,
+        "complete_preread": 3
+      },
+      {
+        "version": "user-uploaded",
+        "complete_passages": 21,
+        "complete_guides": 12,
+        "complete_preread": 3
+      }
+    ],
+    "atlas_concepts": 296,
+    "atlas_chapters": 34
+  },
+  "full_understanding_organization": {
+    "status": "PASS",
+    "units": 37,
+    "segments": 1055,
+    "pages": 350,
+    "figures": 83,
+    "literal_occurrences": 15084,
+    "meaning_boundary": "Exact source coverage and evidence organization, not proof of semantic understanding."
+  },
+  "original_files_checked": 679,
+  "source_archive_entries_compared": 0,
+  "all_original_entries_preserved": true,
+  "archive_sha256": "50a1847691e0e420cd423cc87d58bd6f481336a2d76d90c1483805eaf8357042",
+  "page_texts_byte_identical": 350,
+  "page_images_preserved": 350,
+  "figures_byte_identical": 83,
+  "reading_units": 37,
+  "chapters": 34,
+  "annotations_byte_identical": 37,
+  "segments_complete_and_contiguous": 1055,
+  "concept_locators": 247,
+  "drawing_scenes_exactly_decoded": 4,
+  "drawing_elements_preserved": 237,
+  "link_counts": {
+    "resolved_local": 2384,
+    "external_not_fetched": 9
+  },
+  "largest_file_bytes": 33554432,
+  "current_reference_occurrences": 2393,
+  "historical_reference_occurrences_absent_from_current_source": 3,
+  "historical_missing_target_no_longer_present": [
+    {
+      "source": "00 开始阅读.md",
+      "target": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/附录/第一章带读"
+    }
+  ],
+  "skill_file_count": 2724,
+  "skill_bytes": 1011276970,
+  "prior_manifest_page_discrepancies": [],
+  "documented_prior_heading_aliases": [
+    {
+      "id": "02-s0019",
+      "source_title": "真正的 X",
+      "prior_title": "真正的"
+    }
+  ],
+  "prior_inventory_snapshot_differences": [
+    "00 开始阅读.md",
+    "Assets/Reader/book.json",
+    "Excalidraw/全书目录.excalidraw.md",
+    "正文/00 书名版权序言目录.md",
+    "正文/01 何以避害.md",
+    "正文/02 类化应对.md",
+    "正文/03 模型预测.md",
+    "正文/04 抽象层级.md",
+    "正文/05 下上结构.md",
+    "正文/06 概念世界.md",
+    "正文/07 记忆编码.md",
+    "正文/08 自主优劣.md",
+    "正文/09 类固有观.md",
+    "正文/10 创类依据.md",
+    "正文/11 理论不一.md",
+    "正文/12 知识革新.md",
+    "正文/13 概念代理.md",
+    "正文/14 能指所指.md",
+    "正文/15 语言世界.md",
+    "正文/16 脱离现实.md",
+    "正文/17 信息推测.md",
+    "正文/18 判别模型.md",
+    "正文/19 联结模型.md",
+    "正文/20 坍缩原因.md",
+    "正文/21 学习记忆.md",
+    "正文/22 四维框架.md",
+    "正文/23 创继视角.md",
+    "正文/24 不适教育.md",
+    "正文/25 下上视角.md",
+    "正文/26 下上材料.md",
+    "正文/27 下料用法.md",
+    "正文/28 上料用法.md",
+    "正文/29 上料前提.md",
+    "正文/30 下上结合.md",
+    "正文/31 验证环节.md",
+    "正文/32 判别材料.md",
+    "正文/33 联结材料.md",
+    "正文/34 渐构靶图.md",
+    "正文/第一部分 如何认识世界.md",
+    "正文/第二部分 如何量化学习.md",
+    "知识网络/RAG证据诊断靶图.excalidraw.md",
+    "知识网络/全书关系总图.excalidraw.md",
+    "知识网络/模型靶图与诊断循环.excalidraw.md",
+    "附录/来源与校对说明.md",
+    "附录/第一章带读.md"
+  ],
+  "verification_boundary": "Byte preservation, coverage, source spans, local destinations and full scene decoding. No new exhaustive visual proofreading, online-site availability test, scientific validation, or learner-mastery claim."
+}

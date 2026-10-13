@@ -1,0 +1,60 @@
+{
+  "schema": "distribution-validation/1",
+  "repository": "xuexiguan-agent-skill",
+  "version": "2.0.1",
+  "official_plugin_schema": "Agent Plugins 1.0.0",
+  "official_schema_passed": true,
+  "skill_names": [
+    "read-xuexiguan"
+  ],
+  "original_files": 1181,
+  "original_files_exact": 1171,
+  "original_files_with_exact_preserved_prefix": [
+    "docs/GOALS.md"
+  ],
+  "original_derived_files_exactly_preserved_in_history": [
+    {
+      "path": "README.md",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/README.md.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/SKILL.md",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/SKILL.md.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/commands.md",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/references/commands.md.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/references/quality.md",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/references/quality.md.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/scripts/book.py",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/scripts/book.py.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/scripts/common.py",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/scripts/common.py.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/scripts/reading_ledger.py",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/scripts/reading_ledger.py.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/scripts/test_contract.py",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/scripts/test_contract.py.source"
+    },
+    {
+      "path": "skills/read-xuexiguan/scripts/understanding.py",
+      "exact_original_snapshot": "docs/distribution-history/eb4f3d83b27868bd5ae86554e18ff583aeababd5/skills/read-xuexiguan/scripts/understanding.py.source"
+    }
+  ],
+  "claude_online_validation": {
+    "status": "blocked",
+    "reason": "automatic approval review rejected a previous CLI validation process that attempted to send private data to api.anthropic.com; no retry or bypass"
+  },
+  "hosted_upload_or_directory_approval_tested": false,
+  "errors": [],
+  "passed": true
+}
