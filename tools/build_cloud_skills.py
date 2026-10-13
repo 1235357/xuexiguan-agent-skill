@@ -6,6 +6,7 @@ contains the complete textual book corpus; only original scan/figure binaries ar
 partitioned by unit. Full PDF/archive/font/plugin binaries stay in the full release.
 """
 from __future__ import annotations
+from skill_frontmatter import quoted_scalar
 
 import argparse
 import gzip
@@ -253,9 +254,10 @@ if __name__ == "__main__":
 def cloud_skill(name: str, unit: dict) -> str:
     uid = unit["id"]
     title = unit["title"]
+    description = f"Read and apply the complete original Chinese book 学习观 by 于建国 with exact full text, separately labelled old and new annotations, and source-based chapter reconstruction. Use for full-book learning diagnosis and {title}; this capacity-bounded package includes all book text and the original scans/figures of unit {uid}."
     return f'''---
 name: {name}
-description: Read and apply the complete original Chinese book 学习观 by 于建国 with exact full text, separately labelled old and new annotations, and source-based chapter reconstruction. Use for full-book learning diagnosis and {title}; this capacity-bounded package includes all book text and the original scans/figures of unit {uid}.
+description: {quoted_scalar(description)}
 ---
 
 # 《学习观》：{title}的云端 Skill

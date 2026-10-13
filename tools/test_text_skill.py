@@ -27,12 +27,22 @@ class WholeBookText(unittest.TestCase):
         sources={e.get('source_relative') for e in entries}
         for folder in ('references','scripts'):
             for path in (source/folder).rglob('*'):
-                if path.is_file() and '__pycache__' not in path.parts:
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix.lower() != '.png':
                     self.assertIn(str(path.relative_to(ROOT)),sources,str(path))
         catalog=load(source/'references/catalog.json')
         for page in catalog['pages']:self.assertNotIn(page['scan_path'],by)
-        for figure in catalog['figures']:self.assertIn(figure['path'],by)
-        self.assertEqual(len(scope['original_visual_scope']['figure_ids']),83)
+        for figure in catalog['figures']:self.assertNotIn(figure['path'],by)
+        self.assertEqual(scope['original_visual_scope']['figure_ids'],[])
+        self.assertEqual(scope['remote_original_image_count'],85)
+        self.assertFalse(any(p.endswith('.png') for p in by))
+        images=json.loads(by['references/remote-original-images.json']['data'])['images']
+        self.assertEqual(len(images),85)
+        for image in images:
+            self.assertFalse(image['available_in_this_package'])
+            self.assertNotIn(image['source_path'],by)
+            raw=(source/image['source_path']).read_bytes()
+            self.assertEqual(image['sha256'],hashlib.sha256(raw).hexdigest())
+            self.assertEqual(image['bytes'],len(raw))
         for unit in catalog['units']:
             for suffix in (f"references/study/{unit['id']}.md",f"references/study-evidence/{unit['id']}.json"):
                 self.assertTrue(suffix in by or suffix+'.gz' in by)
@@ -54,10 +64,14 @@ class WholeBookText(unittest.TestCase):
         text=by['references/web-reading-index.md']['data'].decode()
         targets=[]
         for target in re.findall(r'\]\(([^)]+)\)',text):
+            if target.startswith('https://'):
+                self.assertIn('/blob/1a0539074976ff75f8f0c271d33b6c5d02f6d9f3/',target)
+                continue
             path=posixpath.normpath('references/'+unquote(target))
             self.assertIn(path,by,path)
             targets.append(path)
-        self.assertEqual(len([p for p in targets if p.endswith('.png')]),83)
+        self.assertEqual(len([p for p in targets if p.endswith('.png')]),0)
+        self.assertEqual(text.count('[私有原PNG]'),83)
         self.assertEqual(len([p for p in targets if p.startswith('references/proofread/units/')]),37)
         self.assertIn('references/current-review/study/23.md',targets)
         self.assertIn('references/current-review/study/25.md',targets)

@@ -10,6 +10,7 @@ import shutil
 import stat
 import subprocess
 import zipfile
+from skill_frontmatter import validate_skill
 
 ROOT = Path(__file__).resolve().parents[1]
 STAMP = (1980, 1, 1, 0, 0, 0)
@@ -163,12 +164,14 @@ def verify_archive(archive: Path, root: Path | None = None, source_entries: list
             raise ValueError("Archive and complete file manifest disagree")
         if manifest["kind"] in ("skill", "cloud-skill"):
             skill_text = z.read(f"{top}/SKILL.md").decode("utf-8")
-            import re
-            if not re.search(rf"(?m)^name:\s*{re.escape(top)}\s*$", skill_text):
-                raise ValueError("Single-root folder and Skill name disagree")
+            validate_skill(skill_text, top)
         elif manifest["kind"] == "plugin":
             if f"{top}/plugin.json" not in expected or f"{top}/.claude-plugin/plugin.json" not in expected:
                 raise ValueError("Plugin overlay/root manifest missing")
+        # Validate embedded plugin entrypoints too, not just a name-shaped line.
+        for name in names:
+            if name.endswith("/SKILL.md") and "/skills/" in name:
+                validate_skill(z.read(name).decode("utf-8"), PurePosixPath(name).parent.name)
         sources = {e["path"]: e for e in source_entries or []}
         for row in manifest["files"]:
             info = z.getinfo(f"{top}/{row['path']}")

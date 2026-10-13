@@ -5,8 +5,9 @@ Original source assets remain untouched. Text/history bytes match the canonical
 source; book scans and PDF/archive/fonts remain in the private release.
 """
 from pathlib import Path
-import argparse,json,gzip
-from urllib.parse import quote
+import argparse,json,gzip,hashlib,posixpath,re
+from urllib.parse import quote,unquote
+from skill_frontmatter import quoted_scalar,validate_skill
 from build_cloud_skills import entries_for_unit,acceptance_gate,proofreading_gate,load,bytes_entry
 from build_release import write_archive,configure_remote_checkpoint,source_provenance,committed_checkpoint,atomic_text
 ROOT=Path(__file__).resolve().parents[1]
@@ -40,7 +41,7 @@ description: Apply by default as explicitly requested by the user. Read and appl
 本包完整保留350页／37单元文字、37当前带读、旧批注、修正与历史证据及83原图，不是摘要或单章；也不是完整1GB原始交付包。包体与来源范围见[platform-package.json](platform-package.json)。本地结构／字节校验不等于托管账户已安装成功。
 """
 
-def text_entries(root, acceptance):
+def _illustrated_entries(root, acceptance):
     skill=root/'skills/read-xuexiguan'
     unit=load(skill/'references/catalog.json')['units'][0]
     entries,scope=entries_for_unit(root,unit,acceptance)
@@ -78,6 +79,43 @@ def text_entries(root, acceptance):
     scope['canonical_only_binary_resources']+=['All 350 original complete page scans']
     entries += [bytes_entry('SKILL.md',TEXT), bytes_entry('platform-package.json',json.dumps(scope,ensure_ascii=False,indent=2)+'\n'),bytes_entry('agents/openai.yaml','interface:\n  display_name: "学习观 · 全书文字"\n  short_description: "37单元完整校对正文、逐段带读与历史来源，扫描原件见私有Release"\n  default_prompt: "Use $read-xuexiguan to read the complete relevant source and prior definitions before answering."\n')]
     return entries,scope
+
+
+def text_entries(root, acceptance):
+    """Preserve all plain text/history; move only PNGs to explicit private locators."""
+    entries, scope = _illustrated_entries(root, acceptance)
+    by = {e['path']: e for e in entries}
+    # The original image bytes at this verified source checkpoint remain immutable.
+    checkpoint = '1a0539074976ff75f8f0c271d33b6c5d02f6d9f3'
+    base = 'https://github.com/1235357/xuexiguan-agent-skill/blob/' + checkpoint + '/skills/read-xuexiguan/'
+    remote = []
+    for path, entry in list(by.items()):
+        if path.lower().endswith('.png'):
+            data = entry['source'].read_bytes() if 'source' in entry else entry['data']
+            remote.append({'source_path':path,'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'available_in_this_package':False,'private_repository_url':base+quote(path,safe='/')})
+            del by[path]
+    originals = {r['source_path']:r for r in remote}
+    figures = json.loads(by['references/web-figure-index.json']['data'])
+    figures['instruction'] = 'No PNG is bundled. These are private original locators, not local files. Obtain authorised access or a user-provided image before visual interpretation; disclose unavailable pixels.'
+    for f in figures['figures']:
+        f.update(originals[f['path']]);f['original_source_path']=f.pop('path')
+    by['references/web-figure-index.json'] = bytes_entry('references/web-figure-index.json',json.dumps(figures,ensure_ascii=False,indent=2)+'\n')
+    by['references/remote-original-images.json'] = bytes_entry('references/remote-original-images.json',json.dumps({'schema':'private-original-image-locators/1','source_commit':checkpoint,'images':remote,'full_original_release':scope['full_release_url'],'access_boundary':'Private access required. No PNG is bundled; no automatic download or claim of visual inspection.'},ensure_ascii=False,indent=2)+'\n')
+    nav = by['references/web-reading-index.md']['data'].decode().replace('全37单元与83张原图：直接阅读导航','全37单元直接阅读与私有原图定位').replace('本页全部链接为普通相对文件路径，无需Obsidian协议或CLI。','本页正文链接为普通相对文件；原图链接指向需授权访问的私有仓库，无需Obsidian协议。').replace('## 83原图','## 83原图：本包不含，需私有原件').replace('必须打开原图实际查看，并完整阅读对应页。','本包没有PNG。图示问题须先取得并实际查看私有原图，无法访问时说明；对应完整页文字可直接读。')
+    for target in re.findall(r'\]\(([^)]+)\)',nav):
+        path=posixpath.normpath('references/'+unquote(target))
+        if path in originals:nav=nav.replace(']('+target+')',']('+originals[path]['private_repository_url']+')')
+    by['references/web-reading-index.md']=bytes_entry('references/web-reading-index.md',nav.replace('[原PNG]','[私有原PNG]'))
+    text=TEXT.replace('plus all 83 original figure crops. Full page scans and PDF are retained in the private full release.','with private original-image locators. No PNG, full page scan or PDF is included in this text-only variant.').replace('# 《学习观》全书文字与83原图 · 网页版','# 《学习观》全书纯文字 · 网页版').replace('[全37单元与83原图导航]','[全37单元与私有原图导航]').replace('图示相关问题必须实际打开导航中的原PNG并读完整对应页文字；核对标签、箭头、包含、位置关系，不能只凭图号猜。83张图示裁图保持原字节。','本包不含任何PNG。图示问题须取得私有原图，实际查看并读完整对应页文字；核对标签、箭头、包含和位置关系，不能只凭图号猜。83张裁图原字节保存在私有完整Release与仓库。').replace('本包完整保留350页／37单元文字、37当前带读、旧批注、修正与历史证据及83原图，不是摘要或单章；也不是完整1GB原始交付包。','本包完整保留350页／37单元文字、37当前带读、旧批注、修正与历史证据的全部普通MD/JSON。83原图、完整扫描与PDF需另取私有原件，本包不含它们。')
+    text+='\n原目录与历史证据中的图片路径仅用于定位原件，本包不存在这些图片；以[私有原件清单](references/remote-original-images.json)为准。所有历史JSON仍为普通可读文件。\n'
+    text='\n'.join('description: '+quoted_scalar(line[len('description: '):]) if line.startswith('description: ') else line for line in text.splitlines())+'\n'
+    validate_skill(text,'read-xuexiguan')
+    by['SKILL.md']=bytes_entry('SKILL.md',text)
+    scope.update(schema='whole-book-plain-text-skill/1',original_visual_scope={'pdf_pages':[],'scan_files':[],'figure_ids':[],'figure_files':[]},remote_original_image_count=len(remote),remote_original_images='references/remote-original-images.json',request_selection='One complete-book plain-text Skill. All MD/JSON remains plain. No PNG is bundled; original images require private access.',hosted_import_tested=False)
+    by['platform-package.json']=bytes_entry('platform-package.json',json.dumps(scope,ensure_ascii=False,indent=2)+'\n')
+    for entry in by.values():
+        if entry['path'].endswith(('.md','.json','.html','.svg','.py','.txt')):entry['compress']=True
+    return list(by.values()),scope
 
 def build(root,output):
     commit=committed_checkpoint(root)

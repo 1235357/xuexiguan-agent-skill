@@ -1,0 +1,3 @@
+# Build/test dependencies only; book-reading CLI remains standard-library-only.
+PyYAML==6.0.3
+jsonschema==4.26.0
