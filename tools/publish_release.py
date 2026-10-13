@@ -81,11 +81,20 @@ def save(path,value):
  path.parent.mkdir(parents=True,exist_ok=True);temp=path.with_suffix(path.suffix+'.tmp')
  temp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf8');temp.replace(path)
 
+def require_private_repository(repository, token):
+ """Fail closed before any write or upload of the complete book delivery."""
+ state=api('/repos/'+repository,token)
+ if state.get('full_name','').casefold()!=repository.casefold() or state.get('private') is not True:
+  raise ValueError('Complete book Release requires the exact repository to be verified private; no publication is allowed')
+ return state
+
 def publish(args):
  if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',args.repository):raise ValueError('Use owner/repo')
  if not re.fullmatch(r'[0-9a-f]{40}',args.commit):raise ValueError('Supply exact packaged source commit')
  if not re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+(?:[-.][A-Za-z0-9.-]+)?',args.tag):raise ValueError('Supply a version tag')
- source=args.assets_dir.resolve();token=credential(args.credential_file)
+ token=credential(args.credential_file)
+ require_private_repository(args.repository,token)
+ source=args.assets_dir.resolve()
  asset_list=json.loads((source/'release-assets.json').read_bytes())['assets']
  paths=[]
  for row in asset_list:
@@ -126,6 +135,7 @@ def publish(args):
   'assets':[],'published':False,'boundary':'Asset download and source identity; host UI import and marketplace listing are separate checks.'}
  save(args.report,record)
  for path,row in sorted(paths,key=lambda pair:(pair[1]['size'],pair[0].name)):
+  require_private_repository(args.repository,token)
   asset=remote.get(path.name)
   if asset is None:asset=upload(release,path,token)
   if asset.get('size')!=row['size']:raise ValueError('Server asset size differs: '+path.name)
@@ -139,6 +149,7 @@ def publish(args):
   save(args.report,record)
   print(json.dumps({'asset_verified':path.name,'bytes':row['size'],'assets_verified':len(record['assets'])}),flush=True)
  if args.publish and release.get('draft'):
+  require_private_repository(args.repository,token)
   release=api(route+'/releases/'+str(release['id']),token,'PATCH',
    {'draft':False,'tag_name':args.tag,'name':args.title,'body':body,'make_latest':'true'})
  release=api(route+'/releases/'+str(release['id']),token)

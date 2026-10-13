@@ -92,3 +92,10 @@ python scripts/restore.py vault --output /ABS/PATH/restored-vault
 [v2.0.0 Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.0)已正式发布，42个明确附件全部实际下载校验通过；37个Cloud包已逐包完整实跑，4次最终完整安装均逐字节通过。当前27个自有仓库完整核对，只有本书和论文指南两个Skill，均已升级并发布。查看[最终证据](docs/RELEASE-VERIFICATION-2.0.0.md)与[下载/安装选择](docs/INSTALLATION.md)。
 
 完整原文件、初次未通过复核、冻结回答、旧构建及中途进度全部保留；早期“待执行”和draft状态有历史身份，当前状态见正式发布证明。发行tag固定9eb6ea3，main后续添加验收报告。
+
+
+## 2.0.2 分发审计修复
+
+npm 现提供仅含离线安装器的构建目标，完整书籍仍由源仓库及完整 Release 保存。安装须使用 `--source` 指向已授权的完整 clone；不再建议让 npm 打包整部书。详情见 [安装说明](docs/INSTALLATION.md)。安装器在写入前验证源 package.json，避免错误源产生无回执的半成品安装。平台保存或上传错误另行验证，不归因于未证实的容量阈值。
+
+2026-10-13 所有者最新要求：完整书籍仓库及 Release 保持私有，继续个人阅读用途的校对与升级；npm 构建仅含安装器。

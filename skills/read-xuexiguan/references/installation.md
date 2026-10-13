@@ -1,10 +1,10 @@
 # 学习观完整原书与 Agent 带读：安装与发布
 
-当前发布层版本：2.0.1。原有课程、书籍和说明原字节完整保留；旧文档中的历史版本号表示相应内容的历史版本。
+当前发布层版本：2.0.2。原有课程、书籍和说明原字节完整保留；旧文档中的历史版本号表示相应内容的历史版本。
 
 ## 选择下载文件
 
-下载 [GitHub Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.1) 的显式附件，而非GitHub自动生成的 Source code ZIP。
+下载 [GitHub Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.2) 的显式附件，而非GitHub自动生成的 Source code ZIP。
 
 | 文件类型 | 解压后入口 | 用途 |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ ZIP包含一个顶层文件夹；文件夹名与Skill YAML `name`相同。Claude
 
 Cloud不重压缩原PNG；JSON及较长的完整单元／带读Markdown使用可逆gzip，脚本直接读取解码后的完整源。`platform_package.py expand-sources`可在包外还原精确原字节，旧expand-json入口仍可用。默认正文、原段带读与理解包使用同一最终校对层；旧理解证据使用--prior-transcription校验。每包解压文件总量严格小于29,000,000字节，为Claude API的30 MB上限留出余量。当前API每请求最多20个Skill，代码容器无网络、不能临时安装软件包；按当前单元选择包，不能依赖运行时下载补齐缺图。
 
-《学习观》仓库保持私有。下载Release、Git克隆和社区安装器需要已有的GitHub账户访问权及Git凭证。不要把令牌写进命令行、ZIP或仓库。
+本书完整仓库与 Release 按所有者最新要求保持私有，仅用于其个人阅读、校对和安装。下载需要相应 GitHub 访问权；不得据此推导对原书或第三方资料的公开再分发许可。不要把令牌写进命令行、ZIP或仓库。
 
 ## 本地完整安装
 
@@ -27,7 +27,7 @@ Node.js 18+，Python辅助阅读脚本需要3.9+；安装器不依赖第三方np
 ```bash
 git clone https://github.com/1235357/xuexiguan-agent-skill.git
 cd xuexiguan-agent-skill
-git checkout v2.0.1
+git checkout v2.0.2
 node bin/install.mjs --agent codex --project /absolute/path/to/project
 node bin/install.mjs --agent claude-code --project /absolute/path/to/project
 ```
@@ -47,17 +47,17 @@ node bin/install.mjs --agent claude-code --project /absolute/path/to/project
 
 ## npm／npx和社区目录
 
-仓库含标准`package.json`和`bin`，可从Git来源运行；尚未在npm公共registry发布，也不需要把书籍二进制发布成npm依赖。
+2.0.2 将 npm 分发与完整书籍源分开。根 package.json 继续保持 private:true；`tools/build_npm_installer.py` 生成的可发布包仅含安装器、README 和 package.json，不含任何书籍正文、扫描、批注或历史资料。实际发布完成前，不应宣称该版本可从 registry 下载。
+
+先克隆并检出上面的版本，再从 npm 运行离线安装器：
 
 ```bash
-npx --yes --package=github:1235357/xuexiguan-agent-skill#v2.0.1 xuexiguan-skill-install --agent codex --project /absolute/path/to/project
+npx --yes --package=xuexiguan-agent-skill@2.0.2 xuexiguan-skill-install --source /absolute/path/to/xuexiguan-agent-skill --agent codex --project /absolute/path/to/project
 ```
 
-完整大书在Git/npm缓存及最终目录各占空间；也可直接使用上一节的本地安装器。社区`skills` CLI支持多个Agent及已认证私有Git来源：
+`--source` 是完整仓库根目录，不是仅有 SKILL.md 的目录。安装器不会下载、索要凭据或执行书内插件；未提供完整来源时会明确拒绝。完整数据在完整 Git clone 与安装目录保存，npm 缓存只保存小型安装器。旧 Git 来源 npx 命令会让 npm 打包整个大仓库，不再作为推荐安装路径。
 
-```bash
-DISABLE_TELEMETRY=1 npx --yes skills@1.7.2 add 1235357/xuexiguan-agent-skill --skill read-xuexiguan --agent codex --agent claude-code --copy -y
-```
+社区安装器仍可使用 Git 来源；它有自己的版本和更新行为，本次没有重新执行其联网安装路径。
 
 社区CLI有自己的更新行为；上面的命令宜用于新的安装目录。要保留已有本地改动并取得完整备份，用本仓库安装器。直接URL下载在社区CLI有独立下载／解压／文件数预算，完整大书用Git来源。当前支持路径以版本1.7.2的维护方文档为据；其他Agent可由该CLI选择，无需修改原语料。
 
@@ -92,3 +92,8 @@ python tools/verify_cloud_release.py --assets /absolute/path/outside-repository 
 Cloud执行核验器实际解压37份ZIP，在每一包中运行全37单元原文、逐段带读、旧批注、前章定义packet和证据结构读取，核对所有原答案SHA；另实跑书籍导航、页／段／原图、原笔记、4场景，以及官网两版本完整带读、读前说明、原段和全书atlas。证据结构里的声明状态按实际结果记录：保留失败尝试可能使旧结构检查器的`held_out_validation_declared`为false，严格来源验收另按不同题目的已接受案例计数。结构与字节验证均不宣称无条件掌握作者所有本意。
 
 来源与限制记录见仓库`docs/ecosystem/sources.json`；原始内容保留基线见`docs/distribution-baseline.json`。所有引用、阅读活动、视觉校对、结构验证和理解验收分别记录，发布机制不会替代实际理解。
+
+
+## 2.0.2 实测状态与上传边界
+
+见完整仓库 `docs/DISTRIBUTION-AUDIT-2.0.2.md`。npm 安装器只向本地Agent技能目录完整复制文件，不会替账户注册 ChatGPT Skill。完整版约1 GB；需要云端导入时使用对应 Cloud ZIP。现有第34章官方包曾在账户保存时返回422，未得到具体字段原因；因此不能将离线结构通过描述为上传已成功，也不能把未知错误归因于文件数或gzip。按自己的账户实际支持的导入入口验证。
