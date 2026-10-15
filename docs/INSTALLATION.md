@@ -10,20 +10,28 @@
 
 **当前阻塞与验收边界：**已确认历史 standalone Skill 包缺少 Plugin 清单。但将完整托管2.0.4的2154文件按正确Plugin格式重新打包后，网页实际导入仍失败。因此此修复只解决缺少明确Plugin发行制品的问题，不宣称解决全部网页错误。最终2.0.5发布仍须实际端到端导入、回读内容及调用验证；离线通过不等于账户导入成功，也不保证每轮自动触发。
 
-### 从已核验托管包制作不改正文的分发候选
+### 固定正式Skill制品与已跟踪外壳
 
-新 `tools/build_whole_book_distribution.py` 只使用标准库，读取经过明确SHA-256固定的现有私有完整托管包，不执行里面的脚本，不联网、不上传、不创建插件、不生成市场清单。插件外壳版本为2.0.5；所有2152技能文件逐字节保留，包括明确记录2.0.4来源的内嵌清单。源码中的旧全书构建器改用 `-standalone-skill.zip` 后缀，历史Release资产不改名。
+新 `tools/build_whole_book_distribution.py` 从私有正式v2.0.4发行附件读取完整Skill，使用已跟踪的三个原样外壳文件，不再依赖未跟踪的托管tar快照。`packaging/source-lock.json`固定asset ID638105125、压缩10155619字节、SHA256 `66dce7b1b0e9cf85527fc27943ec4de2eeaeb27d3a414169a32500941cc6d85e`、完整文件清单摘要及三个外壳哈希。原样映射2151个正式源文件并添加现有plugin.json、兼容plugin.json、SCOPE.md，已独立证明与2154文件旧托管包对应文件逐字节相同。
+
+构建器只做本地标准库校验与打包，不执行语料脚本，不联网、不上传、不创建插件；CLI不接受任意URL、外壳目录或替代源哈希。插件外壳候选版本2.0.5；全部2152技能文件保留2.0.4原始字节，包括旧来源清单与范围说明。私有正式源ZIP必须另行通过已有授权取得，不将正文或ZIP提交到此变更。
 
 ```
-python tools/build_whole_book_distribution.py --source-hosted-archive /absolute/path/current.tar.gz --source-sha256 6a10ad0979d04127f899c51d11c15ef1dc3d1ca0d7dab73b7c0652335f69f2c3 --target chatgpt-plugin --output /absolute/path/new-output
-python tools/build_whole_book_distribution.py --source-hosted-archive /absolute/path/current.tar.gz --source-sha256 6a10ad0979d04127f899c51d11c15ef1dc3d1ca0d7dab73b7c0652335f69f2c3 --target standalone-skill --output /absolute/path/new-output
+python tools/build_whole_book_distribution.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip --target chatgpt-plugin --output /absolute/path/new-output
+python tools/build_whole_book_distribution.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip --target standalone-skill --output /absolute/path/new-output
 python -m unittest discover -s tools -p 'test_whole_book_distribution.py' -v
-python tools/verify_whole_book_integration.py --real-source /absolute/path/current.tar.gz
+python -m unittest discover -s tools -p 'test_download_official_skill.py' -v
+python -m unittest discover -s tools -p 'test_distribution_ci_guard.py' -v
+python tools/verify_whole_book_integration.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip
 ```
 
-单元测试使用明确标记的隔离合成夹具，仅验证包装结构；不读取私有包、不证明真实正文完整。真实语料验收必须单独显式传入 `--real-source`：缺文件或哈希不符会非零退出，不跳过也不报完整验收通过。完整验收CI仍需要用户授权的私有固定源包供应方案；目前没有配置该方案，不能宣称干净checkout已具备真实语料CI。
+结构/下载安全/事件测试使用明确隔离合成夹具，不联网、不读取私有正文、不证明真实语料完整。真实集成命令使用固定正式源，缺文件或哈希不符非零退出，不跳过；独立构造全量预期映射，验证37单元、350页、1055段路径和全部文件。重复构建只证明同一本地运行时的ZIP哈希相同，跨运行时仅承诺文件级内容，不能承诺zlib/宿主镜像变化后压缩字节不变。
 
-本适配器仍依赖此前已授权的托管快照，不是在干净checkout中重建正式原始语料的替代方案。改成从原始仓库官方text输出加已跟踪wrapper构建属于后续需要独立审阅的来源调整，本修复不悄然扩大输入来源。此源包SHA只对应本次实际核验的2154文件托管快照；若源包变化应重新审阅来源，不能任意换哈希冒充同一快照。正式源提交为 `ca289e1389f6b5e70e8e43bb0d29e91e78887730`。完整原始书籍仓库和历史私有Release继续保存。
+### 只读CI候选及运行前门槛
+
+`.github/workflows/distribution-check.yml`候选仅允许本私有仓库指定开发分支的push和指向main的同仓库PR，使用精确head SHA、非cone锚定稀疏目录、固定官方action提交、Python3.12.14及 `contents: read`。不新建secret/token、不启用缓存、不上传artifact、不发布、不合并。源下载仅该步骤使用平台已有短期token，跨源重定向剥离Authorization；只允许已指定GitHub API路径和单一HTTPS Release分发host，大小、时间及重定向数受限。实际代码与源锁必须独立审阅。
+
+此工作流仍未运行。首次触发push之前，必须完成精确差异独立审阅和授权核对；首次已授权运行可直接观察真实API响应，每次重定向都须先通过严格来源校验才可访问目标。来源诊断只输出固定字面值，不记录URL、签名查询或token。未知来源不会被访问，不处理其二进制正文或启动构建。底层读取HTTP头可能预取字节，因此不宣称网络零正文接收；普通异常清理自有临时文件，进程被强制终止时可能保留私有临时文件至runner销毁，但不会发布输出路径或继续构建。未知host、权限拒绝、源包缺失或CI缺失应失败，不能扩权或换来源。两个必要job的conclusion必须严格为success，跳过不算通过。原始完整仓库再生成和旧全套回归仍未由此最小CI覆盖，真实ChatGPT网页导入仍是独立发布门槛。
 
 ### 已文档化的插件容量边界
 
