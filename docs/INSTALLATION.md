@@ -1,12 +1,50 @@
 # 学习观完整原书与 Agent 带读：安装与发布
 
-## 2.0.4网页入口
+## 2.0.5 分发兼容修复候选（尚未正式发布）
 
-选择`read-xuexiguan-v2.0.4-web.zip`，只安装一个`read-xuexiguan`：全部37正文、最新带读、旧批注和历史MD/JSON为普通明文文件。直接读`references/web-reading-index.md`，不需要CLI、gzip或Obsidian协议。网页包不含PNG/PDF/完整扫描；83原图与2历史截图的原路径、字节数、SHA-256和私有链接在`references/remote-original-images.json`。获取原图后才可声称视觉核验，无法访问时应明确证据缺失。
+本次只修复分发包装和入口说明，正文来源仍为 **2.0.4**。保留全部37单元、350页文字、历史记录及私有原件，不以摘要替代正文，不覆盖旧发行附件。
+
+- **Plugin ZIP 制品（创建与更新必须分开）**： `xuexiguan-learning-v2.0.5-chatgpt-plugin.zip`。包内为根 `plugin.json` 加 `skills/read-xuexiguan/SKILL.md`。New Plugin 是新建流程，不等于更新既有插件；不得为本次升级再次创建副本。既有插件必须通过已授权的更新接口，以现有插件ID和当前release ID进行受保护更新并读回。包内保持技术名称 `xuexiguan-learning-github-bridge` 只是身份一致性检查，不能把同名ZIP上传自动视为更新。本构建器只生成本地制品，不创建或更新托管插件，不改变分享范围。
+- **明确支持独立 Skill ZIP 的 Skills 入口**：使用 `read-xuexiguan-v2.0.5-standalone-skill.zip`。包内为 `read-xuexiguan/SKILL.md`；不能原样用于 Plugins。具体账户的入口支持仍需实际验证。
+- 历史 `read-xuexiguan-v2.0.4-web.zip` 是独立 Skill 包，名称中的 web 不代表能在任何网页上传入口导入。旧文件及哈希保持不变。
+
+**当前阻塞与验收边界：**已确认历史 standalone Skill 包缺少 Plugin 清单。但将完整托管2.0.4的2154文件按正确Plugin格式重新打包后，网页实际导入仍失败。因此此修复只解决缺少明确Plugin发行制品的问题，不宣称解决全部网页错误。最终2.0.5发布仍须实际端到端导入、回读内容及调用验证；离线通过不等于账户导入成功，也不保证每轮自动触发。
+
+### 固定正式Skill制品与已跟踪外壳
+
+新 `tools/build_whole_book_distribution.py` 从私有正式v2.0.4发行附件读取完整Skill，使用已跟踪的三个原样外壳文件，不再依赖未跟踪的托管tar快照。`packaging/source-lock.json`固定asset ID638105125、压缩10155619字节、SHA256 `66dce7b1b0e9cf85527fc27943ec4de2eeaeb27d3a414169a32500941cc6d85e`、完整文件清单摘要及三个外壳哈希。原样映射2151个正式源文件并添加现有plugin.json、兼容plugin.json、SCOPE.md，已独立证明与2154文件旧托管包对应文件逐字节相同。
+
+构建器只做本地标准库校验与打包，不执行语料脚本，不联网、不上传、不创建插件；CLI不接受任意URL、外壳目录或替代源哈希。插件外壳候选版本2.0.5；全部2152技能文件保留2.0.4原始字节，包括旧来源清单与范围说明。私有正式源ZIP必须另行通过已有授权取得，不将正文或ZIP提交到此变更。
+
+```
+python tools/build_whole_book_distribution.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip --target chatgpt-plugin --output /absolute/path/new-output
+python tools/build_whole_book_distribution.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip --target standalone-skill --output /absolute/path/new-output
+python -m unittest discover -s tools -p 'test_whole_book_distribution.py' -v
+python -m unittest discover -s tools -p 'test_download_official_skill.py' -v
+python -m unittest discover -s tools -p 'test_distribution_ci_guard.py' -v
+python tools/verify_whole_book_integration.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip
+```
+
+结构/下载安全/事件测试使用明确隔离合成夹具，不联网、不读取私有正文、不证明真实语料完整。真实集成命令使用固定正式源，缺文件或哈希不符非零退出，不跳过；独立构造全量预期映射，验证37单元、350页、1055段路径和全部文件。重复构建只证明同一本地运行时的ZIP哈希相同，跨运行时仅承诺文件级内容，不能承诺zlib/宿主镜像变化后压缩字节不变。
+
+### 只读CI候选及运行前门槛
+
+`.github/workflows/distribution-check.yml`候选仅允许本私有仓库指定开发分支的push和指向main的同仓库PR，使用精确head SHA、非cone锚定稀疏目录、固定官方action提交、Python3.12.14及 `contents: read`。不新建secret/token、不启用缓存、不上传artifact、不发布、不合并。源下载仅该步骤使用平台已有短期token，跨源重定向剥离Authorization；只允许已指定GitHub API路径和单一HTTPS Release分发host，大小、时间及重定向数受限。实际代码与源锁必须独立审阅。
+
+此工作流仍未运行。首次触发push之前，必须完成精确差异独立审阅和授权核对；首次已授权运行可直接观察真实API响应，每次重定向都须先通过严格来源校验才可访问目标。来源诊断只输出固定字面值，不记录URL、签名查询或token。未知来源不会被访问，不处理其二进制正文或启动构建。底层读取HTTP头可能预取字节，因此不宣称网络零正文接收；普通异常清理自有临时文件，进程被强制终止时可能保留私有临时文件至runner销毁，但不会发布输出路径或继续构建。未知host、权限拒绝、源包缺失或CI缺失应失败，不能扩权或换来源。两个必要job的conclusion必须严格为success，跳过不算通过。原始完整仓库再生成和旧全套回归仍未由此最小CI覆盖，真实ChatGPT网页导入仍是独立发布门槛。
+
+### 已文档化的插件容量边界
+
+依[OpenAI插件错误参考](https://developers.openai.com/plugins/deploy/submission-errors)：压缩100MB、解压512MiB、5000条目、单条目100MiB。构建器采用100,000,000字节作为保守压缩边界，拒绝不安全路径、重复/归一化冲突、链接、特殊条目及市场清单，并读回全部文件。没有依据将EGM项目自己的256文件回归限制用于本书。小于这些上限仍不能解释或排除网页导入错误。
+
+
+## 历史2.0.4独立Skill制品（不用于Plugins）
+
+历史`read-xuexiguan-v2.0.4-web.zip`仅属于独立Skill格式，必须在明确支持该格式的Skills入口单独验证，不能上传到Plugins或作为既有插件更新。它包含一个`read-xuexiguan`：全部37正文、最新带读、旧批注和历史MD/JSON为普通明文文件。直接读`references/web-reading-index.md`，不需要CLI、gzip或Obsidian协议。网页包不含PNG/PDF/完整扫描；83原图与2历史截图的原路径、字节数、SHA-256和私有链接在`references/remote-original-images.json`。获取原图后才可声称视觉核验，无法访问时应明确证据缺失。
 
 2.0.3含图ZIP实际被账户拒绝，显示25MB错误；其生成YAML也另有未引用冒号缺陷。旧制品不覆盖，不推荐安装。仅去图并修复YAML的候选ZIP为10,132,203字节，解压43,557,855字节，2026-10-13实际显示“Skill uploaded”。不能据此前错误推断25MB解压总量限制；最终2.0.4制品仍须独立账户核验。
 
-完整约1GB原资源继续下载私有v2.0.2完整附件，旧80附件保留。私有v2.0.4只提供新网页ZIP、清单与审计说明；下文2.0.2章节包和npm为原发行说明，不能推定npm版已经发布。构建测试依赖PyYAML与jsonschema（`tools/requirements-build.txt`）；阅读脚本仍仅用Python标准库。
+完整约1GB原资源继续下载私有v2.0.2完整附件，旧80附件保留。私有v2.0.4只提供历史独立Skill ZIP、清单与审计说明；下文2.0.2章节包和npm为原发行说明，不能推定npm版已经发布。构建测试依赖PyYAML与jsonschema（`tools/requirements-build.txt`）；阅读脚本仍仅用Python标准库。
 
 ## 选择下载文件
 
@@ -124,3 +162,4 @@ python -m unittest discover -s tools -p 'test_openai_plugins.py'
 
 
 若构建使用连接器提交的远端版本而本地 commit header 不同，可向三个构建器传入 `--verified-remote-commit /absolute/path/commit-api.json`。该文件必须来自已认证 GitHub commit API 的实际读取；构建器校验准确仓库URL、SHA格式、干净本地工作区与完整 Git tree 完全相同，记录真实本地checkout SHA、远端SHA和树一致证明，不伪装Git HEAD。元数据不包含凭据。树不同或来源URL不符立即拒绝。
+

@@ -1,0 +1,116 @@
+name: Distribution checks
+# First authorized run observes source responses under the strict runtime origin gate.
+# Do not push until exact-diff review and authorization are reconciled.
+# Unknown origin fails closed before binary ingestion/build; this file grants no authority.
+on:
+  push:
+    branches: [fix/chatgpt-plugin-distribution-20261015]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: distribution-${{ github.event_name }}-${{ github.event.pull_request.head.sha || github.sha }}
+  cancel-in-progress: false
+jobs:
+  structural-fixtures:
+    if: >-
+      github.repository == '1235357/xuexiguan-agent-skill' &&
+      github.event.repository.private == true &&
+      github.event.repository.id == 1412664558 &&
+      ((github.event_name == 'push' && github.ref == 'refs/heads/fix/chatgpt-plugin-distribution-20261015') ||
+      (github.event_name == 'pull_request' && github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.head.ref == 'fix/chatgpt-plugin-distribution-20261015' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.repo.id == 1412664558 && github.event.pull_request.head.repo.private == true))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          lfs: false
+          submodules: false
+          show-progress: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/**
+            /docs/**
+            /packaging/**
+            /.github/**
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12.14'
+          architecture: x64
+          check-latest: false
+          allow-prereleases: false
+      - name: Verify exact runtime, event and worktree
+        run: |
+          python -c 'import sys; assert sys.version_info[:3] == (3,12,14)'
+          python tools/distribution_ci_guard.py
+      - name: Hermetic synthetic structural and security tests
+        run: |
+          python -m unittest discover -s tools -p test_whole_book_distribution.py -v
+          python -m unittest discover -s tools -p test_download_official_skill.py -v
+          python -m unittest discover -s tools -p test_distribution_ci_guard.py -v
+  official-source-integration:
+    needs: structural-fixtures
+    if: >-
+      needs.structural-fixtures.result == 'success' &&
+      github.repository == '1235357/xuexiguan-agent-skill' &&
+      github.event.repository.private == true && github.event.repository.id == 1412664558 &&
+      ((github.event_name == 'push' && github.ref == 'refs/heads/fix/chatgpt-plugin-distribution-20261015') ||
+      (github.event_name == 'pull_request' && github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.head.ref == 'fix/chatgpt-plugin-distribution-20261015' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.repo.id == 1412664558 && github.event.pull_request.head.repo.private == true))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          lfs: false
+          submodules: false
+          show-progress: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/**
+            /docs/**
+            /packaging/**
+            /.github/**
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12.14'
+          architecture: x64
+          check-latest: false
+          allow-prereleases: false
+      - name: Verify exact runtime, event and worktree
+        run: |
+          python -c 'import sys; assert sys.version_info[:3] == (3,12,14)'
+          python tools/distribution_ci_guard.py
+      - name: Download exact private official source with read-only token
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: timeout 180s python tools/download_official_skill.py --output "$RUNNER_TEMP/official-skill.zip"
+      - name: Independent official-source mapping and repeat builds
+        run: python tools/verify_whole_book_integration.py --official-skill-archive "$RUNNER_TEMP/official-skill.zip"
+  distribution-gate:
+    if: always()
+    needs: [structural-fixtures, official-source-integration]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    permissions: {}
+    steps:
+      - name: Require two successful conclusions
+        env:
+          STRUCTURAL_RESULT: ${{ needs.structural-fixtures.result }}
+          SOURCE_RESULT: ${{ needs.official-source-integration.result }}
+        run: |
+          test "$STRUCTURAL_RESULT" = success
+          test "$SOURCE_RESULT" = success
