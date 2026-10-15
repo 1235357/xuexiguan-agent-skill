@@ -1,20 +1,20 @@
 # 学习观完整原书与 Agent 带读：安装与发布
 
-## 2.0.5 分发兼容修复候选（尚未正式发布）
+## 2.0.5 已发布分发包（正文来源 2.0.4）
 
-本次只修复分发包装和入口说明，正文来源仍为 **2.0.4**。保留全部37单元、350页文字、历史记录及私有原件，不以摘要替代正文，不覆盖旧发行附件。
+正式附件见 [v2.0.5 Release](https://github.com/1235357/xuexiguan-agent-skill/releases/tag/v2.0.5)。本次只修复分发包装和入口说明，正文来源仍为 **2.0.4**。保留全部37单元、350页文字、历史记录及私有原件，不以摘要替代正文，不覆盖旧发行附件。
 
 - **Plugin ZIP 制品（创建与更新必须分开）**： `xuexiguan-learning-v2.0.5-chatgpt-plugin.zip`。包内为根 `plugin.json` 加 `skills/read-xuexiguan/SKILL.md`。New Plugin 是新建流程，不等于更新既有插件；不得为本次升级再次创建副本。既有插件必须通过已授权的更新接口，以现有插件ID和当前release ID进行受保护更新并读回。包内保持技术名称 `xuexiguan-learning-github-bridge` 只是身份一致性检查，不能把同名ZIP上传自动视为更新。本构建器只生成本地制品，不创建或更新托管插件，不改变分享范围。
 - **明确支持独立 Skill ZIP 的 Skills 入口**：使用 `read-xuexiguan-v2.0.5-standalone-skill.zip`。包内为 `read-xuexiguan/SKILL.md`；不能原样用于 Plugins。具体账户的入口支持仍需实际验证。
 - 历史 `read-xuexiguan-v2.0.4-web.zip` 是独立 Skill 包，名称中的 web 不代表能在任何网页上传入口导入。旧文件及哈希保持不变。
 
-**当前阻塞与验收边界：**已确认历史 standalone Skill 包缺少 Plugin 清单。但将完整托管2.0.4的2154文件按正确Plugin格式重新打包后，网页实际导入仍失败。因此此修复只解决缺少明确Plugin发行制品的问题，不宣称解决全部网页错误。最终2.0.5发布仍须实际端到端导入、回读内容及调用验证；离线通过不等于账户导入成功，也不保证每轮自动触发。
+**当前阻塞与验收边界：**已确认历史 standalone Skill 包缺少 Plugin 清单。但将完整托管2.0.4的2154文件按正确Plugin格式重新打包后，网页实际导入仍失败。因此此修复只解决缺少明确Plugin发行制品的问题，不宣称解决全部网页错误。GitHub 2.0.5 已发布；网页端到端导入、回读内容及调用仍须分别验证；离线通过不等于账户导入成功，也不保证每轮自动触发。
 
 ### 固定正式Skill制品与已跟踪外壳
 
 新 `tools/build_whole_book_distribution.py` 从私有正式v2.0.4发行附件读取完整Skill，使用已跟踪的三个原样外壳文件，不再依赖未跟踪的托管tar快照。`packaging/source-lock.json`固定asset ID638105125、压缩10155619字节、SHA256 `66dce7b1b0e9cf85527fc27943ec4de2eeaeb27d3a414169a32500941cc6d85e`、完整文件清单摘要及三个外壳哈希。原样映射2151个正式源文件并添加现有plugin.json、兼容plugin.json、SCOPE.md，已独立证明与2154文件旧托管包对应文件逐字节相同。
 
-构建器只做本地标准库校验与打包，不执行语料脚本，不联网、不上传、不创建插件；CLI不接受任意URL、外壳目录或替代源哈希。插件外壳候选版本2.0.5；全部2152技能文件保留2.0.4原始字节，包括旧来源清单与范围说明。私有正式源ZIP必须另行通过已有授权取得，不将正文或ZIP提交到此变更。
+构建器只做本地标准库校验与打包，不执行语料脚本，不联网、不上传、不创建插件；CLI不接受任意URL、外壳目录或替代源哈希。插件外壳分发版本2.0.5；全部2152技能文件保留2.0.4原始字节，包括旧来源清单与范围说明。私有正式源ZIP必须另行通过已有授权取得，不将正文或ZIP提交到此变更。
 
 ```
 python tools/build_whole_book_distribution.py --official-skill-archive /absolute/path/read-xuexiguan-v2.0.4-web.zip --target chatgpt-plugin --output /absolute/path/new-output
@@ -27,11 +27,11 @@ python tools/verify_whole_book_integration.py --official-skill-archive /absolute
 
 结构/下载安全/事件测试使用明确隔离合成夹具，不联网、不读取私有正文、不证明真实语料完整。真实集成命令使用固定正式源，缺文件或哈希不符非零退出，不跳过；独立构造全量预期映射，验证37单元、350页、1055段路径和全部文件。重复构建只证明同一本地运行时的ZIP哈希相同，跨运行时仅承诺文件级内容，不能承诺zlib/宿主镜像变化后压缩字节不变。
 
-### 只读CI候选及运行前门槛
+### 只读CI与实际运行记录
 
-`.github/workflows/distribution-check.yml`候选仅允许本私有仓库指定开发分支的push和指向main的同仓库PR，使用精确head SHA、非cone锚定稀疏目录、固定官方action提交、Python3.12.14及 `contents: read`。不新建secret/token、不启用缓存、不上传artifact、不发布、不合并。源下载仅该步骤使用平台已有短期token，跨源重定向剥离Authorization；只允许已指定GitHub API路径和单一HTTPS Release分发host，大小、时间及重定向数受限。实际代码与源锁必须独立审阅。
+`.github/workflows/distribution-check.yml`仅允许本私有仓库指定开发分支的push和指向main的同仓库PR，使用精确head SHA、非cone锚定稀疏目录、固定官方action提交、Python3.12.14及 `contents: read`。不新建secret/token、不启用缓存、不上传artifact、不发布、不合并。源下载仅该步骤使用平台已有短期token，跨源重定向剥离Authorization；只允许已指定GitHub API路径和单一HTTPS Release分发host，大小、时间及重定向数受限。实际代码与源锁必须独立审阅。
 
-此工作流仍未运行。首次触发push之前，必须完成精确差异独立审阅和授权核对；首次已授权运行可直接观察真实API响应，每次重定向都须先通过严格来源校验才可访问目标。来源诊断只输出固定字面值，不记录URL、签名查询或token。未知来源不会被访问，不处理其二进制正文或启动构建。底层读取HTTP头可能预取字节，因此不宣称网络零正文接收；普通异常清理自有临时文件，进程被强制终止时可能保留私有临时文件至runner销毁，但不会发布输出路径或继续构建。未知host、权限拒绝、源包缺失或CI缺失应失败，不能扩权或换来源。两个必要job的conclusion必须严格为success，跳过不算通过。原始完整仓库再生成和旧全套回归仍未由此最小CI覆盖，真实ChatGPT网页导入仍是独立发布门槛。
+2026-10-15，精确 head `de31826222da690bb60f96abc9fa37c090184241` 的 [CI 运行 38796504669](https://github.com/1235357/xuexiguan-agent-skill/actions/runs/38796504669) 和 [CI 运行 38797208289](https://github.com/1235357/xuexiguan-agent-skill/actions/runs/38797208289) 均已完成且结论为 success。这些是指定开发 head 的运行，不是 main 合并后新触发的运行。后续变更仍须精确差异独立审阅、授权核对及对应版本验证；每次重定向都须先通过严格来源校验才可访问目标。来源诊断只输出固定字面值，不记录URL、签名查询或token。未知来源不会被访问，不处理其二进制正文或启动构建。底层读取HTTP头可能预取字节，因此不宣称网络零正文接收；普通异常清理自有临时文件，进程被强制终止时可能保留私有临时文件至runner销毁，但不会发布输出路径或继续构建。未知host、权限拒绝、源包缺失或CI缺失应失败，不能扩权或换来源。两个必要job的conclusion必须严格为success，跳过不算通过。原始完整仓库再生成和旧全套回归仍未由此最小CI覆盖，真实ChatGPT网页导入仍须独立验收，不能由已发布状态或CI通过推导成功。
 
 ### 已文档化的插件容量边界
 
