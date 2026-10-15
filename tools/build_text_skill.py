@@ -122,7 +122,7 @@ def build(root,output):
     acceptance=acceptance_gate(root/'skills/read-xuexiguan')
     acceptance['visual_proofreading']=proofreading_gate(root/'skills/read-xuexiguan')
     entries,scope=text_entries(root,acceptance)
-    row=write_archive(output/f"read-xuexiguan-v{load(root/'package.json')['version']}-web.zip",'read-xuexiguan',entries,{'kind':'cloud-skill','edition':'whole-book-text','version':load(root/'package.json')['version'],'source_repository':'https://github.com/1235357/xuexiguan-agent-skill','source_commit':commit,'source_provenance':source_provenance(root),'max_uncompressed_bytes':STORED_BUDGET,'gzip_is_reversible_source_storage':False})
+    row=write_archive(output/f"read-xuexiguan-v{load(root/'package.json')['version']}-standalone-skill.zip",'read-xuexiguan',entries,{'kind':'cloud-skill','edition':'whole-book-text','version':load(root/'package.json')['version'],'source_repository':'https://github.com/1235357/xuexiguan-agent-skill','source_commit':commit,'source_provenance':source_provenance(root),'max_uncompressed_bytes':STORED_BUDGET,'gzip_is_reversible_source_storage':False})
     if row['size']>=BUDGET: raise ValueError('ZIP exceeds observed account 25 MB limit')
     if committed_checkpoint(root)!=commit: raise ValueError('Source changed during build')
     report={**row,'scope':scope,'hosted_import_tested':False,'original_source_modified':False}
@@ -139,3 +139,4 @@ def main():
     configure_remote_checkpoint(args.verified_remote_commit)
     print(json.dumps(build(root,out),ensure_ascii=False,indent=2))
 if __name__=='__main__': main()
+
