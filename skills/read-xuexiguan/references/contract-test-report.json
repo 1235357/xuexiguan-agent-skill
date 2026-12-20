@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "tests_run": 13,
-  "failures": [],
-  "errors": [],
-  "boundary": "Actual CLI and restore tests using source evidence and temporary outputs; synthetic ledger updates are not real reading claims."
-}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习观 · 完整原书与带读"
+  short_description: "37单元完整校对正文、最新逐段带读、350原扫描页、83原图与无损分片PDF（v3.0.0）"
+  default_prompt: "Use $read-xuexiguan to read the complete relevant proofread text, prior definitions, latest study guidance, and local original figures before answering."

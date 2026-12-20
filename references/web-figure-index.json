@@ -1,0 +1,1841 @@
+{
+  "schema": "whole-book-web-figure-index/2",
+  "version": "3.0.0",
+  "figure_file_count": 83,
+  "scan_file_count": 350,
+  "instruction": "All 83 original figure PNG crops and all 350 full page scans are bundled locally under assets/original-vault/. Open the actual PNG files when interpreting diagrams, arrows, labels, or page layouts. Losslessly restore the full 214.44 MB scanned PDF via python scripts/restore.py pdf --output <path>.",
+  "overrides_file": "references/current-review/figure-overrides.json",
+  "figures": [
+    {
+      "id": "figure-page-0009",
+      "unit_id": "01",
+      "pdf_page": 9,
+      "printed_page": 3,
+      "labels": [
+        "1-1"
+      ],
+      "size_px": [
+        750,
+        267
+      ],
+      "bytes": 62473,
+      "sha256": "144285c6415c89203c2d7e32052a17e9d3cde7fecf075b693efd70aed525c7ca",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0009.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0009.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0009.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0009.png",
+      "page_text_path": "references/proofread/pages/p0009.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0013",
+      "unit_id": "02",
+      "pdf_page": 13,
+      "printed_page": 7,
+      "labels": [
+        "2-1"
+      ],
+      "size_px": [
+        470,
+        528
+      ],
+      "bytes": 88845,
+      "sha256": "2f504a86fa9d458f694ccdfa392826cb7d5415eaea11aefbcb0fd8721a3147b1",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0013.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0013.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0013.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0013.png",
+      "page_text_path": "references/proofread/pages/p0013.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0015",
+      "unit_id": "02",
+      "pdf_page": 15,
+      "printed_page": 9,
+      "labels": [
+        "2-2"
+      ],
+      "size_px": [
+        720,
+        441
+      ],
+      "bytes": 104710,
+      "sha256": "4454e4d32acdd74955a182b48a9e15904646d9477ea9158ec1efb3505ec6e3fa",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0015.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0015.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0015.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0015.png",
+      "page_text_path": "references/proofread/pages/p0015.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0016",
+      "unit_id": "02",
+      "pdf_page": 16,
+      "printed_page": 10,
+      "labels": [
+        "2-3"
+      ],
+      "size_px": [
+        650,
+        528
+      ],
+      "bytes": 142950,
+      "sha256": "f9de570e2f228369fdfefcf1c35124625470e69f7d11bb2520702e76e933a437",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0016.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0016.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0016.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0016.png",
+      "page_text_path": "references/proofread/pages/p0016.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0017",
+      "unit_id": "02",
+      "pdf_page": 17,
+      "printed_page": 11,
+      "labels": [
+        "2-4"
+      ],
+      "size_px": [
+        536,
+        476
+      ],
+      "bytes": 122500,
+      "sha256": "2db8b6a9418a56922d6c06f551217255319cf35fc6555df90e32ed9fc4656380",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0017.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0017.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0017.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0017.png",
+      "page_text_path": "references/proofread/pages/p0017.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0021-part-1",
+      "unit_id": "02",
+      "pdf_page": 21,
+      "printed_page": 15,
+      "labels": [
+        "2-5"
+      ],
+      "size_px": [
+        537,
+        519
+      ],
+      "bytes": 144229,
+      "sha256": "aa0be860feb71facf18d8384b51e73991c5712d8365e34a9dc52b8151d11a473",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0021-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0021.png",
+      "page_text_path": "references/proofread/pages/p0021.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0021-part-2",
+      "unit_id": "02",
+      "pdf_page": 21,
+      "printed_page": 15,
+      "labels": [
+        "2-6"
+      ],
+      "size_px": [
+        841,
+        348
+      ],
+      "bytes": 122904,
+      "sha256": "0e689bc1eebac07701f724d358465b0cb8992c8498221a1f636d057498fd865f",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0021-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0021-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0021.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0021.png",
+      "page_text_path": "references/proofread/pages/p0021.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0026",
+      "unit_id": "03",
+      "pdf_page": 26,
+      "printed_page": 20,
+      "labels": [
+        "3-1"
+      ],
+      "size_px": [
+        675,
+        404
+      ],
+      "bytes": 79257,
+      "sha256": "a6a03e18a2c137aca036c547732ac129343f5f8287ce15016c0ec2fa471ff82e",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0026.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0026.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0026.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0026.png",
+      "page_text_path": "references/proofread/pages/p0026.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0033",
+      "unit_id": "04",
+      "pdf_page": 33,
+      "printed_page": 27,
+      "labels": [
+        "4-1"
+      ],
+      "size_px": [
+        648,
+        450
+      ],
+      "bytes": 96712,
+      "sha256": "0811fb2c10c41e58cc3298f23b84797101830cc9394ba5098cd02813a4a7fb35",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0033.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0033.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0033.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0033.png",
+      "page_text_path": "references/proofread/pages/p0033.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0034",
+      "unit_id": "04",
+      "pdf_page": 34,
+      "printed_page": 28,
+      "labels": [
+        "4-2"
+      ],
+      "size_px": [
+        880,
+        435
+      ],
+      "bytes": 188053,
+      "sha256": "23224ce75094b87788d844fdb1508b0994306ef90efd85dd5ba904f213b78dde",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0034.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0034.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0034.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0034.png",
+      "page_text_path": "references/proofread/pages/p0034.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0035",
+      "unit_id": "04",
+      "pdf_page": 35,
+      "printed_page": 29,
+      "labels": [
+        "4-3"
+      ],
+      "size_px": [
+        300,
+        510
+      ],
+      "bytes": 60394,
+      "sha256": "3be1b116934e39de7751f4adf6c063ea48fcb785cb93b73278bc0335b538cf2f",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0035.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0035.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0035.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0035.png",
+      "page_text_path": "references/proofread/pages/p0035.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0042",
+      "unit_id": "05",
+      "pdf_page": 42,
+      "printed_page": 36,
+      "labels": [
+        "5-1"
+      ],
+      "size_px": [
+        708,
+        602
+      ],
+      "bytes": 195873,
+      "sha256": "a2fa39d18c8b2047b5364528167d6ba40b1bea70cd643bcbec2ae2e5bac8714a",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0042.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0042.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0042.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0042.png",
+      "page_text_path": "references/proofread/pages/p0042.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0047",
+      "unit_id": "06",
+      "pdf_page": 47,
+      "printed_page": 41,
+      "labels": [
+        "6-1"
+      ],
+      "size_px": [
+        797,
+        516
+      ],
+      "bytes": 213469,
+      "sha256": "b9c04fee01c6d7da2d70a4a6d8d9f26482774120db670ca2d294f4b3add9bbd6",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0047.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0047.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0047.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0047.png",
+      "page_text_path": "references/proofread/pages/p0047.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0048",
+      "unit_id": "06",
+      "pdf_page": 48,
+      "printed_page": 42,
+      "labels": [
+        "6-2"
+      ],
+      "size_px": [
+        690,
+        526
+      ],
+      "bytes": 114027,
+      "sha256": "42b8ed6cd97a860ae1fa1b6f860b778ca8837483c03c070f64e192e2655bc392",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0048.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0048.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0048.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0048.png",
+      "page_text_path": "references/proofread/pages/p0048.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0050-part-1",
+      "unit_id": "06",
+      "pdf_page": 50,
+      "printed_page": 44,
+      "labels": [
+        "6-3"
+      ],
+      "size_px": [
+        756,
+        446
+      ],
+      "bytes": 124155,
+      "sha256": "9088073e933119e1505ca6a5e9d5a1743d92c437509636c0e36d347a62ae5b1b",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0050-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0050.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0050.png",
+      "page_text_path": "references/proofread/pages/p0050.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0050-part-2",
+      "unit_id": "06",
+      "pdf_page": 50,
+      "printed_page": 44,
+      "labels": [
+        "6-4"
+      ],
+      "size_px": [
+        282,
+        328
+      ],
+      "bytes": 64477,
+      "sha256": "bf7321934ae9798ae3872205a5c08cfcfc1f8a84aff43c2e4d7e150ec95a2ba8",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0050-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0050-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0050.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0050.png",
+      "page_text_path": "references/proofread/pages/p0050.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0051",
+      "unit_id": "06",
+      "pdf_page": 51,
+      "printed_page": 45,
+      "labels": [
+        "6-5"
+      ],
+      "size_px": [
+        251,
+        359
+      ],
+      "bytes": 95367,
+      "sha256": "a79224f4552bfaeed91259deed01a69325d3f12ce4c233b9d383bbb21564cc23",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0051.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0051.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0051.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0051.png",
+      "page_text_path": "references/proofread/pages/p0051.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0059",
+      "unit_id": "07",
+      "pdf_page": 59,
+      "printed_page": 53,
+      "labels": [
+        "7-1"
+      ],
+      "size_px": [
+        547,
+        275
+      ],
+      "bytes": 69244,
+      "sha256": "ef71524dab621ff9964134637573a9f252d502d4ab915c9a0190877c7ec0ff57",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0059.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0059.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0059.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0059.png",
+      "page_text_path": "references/proofread/pages/p0059.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0060",
+      "unit_id": "07",
+      "pdf_page": 60,
+      "printed_page": 54,
+      "labels": [
+        "7-2"
+      ],
+      "size_px": [
+        670,
+        493
+      ],
+      "bytes": 501580,
+      "sha256": "b0715fe6f8d9d0738d8fb81c4b87711a69d1af9a9c9157acabc97dfeb35b7e4c",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0060.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0060.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0060.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0060.png",
+      "page_text_path": "references/proofread/pages/p0060.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0061",
+      "unit_id": "07",
+      "pdf_page": 61,
+      "printed_page": 55,
+      "labels": [
+        "7-3"
+      ],
+      "size_px": [
+        645,
+        522
+      ],
+      "bytes": 163145,
+      "sha256": "c51c520c01fb343cc98ed7fee9fa5cfe011bc2f2a0b26e002ceb0f02ab0f5290",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0061.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0061.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0061.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0061.png",
+      "page_text_path": "references/proofread/pages/p0061.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0063",
+      "unit_id": "07",
+      "pdf_page": 63,
+      "printed_page": 57,
+      "labels": [
+        "7-4"
+      ],
+      "size_px": [
+        462,
+        395
+      ],
+      "bytes": 105648,
+      "sha256": "9cec78700736dfb42e35674d4ebf0d3d8b866a0291c10bd821650fcc15687f0d",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0063.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0063.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0063.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0063.png",
+      "page_text_path": "references/proofread/pages/p0063.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0065",
+      "unit_id": "07",
+      "pdf_page": 65,
+      "printed_page": 59,
+      "labels": [
+        "7-5"
+      ],
+      "size_px": [
+        664,
+        585
+      ],
+      "bytes": 191375,
+      "sha256": "bdd8458b14f80953afd1c6686c9403af14f4aa096e1630b64ee8e1f215c1fab4",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0065.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0065.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0065.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0065.png",
+      "page_text_path": "references/proofread/pages/p0065.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0066",
+      "unit_id": "07",
+      "pdf_page": 66,
+      "printed_page": 60,
+      "labels": [
+        "7-6"
+      ],
+      "size_px": [
+        633,
+        579
+      ],
+      "bytes": 156745,
+      "sha256": "f455290848ecf0a1f728dd0dbf7931e546be062491862a4affa5b41e1dfe734f",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0066.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0066.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0066.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0066.png",
+      "page_text_path": "references/proofread/pages/p0066.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0069",
+      "unit_id": "07",
+      "pdf_page": 69,
+      "printed_page": 63,
+      "labels": [
+        "7-7"
+      ],
+      "size_px": [
+        698,
+        592
+      ],
+      "bytes": 204472,
+      "sha256": "b5671ade6ea73e2a07e3fd1552bd9dfe87e1e0a0120e4783ba5d268d713e0de5",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0069.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0069.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0069.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0069.png",
+      "page_text_path": "references/proofread/pages/p0069.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0071",
+      "unit_id": "08",
+      "pdf_page": 71,
+      "printed_page": 65,
+      "labels": [
+        "8-1"
+      ],
+      "size_px": [
+        769,
+        337
+      ],
+      "bytes": 101112,
+      "sha256": "90778a649aa59cef324ad272a6f67dffb621651e596a3c2a749d48dbdea76de8",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0071.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0071.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0071.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0071.png",
+      "page_text_path": "references/proofread/pages/p0071.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0075",
+      "unit_id": "08",
+      "pdf_page": 75,
+      "printed_page": 69,
+      "labels": [
+        "8-2"
+      ],
+      "size_px": [
+        745,
+        336
+      ],
+      "bytes": 120201,
+      "sha256": "ddd70b09f5fe3ca9332367291068de1cb4f79f77051c390b4fcaa6fc43b26f06",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0075.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0075.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0075.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0075.png",
+      "page_text_path": "references/proofread/pages/p0075.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0076",
+      "unit_id": "08",
+      "pdf_page": 76,
+      "printed_page": 70,
+      "labels": [
+        "8-3"
+      ],
+      "size_px": [
+        749,
+        324
+      ],
+      "bytes": 93624,
+      "sha256": "7fec9018f102de97cd9bd01cefa798c1279ce228f206bc6ea12e3ca4a7a1f6eb",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0076.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0076.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0076.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0076.png",
+      "page_text_path": "references/proofread/pages/p0076.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0077",
+      "unit_id": "08",
+      "pdf_page": 77,
+      "printed_page": 71,
+      "labels": [
+        "8-4"
+      ],
+      "size_px": [
+        354,
+        97
+      ],
+      "bytes": 26821,
+      "sha256": "6d571df6ac690cdc636543b477961efb0dc5e6f2b90d864ac203a1d4a4707545",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0077.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0077.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0077.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0077.png",
+      "page_text_path": "references/proofread/pages/p0077.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0082",
+      "unit_id": "09",
+      "pdf_page": 82,
+      "printed_page": 76,
+      "labels": [
+        "9-1"
+      ],
+      "size_px": [
+        745,
+        523
+      ],
+      "bytes": 187725,
+      "sha256": "7f45991b2631faa31f3d4cabcdef7c375f622d511cd0a222c626771be4ea2d94",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0082.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0082.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0082.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0082.png",
+      "page_text_path": "references/proofread/pages/p0082.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0093",
+      "unit_id": "10",
+      "pdf_page": 93,
+      "printed_page": 87,
+      "labels": [
+        "10-1"
+      ],
+      "size_px": [
+        652,
+        348
+      ],
+      "bytes": 100949,
+      "sha256": "ec49f4cdad8cf50dbbf61b337ea608a533df38b670b85dd893333cc12b66406d",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0093.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0093.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0093.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0093.png",
+      "page_text_path": "references/proofread/pages/p0093.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0094",
+      "unit_id": "10",
+      "pdf_page": 94,
+      "printed_page": 88,
+      "labels": [
+        "10-2"
+      ],
+      "size_px": [
+        870,
+        494
+      ],
+      "bytes": 171728,
+      "sha256": "3f5df2aaa43abe43c2ad1ddfa8937a6f7b22d64f771cc52df6bc1fc9110f421a",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0094.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0094.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0094.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0094.png",
+      "page_text_path": "references/proofread/pages/p0094.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0097",
+      "unit_id": "10",
+      "pdf_page": 97,
+      "printed_page": 91,
+      "labels": [
+        "10-3"
+      ],
+      "size_px": [
+        653,
+        486
+      ],
+      "bytes": 129386,
+      "sha256": "de52f8b6959b246bd4228b38f57ec2e3144d298828323208e6f46ebd27db4a00",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0097.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0097.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0097.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0097.png",
+      "page_text_path": "references/proofread/pages/p0097.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0103",
+      "unit_id": "11",
+      "pdf_page": 103,
+      "printed_page": 97,
+      "labels": [
+        "11-1"
+      ],
+      "size_px": [
+        855,
+        526
+      ],
+      "bytes": 279083,
+      "sha256": "2922e6feda7305e87b9750cfc0faffa2f53f626cca78da65018df7e0828b1413",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0103.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0103.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0103.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0103.png",
+      "page_text_path": "references/proofread/pages/p0103.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0124",
+      "unit_id": "14",
+      "pdf_page": 124,
+      "printed_page": 118,
+      "labels": [
+        "14-1"
+      ],
+      "size_px": [
+        155,
+        174
+      ],
+      "bytes": 16931,
+      "sha256": "07fc5a369c1ffdaa91779bf2f4f44988d2e58a640dbe26f09a35ae7edb69a0d4",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0124.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0124.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0124.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0124.png",
+      "page_text_path": "references/proofread/pages/p0124.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0125",
+      "unit_id": "14",
+      "pdf_page": 125,
+      "printed_page": 119,
+      "labels": [
+        "14-2"
+      ],
+      "size_px": [
+        865,
+        456
+      ],
+      "bytes": 192399,
+      "sha256": "472ca26946fa929ec5da94c2b0e3a90cd24af4003967e0c3bc75e8d106ffb9d2",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0125.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0125.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0125.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0125.png",
+      "page_text_path": "references/proofread/pages/p0125.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0126-part-1",
+      "unit_id": "14",
+      "pdf_page": 126,
+      "printed_page": 120,
+      "labels": [
+        "14-3"
+      ],
+      "size_px": [
+        841,
+        436
+      ],
+      "bytes": 133997,
+      "sha256": "8eec4ff2e096a1241726b4c76a14482db1f7847e4061a83e6e7203de3cedf712",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0126-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0126.png",
+      "page_text_path": "references/proofread/pages/p0126.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0126-part-2",
+      "unit_id": "14",
+      "pdf_page": 126,
+      "printed_page": 120,
+      "labels": [
+        "14-4"
+      ],
+      "size_px": [
+        853,
+        457
+      ],
+      "bytes": 209644,
+      "sha256": "205d2e6739694aa125181574569f8619b8001b40477b4e044659ded8cdecc2d2",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0126-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0126-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0126.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0126.png",
+      "page_text_path": "references/proofread/pages/p0126.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0128",
+      "unit_id": "14",
+      "pdf_page": 128,
+      "printed_page": 122,
+      "labels": [
+        "14-5"
+      ],
+      "size_px": [
+        659,
+        242
+      ],
+      "bytes": 64371,
+      "sha256": "8c752037553ed7072dbed71d83e416c7339d6af82b112279db3d599f8f3effa9",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0128.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0128.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0128.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0128.png",
+      "page_text_path": "references/proofread/pages/p0128.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0137",
+      "unit_id": "15",
+      "pdf_page": 137,
+      "printed_page": 131,
+      "labels": [
+        "15-1"
+      ],
+      "size_px": [
+        764,
+        376
+      ],
+      "bytes": 142362,
+      "sha256": "34d22eda679f74ffe75d112ed08eb8f9dc648e130be41f8f5c699d70414aa995",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0137.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0137.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0137.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0137.png",
+      "page_text_path": "references/proofread/pages/p0137.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0138",
+      "unit_id": "15",
+      "pdf_page": 138,
+      "printed_page": 132,
+      "labels": [
+        "15-2"
+      ],
+      "size_px": [
+        559,
+        511
+      ],
+      "bytes": 102032,
+      "sha256": "48b2faddcc5de139d25a73e5bbda67fc5e02aeed6ca0362f4ce9e451e909ff37",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0138.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0138.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0138.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0138.png",
+      "page_text_path": "references/proofread/pages/p0138.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0146",
+      "unit_id": "16",
+      "pdf_page": 146,
+      "printed_page": 140,
+      "labels": [
+        "16-1"
+      ],
+      "size_px": [
+        730,
+        354
+      ],
+      "bytes": 96432,
+      "sha256": "d503ae65f72c95486a3ef8e2787fb3f8000858f9afcf628c43ea40231bc62f21",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0146.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0146.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0146.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0146.png",
+      "page_text_path": "references/proofread/pages/p0146.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0147",
+      "unit_id": "16",
+      "pdf_page": 147,
+      "printed_page": 141,
+      "labels": [
+        "16-2"
+      ],
+      "size_px": [
+        713,
+        353
+      ],
+      "bytes": 106656,
+      "sha256": "bd803e238ebfcae87124f99ae6091ef0a0eabbeb43d1d106ea67cf71537bf1f4",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0147.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0147.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0147.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0147.png",
+      "page_text_path": "references/proofread/pages/p0147.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0154",
+      "unit_id": "17",
+      "pdf_page": 154,
+      "printed_page": 148,
+      "labels": [
+        "17-1"
+      ],
+      "size_px": [
+        475,
+        245
+      ],
+      "bytes": 43664,
+      "sha256": "318a618bcaa3ddc12d55b36d88847ba52ea7b1699e2c8b2753a183b886f44ba9",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0154.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0154.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0154.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0154.png",
+      "page_text_path": "references/proofread/pages/p0154.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0157",
+      "unit_id": "17",
+      "pdf_page": 157,
+      "printed_page": 151,
+      "labels": [
+        "17-2"
+      ],
+      "size_px": [
+        520,
+        255
+      ],
+      "bytes": 62729,
+      "sha256": "6a7f462c56e13e03acd0bfb1ec8623b531bd13ab0421b655616c10b11435873d",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0157.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0157.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0157.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0157.png",
+      "page_text_path": "references/proofread/pages/p0157.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0159",
+      "unit_id": "17",
+      "pdf_page": 159,
+      "printed_page": 153,
+      "labels": [
+        "17-3"
+      ],
+      "size_px": [
+        510,
+        250
+      ],
+      "bytes": 51435,
+      "sha256": "93e6204e62276f21635068e495f792857aed689087d65f14ae81842299d46263",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0159.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0159.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0159.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0159.png",
+      "page_text_path": "references/proofread/pages/p0159.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0161",
+      "unit_id": "17",
+      "pdf_page": 161,
+      "printed_page": 155,
+      "labels": [
+        "17-4"
+      ],
+      "size_px": [
+        550,
+        535
+      ],
+      "bytes": 213194,
+      "sha256": "876dc7915f2c4a9297ca4982cdd7d25589e1d515c20dd9810504c0d7dbb97ff8",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0161.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0161.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0161.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0161.png",
+      "page_text_path": "references/proofread/pages/p0161.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0168",
+      "unit_id": "18",
+      "pdf_page": 168,
+      "printed_page": 162,
+      "labels": [
+        "18-1"
+      ],
+      "size_px": [
+        550,
+        305
+      ],
+      "bytes": 79965,
+      "sha256": "840153f7d591d96ae7bed2cfff87bb161230916ddc2d60246538cd5d7e759140",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0168.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0168.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0168.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0168.png",
+      "page_text_path": "references/proofread/pages/p0168.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0169",
+      "unit_id": "18",
+      "pdf_page": 169,
+      "printed_page": 163,
+      "labels": [
+        "18-2"
+      ],
+      "size_px": [
+        545,
+        335
+      ],
+      "bytes": 191263,
+      "sha256": "46f0191fec400517182f858097b5f9174024efc6f7742af52ecc47f394578c1c",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0169.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0169.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0169.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0169.png",
+      "page_text_path": "references/proofread/pages/p0169.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0171-part-1",
+      "unit_id": "18",
+      "pdf_page": 171,
+      "printed_page": 165,
+      "labels": [
+        "18-3"
+      ],
+      "size_px": [
+        627,
+        372
+      ],
+      "bytes": 219005,
+      "sha256": "fb3bb350bb4446cd6ad9487138c80fba8900a8b6289802ff20ad8aae00bd2b31",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0171-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0171.png",
+      "page_text_path": "references/proofread/pages/p0171.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0171-part-2",
+      "unit_id": "18",
+      "pdf_page": 171,
+      "printed_page": 165,
+      "labels": [
+        "18-4"
+      ],
+      "size_px": [
+        160,
+        233
+      ],
+      "bytes": 25509,
+      "sha256": "e4d63b189cecbeac9c1f6eb4d3a3765ac22d755e551584ed7f284a38bfca80af",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0171-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0171-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0171.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0171.png",
+      "page_text_path": "references/proofread/pages/p0171.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0173",
+      "unit_id": "18",
+      "pdf_page": 173,
+      "printed_page": 167,
+      "labels": [
+        "18-5"
+      ],
+      "size_px": [
+        620,
+        453
+      ],
+      "bytes": 126157,
+      "sha256": "38f5af3fb1f1cf27b4a60c94036d580e1afb5d2fa73a399c10d237d8dcbb6e72",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0173.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0173.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0173.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0173.png",
+      "page_text_path": "references/proofread/pages/p0173.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0174",
+      "unit_id": "18",
+      "pdf_page": 174,
+      "printed_page": 168,
+      "labels": [
+        "18-6"
+      ],
+      "size_px": [
+        660,
+        405
+      ],
+      "bytes": 150457,
+      "sha256": "43cd353842324fe2b33aa7f4ddfbbe5cde157344b7b54798b86d09107a474110",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0174.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0174.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0174.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0174.png",
+      "page_text_path": "references/proofread/pages/p0174.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0177",
+      "unit_id": "19",
+      "pdf_page": 177,
+      "printed_page": 171,
+      "labels": [
+        "19-1"
+      ],
+      "size_px": [
+        575,
+        430
+      ],
+      "bytes": 129968,
+      "sha256": "6987a7da396484eca50959f5b2166a925509028bef9457b6d952a5aafd982663",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0177.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0177.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0177.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0177.png",
+      "page_text_path": "references/proofread/pages/p0177.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0178",
+      "unit_id": "19",
+      "pdf_page": 178,
+      "printed_page": 172,
+      "labels": [
+        "19-2"
+      ],
+      "size_px": [
+        810,
+        465
+      ],
+      "bytes": 164188,
+      "sha256": "9c1447d830a36aa5fecbe240143684c8fa15c8ca8f016dc1563a6e038a465825",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0178.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0178.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0178.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0178.png",
+      "page_text_path": "references/proofread/pages/p0178.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0179",
+      "unit_id": "19",
+      "pdf_page": 179,
+      "printed_page": 173,
+      "labels": [
+        "19-3"
+      ],
+      "size_px": [
+        787,
+        454
+      ],
+      "bytes": 217229,
+      "sha256": "b1af51a9fc340ac9af41d08fbcd903f4f10be4fa844b92a730b2c16d72485a8e",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0179.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0179.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0179.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0179.png",
+      "page_text_path": "references/proofread/pages/p0179.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0180",
+      "unit_id": "19",
+      "pdf_page": 180,
+      "printed_page": 174,
+      "labels": [
+        "19-4"
+      ],
+      "size_px": [
+        680,
+        470
+      ],
+      "bytes": 123940,
+      "sha256": "2f7be73d0973a34f3020f9f7fca30f52501a30e9bcfefc75ec1a4a869a44c963",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0180.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0180.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0180.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0180.png",
+      "page_text_path": "references/proofread/pages/p0180.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0181",
+      "unit_id": "19",
+      "pdf_page": 181,
+      "printed_page": 175,
+      "labels": [
+        "19-5"
+      ],
+      "size_px": [
+        610,
+        240
+      ],
+      "bytes": 77079,
+      "sha256": "507846b939985e7ab0f38dadb474877c269528112697ce7bf9f93ad3084cf856",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0181.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0181.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0181.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0181.png",
+      "page_text_path": "references/proofread/pages/p0181.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0183",
+      "unit_id": "19",
+      "pdf_page": 183,
+      "printed_page": 177,
+      "labels": [
+        "19-6"
+      ],
+      "size_px": [
+        618,
+        492
+      ],
+      "bytes": 174996,
+      "sha256": "400c5fb33370b6f1c4b53c0ad849cadf3c4c344e4a8d93bf712cb1b800e1c982",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0183.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0183.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0183.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0183.png",
+      "page_text_path": "references/proofread/pages/p0183.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0186",
+      "unit_id": "19",
+      "pdf_page": 186,
+      "printed_page": 180,
+      "labels": [
+        "19-7"
+      ],
+      "size_px": [
+        757,
+        395
+      ],
+      "bytes": 151257,
+      "sha256": "35df0acd47e5023e028ead4acce2286dceba4b5dcd53c666d3be0c834f2f8bbb",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0186.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0186.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0186.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0186.png",
+      "page_text_path": "references/proofread/pages/p0186.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0187",
+      "unit_id": "19",
+      "pdf_page": 187,
+      "printed_page": 181,
+      "labels": [
+        "19-8"
+      ],
+      "size_px": [
+        800,
+        462
+      ],
+      "bytes": 204907,
+      "sha256": "b0b4e8cc77c81cc6576beeca5790ae2678537f0be9c1804c4560c0f3bea386e0",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0187.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0187.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0187.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0187.png",
+      "page_text_path": "references/proofread/pages/p0187.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0192",
+      "unit_id": "20",
+      "pdf_page": 192,
+      "printed_page": 186,
+      "labels": [
+        "20-1"
+      ],
+      "size_px": [
+        830,
+        545
+      ],
+      "bytes": 145982,
+      "sha256": "4dcc84100898e027ef12ebd0df49f879db7bbe151498a24398159c9dd7e19bf9",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0192.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0192.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0192.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0192.png",
+      "page_text_path": "references/proofread/pages/p0192.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0194",
+      "unit_id": "20",
+      "pdf_page": 194,
+      "printed_page": 188,
+      "labels": [
+        "20-2"
+      ],
+      "size_px": [
+        824,
+        430
+      ],
+      "bytes": 168602,
+      "sha256": "d692cf5dde50edbdbe8bb4025cc3c17db4f52bd34073804cb393e3461798e591",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0194.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0194.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0194.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0194.png",
+      "page_text_path": "references/proofread/pages/p0194.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0195",
+      "unit_id": "20",
+      "pdf_page": 195,
+      "printed_page": 189,
+      "labels": [
+        "20-3"
+      ],
+      "size_px": [
+        800,
+        420
+      ],
+      "bytes": 203069,
+      "sha256": "13bb6668f2757dc0853de41d00e2b037f82c6d784b9c21200deae93713590d43",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0195.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0195.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0195.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0195.png",
+      "page_text_path": "references/proofread/pages/p0195.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0197",
+      "unit_id": "20",
+      "pdf_page": 197,
+      "printed_page": 191,
+      "labels": [
+        "20-4"
+      ],
+      "size_px": [
+        740,
+        390
+      ],
+      "bytes": 196970,
+      "sha256": "d4da44e14989d6e547c626dfd74627cf2bb118808b879fb0b6d351c66f027566",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0197.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0197.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0197.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0197.png",
+      "page_text_path": "references/proofread/pages/p0197.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0242",
+      "unit_id": "25",
+      "pdf_page": 242,
+      "printed_page": 236,
+      "labels": [
+        "25-1"
+      ],
+      "size_px": [
+        420,
+        335
+      ],
+      "bytes": 199934,
+      "sha256": "a966a77b5a6a70bc2c2c285d2b4755a9066b8e1cd9a618c6b433771ba737c1ad",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0242.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0242.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0242.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0242.png",
+      "page_text_path": "references/proofread/pages/p0242.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0255",
+      "unit_id": "26",
+      "pdf_page": 255,
+      "printed_page": 249,
+      "labels": [
+        "26-1"
+      ],
+      "size_px": [
+        669,
+        522
+      ],
+      "bytes": 190257,
+      "sha256": "7ab64d77794ded491110ffe44b6bcd1418f85852e0a2c7ae67a039ad358f781c",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0255.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0255.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0255.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0255.png",
+      "page_text_path": "references/proofread/pages/p0255.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0256",
+      "unit_id": "26",
+      "pdf_page": 256,
+      "printed_page": 250,
+      "labels": [
+        "26-2"
+      ],
+      "size_px": [
+        693,
+        545
+      ],
+      "bytes": 156288,
+      "sha256": "6a7efcefb8ad4fdfb05fcbf1c49d38f9e043910356e61dc40eca053add869891",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0256.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0256.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0256.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0256.png",
+      "page_text_path": "references/proofread/pages/p0256.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0257",
+      "unit_id": "26",
+      "pdf_page": 257,
+      "printed_page": 251,
+      "labels": [
+        "26-3"
+      ],
+      "size_px": [
+        675,
+        520
+      ],
+      "bytes": 203357,
+      "sha256": "2cfd39521bfc48bd1c9eeb51d302a6178661843cda895069df629ad0b75ab348",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0257.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0257.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0257.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0257.png",
+      "page_text_path": "references/proofread/pages/p0257.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0260-part-1",
+      "unit_id": "26",
+      "pdf_page": 260,
+      "printed_page": 254,
+      "labels": [
+        "26-4"
+      ],
+      "size_px": [
+        666,
+        450
+      ],
+      "bytes": 90066,
+      "sha256": "c8daa4dd1f834a1042ba8a68c5a99a4a86f7baf4b16ca3e5630541f3abe66ebe",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0260-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0260-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0260.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0260.png",
+      "page_text_path": "references/proofread/pages/p0260.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0260-part-2",
+      "unit_id": "26",
+      "pdf_page": 260,
+      "printed_page": 254,
+      "labels": [
+        "26-5"
+      ],
+      "size_px": [
+        757,
+        440
+      ],
+      "bytes": 105931,
+      "sha256": "91ba83943e9e051536eb455018054e4935c07f77c77ac61b2b322be9956bd770",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0260-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0260-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0260.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0260.png",
+      "page_text_path": "references/proofread/pages/p0260.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0264",
+      "unit_id": "27",
+      "pdf_page": 264,
+      "printed_page": 258,
+      "labels": [
+        "27-1"
+      ],
+      "size_px": [
+        654,
+        534
+      ],
+      "bytes": 158602,
+      "sha256": "fea63f78d5b4085b3faf5ee8f5cafeb47a3701b8f33485be8886aeef7d01666c",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0264.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0264.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0264.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0264.png",
+      "page_text_path": "references/proofread/pages/p0264.md",
+      "available_in_this_package": true,
+      "review_override": {
+        "file": "references/current-review/figure-overrides.json",
+        "observation": "图27-1上层为输入概念变量→输出概念变量，箭头标映射规律；下层输入常量1、2、n分别连到输出b、a、b。输出标签为a、b、e，其中e没有示范入边但仍属于输出概念的陪域。两侧的内涵关系连接概念和常量群；上层规律统摄下层具体关系。旧记录把e误读成c，本次据原图及完整PDF放大复核撤回；原PNG、正文与历史记录均未改。",
+        "status": "supported"
+      }
+    },
+    {
+      "id": "figure-page-0268",
+      "unit_id": "27",
+      "pdf_page": 268,
+      "printed_page": 262,
+      "labels": [
+        "27-2"
+      ],
+      "size_px": [
+        660,
+        522
+      ],
+      "bytes": 168467,
+      "sha256": "7e6904623adf69f8ee32c69fa3c77d723618e721e8da745a11d56c2ad553b296",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0268.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0268.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0268.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0268.png",
+      "page_text_path": "references/proofread/pages/p0268.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0327",
+      "unit_id": "33",
+      "pdf_page": 327,
+      "printed_page": 321,
+      "labels": [
+        "表33-1"
+      ],
+      "size_px": [
+        734,
+        178
+      ],
+      "bytes": 122836,
+      "sha256": "bf86eb7a27c77b8a65335b85c31d1e57e910c3ae051e9cf5cad3af397be219d1",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0327.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0327.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0327.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0327.png",
+      "page_text_path": "references/proofread/pages/p0327.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0337",
+      "unit_id": "34",
+      "pdf_page": 337,
+      "printed_page": 331,
+      "labels": [
+        "34-1"
+      ],
+      "size_px": [
+        655,
+        176
+      ],
+      "bytes": 64659,
+      "sha256": "7a273b7c2f1386b6d2d05f601d580cd166fe5c84efbc10edd3094a40eecbe358",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0337.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0337.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0337.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0337.png",
+      "page_text_path": "references/proofread/pages/p0337.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0339",
+      "unit_id": "34",
+      "pdf_page": 339,
+      "printed_page": 333,
+      "labels": [
+        "34-2"
+      ],
+      "size_px": [
+        772,
+        638
+      ],
+      "bytes": 176896,
+      "sha256": "30a7b3d10ca36985f737cbc9ea2e151f2dc62c92ae2e248114922b29461cacd0",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0339.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0339.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0339.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0339.png",
+      "page_text_path": "references/proofread/pages/p0339.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0342",
+      "unit_id": "34",
+      "pdf_page": 342,
+      "printed_page": 336,
+      "labels": [
+        "34-3"
+      ],
+      "size_px": [
+        718,
+        564
+      ],
+      "bytes": 169678,
+      "sha256": "a22378fe7e49aad18347f43dfefe57dc21e61d4df110b64bbdbd45a751ba6246",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0342.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0342.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0342.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0342.png",
+      "page_text_path": "references/proofread/pages/p0342.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0343-part-1",
+      "unit_id": "34",
+      "pdf_page": 343,
+      "printed_page": 337,
+      "labels": [
+        "34-4"
+      ],
+      "size_px": [
+        774,
+        484
+      ],
+      "bytes": 238830,
+      "sha256": "40693195f82d4bc697b851d130b355e69e2922d228811e8e2e820f1c05a7e082",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-1.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0343-part-1.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0343.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0343.png",
+      "page_text_path": "references/proofread/pages/p0343.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0343-part-2",
+      "unit_id": "34",
+      "pdf_page": 343,
+      "printed_page": 337,
+      "labels": [
+        "34-5"
+      ],
+      "size_px": [
+        757,
+        438
+      ],
+      "bytes": 207949,
+      "sha256": "92e9517e05e0317c11a94073ae11004f8718d78262d7bc84c80b16465af66c3e",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0343-part-2.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0343-part-2.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0343.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0343.png",
+      "page_text_path": "references/proofread/pages/p0343.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0345",
+      "unit_id": "34",
+      "pdf_page": 345,
+      "printed_page": 339,
+      "labels": [
+        "34-6"
+      ],
+      "size_px": [
+        807,
+        510
+      ],
+      "bytes": 237642,
+      "sha256": "e720fed877a2b220e76072d512e015d443b39f5d27599b3d1fdf3d1e710f90b0",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0345.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0345.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0345.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0345.png",
+      "page_text_path": "references/proofread/pages/p0345.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0346",
+      "unit_id": "34",
+      "pdf_page": 346,
+      "printed_page": 340,
+      "labels": [
+        "34-7"
+      ],
+      "size_px": [
+        605,
+        585
+      ],
+      "bytes": 153114,
+      "sha256": "5727b80d4edbeb57db5cc7292cc164a644a954e5da94ca985426cc8b15dbca1a",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0346.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0346.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0346.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0346.png",
+      "page_text_path": "references/proofread/pages/p0346.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0347",
+      "unit_id": "34",
+      "pdf_page": 347,
+      "printed_page": 341,
+      "labels": [
+        "34-8"
+      ],
+      "size_px": [
+        860,
+        539
+      ],
+      "bytes": 258123,
+      "sha256": "73602a22c88490cce7354384e03dd8930ec288faaf783e1261a5cd95e7e623a5",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0347.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0347.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0347.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0347.png",
+      "page_text_path": "references/proofread/pages/p0347.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0348",
+      "unit_id": "34",
+      "pdf_page": 348,
+      "printed_page": 342,
+      "labels": [
+        "表34-1"
+      ],
+      "size_px": [
+        842,
+        267
+      ],
+      "bytes": 143645,
+      "sha256": "569208d8515d1fea34ac0c104209a34369bad185620af0c200f804b52352b6ea",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0348.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0348.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0348.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0348.png",
+      "page_text_path": "references/proofread/pages/p0348.md",
+      "available_in_this_package": true
+    },
+    {
+      "id": "figure-page-0349",
+      "unit_id": "34",
+      "pdf_page": 349,
+      "printed_page": 343,
+      "labels": [
+        "表34-2"
+      ],
+      "size_px": [
+        828,
+        580
+      ],
+      "bytes": 329573,
+      "sha256": "994dbcb76ffcce16c2aa53ad512435ebdbf49fe18c96d54696395bcb223afc7a",
+      "content_layer": "original_figure_crop",
+      "path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Figures/figure-page-0349.png",
+      "url_encoded_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures/figure-page-0349.png",
+      "scan_path": "assets/original-vault/Obsidian prepared/[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观/Assets/Pages/page-0349.png",
+      "url_encoded_scan_path": "assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages/page-0349.png",
+      "page_text_path": "references/proofread/pages/p0349.md",
+      "available_in_this_package": true
+    }
+  ]
+}
