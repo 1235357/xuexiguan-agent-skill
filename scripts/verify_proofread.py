@@ -61,7 +61,7 @@ def run():
                 raise ValueError('Rendered study explanation differs: '+s['id'])
             seen.append(s['id'])
         for script,args in [('book.py',['chapter',u['id'],'--json']),('study.py',['chapter',u['id'],'--json']),('understanding.py',['packet',u['id'],'--with-prior-definitions','--json'])]:
-            proc=subprocess.run([sys.executable,str(ROOT/'scripts'/script),*args],capture_output=True,encoding='utf-8',cwd=tempfile.gettempdir())
+            proc=subprocess.run([sys.executable,'-B',str(ROOT/'scripts'/script),*args],capture_output=True,encoding='utf-8',cwd=tempfile.gettempdir())
             if proc.returncode:raise ValueError(proc.stderr)
             result=json.loads(proc.stdout)
             actual='\n\n'.join(p['text'] for p in result['pages']) if script=='book.py' else ''.join(s['original_text'] for s in result['segments']) if script=='study.py' else ''.join(s['complete_original_text'] for s in result['source_blocks'])

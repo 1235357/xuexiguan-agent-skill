@@ -1,4 +1,4 @@
-# 全37单元与全量本地原件导航（v3.0.0）
+# 全37单元与全量本地原件导航（v3.1.0）
 
 本仓库完整包含《学习观：从感觉懂了到真正学会》（于建国）全部 37 单元 / 350 页当前校对正文、37 份最新带读（含第 23/25 单元修订副本）、独立旧编者批注、官网第一章交互解说与全书框架，以及 **350 张完整原页扫描、83 张原始插图裁切、4 个 Excalidraw 场景、原交付包与无损分片 PDF（214.44 MB）**。
 
@@ -8,7 +8,7 @@
 - 最新带读复核说明：[current-review/README.md](current-review/README.md) · [current-review/study-index.json](current-review/study-index.json)
 - 图 27-1 最新复核覆盖：[current-review/figure-overrides.json](current-review/figure-overrides.json)（PDF264 图27-1 输出为 e，旧 c 读数已撤回）
 - 作者官网独立版本：[author-site.md](author-site.md) · [author-site/atlas.json](author-site/atlas.json)
-- 学习诊断与未见验证：[apply-learning-diagnosis.md](apply-learning-diagnosis.md) · [understanding-protocol.md](understanding-protocol.md)
+- 学习诊断与未见验证：[apply-learning-diagnosis.md](apply-learning-diagnosis.md) · [understanding-protocol.md](understanding-protocol.md) · [EGM 三金鱼冷读验收门禁](egm-cold-read-acceptance.md)
 - 无损还原原书 PDF（214.44 MB）：`python scripts/restore.py pdf --output <path>`（SHA-256 `73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2`）
 - 全部 350 张原页扫描：`assets/original-vault/.../Assets/Pages/page-0001.png` – `page-0350.png`（[目录](../assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Pages)）
 - 全部 83 张原图裁切：`assets/original-vault/.../Assets/Figures/`（[目录](../assets/original-vault/Obsidian%20prepared/%5BCourse%5D/README_FIRST_%E5%AD%A6%E4%B9%A0%E8%A7%82%20%E4%BB%8E%E6%84%9F%E8%A7%89%E6%87%82%E4%BA%86%E5%88%B0%E7%9C%9F%E6%AD%A3%E5%AD%A6%E4%BC%9A%20-%20%E4%BA%8E%E5%BB%BA%E5%9B%BD/%E5%AD%A6%E4%B9%A0%E8%A7%82/Assets/Figures) · [JSON 索引](web-figure-index.json)）
