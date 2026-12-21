@@ -1,0 +1,176 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "图34-1 继承学习的五步循环（编者重绘）",
+    "subtitle": "来源：于建国《学习观：从感觉懂了到真正学会》PDF337页（印刷页331）图34-1",
+    "locale": "zh-CN",
+    "output": "figure-34-1.html",
+    "quality_profile": "showcase",
+    "animation": "none",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "lanes": [
+    {
+      "id": "learning",
+      "label": "继承既有知识 · 以模型为单位"
+    }
+  ],
+  "mainPath": [
+    "describe",
+    "assess",
+    "prepare",
+    "inherit",
+    "verify"
+  ],
+  "semanticChecks": {
+    "requiredEdges": [
+      {
+        "from": "describe",
+        "to": "assess"
+      },
+      {
+        "from": "assess",
+        "to": "prepare"
+      },
+      {
+        "from": "prepare",
+        "to": "inherit"
+      },
+      {
+        "from": "inherit",
+        "to": "verify"
+      },
+      {
+        "from": "verify",
+        "to": "assess"
+      },
+      {
+        "from": "verify",
+        "to": "describe"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "describe",
+      "lane": "learning",
+      "col": 0,
+      "type": "backend",
+      "icon": "none",
+      "label": "描述知识",
+      "width": 116,
+      "height": 52
+    },
+    {
+      "id": "assess",
+      "lane": "learning",
+      "col": 1,
+      "type": "backend",
+      "icon": "none",
+      "label": "评估学况",
+      "width": 116,
+      "height": 52
+    },
+    {
+      "id": "prepare",
+      "lane": "learning",
+      "col": 2,
+      "type": "backend",
+      "icon": "none",
+      "label": "制定材料",
+      "width": 116,
+      "height": 52
+    },
+    {
+      "id": "inherit",
+      "lane": "learning",
+      "col": 3,
+      "type": "backend",
+      "icon": "none",
+      "label": "继承模型",
+      "width": 116,
+      "height": 52
+    },
+    {
+      "id": "verify",
+      "lane": "learning",
+      "col": 4,
+      "type": "backend",
+      "icon": "none",
+      "label": "验证模型",
+      "width": 116,
+      "height": 52
+    }
+  ],
+  "edges": [
+    {
+      "id": "describe-to-assess",
+      "from": "describe",
+      "to": "assess",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "assess-to-prepare",
+      "from": "assess",
+      "to": "prepare",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "prepare-to-inherit",
+      "from": "prepare",
+      "to": "inherit",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "inherit-to-verify",
+      "from": "inherit",
+      "to": "verify",
+      "role": "main",
+      "variant": "default"
+    },
+    {
+      "id": "verification-feedback",
+      "from": "verify",
+      "to": "assess",
+      "label": "验证反馈",
+      "role": "return",
+      "variant": "emphasis",
+      "fromSide": "top",
+      "toSide": "top",
+      "route": "up-channel"
+    },
+    {
+      "id": "resplit-feedback",
+      "from": "verify",
+      "to": "describe",
+      "label": "若需重新拆分",
+      "role": "return",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "slate",
+      "title": "来源与重绘说明",
+      "items": [
+        "编者重绘候选；五个节点和箭头方向依据原书图34-1逐一核对。",
+        "原书顶部实线反馈返回评估学况；需重新拆分时，虚线分支返回描述知识。",
+        "原书顶部反馈线共用一段路径。重绘分开实线与虚线通道，虚线由自动路由安排；节点顺序和返回目标保持原图。"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "原页的适用说明",
+      "items": [
+        "只有继承既有知识的学习才适用这一流程；信息采用记忆流程。",
+        "第二次及更多次通常从评估学况开始；涉及知识拆分时从描述知识开始。"
+      ]
+    }
+  ]
+}

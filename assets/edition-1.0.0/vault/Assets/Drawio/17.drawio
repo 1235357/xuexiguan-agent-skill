@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="谁需要有且只有一个去处">
+    <mxGraphModel dx="880" dy="444" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="444" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fig" value="图解 17" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="head" value="谁需要有且只有一个去处" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh1" value="全部访客" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="96" width="250" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh2" value="可选窗口" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="96" width="250" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="out0" value="窗口一" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="156" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="out1" value="窗口二" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="253" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="out2" value="窗口三" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="350" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="in0" value="访客甲" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="156" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-in0-out0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.36;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in0" target="out0">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="in1" value="访客乙" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="253" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-in1-out0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in1" target="out0">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="in2" value="访客丙" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="350" width="250" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-in2-out1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.6;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in2" target="out1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

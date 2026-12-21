@@ -1,0 +1,9 @@
+《学习观》个人阅读版 1.0.0
+书稿与原图来自读者提供的纸书扫描。编者另作的图解与习题在笔记内分列。
+Obsidian prepared 包含独立设置及社区插件，主库恢复包只附阅读器运行文件。
+Modevol 1.2.0  https://github.com/no33jou/obsidian-modevol-plugin
+Excalidraw 2.30.0  https://github.com/zsviczian/obsidian-excalidraw-plugin
+Archify 3.0.1  https://github.com/tt-a1i/archify
+阅读器源码项目  https://github.com/1235357/obsidian-xuexiguan-reader
+插件版本以本地 manifest.json 为准。阅读器 1.0.0 为本次本地构建。
+原书、字体、插件与第三方资源的权利分别属于其权利人。此包仅供个人使用。

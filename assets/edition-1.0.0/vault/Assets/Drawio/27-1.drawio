@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="一种关系怎样落到不同的对象上">
+    <mxGraphModel dx="910" dy="610" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="910" pageHeight="610" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="id" value="27-1" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=26;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="18" width="147" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" value="一种关系怎样落到不同的对象上" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=32;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="189" y="18" width="695" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.7;fillColor=#000000;fontFamily=KaiTi;fontSize=15;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="88" width="854" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="a" value="输入概念" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=28;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="50" y="118" width="220" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="b" value="输出概念" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=28;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="640" y="118" width="220" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="f" value="共同的映射规律" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=24;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="289" y="100" width="332" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-a-b" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="a" target="b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m" value="输入的内涵" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=22;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="168" y="194" width="188" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n" value="输出的内涵" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=22;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="557" y="194" width="188" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="z" value="下层的具体对应" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=22;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="344" y="237" width="222" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="l0" value="输入常量 1" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=25;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="50" y="286" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="r0" value="输出常量 a" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=25;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="640" y="286" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="l1" value="输入常量 2" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=25;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="50" y="370" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="r1" value="输出常量 b" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=25;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="640" y="370" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="l2" value="输入常量 n" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=25;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="50" y="497" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="输出常量 e" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=25;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="640" y="497" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="dots0" value="…" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="50" y="433" width="220" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="dots1" value="…" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="640" y="433" width="220" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-l0-a" value="" style="edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;strokeColor=#134F78;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=1;dashPattern=4 3;" edge="1" parent="1" source="l0" target="a">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="to-r0-b" value="" style="edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;strokeColor=#0C665D;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=1;dashPattern=4 3;" edge="1" parent="1" source="r0" target="b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="to-l0-r1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.26;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="l0" target="r1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="to-l1-r0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="l1" target="r0">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="to-l2-r1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.78;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="l2" target="r1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="foot" value="省略号处还有其他对象。这里只画出原图明确给出的三条对应。" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=21;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="565" width="854" height="34" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

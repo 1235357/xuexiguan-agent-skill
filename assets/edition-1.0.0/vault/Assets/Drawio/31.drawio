@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="四个例子怎样留下两次判断">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fig" value="图解 31" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="head" value="四个例子怎样留下两次判断" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="src0" value="例一 · 读全" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="dst0" value="看一次完整演示" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="src1" value="例二 · 读全" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="dst1" value="比较两次的依据" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="src2" value="例三 · 遮结果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="dst2" value="独答后再对照" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="src3" value="例四 · 先保留" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="dst3" value="修正后独答再揭晓" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

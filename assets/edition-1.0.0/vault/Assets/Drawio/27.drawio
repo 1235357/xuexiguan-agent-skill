@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="把听懂与同意分开">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fig" value="图解 27" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="head" value="把听懂与同意分开" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell0-0" value="谈话" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell0-1" value="听者能复述" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell0-2" value="同意方案" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell1-0" value="甲" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell1-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell1-2" value="同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell2-0" value="乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell2-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell2-2" value="不同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell3-0" value="丙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell3-1" value="没核对" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell3-2" value="同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -8,8 +8,82 @@ import collections
 import json
 import re
 import sys
+from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 from common import ROOT, absolute, catalog, reading_catalog, checked_path, load_json, read_utf8
+
+
+EDITION_BOOK_JSON_REL = "assets/edition-1.0.0/vault/Assets/Reader/book.json"
+EDITION_DRAWIO_REL = "assets/edition-1.0.0/vault/Assets/Drawio"
+EDITION_REDRAW_REL = "assets/edition-1.0.0/vault/Assets/Redraw"
+EDITION_COMPARE_NOTE_REL = "assets/edition-1.0.0/vault/附录/原图与重绘对照.md"
+EDITION_MISCONCEPTION_DEMO_REL = "assets/edition-1.0.0/vault/练习/从一次错答开始.md"
+FOUR_CORE_REDRAWS = ("27-1", "34-1", "34-3", "34-6")
+PRACTICE_FIELDS = ("ask", "check", "retry", "compare")
+
+
+def edition_book():
+    return load_json(checked_path(EDITION_BOOK_JSON_REL))
+
+
+def normalize_chapter_id(value):
+    raw = str(value).strip()
+    if raw.isdigit():
+        num = int(raw)
+        if 1 <= num <= 34:
+            return f"{num:02d}"
+    return raw
+
+
+def valid_practice(practice):
+    return isinstance(practice, dict) and all(
+        isinstance(practice.get(k), str) and bool(practice[k].strip()) for k in PRACTICE_FIELDS
+    )
+
+
+def extract_markdown_section(text, heading_prefix, level=2):
+    hashes = "#" * level
+    headings = list(re.finditer(r"(?m)^(#+) ([^\r\n]+)\r?$", text))
+    for idx, match in enumerate(headings):
+        if match.group(1) == hashes and match.group(2).strip().startswith(heading_prefix):
+            end = next(
+                (m.start() for m in headings[idx + 1:] if len(m.group(1)) <= level),
+                len(text),
+            )
+            return text[match.start():end].strip()
+    return ""
+
+
+def drawio_pair(stem):
+    drawio_rel = f"{EDITION_DRAWIO_REL}/{stem}.drawio"
+    svg_rel = f"{EDITION_DRAWIO_REL}/{stem}.svg"
+    if not checked_path(drawio_rel).is_file() or not checked_path(svg_rel).is_file():
+        raise ValueError(f"Missing drawio/svg pair for target: {stem}")
+    return {
+        "id": stem,
+        "drawio_path": drawio_rel,
+        "drawio_absolute_path": absolute(drawio_rel),
+        "svg_path": svg_rel,
+        "svg_absolute_path": absolute(svg_rel),
+    }
+
+
+def redraw_entries():
+    redraw_dir = checked_path(EDITION_REDRAW_REL)
+    items = []
+    if redraw_dir.is_dir():
+        for path in sorted(redraw_dir.iterdir()):
+            if path.is_file():
+                rel = path.relative_to(ROOT).as_posix()
+                items.append({"name": path.name, "path": rel, "absolute_path": str(path)})
+    return items
+
+
+def drawio_collection(filename):
+    rel = f"{EDITION_DRAWIO_REL}/{filename}"
+    if not checked_path(rel).is_file():
+        raise ValueError(f"Missing drawio collection: {filename}")
+    return {"name": filename, "path": rel, "absolute_path": absolute(rel)}
 
 
 def unit_lookup(data, value):
@@ -177,6 +251,122 @@ def execute(args, data):
         return {"query": args.query, "scope": args.scope, "total_matches": len(found), "returned_matches": len(selected),
                 "truncated": args.offset > 0 or args.offset + len(selected) < len(found), "matches": selected,
                 "offset": args.offset, "instruction": "Search snippets are navigation only. Read complete cited pages or chapters."}
+    if args.command == "practice":
+        book = edition_book()
+        if getattr(args, "list", False):
+            exercises = []
+            for u in book["units"]:
+                if valid_practice(u.get("practice")):
+                    exercises.append({
+                        "unit_id": u["id"],
+                        "title": u["title"],
+                        "pdf_start": u.get("pdfStart"),
+                        "pdf_end": u.get("pdfEnd"),
+                        "practice": u["practice"],
+                    })
+            return {
+                "edition": book.get("edition", "1.0.0"),
+                "content_layer": "edition_1_0_0_practice",
+                "source_path": EDITION_BOOK_JSON_REL,
+                "count": len(exercises),
+                "exercises": exercises,
+                "protocol_note": "Reveal step-by-step: lock ask judgment+reason before check+retry; lock retry before compare. No automatic grading badge.",
+            }
+        if not args.unit:
+            raise ValueError("Specify a chapter unit (01-34) or --list")
+        target = normalize_chapter_id(args.unit)
+        matches = [u for u in book["units"] if u["id"] == target or u["title"] == args.unit]
+        if len(matches) != 1:
+            raise ValueError("Choose one unit id from 01-34 or use --list")
+        unit = matches[0]
+        if not valid_practice(unit.get("practice")):
+            raise ValueError(f"Unit {unit['id']} has no 1.0.0 practice exercise; choose a chapter from 01-34 or use --list")
+        return {
+            "edition": book.get("edition", "1.0.0"),
+            "content_layer": "edition_1_0_0_practice",
+            "source_path": EDITION_BOOK_JSON_REL,
+            "unit_id": unit["id"],
+            "title": unit["title"],
+            "pdf_start": unit.get("pdfStart"),
+            "pdf_end": unit.get("pdfEnd"),
+            "practice": unit["practice"],
+            "protocol_note": "Reveal step-by-step: lock ask judgment+reason before check+retry; lock retry before compare. No automatic grading badge.",
+        }
+    if args.command == "drawio":
+        target = str(args.target).strip()
+        compare_text = read_utf8(EDITION_COMPARE_NOTE_REL)
+        compare_meta = {
+            "edition": "1.0.0",
+            "content_layer": "edition_1_0_0_drawio",
+            "compare_note_path": EDITION_COMPARE_NOTE_REL,
+            "compare_note_absolute_path": absolute(EDITION_COMPARE_NOTE_REL),
+        }
+        if target == "compare":
+            return {
+                **compare_meta,
+                "target": "compare",
+                "collections": [drawio_collection("全书图解.drawio"), drawio_collection("原书四图对读.drawio")],
+                "compare_note_text": compare_text,
+            }
+        if target == "all":
+            chapters = [drawio_pair(f"{i:02d}") for i in range(1, 35)]
+            core = [drawio_pair(stem) for stem in FOUR_CORE_REDRAWS]
+            collections = [drawio_collection("全书图解.drawio"), drawio_collection("原书四图对读.drawio")]
+            drawio_dir = checked_path(EDITION_DRAWIO_REL)
+            return {
+                **compare_meta,
+                "target": "all",
+                "drawio_file_count": len([p for p in drawio_dir.iterdir() if p.is_file()]),
+                "chapter_diagrams": chapters,
+                "core_figure_redraws": core,
+                "collections": collections,
+                "redraw_files": redraw_entries(),
+            }
+        if target == "four-core":
+            core = [drawio_pair(stem) for stem in FOUR_CORE_REDRAWS]
+            sections = {stem: extract_markdown_section(compare_text, f"图 {stem}", level=3) for stem in FOUR_CORE_REDRAWS}
+            return {
+                **compare_meta,
+                "target": "four-core",
+                "core_figure_redraws": core,
+                "collection": drawio_collection("原书四图对读.drawio"),
+                "redraw_files": redraw_entries(),
+                "compare_sections": sections,
+            }
+        if target in FOUR_CORE_REDRAWS:
+            return {
+                **compare_meta,
+                "target": target,
+                "diagram": drawio_pair(target),
+                "collection": drawio_collection("原书四图对读.drawio"),
+                "redraw_files": redraw_entries() if target == "34-1" else [],
+                "compare_section_text": extract_markdown_section(compare_text, f"图 {target}", level=3),
+            }
+        chap = normalize_chapter_id(target)
+        if chap.isdigit() and 1 <= int(chap) <= 34:
+            core_for_chap = [drawio_pair(stem) for stem in FOUR_CORE_REDRAWS if stem.startswith(f"{chap}-")]
+            colls = [drawio_collection("全书图解.drawio")]
+            if core_for_chap:
+                colls.append(drawio_collection("原书四图对读.drawio"))
+            return {
+                **compare_meta,
+                "target": chap,
+                "chapter": chap,
+                "diagram": drawio_pair(chap),
+                "core_figure_redraws": core_for_chap,
+                "collections": colls,
+                "redraw_files": redraw_entries() if chap == "34" else [],
+                "compare_section_text": extract_markdown_section(compare_text, f"{chap} ", level=2),
+            }
+        raise ValueError("Choose drawio target: 01-34, 27-1, 34-1, 34-3, 34-6, four-core, all, or compare")
+    if args.command == "misconception-demo":
+        return {
+            "edition": "1.0.0",
+            "content_layer": "edition_1_0_0_misconception_demo",
+            "path": EDITION_MISCONCEPTION_DEMO_REL,
+            "absolute_path": absolute(EDITION_MISCONCEPTION_DEMO_REL),
+            "text": read_utf8(EDITION_MISCONCEPTION_DEMO_REL),
+        }
     raise ValueError("Unsupported command")
 
 
@@ -207,6 +397,24 @@ def render(result, args):
                   for e in scene["elements"] if e.get("type") in ("arrow", "line")]
         return json.dumps({"drawing": result["drawing"], "text_elements": texts, "arrows_and_lines": arrows,
                            "projection": "Text and connections only; use --json for all original scene properties."}, ensure_ascii=False, indent=2) + "\n"
+    if args.command == "misconception-demo":
+        return result["text"]
+    if args.command == "practice":
+        if "exercises" in result:
+            lines = [f"# 《学习观》1.0.0 逐章试一题（共 {result['count']} 组两步练习）\n"]
+            for ex in result["exercises"]:
+                lines.append(f"- {ex['unit_id']} {ex['title']}（PDF {ex['pdf_start']}–{ex['pdf_end']}）：{ex['practice']['ask']}")
+            return "\n".join(lines) + "\n"
+        p = result["practice"]
+        return (
+            f"# {result['title']} · 1.0.0 试一题（PDF {result['pdf_start']}–{result['pdf_end']}）\n\n"
+            f"[ask · 第一问（先锁判断与理由，再展开 check）]\n{p['ask']}\n\n"
+            f"[check · 首答核对]\n{p['check']}\n\n"
+            f"[retry · 换条件再试（先锁再答，再展开 compare）]\n{p['retry']}\n\n"
+            f"[compare · 两次对照（不自动评分）]\n{p['compare']}\n"
+        )
+    if args.command == "drawio" and result.get("target") == "compare":
+        return result["compare_note_text"]
     return json.dumps(result, ensure_ascii=False, indent=2) + "\n"
 
 
@@ -214,7 +422,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     commands = {}
-    for name in ["index", "page", "chapter", "annotation", "segment", "figure", "drawing", "note", "resolve", "concept", "search"]:
+    for name in ["index", "page", "chapter", "annotation", "segment", "figure", "drawing", "note", "resolve", "concept", "search", "practice", "drawio", "misconception-demo"]:
         commands[name] = sub.add_parser(name)
         commands[name].add_argument("--json", action="store_true")
         commands[name].add_argument("--prior-transcription", action="store_true", help="Read the unchanged historical transcription rather than the accepted proofreading layer")
@@ -236,6 +444,9 @@ def main():
     commands["search"].add_argument("--limit", type=int, default=12)
     commands["search"].add_argument("--offset", type=int, default=0)
     commands["search"].add_argument("--context", type=int, default=90)
+    commands["practice"].add_argument("unit", nargs="?")
+    commands["practice"].add_argument("--list", action="store_true", help="List all 34 two-step practice exercises")
+    commands["drawio"].add_argument("target", help="Chapter 01-34, core figure (27-1/34-1/34-3/34-6), four-core, all, or compare")
     args = parser.parse_args()
     if args.command == "search" and (args.limit < 1 or args.offset < 0 or args.context < 0):
         parser.error("limit must be positive; offset and context must be nonnegative")

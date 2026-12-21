@@ -1,4 +1,4 @@
 interface:
-  display_name: "学习观 · 完整原书与带读"
-  short_description: "37单元完整校对正文、最新带读、350原扫描、83原图、EGM三金鱼冷读验收与无损分片PDF（v3.1.0）"
-  default_prompt: "Use $read-xuexiguan to read the complete relevant proofread text, prior definitions, latest study guidance, and local original figures before answering."
+  display_name: "学习观 · 完整原书、1.0.0 图解与教学协议"
+  short_description: "37单元校对正文、1.0.0重校书稿、38张Draw.io图解、34组两步试一题、Mode B工程训练、EGM三金鱼验收与无损1.0.0库还原（v4.0.0）"
+  default_prompt: "Use $read-xuexiguan to read the complete relevant proofread text, prior definitions, local original figures, and 1.0.0 practice/drawio layers; follow the 7-step learning loop, anti-spoiler rule, and Mode A vs Mode B protocol before answering."

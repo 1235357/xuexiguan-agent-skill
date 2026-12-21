@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="收到反馈后，下一轮从哪里开始">
+    <mxGraphModel dx="910" dy="410" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="910" pageHeight="410" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="id" value="34-1" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=26;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="18" width="147" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" value="收到反馈后，下一轮从哪里开始" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=32;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="189" y="18" width="695" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.7;fillColor=#000000;fontFamily=KaiTi;fontSize=15;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="88" width="854" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="c0" value="描述知识" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=25;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="25" y="265" width="132" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1" value="评估学况" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=25;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="207" y="265" width="132" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c0-c1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="c0" target="c1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c2" value="制定材料" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=25;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="389" y="265" width="132" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c1-c2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="c1" target="c2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c3" value="继承模型" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=25;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="571" y="265" width="132" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c2-c3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="c2" target="c3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c4" value="验证模型" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=25;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="753" y="265" width="132" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c3-c4" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="feedback" value="通常先重新评估学况" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=23;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="345" y="165" width="400" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="again" value="需要重新拆分知识时，回到第一步" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=23;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="150" y="100" width="574" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c4-c1" value="" style="edgeStyle=none;exitX=0.36;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;strokeColor=#0C665D;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=0;dashPattern=4 3;" edge="1" parent="1" source="c4" target="c1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="800.52" y="215"/><mxPoint x="273" y="215"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="to-c4-c0" value="" style="edgeStyle=none;exitX=0.74;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;strokeColor=#A33D24;strokeWidth=2;endArrow=block;endFill=1;rounded=0;dashed=1;dashPattern=4 3;" edge="1" parent="1" source="c4" target="c0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="850.68" y="148"/><mxPoint x="91" y="148"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="foot" value="每次只追踪一个待学模型。检查结果会改变下一次选用的材料。" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.7;fillColor=none;fontFamily=KaiTi;fontSize=22;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;dashed=0;dashPattern=4 3;" vertex="1" parent="1">
+          <mxGeometry x="28" y="350" width="854" height="42" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

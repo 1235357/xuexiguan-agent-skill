@@ -1,0 +1,1729 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device"><diagram id="plate-01" name="01 认出熟人时，哪些信号变了">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 01" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="认出熟人时，哪些信号变了" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="正面 · 亮处" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="光线组合甲" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="认成小林" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="侧面 · 阴影" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="光线组合乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="认成小林" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-02" name="02 分对四次，能决定第五次吗">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 02" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="分对四次，能决定第五次吗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="样本" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="圆圈图案" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="得分" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="三个加分样本" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="都有" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="正" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="一个扣分样本" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="没有" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="负" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="新样本" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="没有" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="未知" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-03" name="03 只用旧例，挑不出唯一规则">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 03" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="只用旧例，挑不出唯一规则" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="输入" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="加二" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="翻倍" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="已知 2" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="预测 3" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="5" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="6" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="预测 4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="6" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="8" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-04" name="04 同一个名称可以换层">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 04" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="同一个名称可以换层" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="苹果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="水果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="梨" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="水果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="水果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="食物" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="面包" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="食物" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-05" name="05 一条绳子怎样进入公式">
+    <mxGraphModel dx="880" dy="434" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="434" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 05" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="一条绳子怎样进入公式" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="绷紧的绳" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="斜边 26 米" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="平方得 676" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="地面距离" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="直角边 10 米" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="平方得 100" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="杆高的平方为 676 减 100 ＝ 576 平方米，杆高 24 米。" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="354" width="824" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-06" name="06 删去细节之后还能回答什么">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 06" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="删去细节之后还能回答什么" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="线路示意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="站序和换乘" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="哪里换车" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="步行地图" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="出口与街道" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="怎么走到店" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-07" name="07 分得清词音，也能选对图吗">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 07" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="分得清词音，也能选对图吗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="听同人读词" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="是否同一个词" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="词音的辨别" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="听后选图片" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="能否配对" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="声音与所指" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-08" name="08 从差价还原两份乙价">
+    <mxGraphModel dx="880" dy="488" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="488" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 08" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="从差价还原两份乙价" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="关系" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="较贵的一件" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="较便宜的一件" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="合计 18 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="乙价加 12" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="乙价" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="去掉差额" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="乙价" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="乙价" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="扣差后共 6 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell4-0" value="加回差额" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="390" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell4-1" value="甲 15 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="390" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell4-2" value="乙 3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="390" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-09" name="09 照片没变，为什么要分两次">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 09" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="照片没变，为什么要分两次" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="按拍摄日期" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="甲与乙同日" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="一起回放" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="按拍摄地点" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="乙与丙同城" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="按城市查找" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-10" name="10 蓝封面的书都能外借吗">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 10" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="蓝封面的书都能外借吗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="样本" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="封面" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="能否外借" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="普通册甲" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="蓝" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="可以" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="工具书乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="蓝" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="限馆内" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="普通册丙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="红" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="可以" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-11" name="11 加一个中间类别，预测会变吗">
+    <mxGraphModel dx="880" dy="434" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="434" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 11" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="加一个中间类别，预测会变吗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="甲与乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="一区票" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="东门" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="丙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="二区票" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="西门" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="直接记录时，甲乙去东门，丙去西门。" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="354" width="824" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-12" name="12 两次改地图的原因">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 12" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="两次改地图的原因" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="同一用途" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="原桥已拆" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="删掉旧路线" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="同一路网" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="改供骑行" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="标出禁骑路段" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-13" name="13 线索能替人做哪一步">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 13" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="线索能替人做哪一步" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="替缺席者排座" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="借纸签代指" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="移动纸签排座" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="保留中间数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="写下进位" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="接着算下一列" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-14" name="14 读到苹果二字，指的是什么">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 14" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="读到苹果二字，指的是什么" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="苹果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="把苹果切成片" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="一种水果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="苹果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="给苹果手机充电" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="手机品牌" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-15" name="15 读懂式子还要多过哪一关">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 15" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="读懂式子还要多过哪一关" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="读到 2x" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="2 与 x 相乘" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="取 x 的两倍" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="读到 x × x" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="x 与自身相乘" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="取 x 的平方" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-16" name="16 两种表现分开记录">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 16" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="两种表现分开记录" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="观察对象" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="原句复述" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="新例判断" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="甲" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="未通过" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="忘了措辞" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="丙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-17" name="17 谁需要有且只有一个去处">
+    <mxGraphModel dx="880" dy="444" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="444" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 17" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="谁需要有且只有一个去处" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="mh1" value="全部访客" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="96" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="mh2" value="可选窗口" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="96" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="out0" value="窗口一" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="156" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="out1" value="窗口二" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="253" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="out2" value="窗口三" style="shape=rectangle;rounded=0;strokeColor=#0C665D;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#0C665D;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="350" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="in0" value="访客甲" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="156" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="to-in0-out0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.36;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in0" target="out0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in1" value="访客乙" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="253" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="to-in1-out0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in1" target="out0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in2" value="访客丙" style="shape=rectangle;rounded=0;strokeColor=#134F78;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="350" width="250" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="to-in2-out1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.6;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="in2" target="out1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-18" name="18 判别偶数要过哪两关">
+    <mxGraphModel dx="880" dy="484" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="484" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 18" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="判别偶数要过哪两关" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="整数 8" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="可被 2 整除" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="偶数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="整数 7" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="除以 2 余 1" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="非偶数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2-0" value="苹果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="365" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c2-1" value="不是整数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="365" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c2-0-c2-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c2-0" target="c2-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2-2" value="非偶数也非奇数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="365" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c2-1-c2-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c2-1" target="c2-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-19" name="19 找到了因素，还缺什么">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 19" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="找到了因素，还缺什么" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="时长" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="预测 · 按小时" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="预测 · 按次" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="1 小时" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="2 小时" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="6 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="3 小时" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="9 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="3 元" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-20" name="20 两个人都没算出面积">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 20" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="两个人都没算出面积" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="甲认出了底高" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="不会从底高算" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="补关系" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="乙会用公式" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="把斜边当成高" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="补判别" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-21" name="21 默写和辨认，怎样分别查">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 21" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="默写和辨认，怎样分别查" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="任务" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="已读材料" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="本次所问" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="原样重现" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="原诗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="逐字默写" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="辨认体裁" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="三首例诗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="判断未读诗的体裁" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="两项都做" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="原诗与三首例诗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="默写原诗并辨新诗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-22" name="22 同一次学习可以从四面观察">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 22" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="同一次学习可以从四面观察" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="来源" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="沿用老师的规则" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="起步材料" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="先读定义" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="主体" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="学生本人" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="复用" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="借助旧概念" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-23" name="23 七根草与一片枯叶">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 23" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="七根草与一片枯叶" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="换成七根草" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="先推测再试拉" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="办法能否用" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="换成枯叶" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="请同伴判范围" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="所指是否一致" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-24" name="24 同一次失败，两种用途">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 24" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="同一次失败，两种用途" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="只报总成绩" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="知道得了几分" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="还缺出错位置" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="保留推测步骤" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="看到错在哪" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="针对错处选例子" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-25" name="25 同样说用不上，补什么不同">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 25" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="同样说用不上，补什么不同" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="能复述故事" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="换情节就卡住" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="找两段共用的写法" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="会做矩阵题" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="没想到用矩阵" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="写明行列的含义" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-26" name="26 最大余数和本次余数">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 26" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="最大余数和本次余数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="除法" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="实际余数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="最大可能余数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="12 除以 5" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="2" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="14 除以 5" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="15 除以 5" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="0" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="4" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-27" name="27 把听懂与同意分开">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 27" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="把听懂与同意分开" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="谈话" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="听者能复述" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="同意方案" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="甲" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="乙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="能" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="不同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="丙" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="没核对" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="同意" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-28" name="28 喝后暖和，就能断定喝的是热饮吗">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 28" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="喝后暖和，就能断定喝的是热饮吗" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="一杯某物" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="留意量词" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="把它喝了" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="留意动作" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="喝后暖和" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="留意后续感受" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="加冰端来" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="重查温度猜想" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-29" name="29 用哪个句子判断零下读数">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 29" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="用哪个句子判断零下读数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="用于记录气温" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="说明用途" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="还缺判断条件" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="数值低于零度" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="给出条件" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="可查零下读数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-30" name="30 把每一条条件落到事实">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 30" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="把每一条条件落到事实" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="经济活动" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="果园付费请人授粉" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="旁人获益" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="邻园也多结了果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="无需付费" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="邻园无须为这次授粉付费" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="改动一项" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="邻园约定为这次授粉付费" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-31" name="31 四个例子怎样留下两次判断">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 31" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="四个例子怎样留下两次判断" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="例一 · 读全" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="看一次完整演示" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="例二 · 读全" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="比较两次的依据" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="例三 · 遮结果" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="独答后再对照" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="例四 · 先保留" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="修正后独答再揭晓" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-32" name="32 两类数的边界在哪里">
+    <mxGraphModel dx="880" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="416" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 32" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="两类数的边界在哪里" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-0" value="对象" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-1" value="属于质数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell0-2" value="属于奇数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="102" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-0" value="2" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-1" value="是" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell1-2" value="否" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="174" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-0" value="3" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-1" value="是" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell2-2" value="是" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-0" value="9" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-1" value="否" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="304" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3-2" value="是" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="318" width="272" height="69" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-33" name="33 同一数字，在两问里做什么">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 33" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="同一数字，在两问里做什么" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-0" value="给出整数 12" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-1" value="能被 2 整除" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0-2" value="归为偶数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-0" value="已知 12 是偶数" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-1" value="运用类别性质" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1-2" value="可被 2 整除" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+<diagram id="plate-34" name="34 验完之后，下一次从哪里开始">
+    <mxGraphModel dx="880" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="460" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fig" value="图解 34" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="head" value="验完之后，下一次从哪里开始" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="src0" value="没认出输入" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="108" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst0" value="回去评估输入判别" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="108" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src0-dst0" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src0" target="dst0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src1" value="认对却推错" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst1" value="回去评估联结关系" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="196" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src1-dst1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src1" target="dst1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src2" value="两个任务混在一起" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=30;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="284" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst2" value="拆开写清各自要求" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="284" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src2-dst2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src2" target="dst2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="src3" value="已经看过答案" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=30;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="372" width="344" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dst3" value="换一份未见材料" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="464" y="372" width="388" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="to-src3-dst3" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="src3" target="dst3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

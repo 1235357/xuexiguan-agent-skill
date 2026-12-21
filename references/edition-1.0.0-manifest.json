@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "edition": "1.0.0",
+  "skill_version": "4.0.0",
+  "book_title": "学习观：从感觉懂了到真正学会",
+  "author": "于建国",
+  "book_path_in_vault": "[Course]/README_FIRST_学习观 从感觉懂了到真正学会 - 于建国/学习观",
+  "print_page_offset": 6,
+  "counts": {
+    "units": 37,
+    "segments": 1055,
+    "concepts": 247,
+    "practices": 34,
+    "figure_caption_audits": 80,
+    "markdown_notes": 60,
+    "drawio_files": 78,
+    "drawio_individual_diagrams": 38,
+    "drawio_editable_elements": 573,
+    "redraw_files": 3,
+    "vault_non_binary_files": 149,
+    "plugin_files": 5,
+    "canonical_chars": 215057,
+    "pages_with_observations": 56,
+    "reused_page_scans": 350,
+    "reused_figure_crops": 83,
+    "reused_fonts": 1,
+    "reused_pdfs": 1
+  },
+  "sizes_bytes": {
+    "edition_vault_non_binary": 4101504,
+    "edition_plugin": 145180,
+    "edition_total": 4246684
+  },
+  "paths": {
+    "vault_root": "assets/edition-1.0.0/vault",
+    "book_json": "assets/edition-1.0.0/vault/Assets/Reader/book.json",
+    "drawio_dir": "assets/edition-1.0.0/vault/Assets/Drawio",
+    "redraw_dir": "assets/edition-1.0.0/vault/Assets/Redraw",
+    "compare_note": "assets/edition-1.0.0/vault/附录/原图与重绘对照.md",
+    "misconception_demo": "assets/edition-1.0.0/vault/练习/从一次错答开始.md",
+    "chapter_practice_note": "assets/edition-1.0.0/vault/练习/逐章试一题.md",
+    "rag_diagnostic_note": "assets/edition-1.0.0/vault/练习/RAG证据诊断.md",
+    "plugin_root": "assets/edition-1.0.0/plugin"
+  },
+  "practice_unit_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+  ],
+  "four_core_redraws": [
+    "27-1",
+    "34-1",
+    "34-3",
+    "34-6"
+  ],
+  "plugin": {
+    "id": "xuexiguan-reader",
+    "name": "渐构 · 电子书阅读器",
+    "version": "1.0.0",
+    "minAppVersion": "1.5.0",
+    "repository": "https://github.com/1235357/obsidian-xuexiguan-reader",
+    "files": {
+      "main.js": {
+        "bytes": 112874,
+        "sha256": "cf00a5fcba914ff0152219941d1b6305c852e00ce14605706ef6ca2f1fd5bbdc"
+      },
+      "manifest.json": {
+        "bytes": 378,
+        "sha256": "b9bdff884df28438972476fd4709839497b1c6232b840f5b7ffea71a1e4e791e"
+      },
+      "styles.css": {
+        "bytes": 24051,
+        "sha256": "f5fc7166469d890ad44a9196f90aa941de0daf7ecdea5fa59208b53319206364"
+      },
+      "versions.json": {
+        "bytes": 47,
+        "sha256": "0462235ea604916e34f43ac7a4cbe48a5867406f5e6ea90b594372f4f5753992"
+      },
+      "book-format.md": {
+        "bytes": 7830,
+        "sha256": "c9d44a53b2ba620f33dc9be41438e3418a4e93e3d97230f90663a098fa565e13"
+      }
+    },
+    "release_zip": {
+      "filename": "obsidian-xuexiguan-reader-1.0.0.zip",
+      "bytes": 36858,
+      "sha256": "63aa26c829c6109c79b26d7bccb91379aa79c77c86dcbdfd4fb4a3b1d4473471"
+    }
+  },
+  "reused_binaries": {
+    "source_manifest": "assets/preservation-manifest.json",
+    "original_pdf": {
+      "vault_relative_path": "Assets/Original/学习观_用户提供的原扫描.pdf",
+      "bytes": 224858829,
+      "sha256": "73083f595130d60c8b22ad19ea71641be587e89d6bdd7f9e199b3e516c6a69b2"
+    },
+    "font": {
+      "vault_relative_path": "Assets/Fonts/simkai.ttf",
+      "bytes": 11779732,
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2"
+    },
+    "page_scans_count": 350,
+    "figure_crops_count": 83
+  },
+  "key_files_sha256": {
+    "assets/edition-1.0.0/vault/Assets/Reader/book.json": "2210bdd2b5d2bc294b3374629c097296992c4f01312531946529e513dc5240f1",
+    "assets/edition-1.0.0/vault/00 开始阅读.md": "36ad51e0a4ebfbd034246b5bb18e8ec10d43bb8b6e6ce53706aade0a04cf993c",
+    "assets/edition-1.0.0/vault/练习/从一次错答开始.md": "dd15102895ac99c6b319e3065c6ab2b95d5c4fbea0192f1faeabdaea0d36f7ac",
+    "assets/edition-1.0.0/vault/练习/逐章试一题.md": "3fd097ffe79e171916fc916ac64a52dd8f5ed8a7c4dca618b40582c65aa7f27e",
+    "assets/edition-1.0.0/vault/附录/原图与重绘对照.md": "8493d3412535fd9e38953eec689faa497b638778b36f2a4b7cc041bcd473c9f8",
+    "assets/edition-1.0.0/vault/Assets/Drawio/全书图解.drawio": "747680cdd8dbbf27f065f249d31ac2195f859e3ded6a5500fbffad6967886f45",
+    "assets/edition-1.0.0/vault/Assets/Drawio/原书四图对读.drawio": "ca227283e8e98b9d94dfefd8bf15d5be6404c2e9d854859553ed85ea9d1196f4"
+  }
+}

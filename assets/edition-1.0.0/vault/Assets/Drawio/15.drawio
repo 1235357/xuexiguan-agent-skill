@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio_helper.py" version="24.0.0" type="device">
+  <diagram id="page-1" name="读懂式子还要多过哪一关">
+    <mxGraphModel dx="880" dy="362" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="362" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fig" value="图解 15" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=27;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="128" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="head" value="读懂式子还要多过哪一关" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=36;fontColor=#000000;align=left;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="176" y="16" width="680" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="top" value="" style="shape=line;rounded=0;strokeColor=#000000;strokeWidth=1.6;fillColor=none;fontFamily=KaiTi;fontSize=28;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="86" width="824" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="c0-0" value="读到 2x" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#E2F0FA;fontFamily=KaiTi;fontSize=29;fontColor=#134F78;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="121" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="c0-1" value="2 与 x 相乘" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#F4F7F9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="121" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c0-0-c0-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-0" target="c0-1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c0-2" value="取 x 的两倍" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#DBF2E9;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="121" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c0-1-c0-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c0-1" target="c0-2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c1-0" value="读到 x × x" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FDE9DC;fontFamily=KaiTi;fontSize=29;fontColor=#A33D24;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="243" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1-1" value="x 与自身相乘" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAF7F1;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="243" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c1-0-c1-1" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-0" target="c1-1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c1-2" value="取 x 的平方" style="shape=rectangle;rounded=0;strokeColor=none;strokeWidth=1.6;fillColor=#FAEFCE;fontFamily=KaiTi;fontSize=29;fontColor=#000000;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="612" y="243" width="240" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="to-c1-1-c1-2" value="" style="edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;rounded=0;" edge="1" parent="1" source="c1-1" target="c1-2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
